@@ -7,7 +7,7 @@ export function renderCover(dir,note){
   const cfg=series[note.series];if(!cfg||!safeSlug(note.slug))throw new Error('Invalid cover metadata');
   const keyword=note.keyword||note.title||cfg.name;
   const lines=Array.from(keyword).reduce((a,c)=>{if(a.at(-1).length>=15)a.push('');a[a.length-1]+=c;return a;},['']).slice(0,3);
-  const avatar=''; // Covers are typographic; character art remains in author profiles only.
+  const avatar='<path d="M70 102h120" stroke="#ff5500" stroke-width="5"/>'; // Brand accent only; no character artwork in covers.
   const grid=note.series==='calendar'?Array.from({length:7},(_,i)=>`<path d="M${80+i*110} 455v90 M80 ${455+i*15}h660" stroke="#ccd1d6"/>`).join(''):'';
   const bars=note.series==='weekly'?'<path d="M90 540v-70 M145 540v-110 M200 540v-50 M255 540v-140" stroke="#ff5500" stroke-width="28"/>':'';
   const sub=note.series==='policy'?note.basis_date?`기준일 ${note.basis_date}`:'':note.series==='investor'&&note.receiptCount?`공시 ${note.receiptCount}건`:note.series==='calendar'?note.period||'': '';

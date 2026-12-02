@@ -9,11 +9,11 @@ const existingTerms=new Set(terms.map(t=>t.slug));
 
 export const series = {
   disclosure:{name:'공시 해부',badge:'DISCLOSURE',description:'공시 한 종류를 처음부터 끝까지 읽습니다.',min:5000,figures:2,references:2,faq:5,color:'#171b20',ink:'#ffffff'},
-  term:{name:'용어 한 입',badge:'TERM',description:'실제 공시 사례로 용어 하나를 이해합니다.',min:1800,max:2500,tables:1,faq:3,color:'#faf4e8',ink:'#171b20'},
+  term:{name:'용어 한 입',badge:'TERM',description:'실제 공시 사례로 용어 하나를 이해합니다.',min:1800,max:2500,tables:1,faq:3,color:'#fff0e7',ink:'#171b20'},
   policy:{name:'제도 노트',badge:'POLICY & LAW',description:'현행 법령과 정책을 원문으로 확인합니다.',min:4000,references:1,color:'#df4100',ink:'#ffffff'},
   investor:{name:'큰손 노트',badge:'INVESTOR',description:'기관과 펀드의 공시상 지분 변화를 살펴봅니다.',min:3000,figures:2,color:'#edf0f2',ink:'#171b20'},
   weekly:{name:'이번 주 공시',badge:'WEEKLY EXHIBIT',description:'한 주의 공시를 데이터와 도표로 정리합니다.',min:3000,figures:5,color:'#171b20',ink:'#ffffff'},
-  basics:{name:'기초 노트',badge:'BASICS',description:'투자자가 알아둘 주식과 제도의 기초입니다.',min:2500,max:3500,color:'#faf4e8',ink:'#171b20'},
+  basics:{name:'기초 노트',badge:'BASICS',description:'투자자가 알아둘 주식과 제도의 기초입니다.',min:2500,max:3500,color:'#f2f3f5',ink:'#171b20'},
   calendar:{name:'다음 주 캘린더',badge:'CALENDAR',description:'공식 출처로 확인한 다음 주 일정입니다.',min:1500,tables:1,color:'#ffffff',ink:'#171b20'},
 };
 export const legacySeries={
@@ -50,6 +50,16 @@ export function noteHash(note){
   const {review,...meta}=note.meta;
   const sort=value=>Array.isArray(value)?value.map(sort):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(k=>[k,sort(value[k])])):value;
   return createHash('sha256').update(JSON.stringify({meta:sort(meta),body:note.body.replaceAll('\r\n','\n')})).digest('hex');
+}
+export const automatedChecks=['facts','numbers','dates','citations','originality','image_rights'];
+function validAutomatedReview(note,now){
+  const r=note.meta.review;
+  if(r?.status!=='automated_verified'||r.method!=='source_checked_ai_editorial_v1'||!timestamp(r.reviewed_at)||Date.parse(r.reviewed_at)>Date.parse(now)||r.content_sha256!==noteHash(note))return false;
+  const refs=note.meta.references;
+  if(!Array.isArray(refs)||refs.length<2)return false;
+  if(!automatedChecks.every(k=>r.checks?.[k]?.passed===true&&typeof r.checks[k].evidence==='string'&&r.checks[k].evidence.trim().length>=20))return false;
+  const evidence=Array.isArray(r.sources)?r.sources:[];
+  return refs.every(ref=>evidence.some(s=>s.url===ref.url&&s.checked_at===ref.checked_at&&s.official===true&&/^[a-f0-9]{64}$/.test(s.content_sha256||'')));
 }
 export function renderMarkdown(body){
   const {document}=parseHTML(`<html><body>${marked.parse(body)}</body></html>`);
@@ -90,7 +100,8 @@ export function validateNote(note,now=new Date().toISOString()){
   if(['weekly','calendar'].includes(m.series)&&(!isoDate(m.period_start)||!isoDate(m.period_end)||m.period_start>m.period_end))errors.push('period_start/end required');
   if(m.series==='weekly'&&m.period_end>=m.publish_at?.slice(0,10))errors.push('weekly cutoff must precede publication date');
   const r=m.review;
-  if(r?.status!=='approved'||typeof r.reviewer!=='string'||!r.reviewer.trim()||!timestamp(r.reviewed_at)||Date.parse(r.reviewed_at)>Date.parse(now)||r.content_sha256!==noteHash(note))errors.push('human approval missing or content changed after review');
+  const humanApproved=r?.status==='approved'&&typeof r.reviewer==='string'&&r.reviewer.trim()&&timestamp(r.reviewed_at)&&Date.parse(r.reviewed_at)<=Date.parse(now)&&r.content_sha256===noteHash(note);
+  if(!humanApproved&&!validAutomatedReview(note,now))errors.push('human approval missing or content changed after review');
   const due=timestamp(m.publish_at)&&Date.parse(m.publish_at)<=Date.parse(now);
   return {html,metrics,errors,due,ready:errors.length===0,readingMinutes:Math.max(1,Math.ceil(chars/500))};
 }
@@ -130,7 +141,8 @@ export function publishNotes(dir,{notes=loadNotes(),now=new Date().toISOString()
     const schema={'@context':'https://schema.org','@type':'Article',headline:m.title,description:m.subtitle,datePublished:publishedAt,dateModified:modifiedAt,inLanguage:'ko-KR',mainEntityOfPage:origin+url,author:{'@type':'Organization',name:'리앤노트',url:origin+'/about'},publisher:{'@type':'Organization',name:'리앤노트',url:origin+'/about'},citation:m.references?.map(r=>r.url)||[]};
     const references=(m.references||[]).map(r=>`<li><a href="${escape(r.url)}">${escape(r.title)}</a> · 확인 ${escape(r.checked_at)}${r.quote?`<blockquote>${escape(r.quote)}</blockquote>`:''}</li>`).join('');
     const body=`<article data-note-series="${m.series}" data-note-number="${m.series_no}"><header class="titleArea"><h1>${escape(m.title)}</h1><p>${escape(m.subtitle)}</p>${m.basis_date?`<p>기준일 <time>${escape(m.basis_date)}</time></p>`:''}${m.period_start?`<p>대상 기간 ${escape(m.period_start)} ~ ${escape(m.period_end)}</p>`:''}</header><div class="articleBody">${v.html}${references?`<section class="rn-references"><h2>참고문헌</h2><ol>${references}</ol></section>`:''}${m.related_terms.length?`<p>관련 용어: ${m.related_terms.map(t=>`<a href="/stock-terms/${t}/">${escape(t)}</a>`).join(' · ')}</p>`:''}<p class="rn-investment-notice">정보 제공을 위한 자료이며 종목 추천이나 매수 권유가 아닙니다. 투자 판단의 책임은 투자자 본인에게 있습니다.</p></div></article>`;
-    writePage(dir,url,pageHtml(m.title,url,body,schema,m.subtitle));
+    const disclosure=m.review.status==='automated_verified'?`<p class="rn-editorial-method">공식 출처를 바탕으로 AI가 작성하고 자동 검증한 글입니다. 사람의 개별 검수를 거치지 않았습니다. 검증일 ${escape(kstDate(m.review.reviewed_at))}.</p>`:'';
+    writePage(dir,url,pageHtml(m.title,url,body.replace('<div class="articleBody">',`<div class="articleBody">${disclosure}`),schema,m.subtitle));
     history.entries[origin+url]={...previous,publishedAt,modifiedAt,noteHash:hash};
     published.push({...n,validation:v,publishedAt,modifiedAt});
     if(m.series==='term'){
