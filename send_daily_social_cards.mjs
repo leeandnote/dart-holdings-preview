@@ -6,6 +6,7 @@ import { spawnSync } from "node:child_process";
 import crypto from "node:crypto";
 import { pathToFileURL } from "node:url";
 import { renderYouTubeShort, uploadYouTubeShort } from "./youtube_short.mjs";
+import { dailyLedger } from './daily_publish_ledger.mjs';
 
 const ROOT = process.cwd();
 const CONVEX_URL = "https://quiet-cardinal-118.convex.cloud";
@@ -1289,11 +1290,12 @@ async function main() {
       commentary.full = `확인된 공시 기준 요약 · 보유비율·보고자 미확인 ${excludedOwnership}건 제외\n\n${commentary.full}`;
       commentary.compact = `[확인된 공시 기준 · 미확인 ${excludedOwnership}건 제외]\n${commentary.compact}`;
     }
+    const ledger=dryRun?null:await dailyLedger(ymd);
     if (!dryRun && !skipTelegram && !xOnly && !threadsOnly && !instagramOnly && !youtubeOnly) {
-      const messageIds = await sendMediaGroup(targetCards, commentary.full);
+      const messageIds = await ledger.run('telegram',()=>sendMediaGroup(targetCards, commentary.full));
       console.log(JSON.stringify({ channel: "telegram", messageIds }));
     }
-    const xPosts = postX && !dryRun ? await postXThread(targetCards, commentary.compact) : [];
+    const xPosts = postX && !dryRun ? await ledger.run('x',()=>postXThread(targetCards, commentary.compact)) : [];
     if (xPosts.length) console.log(JSON.stringify({ channel: "x", posts: xPosts }));
     const needsVideo = postThreads || postInstagram || postYouTube;
     let youtubePost = null;
@@ -1307,18 +1309,18 @@ async function main() {
     if (!dryRun && (postThreads || postInstagram)) {
       await withPublicSocialVideo(socialVideo, async (videoUrl) => {
         if (postThreads) {
-          threadsPost = await postThreadsVideo(videoUrl, targetCards, commentary.full);
+          threadsPost = await ledger.run('threads',()=>postThreadsVideo(videoUrl, targetCards, commentary.full));
           console.log(JSON.stringify({ channel: "threads", post: threadsPost }));
         }
         if (postInstagram) {
-          instagramPost = await postInstagramReel(videoUrl, targetCards, commentary.full);
+          instagramPost = await ledger.run('instagram',()=>postInstagramReel(videoUrl, targetCards, commentary.full));
           console.log(JSON.stringify({ channel: "instagram", post: instagramPost }));
         }
       });
     }
     if (postYouTube) {
       if (postYouTube && !dryRun) {
-        youtubePost = await uploadYouTubeShort({
+        youtubePost = await ledger.run('youtube',()=>uploadYouTubeShort({
           file: socialVideo,
           title: `${dotted} 주요 DART 공시 요약 #Shorts`,
           description: [
@@ -1327,7 +1329,7 @@ async function main() {
             "본 영상은 정보 제공 목적이며 투자 권유가 아닙니다.",
           ].join("\n\n"),
           tags: [...commentary.tags, "5%보고", "임원보고", "대형수주", "투자판단공시", "Shorts"],
-        });
+        }));
         console.log(JSON.stringify({ channel: "youtube", post: youtubePost }));
       }
     }
@@ -1358,7 +1360,7 @@ async function main() {
   }
 }
 
-export { loadTelegramConfig, uploadXImage, createXPost, threadsFetch, waitForThreadsContainer, publishThreadsContainer, instagramFetch, waitForInstagramContainer, loadInstagramConfig };
+export { loadTelegramConfig, loadMetaConfig, loadXConfig, oauth1Header, uploadXImage, createXPost, threadsFetch, waitForThreadsContainer, publishThreadsContainer, instagramFetch, waitForInstagramContainer, loadInstagramConfig };
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) main().catch((error) => {
   console.error(error.message);

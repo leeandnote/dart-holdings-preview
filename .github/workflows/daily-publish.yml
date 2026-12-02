@@ -44,6 +44,9 @@ on:
         default: false
         type: boolean
 
+permissions:
+  contents: write
+
 concurrency:
   group: daily-leeandnote-publish
   cancel-in-progress: false
@@ -53,6 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
+      GITHUB_TOKEN: ${{ github.token }}
       NOTES_ARCHIVE_KEY: ${{ secrets.NOTES_ARCHIVE_KEY }}
       DART_API_KEY: ${{ secrets.DART_API_KEY }}
       NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}

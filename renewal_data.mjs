@@ -21,6 +21,15 @@ export async function refreshMajorSnapshot(dir,{allowLive=false}={}){
   const format=d=>d.toISOString().slice(0,10).replaceAll('-','');
   const data=JSON.parse(fs.readFileSync(file,'utf8'));
   let rows;
+  if(!allowLive){
+    try{
+      rows=publishedMajorRows(data,format(end));
+      delete data.majorSnapshot;
+      fs.writeFileSync(file,JSON.stringify(data));
+      fs.writeFileSync(path.join(dir,'data/disclosure_signals.js'),`window.__DISCLOSURE_SIGNALS__ = ${JSON.stringify(data).replaceAll('<','\\u003c')};`);
+      return rows.length;
+    }catch{/* A missing or stale local snapshot must be recovered from the public site. */}
+  }
   try{
     if(!allowLive)throw Error('Site builds reuse published snapshots; live collection is separate');
     const response=await fetch('https://quiet-cardinal-118.convex.cloud/api/query',{method:'POST',headers:{'content-type':'application/json'},signal:AbortSignal.timeout(30000),body:JSON.stringify({path:'dart:listMajorEventDailyReportItemsRange',args:{bgnDe:format(start),endDe:format(end),limit:1000},format:'json'})});

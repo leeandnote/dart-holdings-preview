@@ -8,7 +8,7 @@ const root = path.dirname(fileURLToPath(import.meta.url));
 const targetsPath = path.join(root, "site", "data", "convex_price_targets.json");
 const shareholdersPath = path.join(root, "site", "data", "shareholders.js");
 const disclosureSignalsPath = path.join(root, "site", "data", "disclosure_signals.json");
-const convexUrl = "https://gregarious-lemming-92.convex.cloud";
+const convexUrl = "https://quiet-cardinal-118.convex.cloud";
 const days = Number(process.argv.includes("--days") ? process.argv[process.argv.indexOf("--days") + 1] : 30);
 
 function kstYmd(offsetDays = 0) {

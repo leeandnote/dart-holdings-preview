@@ -100,6 +100,11 @@ Invoke-Step "2c. Repair price gaps for newly synchronized holdings" {
   if ($LASTEXITCODE -ne 0) { throw "Post-sync price gap repair failed" }
 }
 
+Invoke-Step "2d. Refresh verified major-event snapshot" {
+  & $node --input-type=module -e "import {refreshMajorSnapshot} from './renewal_data.mjs'; await refreshMajorSnapshot('site',{allowLive:true});"
+  if ($LASTEXITCODE -ne 0) { throw "Major-event snapshot refresh failed" }
+}
+
 Invoke-Step "3. Generate daily blog pages with backfill" {
   $targetDate = [datetime]::ParseExact($ReportDate, "yyyyMMdd", $null)
   $dates = [System.Collections.Generic.HashSet[string]]::new()

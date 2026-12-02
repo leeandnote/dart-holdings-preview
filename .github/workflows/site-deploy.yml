@@ -149,6 +149,10 @@ jobs:
           TELEGRAM_OPERATOR_CHAT_ID: ${{ secrets.TELEGRAM_OPERATOR_CHAT_ID }}
         run: node check_note_queue.mjs --notify
 
+      - name: Preserve current published disclosure snapshots
+        if: github.event_name != 'workflow_dispatch' || inputs.published_only == true
+        run: node preserve_published_data.mjs
+
       - name: Build site output
         run: node prepare_cloudflare_pages.mjs --days=120
 
