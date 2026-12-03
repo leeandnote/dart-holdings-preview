@@ -37,6 +37,14 @@ export function applyArticleDesign(document) {
   if(!body)return null;
   // All article sources share the editorial shell, including scheduled notes.
   applyBlogShell(document);
+  const canonical=document.querySelector('link[rel="canonical"]')?.href||'';
+  const dailyGroup=canonical.match(/\/blog\/(5percent|executives|contracts|major-events)\//)?.[1];
+  const dailyCrumb=()=>`<a href="/">홈</a><span>›</span><a href="/daily/">데일리 노트</a><span>›</span><a href="/blog/${dailyGroup}/">${categories[dailyGroup]}</a>`;
+  if(dailyGroup){
+    const crumbs=[...article.querySelectorAll('.rn-breadcrumb,.articleBreadcrumb')];
+    crumbs.slice(1).forEach(n=>n.remove());
+    if(crumbs[0])crumbs[0].innerHTML=dailyCrumb();
+  }
   // Editorial enrichment can reinsert the legacy contents into a styled article.
   if(article.getAttribute('data-rn-article')==='2'){
     if(article.querySelector('.rn-compact-toc,.rn-toc'))body.querySelectorAll('.guideContents').forEach(n=>n.remove());
@@ -62,7 +70,7 @@ export function applyArticleDesign(document) {
   if(titleArea) {
     const breadcrumb=document.createElement('nav');
     breadcrumb.className='rn-breadcrumb';breadcrumb.setAttribute('aria-label','이동 경로');
-    breadcrumb.innerHTML=`<a href="/">홈</a><span>›</span><a href="/blog/">인사이트</a><span>›</span><a href="/blog/${escape(group)}/">${categories[group]||'공시 해설'}</a>`;
+    breadcrumb.innerHTML=dailyGroup?dailyCrumb():`<a href="/">홈</a><span>›</span><a href="/blog/issues/">인사이트</a><span>›</span><a href="/blog/${escape(group)}/">${categories[group]||'공시 해설'}</a>`;
     const section=document.createElement('div');section.className='rn-section-name';section.textContent=article.hasAttribute('data-rn-institution')?'INVESTOR':daily?'DAILY NOTE':'INSIGHT';
     titleArea.prepend(breadcrumb);titleArea.prepend(section);
     const meta=document.createElement('div');meta.className='rn-author';

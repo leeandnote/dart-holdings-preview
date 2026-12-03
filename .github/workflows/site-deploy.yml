@@ -56,6 +56,8 @@ on:
       - "issue_quality.mjs"
       - "disclosure_questions.mjs"
       - "daily_content.mjs"
+      - "daily_presentation.mjs"
+      - "daily_presentation.test.mjs"
       - "term_pages.mjs"
       - "search_graph.mjs"
       - "canonical_routes.mjs"
@@ -183,6 +185,7 @@ jobs:
           node --test renewal_extended_charts.test.mjs
           node --test renewal_qa.test.mjs
           node --test daily_context.test.mjs
+          node --test daily_presentation.test.mjs
           node --test renewal_data.test.mjs
           node --test convex_read_cache.test.mjs
           node --test note_series.test.mjs series_integration.test.mjs
