@@ -1,4 +1,5 @@
 import {parseHTML} from 'linkedom';
+import {applyBlogShell} from './blog_article_shell.mjs';
 
 const clean = value => value.replace(/\s+/g,' ').trim();
 const escape = value => value.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -35,13 +36,7 @@ export function applyArticleDesign(document) {
   const body=article?.querySelector('.articleBody');
   if(!body)return null;
   // All article sources share the editorial shell, including scheduled notes.
-  const main=article.closest('main');
-  if(main){main.classList.remove('rn-discovery');main.classList.add('blogShell');}
-  const hero=article.querySelector('header');
-  if(hero){hero.classList.remove('titleArea');hero.classList.add('blogHero');}
-  if(!document.querySelector('link[href="/blog-editorial.css"]')){
-    const css=document.createElement('link');css.rel='stylesheet';css.href='/blog-editorial.css';document.head.prepend(css);
-  }
+  applyBlogShell(document);
   // Editorial enrichment can reinsert the legacy contents into a styled article.
   if(article.getAttribute('data-rn-article')==='2'){
     if(article.querySelector('.rn-compact-toc,.rn-toc'))body.querySelectorAll('.guideContents').forEach(n=>n.remove());

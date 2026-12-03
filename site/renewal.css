@@ -160,3 +160,5 @@ body.rn-article #rn-related a:hover strong{text-decoration:underline}
  body.rn-article .rn-toc{position:fixed;left:calc(50% + 420px);top:110px;width:180px;max-height:calc(100vh - 140px);overflow:auto}
 }
 @media(max-width:600px){body.rn-article #rn-related ul{grid-template-columns:1fr}body.rn-article #rn-related img{max-width:320px}}
+.rn-table-hint{display:none}
+@media(max-width:600px){.rn-table-hint:not([hidden]){display:block;text-align:right;color:#FF5000;font-size:24px;line-height:1.2;margin:8px 0}}

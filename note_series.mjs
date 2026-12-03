@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {parseDocument} from 'yaml';
 import {marked} from 'marked';
 import {parseHTML} from 'linkedom';
+import {renderBlogShell} from './blog_article_shell.mjs';
 import {terms} from './term_pages.mjs';
 const existingTerms=new Set(terms.map(t=>t.slug));
 
@@ -142,7 +143,7 @@ export function publishNotes(dir,{notes=loadNotes(),now=new Date().toISOString()
     const references=(m.references||[]).map(r=>`<li><a href="${escape(r.url)}">${escape(r.title)}</a> · 확인 ${escape(r.checked_at)}${r.quote?`<blockquote>${escape(r.quote)}</blockquote>`:''}</li>`).join('');
     const body=`<article data-note-series="${m.series}" data-note-number="${m.series_no}"><header class="titleArea"><h1>${escape(m.title)}</h1><p>${escape(m.subtitle)}</p>${m.basis_date?`<p>기준일 <time>${escape(m.basis_date)}</time></p>`:''}${m.period_start?`<p>대상 기간 ${escape(m.period_start)} ~ ${escape(m.period_end)}</p>`:''}</header><div class="articleBody">${v.html}${references?`<section class="rn-references"><h2>참고문헌</h2><ol>${references}</ol></section>`:''}${m.related_terms.length?`<p>관련 용어: ${m.related_terms.map(t=>`<a href="/stock-terms/${t}/">${escape(t)}</a>`).join(' · ')}</p>`:''}<p class="rn-investment-notice">정보 제공을 위한 자료이며 종목 추천이나 매수 권유가 아닙니다. 투자 판단의 책임은 투자자 본인에게 있습니다.</p></div></article>`;
     const disclosure=m.review.status==='automated_verified'?`<p class="rn-editorial-method">공식 출처를 바탕으로 AI가 작성하고 자동 검증한 글입니다. 사람의 개별 검수를 거치지 않았습니다. 검증일 ${escape(kstDate(m.review.reviewed_at))}.</p>`:'';
-    writePage(dir,url,pageHtml(m.title,url,body.replace('<div class="articleBody">',`<div class="articleBody">${disclosure}`),schema,m.subtitle));
+    writePage(dir,url,renderBlogShell(pageHtml(m.title,url,body.replace('<div class="articleBody">',`<div class="articleBody">${disclosure}`),schema,m.subtitle)));
     history.entries[origin+url]={...previous,publishedAt,modifiedAt,noteHash:hash};
     published.push({...n,validation:v,publishedAt,modifiedAt});
     if(m.series==='term'){

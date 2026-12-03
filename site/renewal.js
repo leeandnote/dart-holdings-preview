@@ -1,4 +1,15 @@
 (() => {
+  document.querySelectorAll('.rn-table-scroll').forEach(wrap => {
+    const hint = document.createElement('span');
+    hint.className = 'rn-table-hint';
+    hint.textContent = '↔';
+    hint.setAttribute('role', 'img');
+    hint.setAttribute('aria-label', '표를 좌우로 스크롤할 수 있습니다');
+    wrap.before(hint);
+    const measure = () => { hint.hidden = wrap.scrollWidth <= wrap.clientWidth + 1; };
+    measure();
+    if ('ResizeObserver' in window) new ResizeObserver(measure).observe(wrap);
+  });
   const banner = document.querySelector('#rn-announcement');
   try { if (Number(localStorage.getItem('rn.banner.until')) > Date.now()) banner.hidden = true; } catch {}
   const header = document.querySelector('#rn-header');

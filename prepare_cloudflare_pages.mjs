@@ -183,11 +183,10 @@ console.log('PRERENDERED_DATA='+prerenderDataPages(distDir));
 console.log('SEARCH_SITEMAPS='+JSON.stringify(await buildSearchSitemaps(distDir)));
 console.log('RSS_ITEMS='+buildSearchFeed(distDir));
 console.log('RENEWAL_LAYOUT_PAGES='+applyRenewalLayouts(distDir));
-for(const file of walk(path.join(distDir,'blog/issues')).filter(f=>f.endsWith('.html'))){
+const {assertBlogShell}=await import('./blog_article_shell.mjs');
+for(const file of walk(path.join(distDir,'blog/issues')).filter(f=>path.basename(f)==='index.html'&&path.dirname(f)!==path.join(distDir,'blog/issues'))){
   const html=fs.readFileSync(file,'utf8');
-  if(/class="articleBody"/.test(html)&&(!/class="blogShell"/.test(html)||!html.includes('/blog-editorial.css'))){
-    throw new Error(`Insight editorial shell missing: ${file}`);
-  }
+  assertBlogShell(html,file);
 }
 const {assertPrivateNotes}=await import('./note_series.mjs');
 console.log('PRIVATE_NOTES_VERIFIED='+assertPrivateNotes(distDir));
