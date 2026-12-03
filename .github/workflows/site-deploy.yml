@@ -58,6 +58,9 @@ on:
       - "daily_content.mjs"
       - "daily_presentation.mjs"
       - "daily_presentation.test.mjs"
+      - "stock_pages.mjs"
+      - "stock_pages.test.mjs"
+      - "collect_stock_disclosures.mjs"
       - "term_pages.mjs"
       - "search_graph.mjs"
       - "canonical_routes.mjs"
@@ -186,6 +189,7 @@ jobs:
           node --test renewal_qa.test.mjs
           node --test daily_context.test.mjs
           node --test daily_presentation.test.mjs
+          node --test stock_pages.test.mjs
           node --test renewal_data.test.mjs
           node --test convex_read_cache.test.mjs
           node --test note_series.test.mjs series_integration.test.mjs

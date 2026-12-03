@@ -22,7 +22,7 @@ export async function preservePublishedData(root='site'){
  // Recent daily snapshots drive homepage counts and search; preserve these alongside the articles.
  const folder=path.join(root,'data/blog-disclosures');fs.mkdirSync(folder,{recursive:true});
  const now=new Date(Date.now()+9*3600000);
- for(let i=0;i<14;i++){
+ for(let i=0;i<30;i++){
   const date=new Date(now.getTime()-i*86400000).toISOString().slice(0,10).replaceAll('-','');
   const r=await fetch(`${origin}/data/blog-disclosures/${date}.json`,{signal:AbortSignal.timeout(30000)});
   if(r.status===404)continue;if(!r.ok)throw Error(`Cannot preserve daily snapshot ${date}`);

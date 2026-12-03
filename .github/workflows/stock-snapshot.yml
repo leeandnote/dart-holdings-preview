@@ -1,0 +1,49 @@
+name: Static stock disclosure snapshots
+on:
+  schedule:
+    - cron: '15 22,2,6,10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: static-stock-disclosures
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      STOCK_RUN_ID: ${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Reserve and persist request budget before any API calls
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          node collect_stock_disclosures.mjs --reserve
+          git add publishing-records/dart
+          git commit -m 'Reserve stock snapshot request budget'
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Collect complete 30 day snapshot
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+        run: node collect_stock_disclosures.mjs
+      - name: Commit verified static files
+        run: |
+          git add site/data/corp
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh static stock disclosure snapshots'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Deploy website only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run site-deploy.yml --ref main -f published_only=true

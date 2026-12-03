@@ -838,7 +838,7 @@ function renderRankPanel(panel) {
     const cls = metric.value < 0 ? "negative" : "positive";
     return `<div class="rankItem">
       <span class="rankNo">${index + 1}</span>
-      <span class="rankName">${escapeHtml(row.corpName)}<em>${escapeHtml(row.reporter || "-")}</em></span>
+      <a class="rankName" href="/stock/${encodeURIComponent(row.stockCode)}/">${escapeHtml(row.corpName)}<em>${escapeHtml(row.reporter || "-")}</em></a>
       <span class="rankMetric ${cls}">${metric.main}<em>${metric.sub}</em></span>
     </div>`;
   }).join("") : `<p class="rankEmpty">해당 공시 없음</p>`;
@@ -2107,10 +2107,10 @@ function renderTableRow(row) {
     <div class="holdingMainLine">
       <div class="scanStock">
         ${logo}
-        <div class="stockButton">
+        <a class="stockButton" href="/stock/${encodeURIComponent(row.stockCode)}/">
           ${escapeHtml(row.corpName)}
           <span class="subText">${row.stockCode}${row.market ? ` · ${escapeHtml(row.market)}` : ""}</span>
-        </div>
+        </a>
       </div>
       ${field("obligationDate", escapeHtml(formatDate(row.obligationDate)))}
       ${field("rcept", escapeHtml(formatDate(row.date)), `<a class="receiptSourceLink" href="${escapeHtml(row.url)}" target="_blank" rel="noreferrer">원문보기</a>`)}
