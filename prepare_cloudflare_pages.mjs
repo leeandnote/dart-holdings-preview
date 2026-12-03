@@ -160,7 +160,6 @@ console.log('RETIRED_CATEGORY='+JSON.stringify(retireDisclosurepedia(distDir)));
 console.log('INSTITUTION_GATES='+JSON.stringify(applyInstitutionGates(distDir)));
 const {buildDailyCharts} = await import('./renewal_charts.mjs');
 console.log('DAILY_CHARTS='+buildDailyCharts(distDir));
-console.log('RELATED_ARTICLES='+connectRelatedArticles(distDir));
 const {buildUnifiedSearch} = await import('./renewal_search.mjs');
 const {prerenderDataPages,signalRecords,refreshMajorSnapshot} = await import('./renewal_data.mjs');
 console.log('MAJOR_EVENT_SNAPSHOT='+await refreshMajorSnapshot(distDir));
@@ -177,10 +176,17 @@ const {buildDiscovery} = await import('./renewal_discovery.mjs');
 console.log('RENEWAL_DISCOVERY='+JSON.stringify(buildDiscovery(distDir)));
 const {buildSeries}=await import('./series_pages.mjs');
 console.log('NOTE_SERIES='+JSON.stringify(buildSeries(distDir,{published:publishedNotes})));
+console.log('RELATED_ARTICLES='+connectRelatedArticles(distDir));
 console.log('PRERENDERED_DATA='+prerenderDataPages(distDir));
 console.log('SEARCH_SITEMAPS='+JSON.stringify(await buildSearchSitemaps(distDir)));
 console.log('RSS_ITEMS='+buildSearchFeed(distDir));
 console.log('RENEWAL_LAYOUT_PAGES='+applyRenewalLayouts(distDir));
+for(const file of walk(path.join(distDir,'blog/issues')).filter(f=>f.endsWith('.html'))){
+  const html=fs.readFileSync(file,'utf8');
+  if(/class="articleBody"/.test(html)&&(!/class="blogShell"/.test(html)||!html.includes('/blog-editorial.css'))){
+    throw new Error(`Insight editorial shell missing: ${file}`);
+  }
+}
 const {assertPrivateNotes}=await import('./note_series.mjs');
 console.log('PRIVATE_NOTES_VERIFIED='+assertPrivateNotes(distDir));
 const files = walk(distDir);

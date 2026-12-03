@@ -4,6 +4,16 @@ import fs from 'node:fs';
 import {parseHTML} from 'linkedom';
 import {applyArticleDesign,measureArticle} from './renewal_article.mjs';
 import {seoSnapshot,applyRenewalLayout} from './renewal_layout.mjs';
+test('scheduled articles use the shared centered shell and source/related TOC',()=>{
+ const {document:d}=parseHTML(`<html><head></head><body><main class="rn-discovery"><article><header class="titleArea"><h1>ETF</h1></header><div class="articleBody"><p>${'본문 '.repeat(2000)}</p><h2>A</h2><h2>B</h2><h2>C</h2><section class="rn-references"><h2>참고문헌</h2></section></div><section id="rn-related"><h2>함께 보면 좋은 글</h2></section></article></main></body></html>`);
+ applyArticleDesign(d);
+ assert.ok(d.querySelector('main.blogShell header.blogHero'));
+ assert.equal(d.querySelectorAll('link[href="/blog-editorial.css"]').length,1);
+ assert.equal(d.querySelectorAll('.rn-toc a').length,5);
+ assert.match(d.querySelector('.rn-toc').textContent,/참고문헌.*함께 보면 좋은 글/);
+ applyArticleDesign(d);
+ assert.equal(d.querySelectorAll('link[href="/blog-editorial.css"]').length,1);
+});
 const fixture=(text,extras='')=>parseHTML(`<html><head><title>Original</title><link rel="canonical" href="https://leeandnote.com/blog/5percent/2026-11-19/"></head><body><article><header class="blogHero"><h1>2026.11.19 삼성전자 | 5%보고공시</h1></header><section class="articleBody"><div class="summaryBox">요약</div><p>${text}</p><h2>A?</h2><h2>B?</h2><h2>C?</h2><h2>D?</h2>${extras}</section></article></body></html>`).document;
 test('preserved old article upgrades once without duplicate byline or CTA',()=>{
  const d=fixture('본문','<section class="guideContents"><ol><li><a href="#a">A</a></li></ol></section>');

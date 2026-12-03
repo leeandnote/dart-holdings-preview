@@ -15,6 +15,7 @@ export function articleCatalog(dir) {
       stocks:[...article.querySelectorAll('td.stock small')].map(n=>n.textContent.match(/^[0-9A-Z]{6}/)?.[0]).filter(Boolean),
       date:url.match(/\d{4}-\d{2}-\d{2}/)?.[0]||'',
       description:document.querySelector('meta[name="description"]')?.getAttribute('content')||'',
+      cover:document.querySelector('meta[property="og:image"]')?.getAttribute('content')||'',
       published:[...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(n=>{try{const j=JSON.parse(n.textContent);return Array.isArray(j)?j:j['@graph']||[j];}catch{return [];}}).find(n=>n['@type']==='Article')?.datePublished?.slice(0,10)||'',
     });
   }
@@ -42,7 +43,16 @@ export function attachRelated(document,catalog) {
     const section=document.createElement('section');section.id='rn-related';section.className='rn-related';
     const h=document.createElement('h2');h.textContent='함께 보면 좋은 글';section.append(h);
     const ul=document.createElement('ul');
-    for(const p of candidates){const li=document.createElement('li'),a=document.createElement('a');a.href=p.url;a.textContent=p.title;li.append(a);ul.append(li);}
+    for(const p of candidates){
+      const li=document.createElement('li'),a=document.createElement('a');a.href=p.url;
+      if(p.cover&&/^(\/[^/]|https:\/\/leeandnote\.com\/)/.test(p.cover)){
+        const img=document.createElement('img');img.src=p.cover;img.alt='';img.loading='lazy';img.width=320;img.height=180;a.append(img);
+      }
+      const title=document.createElement('strong');title.textContent=p.title;a.append(title);
+      if(p.published){const date=document.createElement('time');date.dateTime=p.published;date.textContent=p.published;a.append(date);}
+      if(p.description){const description=document.createElement('p');description.textContent=p.description;a.append(description);}
+      li.append(a);ul.append(li);
+    }
     section.append(ul);article.append(section);
   }
   const chronology=catalog.filter(p=>p.group===current.group&&p.date).sort((a,b)=>a.date.localeCompare(b.date));

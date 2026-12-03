@@ -30,13 +30,29 @@
     const r=dialog.getBoundingClientRect();
     if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) dialog.close();
   }));
+  const tocLinks=[...document.querySelectorAll('.rn-toc a,.rn-mobile-toc a')];
+  const sections=[...new Set(tocLinks.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean))];
+  let queued=false;
+  function updateReadingPosition(){
+    queued=false;
+    if(!sections.length)return;
+    let active=sections[0];
+    for(const section of sections)if(section.getBoundingClientRect().top<=120)active=section;
+    for(const link of tocLinks){
+      if(link.hash==='#'+active.id)link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(updateReadingPosition);}},{passive:true});
+  addEventListener('resize',updateReadingPosition);
+  updateReadingPosition();
   let last=scrollY;
   addEventListener('scroll',()=>{
     const cta=document.querySelector('.rn-scroll-cta'),body=document.querySelector('[data-rn-article] .articleBody');
     if(cta&&body){const r=body.getBoundingClientRect();cta.hidden=(innerHeight-r.top)/r.height<0.7;}
     const bar=document.querySelector('.rn-mobile-bar');
     if(Math.abs(scrollY-last)<12) return;
-    bar.classList.toggle('rn-bar-hidden',scrollY>last && scrollY>180 && !bar.contains(document.activeElement));
+    bar?.classList.toggle('rn-bar-hidden',scrollY>last && scrollY>180 && !bar.contains(document.activeElement));
     last=scrollY;
   },{passive:true});
 })();

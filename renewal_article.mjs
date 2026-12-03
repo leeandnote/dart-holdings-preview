@@ -34,6 +34,14 @@ export function applyArticleDesign(document) {
   const article=document.querySelector('article');
   const body=article?.querySelector('.articleBody');
   if(!body)return null;
+  // All article sources share the editorial shell, including scheduled notes.
+  const main=article.closest('main');
+  if(main){main.classList.remove('rn-discovery');main.classList.add('blogShell');}
+  const hero=article.querySelector('header');
+  if(hero){hero.classList.remove('titleArea');hero.classList.add('blogHero');}
+  if(!document.querySelector('link[href="/blog-editorial.css"]')){
+    const css=document.createElement('link');css.rel='stylesheet';css.href='/blog-editorial.css';document.head.prepend(css);
+  }
   // Editorial enrichment can reinsert the legacy contents into a styled article.
   if(article.getAttribute('data-rn-article')==='2'){
     if(article.querySelector('.rn-compact-toc,.rn-toc'))body.querySelectorAll('.guideContents').forEach(n=>n.remove());
@@ -85,7 +93,7 @@ export function applyArticleDesign(document) {
   if(audit.gates.stickyToc) {
     const toc=document.createElement('nav');toc.className='rn-toc';toc.setAttribute('aria-label','이 글의 목차');
     const title=document.createElement('strong');title.textContent='이 글에서';toc.append(title);
-    body.querySelectorAll('h2').forEach((h,i)=>{
+    article.querySelectorAll('.articleBody h2,#rn-related h2').forEach((h,i)=>{
       if(!h.id)h.id=`rn-section-${i+1}`;
       const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;toc.append(a);
     });
