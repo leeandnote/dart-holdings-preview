@@ -49,6 +49,7 @@ export async function buildSearchSitemaps(dist,{remote=true,previous,now=new Dat
     const publicContent=/^\/(?:blog|stock-terms|series|daily|stock)\//.test(new URL(url).pathname);
     if((!allowed.has(url)&&!publicContent)||entries[url]||/noindex/i.test(document.querySelector('meta[name="robots"]')?.content||''))continue;
     const entry=historyEntry(contentHash(html),previous[url],now);
+    if(!previous[url]&&/^\/(?:stock|daily)\//.test(new URL(url).pathname))entry.modifiedAt=now;
     const editorial=editorialHistory?.[url];
     if(editorial?.noteHash&&!previous[url])entry.modifiedAt=editorial.modifiedAt||editorial.publishedAt;
     entries[url]=entry;
