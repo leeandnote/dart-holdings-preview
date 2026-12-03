@@ -5,8 +5,8 @@ import {escapeHtml as e} from './renewal_search.mjs';
 import {calendarData,kstToday} from './site/calendar-events.mjs';
 import {upcoming} from './site/home-calendar-model.mjs';
 export function reportQuestions(stocks,events,today){
- const rows=stocks.flatMap(s=>s.rows),positive=rows.filter(r=>Number.isFinite(r.delta)&&r.delta>0).sort((a,b)=>b.date.localeCompare(a.date)||b.delta-a.delta)[0];
- const samsung=stocks.find(s=>s.code==='005930')?.rows[0];
+ const rows=stocks.flatMap(s=>s.rows).filter(r=>!r.historyOnly),positive=rows.filter(r=>Number.isFinite(r.delta)&&r.delta>0).sort((a,b)=>b.date.localeCompare(a.date)||b.delta-a.delta)[0];
+ const samsung=stocks.find(s=>s.code==='005930')?.rows.find(r=>!r.historyOnly);
  const contracts=rows.filter(r=>/contracts|공급|판매/.test(r.category||r.title||r.reason||'')).sort((a,b)=>b.date.localeCompare(a.date));
  const next=upcoming(events,today)[0],out=[];
  const receipt=r=>`https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${r.receiptNo}`;

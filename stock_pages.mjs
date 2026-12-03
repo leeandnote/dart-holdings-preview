@@ -11,17 +11,17 @@ const date=s=>s.replace(/^(\d{4})(\d{2})(\d{2})$/,'$1.$2.$3');
 export function stockModel(rows,today){
  const cutoff=new Date(Date.parse(today+'T00:00:00Z')-89*86400000).toISOString().slice(0,10).replaceAll('-','');
  const valid=rows.filter(r=>/^[0-9A-Z]{6}$/.test(r.code)&&/^\d{14}$/.test(r.receiptNo)&&r.date===r.receiptNo.slice(0,8)&&r.date<=today.replaceAll('-','')&&r.date>=cutoff);
- const groups=new Map();for(const r of valid){if(!groups.has(r.code))groups.set(r.code,new Map());const data=groups.get(r.code);data.set(r.receiptNo,{...r,...data.get(r.receiptNo)});}
+ const groups=new Map();for(const r of valid){if(!groups.has(r.code))groups.set(r.code,new Map());const data=groups.get(r.code);if(r.historyOnly&&data.has(r.receiptNo))continue;data.set(r.receiptNo,data.get(r.receiptNo)?.historyOnly?r:{...r,...data.get(r.receiptNo)});}
  return [...groups].map(([code,data])=>({code,name:[...data.values()][0].name,rows:[...data.values()].sort((a,b)=>b.receiptNo.localeCompare(a.receiptNo)),noindex:data.size<3}));
 }
 export function buildStockPages(dir,{today=kstToday()}={}){
  const rows=[...disclosureRecords(dir),...signalRecords(dir)],folder=path.join(dir,'data/corp');
- if(fs.existsSync(folder))for(const file of fs.readdirSync(folder).filter(n=>/^[0-9A-Z]{6}\.json$/.test(n)))rows.push(...JSON.parse(fs.readFileSync(path.join(folder,file),'utf8')).disclosures||[]);
+ if(fs.existsSync(folder))for(const file of fs.readdirSync(folder).filter(n=>/^[0-9A-Z]{6}\.json$/.test(n))){const cache=JSON.parse(fs.readFileSync(path.join(folder,file),'utf8'));rows.push(...cache.disclosures||[]);rows.push(...(cache.history90||[]).map(r=>({...r,name:cache.name,code:cache.code,historyOnly:true})));}
  const latest=path.join(dir,'data/latest.json');if(fs.existsSync(latest))for(const r of JSON.parse(fs.readFileSync(latest,'utf8')).rows||[])rows.push({code:r['종목코드'],name:r['종목명'],receiptNo:r['접수번호'],date:r['접수일'],title:r['보고서명']||'5%보고',url:r.DART_URL,category:'5%보고'});
  const models=stockModel(rows,today),catalog=articleCatalog(dir).filter(p=>p.group==='issues');
  const auto=path.join(dir,'data/calendar-auto.json'),calendar=calendarData(fs.existsSync(auto)?JSON.parse(fs.readFileSync(auto,'utf8')):{}).events;
  for(const m of models){
-  const recent=m.rows.filter(r=>r.date>=new Date(Date.parse(today+'T00:00:00Z')-29*86400000).toISOString().slice(0,10).replaceAll('-',''));
+  const recent=m.rows.filter(r=>!r.historyOnly&&r.date>=new Date(Date.parse(today+'T00:00:00Z')-29*86400000).toISOString().slice(0,10).replaceAll('-',''));
   const changes=m.rows.filter(r=>Number.isFinite(r.shareDelta)||Number.isFinite(r.delta)).slice(0,12);
   const related=catalog.filter(p=>p.stocks.includes(m.code)||p.title.includes(m.name)).slice(0,3);
   const events=calendar.filter(v=>v.date>=today&&(v.stockCode===m.code||v.stock_code===m.code||v.code===m.code)).slice(0,6);
@@ -40,12 +40,15 @@ export function linkStockNames(dir,models){
  let count=0;
  for(const file of walk(dir)){
   const {document:d}=parseHTML(fs.readFileSync(file,'utf8'));let changed=false;
-  for(const node of d.querySelectorAll('td.stock strong,td:first-child > strong,.rn-stock-chips > span,.rankName,.stockButton')){
+  for(const node of d.querySelectorAll('td.stock strong,td:first-child > strong,.rn-stock-chips > span,.rankName,.stockButton,.rn-ssr-table tbody th')){
    if(node.closest('a'))continue;
    const code=node.closest('td')?.querySelector('small')?.textContent.match(/^[0-9A-Z]{6}/)?.[0];
    const text=node.childNodes[0]?.textContent.trim()||node.textContent.trim(),matches=names.get(text),m=codes.get(code)||(matches?.length===1?matches[0]:null);
    if(!m)continue;
-   const a=d.createElement('a');a.href=`/stock/${m.code}/`;a.innerHTML=node.innerHTML;a.className=node.className;node.replaceWith(a);changed=true;count++;
+   const inside=node.querySelector('a');
+   if(inside)inside.href=`/stock/${m.code}/`;
+   else{const a=d.createElement('a');a.href=`/stock/${m.code}/`;a.innerHTML=node.innerHTML;a.className=node.className;node.replaceWith(a);}
+   changed=true;count++;
   }
   if(changed)fs.writeFileSync(file,d.toString());
  }

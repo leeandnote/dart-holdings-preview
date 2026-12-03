@@ -18,6 +18,7 @@ export function seoSnapshot(html) {
 export function applyRenewalLayout(html) {
   const {document} = parseHTML(html);
   if (!document.body) return html;
+  if(!document.querySelector('script[src="/stock-links.mjs"]'))document.body.insertAdjacentHTML('beforeend','<script type="module" src="/stock-links.mjs"></script>');
   document.querySelectorAll('#rn-navigation a,.rn-mobile-bar a').forEach(a=>{if(a.textContent.includes('인사이트'))a.setAttribute('href','/blog/issues/');});
   if (document.querySelector('#rn-header')) {
     applyArticleDesign(document);
