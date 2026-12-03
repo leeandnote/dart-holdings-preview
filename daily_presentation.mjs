@@ -93,7 +93,7 @@ export function rebuildDailyPresentation(dir,{today=new Date(Date.now()+9*360000
     for(const selector of ['meta[name="description"]','meta[property="og:description"]','meta[name="twitter:description"]'])d.querySelector(selector)?.setAttribute('content',copy.description);
     for(const selector of ['meta[property="og:title"]','meta[name="twitter:title"]'])d.querySelector(selector)?.setAttribute('content',copy.title);
     const lead=d.querySelector('.blogHero .lead');if(lead)lead.textContent=copy.description;
-    d.querySelectorAll('.articleBody > .summaryBox').forEach(n=>n.remove());
+    d.querySelectorAll('.articleBody > .summaryBox,.articleBody > .rn-daily-summary').forEach(n=>n.remove());
     d.querySelector('.articleBody').insertAdjacentHTML('afterbegin',`<p class="summaryBox rn-daily-summary">${e(copy.description)}</p>`);
     for(const script of d.querySelectorAll('script[type="application/ld+json"]')) {
       const j=JSON.parse(script.textContent);

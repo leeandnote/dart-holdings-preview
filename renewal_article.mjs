@@ -91,7 +91,7 @@ export function applyArticleDesign(document) {
     const list=old.querySelector('ol');if(list)details.append(list);old.replaceWith(details);
   });
   if(!audit.gates.summary)body.querySelectorAll('.summaryBox').forEach(n=>{
-    const p=document.createElement('p');p.className='rn-intro';p.innerHTML=n.innerHTML;n.replaceWith(p);
+    const p=document.createElement('p');p.className='rn-intro'+(n.classList.contains('rn-daily-summary')?' rn-daily-summary':'');p.innerHTML=n.innerHTML;n.replaceWith(p);
   });
   if(audit.gates.stickyToc) {
     const toc=document.createElement('nav');toc.className='rn-toc';toc.setAttribute('aria-label','이 글의 목차');
