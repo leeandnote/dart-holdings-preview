@@ -1,1 +1,1 @@
-window.__PRICE_CHUNKS__ = window.__PRICE_CHUNKS__ || {}; window.__PRICE_CHUNKS__['498150'] = [{"date":"2026-11-24","open":5930,"high":6700,"low":4205,"close":4230,"volume":24987705}];
+window.__PRICE_CHUNKS__ = window.__PRICE_CHUNKS__ || {}; window.__PRICE_CHUNKS__['498150'] = [{"date":"2026-11-24","open":5930,"high":6700,"low":4205,"close":4230,"volume":24987705},{"date":"2026-12-03","open":3775,"high":3970,"low":3695,"close":3770,"volume":879598}];
