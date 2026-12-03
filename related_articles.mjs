@@ -46,7 +46,7 @@ export function attachRelated(document,catalog) {
     for(const p of candidates){
       const li=document.createElement('li'),a=document.createElement('a');a.href=p.url;
       if(p.cover&&/^(\/[^/]|https:\/\/leeandnote\.com\/)/.test(p.cover)){
-        const img=document.createElement('img');img.src=p.cover;img.alt='';img.loading='lazy';img.width=320;img.height=180;a.append(img);
+        const img=document.createElement('img');img.src=p.cover.replace(/^https:\/\/leeandnote\.com/,'');img.alt='';img.loading='lazy';img.width=320;img.height=180;a.append(img);
       }
       const title=document.createElement('strong');title.textContent=p.title;a.append(title);
       if(p.published){const date=document.createElement('time');date.dateTime=p.published;date.textContent=p.published;a.append(date);}

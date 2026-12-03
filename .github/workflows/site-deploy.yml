@@ -24,6 +24,8 @@ on:
       - "renewal_discovery.mjs"
       - "home_dashboard.mjs"
       - "home_dashboard.test.mjs"
+      - "home_report_layout.mjs"
+      - "home_report_layout.test.mjs"
       - "renewal_charts.mjs"
       - "renewal_extended_charts.mjs"
       - "renewal_extended_charts.test.mjs"
@@ -194,6 +196,7 @@ jobs:
           node --test convex_read_cache.test.mjs
           node --test note_series.test.mjs series_integration.test.mjs
           node --test home_dashboard.test.mjs
+          node --test home_report_layout.test.mjs
           node verify-search-pages.mjs
           pnpm dlx wrangler pages deploy public_dist --project-name leeandnote --branch main
 

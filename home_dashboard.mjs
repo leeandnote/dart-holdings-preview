@@ -21,6 +21,10 @@ export function sparkline(trend,label){
  trend.forEach((p,i)=>{if(p.count===null){if(segment.length)paths.push(segment);segment=[];}else segment.push(`${8+i*18},${52-p.count/max*42}`);});if(segment.length)paths.push(segment);
  return `<svg class="hd-spark" viewBox="0 0 250 60" role="img" aria-label="${e(label)} 최근 14일 수집 건수, 수집 기록이 없는 날은 공백"><path d="M8 54H242" stroke="#ddd"/>${paths.map(points=>points.length===1?`<circle cx="${points[0].split(',')[0]}" cy="${points[0].split(',')[1]}" r="2.5" fill="currentColor"/>`:`<polyline points="${points.join(' ')}" fill="none" stroke="currentColor" stroke-width="2.5"/>`).join('')}</svg>`;
 }
+export function barTrend(trend,label){
+ const max=Math.max(1,...trend.map(p=>p.count||0));
+ return `<svg class="hd-spark" viewBox="0 0 250 60" role="img" aria-label="${e(label)} 최근 14일 수집 건수, 수집 기록 없는 날은 공백"><path d="M2 54H248" stroke="#aaa"/>${trend.map((p,i)=>p.count===null?'':`<rect x="${4+i*17.5}" y="${54-p.count/max*44}" width="10" height="${p.count/max*44}" fill="currentColor"><title>${p.date} ${p.count}건</title></rect>`).join('')}</svg>`;
+}
 export function buildHomeDashboard(dir,{today=kstToday()}={}){
  const file=path.join(dir,'index.html'),{document:d}=parseHTML(fs.readFileSync(file,'utf8'));
  const latestFile=path.join(dir,'data/latest.json');
@@ -38,7 +42,7 @@ export function buildHomeDashboard(dir,{today=kstToday()}={}){
  hero.insertAdjacentHTML('beforeend',strip);
  hero.insertAdjacentHTML('afterend',calendarHtml(calendar.events,today)+`<div class="hd-search">${form}</div>`);
  const cards=d.querySelector('.rn-category-grid');
- if(cards){cards.innerHTML=stats.groups.filter(g=>g.count>0).map(g=>`<article><h3><a href="/${g.key}">${g.label} →</a></h3><p class="hd-card-date">${g.latest.slice(4,6)}.${g.latest.slice(6)} 접수</p><strong>${g.count.toLocaleString('ko')}<small>건</small></strong>${sparkline(g.trend,g.label)}<details class="hd-trend-data"><summary>14일 수집 기록</summary><ul>${g.trend.filter(p=>p.count!==null).map(p=>`<li>${p.date.slice(4,6)}.${p.date.slice(6)} · ${p.count}건</li>`).join('')}</ul></details><p class="rn-stock-chips">${g.names.map(n=>`<span>${e(n)}</span>`).join('')}</p></article>`).join('');if(!cards.children.length)cards.closest('section').remove();}
+ if(cards){cards.innerHTML=stats.groups.filter(g=>g.count>0).map(g=>`<article><h3><a href="/${g.key}">${g.label} →</a></h3><p class="hd-card-date">${g.latest.slice(4,6)}.${g.latest.slice(6)} 접수</p><strong>${g.count.toLocaleString('ko')}<small>건</small></strong>${barTrend(g.trend,g.label)}<details class="hd-trend-data"><summary>14일 수집 기록</summary><ul>${g.trend.filter(p=>p.count!==null).map(p=>`<li>${p.date.slice(4,6)}.${p.date.slice(6)} · ${p.count}건</li>`).join('')}</ul></details><p class="rn-stock-chips">${g.names.map(n=>`<span>${e(n)}</span>`).join('')}</p></article>`).join('');if(!cards.children.length)cards.closest('section').remove();}
  const process=`<section class="hd-section hd-process" aria-labelledby="hd-process-title"><p class="hd-eyebrow">FROM SOURCE TO SIGNAL</p><h2 id="hd-process-title">공시 한 건이 <u>인사이트가 되기까지</u></h2><ol>${[['01','공시 접수','DART 공식 원문'],['02','수집','접수번호·항목 정리'],['03','해설','수치와 맥락 확인'],['04','알림','텔레그램으로 전달']].map(([n,title,desc])=>`<li><small>${n}</small><h3>${title}</h3><p>${desc}</p></li>`).join('')}</ol></section>`;
  d.querySelector('.rn-subscription')?.insertAdjacentHTML('beforebegin',process);
  d.body.classList.add('hd-home');

@@ -186,6 +186,8 @@ const {buildSeries}=await import('./series_pages.mjs');
 console.log('NOTE_SERIES='+JSON.stringify(buildSeries(distDir,{published:publishedNotes})));
 const {buildHomeDashboard}=await import('./home_dashboard.mjs');
 console.log('HOME_DASHBOARD='+JSON.stringify(buildHomeDashboard(distDir)));
+const {upgradeHomeReport}=await import('./home_report_layout.mjs');
+upgradeHomeReport(distDir,stockModels);
 console.log('RELATED_ARTICLES='+connectRelatedArticles(distDir));
 console.log('PRERENDERED_DATA='+prerenderDataPages(distDir));
 console.log('STOCK_LINKS='+linkStockNames(distDir,stockModels));
