@@ -5,6 +5,8 @@ import {series,escape as e,safeSlug} from './note_series.mjs';
 
 export function renderCover(dir,note){
   const cfg=series[note.series];if(!cfg||!safeSlug(note.slug))throw new Error('Invalid cover metadata');
+  const gradient={disclosure:['#ff5000','#ad3500'],investor:['#2873b8','#18334f'],basics:['#258063','#15503f']}[note.series];
+  const ink=gradient?'#ffffff':cfg.ink;
   const keyword=note.keyword||note.title||cfg.name;
   const lines=Array.from(keyword).reduce((a,c)=>{if(a.at(-1).length>=15)a.push('');a[a.length-1]+=c;return a;},['']).slice(0,3);
   const avatar='<path d="M70 102h120" stroke="#ff5500" stroke-width="5"/>'; // Brand accent only; no character artwork in covers.
@@ -16,7 +18,8 @@ export function renderCover(dir,note){
   const nameOut=`${note.slug}.png`;
   const fontFiles=['Alata-Regular.ttf','NotoSansKR-Medium.otf'].map(n=>path.join(dir,'assets/fonts',n));
   if(fontFiles.some(f=>!fs.existsSync(f)))throw new Error('Cover font missing');
-  const png=new Resvg(svg.replaceAll('font-family="Noto Sans KR"','font-family="Noto Sans CJK KR"'),{font:{fontFiles,loadSystemFonts:false}}).render().asPng();
+  const colored=gradient?svg.replace(`<rect width="1200" height="630" fill="${cfg.color}"/>`,`<defs><linearGradient id="series-bg" x2="1" y2="1"><stop stop-color="${gradient[0]}"/><stop offset="1" stop-color="${gradient[1]}"/></linearGradient></defs><rect width="1200" height="630" fill="url(#series-bg)"/>`).replaceAll(`fill="${cfg.ink}"`,`fill="${ink}"`).replaceAll(`stroke="${cfg.ink}"`,`stroke="${ink}"`):svg;
+  const png=new Resvg(colored.replaceAll('font-family="Noto Sans KR"','font-family="Noto Sans CJK KR"'),{font:{fontFiles,loadSystemFonts:false}}).render().asPng();
   fs.writeFileSync(path.join(target,nameOut),png);
   return `/assets/series/${nameOut}`;
 }

@@ -1,48 +1,12 @@
-const sources={krx:['한국거래소 · KOSPI 200 옵션 상품명세','https://global.krx.co.kr/contents/GLB/02/0201/0201040202/GLB0201040202.jsp'],futures:['한국거래소 · KOSPI 200 선물 상품명세','https://global.krx.co.kr/contents/GLB/02/0201/0201040201/GLB0201040201.jsp'],msci:['MSCI · 정기 리뷰 발표·적용 일정','https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf'],fed:['Federal Reserve · FOMC 회의 일정','https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm'],nyse:['NYSE · 2026 거래 달력','https://www.nyse.com/publicdocs/nyse/ICE_NYSE_2026_Yearly_Trading_Calendar.pdf']};
-const events=[
- ['2026-10-08','KOSPI 200 월물 옵션 만기','expiry','KR','krx','규칙 기준','Asia/Seoul','공식 규정상 결제월 둘째 목요일이 최종거래일이다. 휴장일이면 앞당겨진다. 주간 옵션 및 다른 파생상품은 포함하지 않는다.'],
- ['2026-11-12','KOSPI 200 월물 옵션 만기','expiry','KR','krx','규칙 기준','Asia/Seoul','공식 규정상 결제월 둘째 목요일이다. 휴장·특별 거래시간 변경 공지를 함께 확인해야 한다.'],
- ['2026-12-10','KOSPI 200 선물 만기','expiry','KR','futures','규칙 기준','Asia/Seoul','12월물 선물의 최종거래일은 결제월 둘째 목요일 기준이다. 휴장일에는 앞당겨진다.'],
- ['2026-12-10','KOSPI 200 월물 옵션 만기','expiry','KR','krx','규칙 기준','Asia/Seoul','12월물 옵션 최종거래일. 상품별 최종 결제 방식은 공식 상품명세를 확인해야 한다.'],
- ['2026-10-27','FOMC 회의 시작','policy','US','fed','공식 발표','America/New_York','10월 27–28일 미국 현지 기준 회의 일정이다. 이 날짜를 한국시간 금리 결정 발표일로 읽어서는 안 된다.'],
- ['2026-10-28','FOMC 회의 종료','policy','US','fed','공식 발표','America/New_York','미국 현지 날짜 기준 회의 종료일이다. 정확한 성명 발표 시각은 연준 공지를 확인한다.'],
- ['2026-12-08','FOMC 회의 시작','policy','US','fed','공식 예정','America/New_York','12월 8–9일 미국 현지 기준 예정. 연준은 각 회의 일정이 직전 회의에서 확인되기 전까지 잠정 일정이라고 명시한다.'],
- ['2026-12-09','FOMC 회의 종료','policy','US','fed','공식 예정','America/New_York','경제전망 발표가 포함된 예정 회의. 일정 확정 여부와 성명 발표 시각은 연준 공지를 확인한다.'],
- ['2026-11-11','MSCI 정기 리뷰 발표','index','GLOBAL','msci','공식 발표','출처 표기일','11월 정기 리뷰 결과 발표 예정일. 정확한 공개 시각과 한국시간 날짜는 후속 공지에서 확인해야 한다.'],
- ['2026-12-01','MSCI 정기 리뷰 적용','index','GLOBAL','msci','공식 발표','출처 표기일','MSCI가 공표한 지수 변경 효력 발생일이다. 개별 ETF의 매매일·매매 시각을 의미하지 않으며 운용사 공지가 별도로 필요하다.'],
- ['2026-11-26','NYSE 추수감사절 휴장','holiday','US','nyse','공식 발표','America/New_York','NYSE 주식시장 휴장. 다른 거래소와 선물시장의 거래 일정은 다를 수 있다.'],
- ['2026-11-27','NYSE 단축거래','holiday','US','nyse','공식 발표','America/New_York','미국 동부시간 13:00 주식시장 조기 종료. 상품별 거래시간은 별도 확인이 필요하다.'],
- ['2026-12-24','NYSE 성탄절 전일 단축거래','holiday','US','nyse','공식 발표','America/New_York','미국 동부시간 13:00 주식시장 조기 종료.'],
- ['2026-12-25','NYSE 성탄절 휴장','holiday','US','nyse','공식 발표','America/New_York','NYSE 주식시장 휴장.']
-].map(([date,title,type,region,source,status,zone,description],id)=>({id,date,title,type,region,source,status,zone,description}));
-import { macroSources, macroEvents } from './calendar-macro.mjs?v=20261014-1';
-import { marketSources, marketEvents } from './calendar-market-events.mjs?v=20261107-1';
-import { japanSources, japanEvents } from './calendar-japan.mjs?v=20261107-1';
-import { conferenceSources, conferenceEvents } from './calendar-conferences.mjs?v=20261107-2';
-Object.assign(sources, conferenceSources);
-events.push(...conferenceEvents);
-Object.assign(sources, japanSources);
-events.push(...japanEvents);
-Object.assign(sources, marketSources);
-events.push(...marketEvents);
-Object.assign(sources, macroSources);
-events.push(...macroEvents);
-sources.stockFutures = ['한국거래소 · 개별주식 선물', 'https://global.krx.co.kr/contents/GLB/02/0201/0201040401/GLB0201040401.jsp'];
-sources.stockOptions = ['한국거래소 · 개별주식 옵션', 'https://global.krx.co.kr/contents/GLB/02/0201/0201040402/GLB0201040402.jsp'];
-events.push({
-  date: '2026-12-10', title: '선물·옵션 동시만기일 (네 마녀의 날)',
-  type: 'expiry', region: 'KR', source: 'futures', status: '규칙 기준', zone: 'Asia/Seoul',
-  description: '주가지수 선물·옵션과 개별주식 선물·옵션 네 종류의 12월물 최종거래일이 겹치는 날이다. 쿼드러플 위칭데이라고도 부른다. 분기월(3·6·9·12월)의 둘째 목요일 규칙에 따른 표시이며, 휴장 또는 임시 변경 시 앞당겨질 수 있어 거래소 공지를 추가 확인해야 한다. 실제 최종결제일과는 구분한다. 기존 상품별 만기 일정과 같은 날을 묶어 설명한 항목이다.',
-  relatedSources: ['futures', 'krx', 'stockFutures', 'stockOptions'],
-});
-import {categories,normalizeEvent,matchesCategory,zoneBadge,splitDay,compactTiming} from './calendar-model.mjs?v=20261107-3';
-import {toCalendarEvents} from './calendar-auto.mjs';
-for (let i=0;i<events.length;i++) events[i]=normalizeEvent(events[i]);
+import {calendarData,fetchCalendarData} from './calendar-events.mjs';
+import {categories,normalizeEvent,matchesCategory,zoneBadge,splitDay,compactTiming} from './calendar-model.mjs';
+const {sources,events}=calendarData();
 const labels={expiry:'선물·옵션 만기',index:'ETF·지수 정기변경',policy:'금리·중앙은행',macro:'물가·고용',growth:'성장·소비',earnings:'기업 실적',trade:'수출입',holiday:'휴장·단축거래',politics:'정치/지정학',industry:'산업/학회/정책'};
 function timing(e) { return e.time || (e.region === 'KR' ? '한국 날짜' : e.region === 'US' ? '미국 현지 날짜 · 시각 미정' : '출처 날짜 · 시각 미정'); }
 const $=id=>document.getElementById(id);
 const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-let month=today.slice(0,7),view=matchMedia('(max-width:700px)').matches?'list':'month';
+const requestedDate=new URLSearchParams(location.search).get('date');
+let month=/^\d{4}-\d{2}-\d{2}$/.test(requestedDate||'')?requestedDate.slice(0,7):today.slice(0,7),view=matchMedia('(max-width:700px)').matches?'list':'month';
 function element(tag,text,className){const e=document.createElement(tag);if(text)e.textContent=text;if(className)e.className=className;return e;}
 const typeFilter=$('type');
 typeFilter.replaceChildren(new Option('전체 유형','all'),...Object.entries(categories).map(([key,label])=>new Option(label,key)));
@@ -145,12 +109,11 @@ show=function(event){
 };
 function move(delta){const d=new Date(month+'-01T00:00:00Z');d.setUTCMonth(d.getUTCMonth()+delta);month=d.toISOString().slice(0,7);render();}
 $('previous').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('today').onclick=()=>{month=today.slice(0,7);render();};$('monthView').onclick=()=>{view='month';render();};$('listView').onclick=()=>{view='list';render();};for(const id of ['type','region','search'])$(id).addEventListener('input',render);$('closeDialog').onclick=()=>$('eventDialog').close();render();
-fetch('/data/calendar-auto.json',{cache:'no-cache'}).then(response=>{if(!response.ok)throw Error('snapshot unavailable');return response.json();}).then(snapshot=>{
-  for(const event of toCalendarEvents(snapshot)){
-    sources[event.source]=['뉴스 원문',event.sourceUrl];
-    events.push(normalizeEvent(event));
-  }
+fetchCalendarData().then(snapshot=>{
+  Object.assign(sources,snapshot.sources);
+  events.splice(0,events.length,...snapshot.events);
   render();
   const status=element('p',snapshot.updatedAt?'뉴스 일정 갱신: '+new Date(snapshot.updatedAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' KST':'뉴스 자동 일정은 아직 연결되지 않았습니다.','calNotice');
   $('resultCount').after(status);
+  if(requestedDate){const rows=events.filter(e=>e.date===requestedDate);if(rows.length)showDay(requestedDate,rows);}
 }).catch(()=>{$('resultCount').after(element('p','뉴스 기반 일정을 불러오지 못했습니다. 기존 공식 일정만 표시합니다.','calNotice'));});
