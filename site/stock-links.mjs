@@ -6,7 +6,8 @@ async function connect(){
  for(const node of nodes){
   const text=[...node.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim();
   const matches=index.filter(s=>s.name===text);if(matches.length!==1)continue;
-  const anchor=document.createElement('a');anchor.href=matches[0].url;anchor.className=node.className;anchor.innerHTML=node.innerHTML;node.replaceWith(anchor);
+  const anchor=document.createElement('a');anchor.href=matches[0].url;anchor.innerHTML=node.innerHTML;
+  if(node.tagName==='STRONG'){node.replaceChildren(anchor);}else{anchor.className=node.className;node.replaceWith(anchor);}
  }
 }
 const observer=new MutationObserver(()=>{if(!queued){queued=true;requestAnimationFrame(connect);}});

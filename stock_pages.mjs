@@ -47,7 +47,7 @@ export function linkStockNames(dir,models){
    if(!m)continue;
    const inside=node.querySelector('a');
    if(inside)inside.href=`/stock/${m.code}/`;
-   else{const a=d.createElement('a');a.href=`/stock/${m.code}/`;a.innerHTML=node.innerHTML;a.className=node.className;node.replaceWith(a);}
+   else{const a=d.createElement('a');a.href=`/stock/${m.code}/`;a.innerHTML=node.innerHTML;if(['STRONG','TH'].includes(node.tagName)){node.innerHTML='';node.append(a);}else{a.className=node.className;node.replaceWith(a);}}
    changed=true;count++;
   }
   if(changed)fs.writeFileSync(file,d.toString());
