@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {dailyCopy} from './daily_presentation.mjs';
+import {dailyCopy,publishedTableRows} from './daily_presentation.mjs';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -18,6 +18,10 @@ test('executive direction uses shares while ratio is independently preserved',()
 test('missing metrics are not made up',()=>{
  const c=dailyCopy('major-events','2026-11-30',[{name:'테스트',receiptNo:'1'}]);
  assert.doesNotMatch(c.description,/NaN|undefined|0%/);
+});
+test('public table recovery preserves signed shares and rejects another receipt date',()=>{
+ const html=`<div class="articleBody"><table><tbody><tr><td class="stock"><strong>테스트</strong><small>005930 · KOSPI</small></td><td class="rate"><strong>19.13 → 19.13</strong></td><td class="shares"><strong>-44,663,816주</strong></td><td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000001">원문</a></td></tr></tbody></table></div>`;
+ const {document}=parseHTML(html);const rows=publishedTableRows(document,'executives','2026-11-10');assert.equal(rows[0].shareDelta,-44663816);assert.equal(rows[0].delta,0);assert.equal(publishedTableRows(document,'executives','2026-11-11').length,0);
 });
 test('rebuild keeps URL, publication date and receipt IDs; missing source is held',()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'daily-layout-'));

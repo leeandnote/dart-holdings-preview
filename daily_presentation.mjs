@@ -45,6 +45,30 @@ function sourceRows(dir) {
   return rows;
 }
 
+export function publishedTableRows(document,category,date){
+ const out=[];
+ const numeric=s=>{const text=String(s||'').replaceAll(',','').trim();return /^[-+]?\d+(?:\.\d+)?$/.test(text)?Number(text):null;};
+ for(const tr of document.querySelectorAll('.articleBody table tbody tr')){
+  if(tr.closest('figure'))continue;
+  const stock=tr.querySelector('td.stock'),code=stock?.querySelector('small')?.textContent.match(/^[0-9A-Z]{6}/)?.[0],name=stock?.querySelector('strong')?.textContent.trim();
+  const link=[...tr.querySelectorAll('a[href]')].map(a=>a.getAttribute('href')).find(u=>/^https:\/\/dart\.fss\.or\.kr\/dsaf001\/main\.do\?rcpNo=\d{14}$/.test(u));
+  const receiptNo=link?.slice(-14);if(!code||!name||receiptNo?.slice(0,8)!==date.replaceAll('-',''))continue;
+  const row={name,code,date:receiptNo.slice(0,8),receiptNo,url:link,category,source:'published-table'};
+  if(['executives','5percent'].includes(category)){
+   const rates=tr.querySelector('td.rate strong')?.textContent.split('→').map(s=>numeric(s));
+   if(rates?.length===2&&rates.every(finite)){row.prev=rates[0];row.cur=rates[1];row.delta=Math.round((rates[1]-rates[0])*10000)/10000;}
+   row.shareDelta=numeric(tr.querySelector('td.shares strong')?.textContent.replace(/주$/,''));row.reporter=tr.querySelector('td.holder strong')?.textContent;
+  }else if(category==='contracts'){
+   const heads=[...tr.closest('table').querySelectorAll('thead th')].map(n=>n.textContent.trim()),cells=[...tr.children];
+   const money=cells[heads.indexOf('계약금액')]?.querySelector('strong')?.textContent||'';
+   const match=money.match(/^([\d,.]+)억\s*원$/);if(match)row.amount=numeric(match[1])*1e8;
+   const ratio=cells[heads.indexOf('매출액 대비')]?.textContent.match(/^([\d,.]+)%/);if(ratio)row.ratio=numeric(ratio[1]);
+  }
+  out.push(row);
+ }
+ return [...new Map(out.map(r=>[r.receiptNo,r])).values()];
+}
+
 export function rebuildDailyPresentation(dir,{today=new Date(Date.now()+9*3600000).toISOString().slice(0,10)}={}) {
   const rows=sourceRows(dir),cutoff=new Date(today+'T00:00:00Z');cutoff.setUTCDate(cutoff.getUTCDate()-29);
   const start=cutoff.toISOString().slice(0,10),changes=[],held=[];
@@ -58,9 +82,12 @@ export function rebuildDailyPresentation(dir,{today=new Date(Date.now()+9*360000
     }
     fs.writeFileSync(page.file,d.toString());
     if(page.date<start||page.date>today)continue;
-    const data=rows.filter(r=>r.category===page.group&&r.date===page.date.replaceAll('-',''));
+    const recovered=publishedTableRows(d,page.group,page.date);
+    const raw=rows.filter(r=>r.category===page.group&&r.date===page.date.replaceAll('-',''));
+    const data=[...new Map([...recovered,...raw].map(r=>[r.receiptNo,r])).values()];
     if(!data.length){held.push(page.url);continue;}
     const copy=dailyCopy(page.group,page.date,data);
+    if(data.some(r=>r.source==='published-table'))copy.description=copy.description.replace('접수 ·','접수 · 공개 공시 표 기준 ·');
     const before=d.querySelector('h1').textContent;
     d.querySelector('h1').textContent=copy.title;d.title=copy.title+' | 리앤노트';
     for(const selector of ['meta[name="description"]','meta[property="og:description"]','meta[name="twitter:description"]'])d.querySelector(selector)?.setAttribute('content',copy.description);
@@ -81,6 +108,6 @@ export function rebuildDailyPresentation(dir,{today=new Date(Date.now()+9*360000
   const catalog=articleCatalog(dir).filter(p=>dailyLabels[p.group]).sort((a,b)=>b.date.localeCompare(a.date)||a.group.localeCompare(b.group));
   const months=[...new Set(catalog.map(p=>p.date.slice(0,7)))];
   const body=`<header><h1>데일리 노트</h1></header><nav aria-label="접수 월">${months.map(m=>`<a href="#month-${m}">${m}</a>`).join(' · ')}</nav>${months.map(m=>`<section id="month-${m}"><h2>${m}</h2><ul>${catalog.filter(p=>p.date.startsWith(m)).map(p=>`<li><a href="${p.url}">${e(p.title)}</a></li>`).join('')}</ul></section>`).join('')}`;
-  writePage(dir,'/daily/',pageHtml('데일리 노트','/daily/',body,{'@context':'https://schema.org','@type':'CollectionPage',name:'데일리 노트',url:'https://leeandnote.com/daily/'},'접수일별 5%보고, 임원보고, 수주와 투자판단 공시 요약.'));
+  writePage(dir,'/daily/',pageHtml('데일리 노트','/daily/',body,{'@context':'https://schema.org','@type':'CollectionPage',name:'데일리 노트',url:'https://leeandnote.com/daily/'},'접수일별 5%보고, 임원보고, 수주와 투자판단 공시 요약.').replace('</head>','<link rel="stylesheet" href="/renewal-discovery.css"></head>'));
   return {changes,held};
 }
