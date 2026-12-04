@@ -194,6 +194,8 @@ console.log('STOCK_LINKS='+linkStockNames(distDir,stockModels));
 console.log('SEARCH_SITEMAPS='+JSON.stringify(await buildSearchSitemaps(distDir)));
 console.log('RSS_ITEMS='+buildSearchFeed(distDir));
 console.log('RENEWAL_LAYOUT_PAGES='+applyRenewalLayouts(distDir));
+const {bundleHomeStyles}=await import('./home_styles.mjs');
+console.log('HOME_STYLES='+bundleHomeStyles(distDir));
 const {assertBlogShell}=await import('./blog_article_shell.mjs');
 for(const file of walk(path.join(distDir,'blog/issues')).filter(f=>path.basename(f)==='index.html'&&path.dirname(f)!==path.join(distDir,'blog/issues'))){
   const html=fs.readFileSync(file,'utf8');
