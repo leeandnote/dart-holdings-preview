@@ -1,0 +1,48 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {tourSteps, tourHtml, applyHomeTour} from './home_tour.mjs';
+
+function fixture() {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tour-'));
+  fs.mkdirSync(path.join(dir, 'data/blog-disclosures'), {recursive: true});
+  fs.writeFileSync(path.join(dir, 'data/latest.json'), JSON.stringify({rows: [
+    {'접수일': '20261204', '종목명': 'A사', '보고자': '갑', '직전지분율': 0, '이번지분율': 28.64},
+    {'접수일': '20261204', '종목명': 'B사', '보고자': '을', '직전지분율': 10, '이번지분율': 9}]}));
+  fs.writeFileSync(path.join(dir, 'data/blog-disclosures/20261204.json'), JSON.stringify([
+    {name: 'C사', code: '000001', reporter: '이 재 용', reporterType: '오너·특수관계', shareDelta: 11158000, category: '임원·주요주주', date: '20261204', receiptNo: '20261204000001'}]));
+  fs.writeFileSync(path.join(dir, 'data/disclosure_signals.json'), JSON.stringify({rows: [
+    {'접수일': '20261204', '공시유형': '단일판매·공급계약', '종목명': 'D사', '계약금액': 5546200000000, '매출대비비율': 18.2, '계약상대방': '발주처'}]}));
+  fs.writeFileSync(path.join(dir, 'index.html'), '<html><head><title>t</title></head><body><main><section id="report-top"><h1>공시를 데이터로 읽습니다</h1></section><section id="next"></section></main></body></html>');
+  return dir;
+}
+
+test('tour steps are built from real data files, biggest moves first', () => {
+  const dir = fixture();
+  try {
+    const steps = tourSteps(dir);
+    assert.deepEqual(steps.map(s => s.key), ['5percent', 'executives', 'contracts']);
+    assert.equal(steps[0].rows[0].value, '0% → 28.64%');
+    assert.equal(steps[1].rows[0].meta, '이재용 오너');
+    assert.equal(steps[2].rows[0].value, '5.5조 · 18.2%');
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});
+
+test('tour is inserted right after the hero, once, with versioned assets', () => {
+  const dir = fixture();
+  try {
+    assert.equal(applyHomeTour(dir), 3);
+    applyHomeTour(dir);
+    const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+    assert.equal((html.match(/id="home-tour"/g) || []).length, 1);
+    assert.ok(html.indexOf('id="report-top"') < html.indexOf('id="home-tour"') && html.indexOf('id="home-tour"') < html.indexOf('id="next"'));
+    assert.match(html, /home-tour\.css\?v=/);
+    assert.equal((html.match(/home-tour\.mjs/g) || []).length, 1);
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});
+
+test('no tour when there is not enough data', () => {
+  assert.equal(tourHtml([]), '');
+});

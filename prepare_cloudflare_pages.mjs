@@ -190,6 +190,8 @@ const {buildHomeDashboard}=await import('./home_dashboard.mjs');
 console.log('HOME_DASHBOARD='+JSON.stringify(buildHomeDashboard(distDir)));
 const {upgradeHomeReport}=await import('./home_report_layout.mjs');
 upgradeHomeReport(distDir,stockModels);
+const {applyHomeTour}=await import('./home_tour.mjs');
+console.log('HOME_TOUR_STEPS='+applyHomeTour(distDir));
 console.log('RELATED_ARTICLES='+connectRelatedArticles(distDir));
 console.log('PRERENDERED_DATA='+prerenderDataPages(distDir));
 console.log('STOCK_LINKS='+linkStockNames(distDir,stockModels));

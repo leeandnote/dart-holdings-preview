@@ -75,6 +75,7 @@ on:
       - "generate_disclosurepedia.mjs"
       - "company_news.mjs"
       - "stock_trend.mjs"
+      - "home_tour.mjs"
       - "stock_pages.mjs"
       - "generate_daily_blog.mjs"
       - "generate_blog_archive.mjs"
