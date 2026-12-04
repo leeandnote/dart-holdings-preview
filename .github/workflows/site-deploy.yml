@@ -74,6 +74,8 @@ on:
       - "search_foundation.mjs"
       - "generate_disclosurepedia.mjs"
       - "company_news.mjs"
+      - "stock_trend.mjs"
+      - "stock_pages.mjs"
       - "generate_daily_blog.mjs"
       - "generate_blog_archive.mjs"
       - "generate_issue_analysis.mjs"

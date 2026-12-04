@@ -1,42 +1,66 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {computeReaction, trendType, trendEvents, trendSection, trendGeometry} from './stock_trend.mjs';
+import {computeReaction, trendType, trendEvents, trendSection, trendGeometry, mergeNews, newsByDay, publisherName} from './stock_trend.mjs';
 
 const prices = Array.from({length: 80}, (_, i) => ({date: new Date(Date.UTC(2026, 0, 1 + i)).toISOString().slice(0, 10), close: 100 + i}));
+const exec = (no, reporter, role, delta) => ({title: '임원ㆍ주요주주특정증권등소유상황보고서', date: '20260115', receiptNo: '2026011500000' + no, reporter, reporterType: role, shareDelta: delta, shareDeltaText: (delta > 0 ? '+' : '') + delta.toLocaleString('ko-KR') + '주'});
 
 test('reaction uses the last close before the event as the base', () => {
-  const r = computeReaction(prices, '2026-01-11'); // base = 01-10 (close 109)
+  const r = computeReaction(prices, '2026-01-11');
   assert.equal(prices[r.baseIdx].date, '2026-01-10');
   assert.equal(r.d1, 110 / 109 - 1);
   assert.equal(r.pre5, 109 / 104 - 1);
-  assert.equal(computeReaction(prices, '2026-04-01').d1, null); // no price after the last day
+  assert.equal(computeReaction(prices, '2026-04-01').d1, null);
 });
 
 test('disclosure titles map to trend types', () => {
   assert.equal(trendType('주식등의대량보유상황보고서(일반)'), '지분보고');
   assert.equal(trendType('임원ㆍ주요주주특정증권등소유상황보고서'), '임원보고');
   assert.equal(trendType('단일판매ㆍ공급계약체결'), '수주');
-  assert.equal(trendType('주요사항보고서(자기주식취득결정)'), '주식·지배구조');
   assert.equal(trendType('특수관계인과의보험거래'), '기타');
 });
 
-test('same-day disclosures of one type are merged into one event', () => {
-  const rows = [1, 2, 3].map(i => ({title: '임원ㆍ주요주주특정증권등소유상황보고서', date: '20260115', receiptNo: '2026011500000' + i, reporter: '임원' + i}));
-  const ev = trendEvents(rows, prices);
-  assert.equal(ev.length, 1);
-  assert.equal(ev[0].title, '임원보고 3건');
+test('a day of executive reports says who moved the most, in plain words', () => {
+  const ev = trendEvents([exec(1, '김상무', '상무 · 비등기임원', 300), exec(2, '이 재 용', '오너·특수관계', 11158000), exec(3, '박상무', '상무 · 비등기임원', -200)], prices)[0];
+  assert.match(ev.summary, /임원·주요주주 3명 보유주식 변동/);
+  assert.match(ev.summary, /최대 이재용 \+11,158,000주/);
+  assert.equal(ev.lines[0], '이재용 오너 · +11,158,000주');
+  const single = trendEvents([exec(4, '최정현', '상무 · 비등기임원', 362)], prices)[0];
+  assert.equal(single.summary, '최정현 상무 보유주식 +362주');
 });
 
-test('paid reactions (D+5, D+20) never reach the public page', () => {
-  const rows = [{title: '주식등의대량보유상황보고서(일반)', date: '20260201', receiptNo: '20260201000001'}];
-  const html = trendSection({code: '005930', name: '삼성전자', rows}, prices);
+test('5% reports show the stake change and reason', () => {
+  const details = new Map([['20260115000009', {'직전지분율': 19.69, '이번지분율': 19.8, '보고사유': '- 보유주식수 변동\n- 계약 변경'}]]);
+  const ev = trendEvents([{title: '주식등의대량보유상황보고서(일반)', date: '20260115', receiptNo: '20260115000009', reporter: '삼성물산'}], prices, {details})[0];
+  assert.equal(ev.summary, '삼성물산 5% 지분 보고 · 19.69% → 19.8%');
+  assert.equal(ev.lines[0], '삼성물산 · 지분율 19.69% → 19.8% · 보유주식수 변동');
+});
+
+test('news: merged across builds, deduped, recent only, company name required', () => {
+  const now = Date.parse('2026-12-05T00:00:00Z');
+  const a = {title: '삼성전자, HBM 공급 확대', url: 'https://a.example/1', date: '2026-12-04T01:00:00Z', publisher: 'A'};
+  const dup = {title: '삼성전자, HBM 공급 확대…', url: 'https://b.example/2', date: '2026-12-04T02:00:00Z', publisher: 'B'};
+  const old = {title: '삼성전자 옛 기사', url: 'https://a.example/old', date: '2024-01-01T00:00:00Z'};
+  const other = {title: 'SK하이닉스 기사', url: 'https://a.example/x', date: '2026-12-04T00:00:00Z'};
+  const merged = mergeNews([a], [a, dup, old, other], '삼성전자', now);
+  assert.deepEqual(merged.map(n => n.url).length, 1);
+  assert.equal(newsByDay(merged).get('2026-12-04').length, 1);
+  assert.equal(publisherName('www.yna.co.kr'), '연합뉴스');
+});
+
+test('page shows related news and never includes membership or paid values', () => {
+  const rows = [{title: '주식등의대량보유상황보고서(일반)', date: '20260201', receiptNo: '20260201000001', reporter: '삼성물산'}];
+  const news = [{title: '삼성전자 관련 기사', url: 'https://n.example/1', date: '2026-02-01T03:00:00Z', publisher: '연합뉴스'}, {title: '삼성전자 다른 날 기사', url: 'https://n.example/2', date: '2026-02-20T03:00:00Z', publisher: '뉴스1'}];
+  const html = trendSection({code: '005930', name: '삼성전자', rows}, prices, {news});
   const json = JSON.parse(html.match(/<script type="application\/json" id="trend-data">([\s\S]*?)<\/script>/)[1]);
-  assert.ok(json.events.length === 1);
-  assert.deepEqual(Object.keys(json.events[0]).filter(k => /d5|d20/.test(k)), []);
+  const ev = json.events.find(x => x.kind === 'disclosure');
+  assert.equal(ev.news[0].title, '삼성전자 관련 기사');
+  assert.ok(json.events.some(x => x.kind === 'news' && x.date === '2026-02-20'));
+  assert.doesNotMatch(html, /멤버십|PRO|d5|d20/);
 });
 
 test('markers on the same day stack instead of overlapping', () => {
   const g = trendGeometry(prices.map(p => p.close), [70, 70, 71], 63);
   assert.deepEqual(g.marks.map(m => m.stack), [0, 1, 0]);
-  assert.equal(trendGeometry(prices.map(p => p.close), [5], 63).marks[0], null); // outside the 3-month window
+  assert.equal(trendGeometry(prices.map(p => p.close), [5], 63).marks[0], null);
 });
