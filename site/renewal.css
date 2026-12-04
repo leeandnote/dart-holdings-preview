@@ -178,9 +178,10 @@ body.rn-article #rn-related a:hover strong{text-decoration:underline}
 #rn-navigation .rn-subnav a:hover,#rn-navigation .rn-subnav a[aria-current]{background:#F7F8FA}
 .rn-subnav b{font-size:15px}.rn-subnav span{font-size:13px;line-height:1.5;color:#5B6069;font-weight:400}
 @media(max-width:1023px){
- .rn-nav-group{flex:0 0 100%;flex-direction:column;align-items:stretch}
- #rn-navigation .rn-nav-toggle{pointer-events:none;color:#5B6069;font-size:13px}
- #rn-navigation .rn-nav-toggle::after{display:none}
- .rn-subnav,.rn-nav-group.is-open .rn-subnav{display:grid;position:static;transform:none;width:auto;padding:0 0 8px;border:0;box-shadow:none}
- #rn-navigation>a{flex:0 0 50%}
+ /* 태블릿·모바일: 드롭다운 대신 공시 하위 항목을 기존 가로 스크롤 줄(메뉴 열면 2열)에 그대로 펼친다 */
+ .rn-nav-group,.rn-subnav,.rn-nav-group.is-open .rn-subnav{display:contents}
+ #rn-navigation .rn-nav-toggle{display:none}
+ #rn-navigation .rn-subnav a{flex-direction:row;align-items:center;min-height:44px;padding:0 14px;white-space:nowrap}
+ .rn-subnav span{display:none}
+ .rn-subnav b{font-size:14px;font-weight:600}
 }
