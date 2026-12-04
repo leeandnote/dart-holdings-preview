@@ -67,3 +67,18 @@
     last=scrollY;
   },{passive:true});
 })();
+
+(() => {
+  // 2026-12 리뉴얼: 공시 드롭다운 (마우스 올리면 열림, 키보드·터치는 클릭, Esc로 닫힘)
+  document.querySelectorAll('.rn-nav-group').forEach(group => {
+    const toggle = group.querySelector('.rn-nav-toggle');
+    const set = open => { group.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', String(open)); };
+    group.addEventListener('mouseenter', () => set(true));
+    group.addEventListener('mouseleave', () => set(false));
+    toggle.addEventListener('click', () => set(toggle.getAttribute('aria-expanded') !== 'true'));
+    group.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); toggle.focus(); } });
+    group.addEventListener('focusout', e => { if (!group.contains(e.relatedTarget)) set(false); });
+    if (group.querySelector('.rn-subnav a[aria-current]')) group.classList.add('is-current');
+  });
+  if (location.pathname.startsWith('/stock/')) document.querySelector('#rn-navigation > a[href="/stocks/"]')?.setAttribute('aria-current', 'page');
+})();
