@@ -1,0 +1,59 @@
+{
+  "reportDate": "20261204",
+  "channels": {
+    "telegram": {
+      "status": "published",
+      "at": "2026-12-04T11:23:23.979Z",
+      "result": [
+        5132,
+        5133,
+        5134,
+        5135
+      ]
+    },
+    "x": {
+      "status": "published",
+      "at": "2026-12-04T11:23:28.202Z",
+      "result": [
+        {
+          "kind": "bundle",
+          "postId": "2128812423498903582",
+          "mediaIds": [
+            "2128812416142016512",
+            "2128812417895268352",
+            "2128812419686309889",
+            "2128812421510823936"
+          ]
+        }
+      ]
+    },
+    "threads": {
+      "status": "published",
+      "at": "2026-12-04T11:24:28.043Z",
+      "result": {
+        "postId": "17943602490181598",
+        "mediaType": "VIDEO"
+      }
+    },
+    "instagram": {
+      "status": "published",
+      "at": "2026-12-04T11:25:03.052Z",
+      "result": {
+        "postId": "18650070874038690",
+        "mediaType": "REELS"
+      }
+    },
+    "youtube": {
+      "status": "published",
+      "at": "2026-12-04T11:25:20.045Z",
+      "result": {
+        "videoId": "piVsKqKwrb0",
+        "channelId": "UCkZgxvDM0elWuVsRN38tziw",
+        "channelTitle": "리앤노트 leeandnote",
+        "privacyStatus": "public",
+        "url": "https://www.youtube.com/shorts/piVsKqKwrb0",
+        "fileName": "leeandnote-dart-2026-12-04.mp4"
+      }
+    }
+  }
+}
