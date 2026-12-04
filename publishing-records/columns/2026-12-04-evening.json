@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-04",
+  "slot": "evening",
+  "scheduledAt": "2026-12-04T21:00:00+09:00",
+  "status": "prepared",
+  "url": "https://leeandnote.com/blog/issues/ai-data-centers-power-grid/",
+  "contentSha256": "d9b029ccca978568254be1a27d9cecd731dcb6f4c20e1181c3b22893d64f6f48",
+  "verificationMethod": "source_checked_ai_editorial_v1",
+  "sourceHashScope": "web_extracted_response_utf8",
+  "metrics": {"proseCharacters": 2832, "figures": 1, "tables": 2},
+  "tests": {"passed": 10, "failed": 0}
+}
