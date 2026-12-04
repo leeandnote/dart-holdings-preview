@@ -12,21 +12,21 @@
 .trend-chip{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--soft);font:inherit;font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px;cursor:pointer}
 .trend-chip[aria-pressed=true]{background:#fff;border-color:var(--ink)}
 .trend-range{margin-left:auto;display:flex;gap:4px;background:var(--soft);padding:4px;border-radius:10px}
-.trend-range button:disabled{cursor:not-allowed}
+
 .trend-range button{height:32px;padding:0 12px;border:0;border-radius:7px;background:none;font:inherit;font-size:13px;font-weight:600;color:var(--sub)}
 .trend-range button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:700;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.trend-range .is-locked::after{content:'PRO';margin-left:6px;font-size:10px;font-weight:800;color:var(--brand)}
+
 .trend-dot{display:inline-block;flex:none;width:10px;height:10px;border-radius:999px;box-sizing:border-box}
 .trend-dot{background:var(--ev,#9AA0A8)}
 
-.trend-chart{position:relative;height:380px;border:1px solid var(--line);border-radius:16px}
-.trend-chart__plot{position:absolute;left:16px;right:64px;top:20px;bottom:32px}
+.trend-chart{position:relative;height:400px;border:1px solid var(--line);border-radius:16px}
+.trend-chart__plot{position:absolute;left:16px;right:64px;top:20px;bottom:52px}
 .trend-chart__plot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .trend-chart__grid line{stroke:#ECEEF1;vector-effect:non-scaling-stroke}
 .trend-chart__area{fill:var(--ink);fill-opacity:.04}
 .trend-chart__line{fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .trend-chart__guide{stroke:var(--brand);stroke-dasharray:4 4;vector-effect:non-scaling-stroke}
-.trend-chart__y{position:absolute;right:12px;top:12px;bottom:26px;display:flex;flex-direction:column;justify-content:space-between;font-family:Alata,sans-serif;font-size:11px;color:var(--sub);text-align:right}
+.trend-chart__y{position:absolute;right:12px;top:12px;bottom:46px;display:flex;flex-direction:column;justify-content:space-between;font-family:Alata,sans-serif;font-size:11px;color:var(--sub);text-align:right}
 .trend-chart__x{position:absolute;left:16px;right:64px;bottom:8px;display:flex;justify-content:space-between;font-size:11px;color:var(--sub)}
 .trend-mark{--lift:calc(var(--stack,0) * -20px);position:absolute;width:16px;height:16px;padding:0;border-radius:999px;transform:translate(-50%,-50%) translateY(var(--lift));box-shadow:0 0 0 3px #fff;cursor:pointer;transition:transform .15s,box-shadow .15s;z-index:2}
 .trend-mark{background:var(--ev,#9AA0A8);border:2.5px solid #fff;box-sizing:border-box;min-width:0;min-height:0;margin:0;line-height:0;appearance:none}
@@ -34,7 +34,7 @@
 .trend-mark.is-hover,.trend-mark:focus-visible{transform:translate(-50%,-50%) translateY(var(--lift)) scale(1.5);box-shadow:0 0 0 6px rgba(232,67,10,.22);z-index:4;outline:none}
 .trend-mark[hidden]{display:none}
 
-.trend-tip{position:absolute;width:260px;background:var(--ink);color:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 12px 28px rgba(17,20,24,.25);pointer-events:none;display:flex;flex-direction:column;gap:8px;z-index:5;transform:translate(-50%,calc(-100% - 18px))}
+.trend-tip{position:absolute;width:300px;background:var(--ink);color:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 12px 28px rgba(17,20,24,.25);pointer-events:none;display:flex;flex-direction:column;gap:8px;z-index:5;transform:translate(-50%,calc(-100% - 18px))}
 .trend-tip[data-x=end]{transform:translate(-92%,calc(-100% - 18px))}.trend-tip[data-x=start]{transform:translate(-8%,calc(-100% - 18px))}
 .trend-tip[data-y=below]{transform:translate(-50%,18px)}.trend-tip[data-y=below][data-x=end]{transform:translate(-92%,18px)}.trend-tip[data-y=below][data-x=start]{transform:translate(-8%,18px)}
 .trend-tip[hidden]{display:none}
@@ -49,16 +49,16 @@
 
 .trend-detail{border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:16px}
 .trend-detail:empty{display:none}
-.trend-detail header{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}
-.trend-detail header div{flex:1 1 300px}
-.trend-detail header p{margin:0 0 6px;font-size:13px;color:var(--sub);line-height:1.6}
-.trend-detail h3{margin:0 0 6px;font-size:19px;line-height:1.4}
-.trend-detail header a{font-size:13px;font-weight:700;color:var(--brand);text-decoration:none}
-.trend-stats{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.trend-stats div{background:var(--soft);border-radius:10px;padding:12px}
-.trend-stats dt{font-size:12px;color:var(--sub)}.trend-stats dd{margin:4px 0 0;font-family:Alata,sans-serif;font-size:20px}
-.trend-stats .is-locked dd{font-family:inherit;font-size:13px;font-weight:700;color:var(--sub)}
-.trend-pro{margin:0;background:var(--ink);color:#fff;border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.5}
+
+
+
+
+
+
+
+
+
+
 
 .trend-list__head{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:12px}
 .trend-list__head h3{margin:0;font-size:20px}.trend-list__head span{font-size:13px;color:var(--sub)}
@@ -76,7 +76,7 @@
 .trend-row__d1{font-family:Alata,sans-serif;font-size:14px}
 .trend__sample{margin:0;padding:10px 14px;border-radius:10px;background:#FFF6EF;color:#7A2E05;font-size:13px;font-weight:600}
 .trend__notice{margin:8px 0 0;font-size:12px;color:var(--sub)}
-@media (max-width:640px){.trend-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.trend-row{grid-template-columns:76px 44px minmax(0,1fr) 60px;gap:8px}.trend-chart{height:300px}}
+@media (max-width:640px){.trend-row{grid-template-columns:76px 44px minmax(0,1fr) 60px;gap:8px}.trend-chart{height:300px}}
 
 /* /stocks/ 첫 화면 */
 .stocks-search{display:flex;flex-direction:column;gap:8px;margin:16px 0 32px}
@@ -91,3 +91,32 @@
 .stocks-cards strong{font-size:20px}
 .stocks-cards__price{font-family:Alata,sans-serif;font-size:18px}.stocks-cards__price em{font-style:normal;font-size:14px}
 .stocks-cards small{font-size:13px;color:#5B6069;line-height:1.5}
+
+/* 2026-12 개편: 그날 무슨 일이 있었나 */
+.trend__lede{margin:6px 0 0;font-size:14px;color:var(--sub)}
+.trend-news-tick{position:absolute;top:calc(100% + 8px);width:6px;height:14px;padding:0;margin:0;min-width:0;min-height:0;border:0;border-radius:3px;background:var(--ev);opacity:.55;transform:translateX(-50%);cursor:pointer;box-sizing:border-box;transition:opacity .15s,transform .15s}
+.trend-news-tick:hover,.trend-news-tick.is-hover,.trend-news-tick.is-selected,.trend-news-tick:focus-visible{opacity:1;transform:translateX(-50%) scaleY(1.3);outline:none}
+.trend-news-tick[hidden]{display:none}
+.trend-tip__lines{margin:0;padding:0 0 0 16px;font-size:12px;line-height:1.55;color:#C9CED6}
+.trend-tip__news{margin:0;font-size:12px;line-height:1.5;color:#9FD8F5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.trend-tip small b{font-family:Alata,sans-serif;font-weight:400;color:#fff}
+.trend-tip small .is-up{color:#FF8A5C}.trend-tip small .is-down{color:#8FB0FF}
+.trend-detail{gap:14px}
+.trend-detail header{display:flex;align-items:center;gap:10px}
+.trend-detail header time{font-family:Alata,sans-serif;font-size:14px;color:var(--sub)}
+.trend-detail h3{margin:0;font-size:22px;line-height:1.45}
+.trend-detail__block{display:flex;flex-direction:column;gap:8px;padding:16px 18px;background:var(--soft);border-radius:12px}
+.trend-detail__block h4{margin:0;font-size:13px;color:var(--sub)}
+.trend-detail__lines{margin:0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.55}
+.trend-detail__lines .is-more{list-style:none;margin-left:-18px;font-size:13px;color:var(--sub)}
+.trend-detail__src{align-self:flex-start;font-size:13px;font-weight:700;color:var(--brand);text-decoration:none}
+.trend-detail__news{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.trend-detail__news li{display:flex;flex-direction:column;gap:2px}
+.trend-detail__news a{font-size:15px;font-weight:600;line-height:1.5;color:var(--ink);text-decoration:none}
+.trend-detail__news a:hover{color:var(--brand);text-decoration:underline}
+.trend-detail__news small{font-size:12px;color:var(--sub)}
+.trend-detail__empty{margin:0;font-size:13px;color:var(--sub)}
+.trend-detail__price{margin:0;font-size:13px;color:var(--sub)}
+.trend-detail__price b{font-family:Alata,sans-serif;font-weight:400;color:var(--ink)}
+.trend-detail__price .is-up{color:var(--brand)}.trend-detail__price .is-down{color:var(--blue)}
+.trend-row__title span{min-width:0}
