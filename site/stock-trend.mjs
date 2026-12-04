@@ -12,9 +12,8 @@ if (root) {
   const yLabels = root.querySelectorAll('.trend-chart__y span');
   const xLabels = root.querySelector('.trend-chart__x');
   const marks = [...root.querySelectorAll('.trend-mark')];
-  const ticks = [...root.querySelectorAll('.trend-news-tick')];
   const rows = [...root.querySelectorAll('.trend-row[data-ev]')];
-  const pins = [...marks, ...ticks];
+  const pins = marks;
   const off = new Set();
   let range = data.range;
   const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
@@ -42,7 +41,6 @@ if (root) {
       m.hidden = !show;
       if (!show) return;
       m.style.left = (X(i) / 10).toFixed(2) + '%';
-      if (ev.kind === 'news') return;
       const stack = seen.get(i) || 0;
       seen.set(i, stack + 1);
       m.style.top = ((Y(c[i]) / H) * 100).toFixed(2) + '%';
@@ -59,7 +57,7 @@ if (root) {
     rows.forEach(r => { if (Number(r.dataset.ev) === j) r.classList.toggle('is-hover', on); });
     if (!on || !m || m.hidden) { tip.hidden = true; guide.style.display = 'none'; return; }
     const ev = events[j], left = parseFloat(m.style.left);
-    const top = ev.kind === 'news' ? 100 : parseFloat(m.style.top) - Number(m.style.getPropertyValue('--stack') || 0) * 6;
+    const top = parseFloat(m.style.top) - Number(m.style.getPropertyValue('--stack') || 0) * 6;
     const lines = ev.lines.slice(0, 3).map(l => `<li>${esc(l)}</li>`).join('');
     tip.innerHTML = `<div class="trend-tip__meta"><span class="trend-tip__tag" style="--ev:${ev.color}">${esc(ev.type)}</span><span>${dot(ev.date)}</span></div>
       <strong>${esc(ev.summary)}</strong>${lines ? `<ul class="trend-tip__lines">${lines}</ul>` : ''}

@@ -163,34 +163,28 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
   const piOf = d => { const r = computeReaction(prices, d); return r ? Math.min(r.baseIdx + 1, prices.length - 1) - offset : -1; };
   const days = newsByDay(news);
   // 공시 이벤트: 같은 날·다음 날 뉴스 붙이기
-  const used = new Set();
   const all = events.map(ev => {
     const related = [...(days.get(ev.date) || []), ...(days.get(nextDay(ev.date)) || [])].slice(0, 3);
-    related.forEach(n => used.add(n.url));
     return {kind: 'disclosure', date: ev.date, type: ev.type, color: ev.color, summary: ev.summary, lines: ev.lines.slice(0, 6), more: Math.max(0, ev.lines.length - 6), url: ev.url, news: related, pre5: pct(ev.r?.pre5), d1: pct(ev.r?.d1), pi: piOf(ev.date)};
   });
-  // 뉴스만 있는 날: 차트 아래 띠에 표시
+  // 뉴스가 있는 날마다 차트에 뉴스 점 하나 (공시가 있는 날도 포함, 같은 날 점은 위로 쌓인다)
   for (const [day, list] of days) {
-    const rest = list.filter(n => !used.has(n.url));
-    if (!rest.length || day < keep[0].date) continue;
+    if (!list.length || day < keep[0].date) continue;
     const r = computeReaction(prices, day);
-    all.push({kind: 'news', date: day, type: '뉴스', color: NEWS_COLOR, summary: rest[0].title, lines: [], more: 0, url: rest[0].url, news: rest.slice(0, 3), pre5: pct(r?.pre5), d1: pct(r?.d1), pi: piOf(day)});
+    all.push({kind: 'news', date: day, type: '뉴스', color: NEWS_COLOR, summary: list[0].title, lines: [], more: 0, url: list[0].url, news: list.slice(0, NEWS_PER_DAY), pre5: pct(r?.pre5), d1: pct(r?.d1), pi: piOf(day)});
   }
   all.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'news') - (b.kind === 'news'));
-  const disclosureIdx = all.map((x, j) => (x.kind === 'disclosure' ? j : -1)).filter(j => j >= 0);
-  const chart = trendGeometry(keep.map(x => x.close), disclosureIdx.map(j => all[j].pi), RANGES[DEFAULT_RANGE]);
-  const markOf = new Map(disclosureIdx.map((j, k) => [j, chart.marks[k]]));
+  const chart = trendGeometry(keep.map(x => x.close), all.map(x => x.pi), RANGES[DEFAULT_RANGE]);
+  const markOf = new Map(all.map((x, j) => [j, chart.marks[j]]));
   const startIdx = keep.length - Math.min(RANGES[DEFAULT_RANGE], keep.length);
   const last = prices.at(-1), prev = prices.at(-2), chg = prev ? last.close / prev.close - 1 : null;
   const ticks = [0, 0.25, 0.5, 0.75, 1].map(t => dot(keep[startIdx + Math.round(t * (keep.length - 1 - startIdx))].date.slice(5)));
   const types = [...Object.keys(TREND_TYPES).filter(t => events.some(ev => ev.type === t)), ...(all.some(x => x.kind === 'news') ? ['뉴스'] : [])];
   const colorOf = t => (t === '뉴스' ? NEWS_COLOR : TREND_TYPES[t].color);
-  const X = (pi) => { const i = pi - startIdx; return i < 0 ? null : ((i / (keep.length - 1 - startIdx)) * 100).toFixed(2); };
   const publicData = {prices: keep.map(x => [x.date, x.close]), ranges: RANGES, range: DEFAULT_RANGE, events: all};
   const markHtml = all.map((ev, j) => {
     if (ev.pi < 0) return '';
     const label = e(dot(ev.date) + ' ' + ev.summary);
-    if (ev.kind === 'news') { const left = X(ev.pi); return `<button type="button" class="trend-news-tick" style="--ev:${NEWS_COLOR};left:${left ?? 0}%" data-ev="${j}" data-type="뉴스" aria-label="${label}"${left === null ? ' hidden' : ''}></button>`; }
     const m = markOf.get(j);
     return `<button type="button" class="trend-mark" style="--ev:${ev.color};--stack:${m ? m.stack : 0};left:${m ? m.left : 0}%;top:${m ? m.top : 0}%" data-ev="${j}" data-type="${e(ev.type)}" aria-label="${label}"${m ? '' : ' hidden'}></button>`;
   }).join('');
