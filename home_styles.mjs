@@ -10,8 +10,8 @@ export function bundleHomeStyles(dir){
  const chunks=nodes.map(node=>{
   if(node.tagName==='STYLE')return node.textContent;
   const href=node.getAttribute('href');
-  if(!/^\/[a-z0-9-]+\.css$/.test(href))throw Error('Unexpected home stylesheet: '+href);
-  return fs.readFileSync(path.join(dir,href.slice(1)),'utf8');
+  if(!/^\/[a-z0-9-]+\.css(\?v=[A-Za-z0-9._-]+)?$/.test(href))throw Error('Unexpected home stylesheet: '+href);
+  return fs.readFileSync(path.join(dir,href.slice(1).split('?')[0]),'utf8');
  });
  if(chunks.some(css=>/@import\s/i.test(css)))throw Error('Home bundle cannot contain nested CSS imports');
  // Preserve all inline/external rules in their original cascade order.
