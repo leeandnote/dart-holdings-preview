@@ -3,6 +3,8 @@ import path from 'node:path';
 import { parseHTML } from 'linkedom';
 import { applyArticleDesign, auditHtml } from './renewal_article.mjs';
 
+// 스타일·스크립트를 바꾸면 이 버전을 올려 브라우저 캐시(최대 4시간)를 무효화한다.
+const RENEWAL_CSS = '/renewal.css?v=20261205', RENEWAL_JS = '/renewal.js?v=20261205';
 const icon = name => `<img src="/assets/icons/${name}.svg" alt="" width="22" height="22">`;
 const disclosureLinks = [['5%보고','/5percent','5% 이상 지분 보고를 종목·보고자별로'],['임원보고','/executives','임원·주요주주가 사고 판 주식 수'],['대형수주','/contracts','단일판매·공급계약을 계약 규모 순으로'],['투자판단','/major-events','임상·기술이전·대규모 투자 등']];
 const navHtml = () => `<a href="/stocks/">주가동향</a><div class="rn-nav-group"><button type="button" class="rn-nav-toggle" aria-expanded="false" aria-controls="rn-subnav-disclosure">공시</button><div class="rn-subnav" id="rn-subnav-disclosure">${disclosureLinks.map(([name,url,desc])=>`<a href="${url}"><b>${name}</b><span>${desc}</span></a>`).join('')}</div></div><a href="/calendar">주요일정</a><a href="/blog/">블로그</a>`;
@@ -22,6 +24,12 @@ export function applyRenewalLayout(html) {
   if(!document.querySelector('script[src="/stock-links.mjs"]'))document.body.insertAdjacentHTML('beforeend','<script type="module" src="/stock-links.mjs"></script>');
   document.querySelectorAll('#rn-navigation a,.rn-mobile-bar a').forEach(a=>{if(a.textContent.includes('인사이트'))a.setAttribute('href','/blog/issues/');});
   if (document.querySelector('#rn-header')) {
+    // 이미 헤더가 들어간 예전 페이지(보존된 발행 글 등)도 새 메뉴·로고·스타일 버전으로 맞춘다.
+    const nav = document.querySelector('#rn-navigation');
+    if (nav && !nav.querySelector('.rn-nav-group')) nav.innerHTML = navHtml();
+    document.querySelectorAll('#rn-header .rn-logo img').forEach(img => img.setAttribute('src', '/assets/brand/wordmark-dark.png'));
+    document.querySelectorAll('link[href^="/renewal.css"]').forEach(l => l.setAttribute('href', RENEWAL_CSS));
+    document.querySelectorAll('script[src^="/renewal.js"]').forEach(x => x.setAttribute('src', RENEWAL_JS));
     applyArticleDesign(document);
     return document.toString();
   }
@@ -40,8 +48,8 @@ export function applyRenewalLayout(html) {
   document.querySelector('#rn-search form').setAttribute('action','/search/');
   document.querySelector('#rn-search-title').textContent='통합검색';
   document.querySelector('label[for="rn-query"]').textContent='종목 · 코드 · 보고자 · 공시 해설';
-  const css=document.createElement('link'); css.rel='stylesheet'; css.href='/renewal.css'; document.head.append(css);
-  const js=document.createElement('script'); js.src='/renewal.js'; js.defer=true; document.body.append(js);
+  const css=document.createElement('link'); css.rel='stylesheet'; css.href=RENEWAL_CSS; document.head.append(css);
+  const js=document.createElement('script'); js.src=RENEWAL_JS; js.defer=true; document.body.append(js);
   return document.toString();
 }
 

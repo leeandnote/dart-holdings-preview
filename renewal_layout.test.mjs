@@ -19,3 +19,12 @@ for(const file of ['site/index.html','site/5percent.html','site/calendar.html','
     assert.equal(after.querySelectorAll('header.topbar').length,0);
   });
 }
+
+test('pages that already carry the old header are migrated to the new menu and logo',()=>{
+  const old='<html><head><title>t</title><link rel="stylesheet" href="/renewal.css"></head><body><header id="rn-header"><div class="rn-nav-inner"><a class="rn-logo" href="/"><img src="/assets/brand/wordmark-light.png"></a><nav id="rn-navigation"><a href="/5percent">5%보고</a><a href="/blog/issues/">인사이트</a></nav></div></header><main><h1>글</h1></main><script src="/renewal.js" defer></script></body></html>';
+  const out=applyRenewalLayout(old), d=parseHTML(out).document;
+  assert.deepEqual([...d.querySelectorAll('#rn-navigation > a, #rn-navigation .rn-nav-toggle')].map(n=>n.textContent),['주가동향','공시','주요일정','블로그']);
+  assert.equal(d.querySelector('.rn-logo img').getAttribute('src'),'/assets/brand/wordmark-dark.png');
+  assert.match(d.querySelector('link[rel=stylesheet]').getAttribute('href'),/^\/renewal\.css\?v=/);
+  assert.equal(applyRenewalLayout(out),out);
+});
