@@ -2,7 +2,7 @@
   "date": "2026-12-05",
   "slot": "morning",
   "scheduledAt": "2026-12-05T06:00:00+09:00",
-  "status": "prepared",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/bond-prices-and-interest-rates/",
   "contentSha256": "589c0a743a4264ff7bc36a1ca9150d56605fd7ea31110623cba81690660425ec",
   "verificationMethod": "source_checked_ai_editorial_v1",
@@ -29,5 +29,34 @@
       "content_sha256": "f19e097ef2a7dbf72caa88d8298f1940bdf304f4f4c2a92bffb33f5d063310a0",
       "capture_method": "raw_html_utf8"
     }
-  ]
+  ],
+  "publicVerifiedAt": "2026-12-04T21:31:18.000Z",
+  "workflowRunId": 47428304755,
+  "commit": "4360fe98cd45188f6c6cb878db44441fda1fab2f",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-04T21:27:34.791Z",
+    "modifiedAt": "2026-12-04T21:27:34.791Z",
+    "noteHash": "589c0a743a4264ff7bc36a1ca9150d56605fd7ea31110623cba81690660425ec"
+  },
+  "checks": {
+    "http": 200,
+    "canonical": true,
+    "image": true,
+    "rss": true,
+    "sitemap": true,
+    "noteHash": true,
+    "kstByline": true,
+    "responsiveWidths": [
+      1280,
+      375
+    ]
+  },
+  "indexNowManifestIncludesUrl": true,
+  "verificationClock": "HTTP Date header",
+  "indexNow": {
+    "status": 200,
+    "urlCount": 126,
+    "receivedAt": "2026-12-04T21:30:01Z",
+    "indexingGuaranteed": false
+  }
 }
