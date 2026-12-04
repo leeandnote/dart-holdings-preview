@@ -273,26 +273,39 @@ export async function fetchTrendNews(dir, {codes = TREND_CODES, env = process.en
     const corp = path.join(dir, 'data/corp', code + '.json');
     const name = nameOf[code] || (fs.existsSync(corp) ? JSON.parse(fs.readFileSync(corp, 'utf8')).name : null);
     if (!name) continue;
-    let previous = [];
-    try { const r = await request(`${ORIGIN}/data/news/${code}.json`, {signal: AbortSignal.timeout(15000)}); if (r.ok) previous = (await r.json()).items || []; } catch {}
+    let previous = [], tried = new Set(), calls = 0;
+    try { const r = await request(`${ORIGIN}/data/news/${code}.json`, {signal: AbortSignal.timeout(15000)}); if (r.ok) { const j = await r.json(); previous = j.items || []; tried = new Set(j.tried || []); } } catch {}
     let fresh = [], status = 'unconfigured';
     if (env.NAVER_CLIENT_ID && env.NAVER_CLIENT_SECRET) {
       try {
         const q = `"${name}"`;
-        for (const start of [1, 101, 201]) fresh.push(...await naverNews(q, {sort: 'date', start, env, request}));
-        fresh.push(...await naverNews(q, {sort: 'sim', env, request})); // 관련도순: 지난 주요 기사로 빈 날짜를 채운다
-        // 지난 주요 공시 주변 기사: "회사명" + 관련 인물·주제로 검색해 그 공시 날짜 ±3일 기사만 남긴다
+        // 호출 최소화: 최신 1페이지만 받고, 지난번 수집분과 이어지지 않을 때만 다음 페이지를 더 받는다
+        const newestKept = previous.reduce((m, n) => (n.date > m ? n.date : m), '');
+        for (const start of [1, 101, 201]) {
+          const page = await naverNews(q, {sort: 'date', start, env, request});
+          fresh.push(...page);
+          calls++;
+          const oldest = page.reduce((m, n) => (n.date < m ? n.date : m), '9999');
+          if (!page.length || (newestKept && oldest <= newestKept)) break;
+        }
+        // 처음 수집할 때만 관련도순 1회
+        if (!previous.length) { fresh.push(...await naverNews(q, {sort: 'sim', env, request})); calls++; }
+        // 지난 공시 주변 기사: 이미 뉴스가 있는 날짜이거나 전에 찾아본 검색어는 다시 검색하지 않는다
+        const covered = new Set(previous.map(n => new Date(Date.parse(n.date) + 9 * 3600000).toISOString().slice(0, 10)));
         for (const {query, date} of backfillQueries(dir, code, name)) {
+          if (covered.has(date) || tried.has(query + '|' + date)) continue;
+          tried.add(query + '|' + date);
           const near = (await naverNews(query, {sort: 'sim', display: 50, env, request})).filter(x => Math.abs(Date.parse(x.date) - Date.parse(date + 'T00:00:00+09:00')) <= 3 * 86400000);
           fresh.push(...near);
+          calls++;
         }
         status = 'ready';
       } catch { status = 'unavailable'; }
     }
     const items = mergeNews(previous, fresh, name);
     fs.mkdirSync(path.join(dir, 'data/news'), {recursive: true});
-    fs.writeFileSync(path.join(dir, 'data/news', code + '.json'), JSON.stringify({code, name, updatedAt: new Date().toISOString(), items}));
-    out[code] = {status, previous: previous.length, fresh: fresh.length, kept: items.length};
+    fs.writeFileSync(path.join(dir, 'data/news', code + '.json'), JSON.stringify({code, name, updatedAt: new Date().toISOString(), items, tried: [...tried].slice(-300)}));
+    out[code] = {status, calls, previous: previous.length, fresh: fresh.length, kept: items.length};
   }
   return out;
 }
