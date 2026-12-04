@@ -164,7 +164,7 @@ body.rn-article #rn-related a:hover strong{text-decoration:underline}
 @media(max-width:600px){.rn-table-hint:not([hidden]){display:block;text-align:right;color:#FF5000;font-size:24px;line-height:1.2;margin:8px 0}}
 
 /* 2026-12 리뉴얼: 밝은 헤더 + 공시 드롭다운 메뉴 */
-#rn-header{background:rgba(255,255,255,.94);color:#111418;border-bottom:1px solid #E6E8EC;backdrop-filter:saturate(1.4) blur(8px)}
+#rn-header{z-index:85;background:rgba(255,255,255,.94);color:#111418;border-bottom:1px solid #E6E8EC;backdrop-filter:saturate(1.4) blur(8px)}
 #rn-header .rn-header-tools img{filter:none}
 #rn-navigation{gap:4px}
 #rn-navigation>a,#rn-navigation .rn-nav-toggle{display:flex;align-items:center;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;font:inherit;font-size:15px;font-weight:600;color:#111418;text-decoration:none;white-space:nowrap;cursor:pointer}
