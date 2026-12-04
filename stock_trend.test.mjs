@@ -73,3 +73,22 @@ test('report names read as plain Korean', async () => {
   assert.equal(plainTitle('[기재정정]특수관계인과의보험거래'), '[정정] 특수관계인과의 보험 거래');
   assert.equal(plainTitle('처음 보는 공시'), '처음 보는 공시');
 });
+
+test('news collection is incremental: one page when caught up, no repeated backfill searches', async () => {
+  const {fetchTrendNews} = await import('./stock_trend.mjs');
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'news-'));
+  try {
+    const now = new Date().toISOString();
+    const previous = {items: [{title: '삼성전자 어제 기사', url: 'https://x.example/old', date: new Date(Date.now() - 3600000).toISOString()}], tried: []};
+    let naverCalls = 0;
+    const request = async url => {
+      if (url.startsWith('https://leeandnote.com/')) return {ok: true, json: async () => previous};
+      naverCalls++;
+      return {ok: true, json: async () => ({items: [{title: '삼성전자 새 기사', originallink: 'https://x.example/new' + naverCalls, pubDate: now}, {title: '삼성전자 이어지는 기사', originallink: 'https://x.example/older', pubDate: new Date(Date.now() - 7200000).toUTCString()}]})};
+    };
+    const r = await fetchTrendNews(dir, {codes: ['005930'], names: {'005930': '삼성전자'}, env: {NAVER_CLIENT_ID: 'i', NAVER_CLIENT_SECRET: 's'}, request});
+    assert.equal(r['005930'].calls, 1);
+    assert.equal(naverCalls, 1);
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});
