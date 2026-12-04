@@ -250,14 +250,14 @@ async function naverNews(query, {sort = 'date', start = 1, display = 100, env, r
 }
 
 // 뉴스가 없는 지난 날짜를 채우기 위한 검색어: 큰 지분 변동의 주인공, 5% 보고자, 실적·자사주 같은 주제
-export function backfillQueries(dir, code, name, limit = 12) {
+export function backfillQueries(dir, code, name, limit = 18) {
   const rows = [], out = [], seen = new Set();
   const folder = path.join(dir, 'data/blog-disclosures');
   if (fs.existsSync(folder)) for (const f of fs.readdirSync(folder).filter(n => /^\d{8}\.json$/.test(n))) { try { rows.push(...JSON.parse(fs.readFileSync(path.join(folder, f), 'utf8')).filter(r => r.code === code)); } catch {} }
   const corp = path.join(dir, 'data/corp', code + '.json');
   if (fs.existsSync(corp)) { try { rows.push(...(JSON.parse(fs.readFileSync(corp, 'utf8')).disclosures || [])); } catch {} }
-  const add = (term, d) => { const key = term + d.slice(0, 6); if (!term || seen.has(key) || out.length >= limit) return; seen.add(key); out.push({query: `"${name}" ${term}`, date: iso(d)}); };
-  rows.filter(r => Number.isFinite(r.shareDelta)).sort((a, b) => Math.abs(b.shareDelta) - Math.abs(a.shareDelta)).slice(0, 5).forEach(r => add(person(r.reporter), r.date));
+  const add = (term, d) => { const key = term + d; if (!term || seen.has(key) || out.length >= limit) return; seen.add(key); out.push({query: `"${name}" ${term}`, date: iso(d)}); };
+  rows.filter(r => Number.isFinite(r.shareDelta)).sort((a, b) => Math.abs(b.shareDelta) - Math.abs(a.shareDelta)).slice(0, 5).forEach(r => { add(person(r.reporter), r.date); add(person(r.reporter) + ' 지분', r.date); add(person(r.reporter) + ' 매입', r.date); });
   rows.filter(r => /대량보유|5%/.test(r.title || r.category || '')).forEach(r => add(person(r.reporter), r.date));
   const topics = [[/잠정\)?실적|분기보고서|매출액또는손익/, '실적'], [/자기주식|소각/, '자사주'], [/배당/, '배당'], [/공급계약/, '수주'], [/최대주주/, '최대주주'], [/기업설명회/, 'IR']];
   rows.forEach(r => { const t = String(r.title || '').replace(/\s/g, ''); const hit = topics.find(([re]) => re.test(t)); if (hit) add(hit[1], r.date); });
@@ -283,7 +283,7 @@ export async function fetchTrendNews(dir, {codes = TREND_CODES, env = process.en
         fresh.push(...await naverNews(q, {sort: 'sim', env, request})); // 관련도순: 지난 주요 기사로 빈 날짜를 채운다
         // 지난 주요 공시 주변 기사: "회사명" + 관련 인물·주제로 검색해 그 공시 날짜 ±3일 기사만 남긴다
         for (const {query, date} of backfillQueries(dir, code, name)) {
-          const near = (await naverNews(query, {sort: 'sim', display: 30, env, request})).filter(x => Math.abs(Date.parse(x.date) - Date.parse(date + 'T00:00:00+09:00')) <= 3 * 86400000);
+          const near = (await naverNews(query, {sort: 'sim', display: 50, env, request})).filter(x => Math.abs(Date.parse(x.date) - Date.parse(date + 'T00:00:00+09:00')) <= 3 * 86400000);
           fresh.push(...near);
         }
         status = 'ready';
