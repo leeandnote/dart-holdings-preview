@@ -15,6 +15,21 @@ test('scheduled articles use the shared centered shell and source/related TOC',(
  assert.equal(d.querySelectorAll('link[href="/blog-editorial.css"]').length,1);
 });
 const fixture=(text,extras='')=>parseHTML(`<html><head><title>Original</title><link rel="canonical" href="https://leeandnote.com/blog/5percent/2026-11-19/"></head><body><article><header class="blogHero"><h1>2026.11.19 삼성전자 | 5%보고공시</h1></header><section class="articleBody"><div class="summaryBox">요약</div><p>${text}</p><h2>A?</h2><h2>B?</h2><h2>C?</h2><h2>D?</h2>${extras}</section></article></body></html>`).document;
+test('publication and update dates use KST without changing structured timestamps',()=>{
+ for(const [published,modified,date,update] of [
+  ['2026-12-04T21:05:00Z','2026-12-05T15:01:00Z','2026-12-05','2026-12-06'],
+  ['2026-12-05T06:05:00+09:00','2026-12-05T07:05:00+09:00','2026-12-05','2026-12-05'],
+  ['2026-12-05','2026-12-06','2026-12-05','2026-12-06']]){
+  const d=fixture('본문');
+  const data={'@type':'Article',datePublished:published,dateModified:modified};
+  d.head.insertAdjacentHTML('beforeend',`<script type="application/ld+json">${JSON.stringify(data)}</script>`);
+  applyArticleDesign(d);
+  const text=d.querySelector('.rn-author').textContent;
+  assert.ok(text.includes(`작성 ${date}`));
+  assert.ok(text.includes(`업데이트 ${update}`));
+  assert.deepEqual(JSON.parse(d.querySelector('script[type="application/ld+json"]').textContent),data);
+ }
+});
 test('preserved old article upgrades once without duplicate byline or CTA',()=>{
  const d=fixture('본문','<section class="guideContents"><ol><li><a href="#a">A</a></li></ol></section>');
  d.querySelector('article').setAttribute('data-rn-article','');

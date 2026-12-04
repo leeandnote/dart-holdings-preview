@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-05",
+  "slot": "morning",
+  "scheduledAt": "2026-12-05T06:00:00+09:00",
+  "status": "prepared",
+  "url": "https://leeandnote.com/blog/issues/bond-prices-and-interest-rates/",
+  "contentSha256": "589c0a743a4264ff7bc36a1ca9150d56605fd7ea31110623cba81690660425ec",
+  "verificationMethod": "source_checked_ai_editorial_v1",
+  "metrics": {
+    "chars": 2529,
+    "figures": 1,
+    "tables": 2,
+    "faq": 0
+  },
+  "sources": [
+    {
+      "title": "U.S. Treasury, Understanding Pricing and Interest Rates",
+      "url": "https://www.treasurydirect.gov/marketable-securities/understanding-pricing/",
+      "checked_at": "2026-12-05",
+      "official": true,
+      "content_sha256": "0665e1781d6de193ca82736e76f5c8af234d227006e0e89162c8aceaae4f823b",
+      "capture_method": "raw_html_utf8"
+    },
+    {
+      "title": "SEC Investor Bulletin: Fixed Income Investments (2013.06.26)",
+      "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-86",
+      "checked_at": "2026-12-05",
+      "official": true,
+      "content_sha256": "f19e097ef2a7dbf72caa88d8298f1940bdf304f4f4c2a92bffb33f5d063310a0",
+      "capture_method": "raw_html_utf8"
+    }
+  ]
+}

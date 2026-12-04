@@ -2,6 +2,12 @@ import {parseHTML} from 'linkedom';
 import {applyBlogShell} from './blog_article_shell.mjs';
 
 const clean = value => value.replace(/\s+/g,' ').trim();
+const displayDate = value => {
+  const text=String(value);
+  if(/^\d{4}-\d{2}-\d{2}$/.test(text))return text;
+  const time=Date.parse(text);
+  return Number.isFinite(time)?new Date(time+9*3600000).toISOString().slice(0,10):text.slice(0,10);
+};
 const escape = value => value.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const categories = {'5percent':'5%보고','executives':'임원보고','contracts':'대형수주','major-events':'투자판단','issues':'공시 해설'};
 const nodes = document => [...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(script=>{
@@ -77,7 +83,7 @@ export function applyArticleDesign(document) {
     const dates=nodes(document).find(n=>n['@type']==='Article');
     const basis=url.match(/\/(\d{4}-\d{2}-\d{2})(?:\/|$)/)?.[1];
     const published=dates?.datePublished,modified=dates?.dateModified;
-    const dateText=[basis?`공시 기준 ${basis}`:'',published?`작성 ${String(published).slice(0,10)}`:'',modified&&published&&Date.parse(modified)>Date.parse(published)?`업데이트 ${String(modified).slice(0,10)}`:''].filter(Boolean).join(' · ');
+    const dateText=[basis?`공시 기준 ${basis}`:'',published?`작성 ${displayDate(published)}`:'',modified&&published&&Date.parse(modified)>Date.parse(published)?`업데이트 ${displayDate(modified)}`:''].filter(Boolean).join(' · ');
     meta.innerHTML=`<img src="/assets/brand/leeandnote-avatar.png" width="56" height="56" alt="리앤노트 캐릭터"><div><strong>리앤노트 편집팀</strong><p>${escape(dateText)}${dateText?' · ':''}${Math.max(1,Math.ceil(audit.bodyChars/500))}분 읽기 · <a href="/editorial-policy">편집 기준</a></p></div>`;
     h1.after(meta);
     oldByline?.remove();
