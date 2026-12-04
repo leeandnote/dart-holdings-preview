@@ -66,6 +66,15 @@ const won = v => Math.round(v).toLocaleString('ko-KR');
 const tone = v => (Number.isFinite(v) ? (v > 0 ? 'is-up' : v < 0 ? 'is-down' : '') : '');
 const shares = n => (n > 0 ? '+' : '') + Math.round(n).toLocaleString('ko-KR') + '주';
 const clean = s => String(s || '').replace(/\s+/g, ' ').trim();
+const PLAIN_TITLES = [
+  [/최대주주등소유주식변동신고서/, '최대주주 측 보유주식 변동 신고'], [/기업설명회\(IR\)개최(\(안내공시\))?/, 'IR(기업설명회) 개최 안내'],
+  [/분기보고서\((\d{4})\.(\d{2})\)/, '$1년 $2월 분기보고서 제출'], [/반기보고서/, '반기보고서 제출'], [/사업보고서/, '사업보고서 제출'],
+  [/대규모기업집단현황공시(\[.*\])?/, '대규모기업집단 현황 공시'], [/동일인등출자계열회사와의상품ㆍ?용역거래(변경)?/, '계열사와의 상품·용역 거래$1'],
+  [/특수관계인과의보험거래/, '특수관계인과의 보험 거래'], [/영업\(잠정\)실적/, '잠정 실적 발표'], [/매출액또는손익구조/, '매출·손익 30% 이상 변동'],
+  [/자기주식취득결정/, '자사주 취득 결정'], [/자기주식처분결정/, '자사주 처분 결정'], [/주식소각결정/, '주식 소각 결정'], [/현금ㆍ?현물배당결정/, '배당 결정'],
+  [/단일판매ㆍ?공급계약체결/, '단일판매·공급계약 체결'], [/유상증자결정/, '유상증자 결정'], [/무상증자결정/, '무상증자 결정'], [/전환사채권발행결정/, '전환사채(CB) 발행 결정']
+];
+export const plainTitle = t => { let x = String(t || '').replace(/\s+/g, '').replace(/^\[기재정정\]/, ''); const fix = /^\[기재정정\]/.test(String(t || '').trim()); for (const [re, to] of PLAIN_TITLES) if (re.test(x)) { x = x.replace(re, to).replace(/변경$/, ' 변경'); break; } return (fix ? '[정정] ' : '') + (x === String(t || '').replace(/\s+/g, '') ? clean(t) : x); };
 const person = s => { const t = clean(s); return /^[가-힣](\s[가-힣])+$/.test(t) ? t.replace(/\s/g, '') : t; };
 const firstLine = s => clean(String(s || '').split('\n').map(x => x.replace(/^[-\s]+/, '')).find(Boolean));
 
@@ -84,7 +93,7 @@ function describe(type, r, detail) {
     const reason = firstLine(d['보고사유'] || r.reason);
     return [who, rate, reason].filter(Boolean).join(' · ');
   }
-  return [clean(r.title || r.reason), who && `제출인 ${who}`].filter(Boolean).join(' · ');
+  return [plainTitle(r.title || r.reason), who && who !== clean(r.name) && `제출인 ${who}`].filter(Boolean).join(' · ');
 }
 
 // 같은 날 같은 유형은 1건으로 묶고, 그날 무슨 일이 있었는지 한 문장으로 요약한다
@@ -112,7 +121,7 @@ export function trendEvents(rows, prices, {details = new Map()} = {}) {
       const d0 = details.get(first.receiptNo) || {}, who0 = person(first.reporter || d0['보고자']), b0 = d0['직전지분율'], a0 = d0['이번지분율'];
       summary = n > 1 ? `5% 이상 주주 ${n}건이 지분 변동을 보고했어요` : `${who0 || '대주주'} 5% 지분 보고${b0 !== undefined && a0 !== undefined && b0 !== '' && a0 !== '' ? ` · ${b0}% → ${a0}%` : ''}`;
     } else {
-      summary = n > 1 ? `${g.type === '기타' ? '기타' : g.type} 공시 ${n}건` : clean(first.title || first.reason);
+      summary = n > 1 ? `${g.type === '기타' ? '기타' : g.type} 공시 ${n}건 · ${plainTitle(first.title || first.reason)} 등` : plainTitle(first.title || first.reason);
     }
     return {date: g.date, type: g.type, color: TREND_TYPES[g.type].color, summary, lines, count: n, url: `https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${first.receiptNo}`, r: computeReaction(prices, g.date)};
   });
@@ -240,6 +249,21 @@ async function naverNews(query, {sort = 'date', start = 1, display = 100, env, r
   });
 }
 
+// 뉴스가 없는 지난 날짜를 채우기 위한 검색어: 큰 지분 변동의 주인공, 5% 보고자, 실적·자사주 같은 주제
+export function backfillQueries(dir, code, name, limit = 12) {
+  const rows = [], out = [], seen = new Set();
+  const folder = path.join(dir, 'data/blog-disclosures');
+  if (fs.existsSync(folder)) for (const f of fs.readdirSync(folder).filter(n => /^\d{8}\.json$/.test(n))) { try { rows.push(...JSON.parse(fs.readFileSync(path.join(folder, f), 'utf8')).filter(r => r.code === code)); } catch {} }
+  const corp = path.join(dir, 'data/corp', code + '.json');
+  if (fs.existsSync(corp)) { try { rows.push(...(JSON.parse(fs.readFileSync(corp, 'utf8')).disclosures || [])); } catch {} }
+  const add = (term, d) => { const key = term + d.slice(0, 6); if (!term || seen.has(key) || out.length >= limit) return; seen.add(key); out.push({query: `"${name}" ${term}`, date: iso(d)}); };
+  rows.filter(r => Number.isFinite(r.shareDelta)).sort((a, b) => Math.abs(b.shareDelta) - Math.abs(a.shareDelta)).slice(0, 5).forEach(r => add(person(r.reporter), r.date));
+  rows.filter(r => /대량보유|5%/.test(r.title || r.category || '')).forEach(r => add(person(r.reporter), r.date));
+  const topics = [[/잠정\)?실적|분기보고서|매출액또는손익/, '실적'], [/자기주식|소각/, '자사주'], [/배당/, '배당'], [/공급계약/, '수주'], [/최대주주/, '최대주주'], [/기업설명회/, 'IR']];
+  rows.forEach(r => { const t = String(r.title || '').replace(/\s/g, ''); const hit = topics.find(([re]) => re.test(t)); if (hit) add(hit[1], r.date); });
+  return out;
+}
+
 // 이전에 발행된 뉴스 파일(사이트에 올라가 있는 것)에 새 뉴스를 더해 data/news/<code>.json으로 쓴다.
 export async function fetchTrendNews(dir, {codes = TREND_CODES, env = process.env, request = fetch, names} = {}) {
   const index = path.join(dir, 'data/stock-index.json');
@@ -257,6 +281,11 @@ export async function fetchTrendNews(dir, {codes = TREND_CODES, env = process.en
         const q = `"${name}"`;
         for (const start of [1, 101, 201]) fresh.push(...await naverNews(q, {sort: 'date', start, env, request}));
         fresh.push(...await naverNews(q, {sort: 'sim', env, request})); // 관련도순: 지난 주요 기사로 빈 날짜를 채운다
+        // 지난 주요 공시 주변 기사: "회사명" + 관련 인물·주제로 검색해 그 공시 날짜 ±3일 기사만 남긴다
+        for (const {query, date} of backfillQueries(dir, code, name)) {
+          const near = (await naverNews(query, {sort: 'sim', display: 30, env, request})).filter(x => Math.abs(Date.parse(x.date) - Date.parse(date + 'T00:00:00+09:00')) <= 3 * 86400000);
+          fresh.push(...near);
+        }
         status = 'ready';
       } catch { status = 'unavailable'; }
     }

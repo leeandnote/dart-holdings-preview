@@ -64,3 +64,12 @@ test('markers on the same day stack instead of overlapping', () => {
   assert.deepEqual(g.marks.map(m => m.stack), [0, 1, 0]);
   assert.equal(trendGeometry(prices.map(p => p.close), [5], 63).marks[0], null);
 });
+
+test('report names read as plain Korean', async () => {
+  const {plainTitle} = await import('./stock_trend.mjs');
+  assert.equal(plainTitle('최대주주등소유주식변동신고서'), '최대주주 측 보유주식 변동 신고');
+  assert.equal(plainTitle('기업설명회(IR)개최(안내공시)'), 'IR(기업설명회) 개최 안내');
+  assert.equal(plainTitle('분기보고서 (2026.09)'), '2026년 09월 분기보고서 제출');
+  assert.equal(plainTitle('[기재정정]특수관계인과의보험거래'), '[정정] 특수관계인과의 보험 거래');
+  assert.equal(plainTitle('처음 보는 공시'), '처음 보는 공시');
+});
