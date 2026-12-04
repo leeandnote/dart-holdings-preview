@@ -174,6 +174,8 @@ body.rn-article #rn-related a:hover strong{text-decoration:underline}
 .rn-nav-group{position:relative;display:flex;align-items:center}
 .rn-subnav{display:none;position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);width:540px;padding:12px;background:#fff;border:1px solid #E6E8EC;border-radius:16px;box-shadow:0 24px 48px rgba(20,24,32,.12);grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
 .rn-nav-group.is-open .rn-subnav{display:grid}
+.rn-subnav{z-index:60}
+.rn-subnav::before{content:'';position:absolute;left:0;right:0;top:-16px;height:16px}
 #rn-navigation .rn-subnav a{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:0;padding:14px;border:0;border-radius:12px;color:#111418;text-decoration:none;white-space:normal}
 #rn-navigation .rn-subnav a:hover,#rn-navigation .rn-subnav a[aria-current]{background:#F7F8FA}
 .rn-subnav b{font-size:15px}.rn-subnav span{font-size:13px;line-height:1.5;color:#5B6069;font-weight:400}

@@ -72,9 +72,11 @@
   // 2026-12 리뉴얼: 공시 드롭다운 (마우스 올리면 열림, 키보드·터치는 클릭, Esc로 닫힘)
   document.querySelectorAll('.rn-nav-group').forEach(group => {
     const toggle = group.querySelector('.rn-nav-toggle');
-    const set = open => { group.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', String(open)); };
+    let timer;
+    const set = open => { clearTimeout(timer); group.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', String(open)); };
     group.addEventListener('mouseenter', () => set(true));
-    group.addEventListener('mouseleave', () => set(false));
+    // 버튼에서 드롭다운으로 대각선으로 움직일 때 바로 닫히지 않게 잠깐 기다린다
+    group.addEventListener('mouseleave', () => { clearTimeout(timer); timer = setTimeout(() => set(false), 300); });
     toggle.addEventListener('click', () => set(toggle.getAttribute('aria-expanded') !== 'true'));
     group.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); toggle.focus(); } });
     group.addEventListener('focusout', e => { if (!group.contains(e.relatedTarget)) set(false); });
