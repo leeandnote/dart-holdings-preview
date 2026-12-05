@@ -109,3 +109,14 @@ test('universe: top trading value per market, no preferred shares or SPACs', asy
     assert.deepEqual(u.filter(x => x.market === 'KOSDAQ').map(x => x.code), ['000040']);
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });
+
+test('chart x-axis follows real dates and draws missing-price stretches as gaps', async () => {
+  const {timePath} = await import('./stock_trend.mjs');
+  const rows = [['2026-01-01', 100], ['2026-01-02', 101], ['2026-02-20', 120], ['2026-02-21', 119]];
+  const g = timePath(rows, 92);
+  assert.equal(g.start, 0);
+  assert.ok(Math.abs(g.X(1) - (1 / 51) * 1000) < 1);  // 1월 2일은 기간의 1/51 지점
+  assert.match(g.gaps, /^M/);                         // 48일 빈 구간은 점선
+  assert.equal((g.solid.match(/M/g) || []).length, 2);  // 실선은 빈 구간에서 끊김
+  assert.equal(timePath(rows, 10).start, 2);            // 최근 10일만
+});

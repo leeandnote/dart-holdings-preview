@@ -143,3 +143,5 @@
 .stocks-list__event{display:flex;align-items:center;gap:8px;font-size:13px;color:#3F444C;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stocks-note{font-size:13px;color:#5B6069}
 @media(max-width:640px){.stocks-list a{grid-template-columns:1fr auto}.stocks-list__event{grid-column:1/-1}}
+
+.trend-chart__gap{fill:none;stroke:#9AA0A8;stroke-width:1.5;stroke-dasharray:4 5;vector-effect:non-scaling-stroke}
