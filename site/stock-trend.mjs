@@ -36,28 +36,40 @@ if (root) {
     return m;
   };
 
+  const gapPath = root.querySelector('.trend-chart__gap');
+  const DAY = 86400000, GAP_DAYS = 10;
   function render() {
-    const days = ranges[range], start = Math.max(0, closes.length - days), c = closes.slice(start);
-    const W = 1000, H = 300, PAD = 12, min = Math.min(...c), max = Math.max(...c);
-    const X = i => (i / (c.length - 1)) * W, Y = v => H - PAD - ((v - min) / (max - min || 1)) * (H - PAD * 2);
-    const d = c.map((v, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)} ${Y(v).toFixed(1)}`).join(' ');
-    line.setAttribute('d', d);
-    area.setAttribute('d', d + ' L1000 300 L0 300 Z');
+    const days = ranges[range], end = Date.parse(prices.at(-1)[0]), from = end - days * DAY;
+    let start = prices.findIndex(p => Date.parse(p[0]) >= from);
+    if (start < 0) start = 0;
+    const c = prices.slice(start), t0 = Date.parse(c[0][0]), span = end - t0 || 1;
+    const W = 1000, H = 300, PAD = 12, vals = c.map(p => p[1]), min = Math.min(...vals), max = Math.max(...vals);
+    const X = k => ((Date.parse(c[k][0]) - t0) / span) * W, Y = v => H - PAD - ((v - min) / (max - min || 1)) * (H - PAD * 2);
+    let solid = '', gaps = '', full = '';
+    c.forEach((p, k) => {
+      const pt = `${X(k).toFixed(1)} ${Y(p[1]).toFixed(1)}`, gap = k > 0 && Date.parse(p[0]) - Date.parse(c[k - 1][0]) > GAP_DAYS * DAY;
+      full += `${k ? 'L' : 'M'}${pt} `;
+      solid += `${k && !gap ? 'L' : 'M'}${pt} `;
+      if (gap) gaps += `M${X(k - 1).toFixed(1)} ${Y(c[k - 1][1]).toFixed(1)} L${pt} `;
+    });
+    line.setAttribute('d', solid.trim());
+    area.setAttribute('d', full.trim() + ' L1000 300 L0 300 Z');
+    if (gapPath) gapPath.setAttribute('d', gaps.trim());
     [max, (max + min) / 2, min].forEach((v, k) => { yLabels[k].textContent = won(v); });
-    const label = days > 100 ? s => dot(s.slice(0, 7)) : s => dot(s.slice(5));
-    xLabels.innerHTML = [0, 0.25, 0.5, 0.75, 1].map(t => `<span>${label(prices[start + Math.round(t * (c.length - 1))][0])}</span>`).join('');
+    const label = days > 120 ? s => dot(s.slice(0, 7)) : s => dot(s.slice(5));
+    xLabels.innerHTML = [0, 0.25, 0.5, 0.75, 1].map(t => `<span>${label(new Date(t0 + t * span + 9 * 3600000).toISOString().slice(0, 10))}</span>`).join('');
     const frag = document.createDocumentFragment();
     marks = [];
     for (const [pi, list] of groupsNow()) {
       const i = pi - start;
-      if (i < 0) continue;
+      if (i < 0 || i >= c.length) continue;
       const lead = events[list[0]], n = list.length;
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'trend-mark' + (n > 1 ? ' is-multi' : '') + (pi === selectedPi ? ' is-selected' : '');
       b.style.setProperty('--ev', lead.color);
       b.style.left = (X(i) / 10).toFixed(2) + '%';
-      b.style.top = ((Y(c[i]) / H) * 100).toFixed(2) + '%';
+      b.style.top = ((Y(c[i][1]) / H) * 100).toFixed(2) + '%';
       b.dataset.pi = pi;
       if (n > 1) b.textContent = n > 9 ? '9+' : String(n);
       b.setAttribute('aria-label', `${dot(lead.date)} ${n > 1 ? `이벤트 ${n}건: ` : ''}${lead.summary}`);

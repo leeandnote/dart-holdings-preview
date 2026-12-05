@@ -39,7 +39,7 @@ export function trendUniverse(dir) {
 export const trendCodes = dir => trendUniverse(dir).map(x => x.code);
 // 같은 날 여러 이벤트가 있을 때 점 색을 정하는 순서 (앞일수록 우선)
 export const PRIORITY = ['지분보고', '수주', '투자판단', '실적', '주식·지배구조', '임원보고', '뉴스', '기타'];
-export const RANGES = {'3개월': 63, '1년': 250}; // 거래일
+export const RANGES = {'3개월': 92, '1년': 366}; // 달력 기준 일수 (가격 데이터가 빈 날이 있어도 실제 기간만큼 보이게)
 const DEFAULT_RANGE = '3개월';
 const ORIGIN = 'https://leeandnote.com';
 const NEWS_KEEP_DAYS = 400, NEWS_PER_DAY = 5;
@@ -169,7 +169,28 @@ export function newsByDay(news) {
 }
 const nextDay = d => new Date(Date.parse(d + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10);
 
-// 차트 좌표 (브라우저 쪽 stock-trend.mjs와 같은 계산)
+// 날짜 기준 차트 좌표 (브라우저 쪽 stock-trend.mjs와 같은 계산). 가격이 10일 넘게 비면 그 구간은 점선으로.
+const GAP_DAYS = 10, DAY = 86400000;
+export function timePath(rows, days, {W = 1000, H = 300, PAD = 12} = {}) {
+  const end = Date.parse(rows.at(-1)[0]), from = end - days * DAY;
+  let start = rows.findIndex(r => Date.parse(r[0]) >= from);
+  if (start < 0) start = 0;
+  const c = rows.slice(start), t0 = Date.parse(c[0][0]), span = end - t0 || 1;
+  const vals = c.map(r => r[1]), min = Math.min(...vals), max = Math.max(...vals);
+  const X = k => ((Date.parse(c[k][0]) - t0) / span) * W, Y = v => H - PAD - ((v - min) / (max - min || 1)) * (H - PAD * 2);
+  let solid = '', gaps = '', full = '';
+  c.forEach((r, k) => {
+    const pt = `${X(k).toFixed(1)} ${Y(r[1]).toFixed(1)}`;
+    const gap = k > 0 && Date.parse(r[0]) - Date.parse(c[k - 1][0]) > GAP_DAYS * DAY;
+    full += `${k ? 'L' : 'M'}${pt} `;
+    solid += `${k && !gap ? 'L' : 'M'}${pt} `;
+    if (gap) gaps += `M${X(k - 1).toFixed(1)} ${Y(c[k - 1][1]).toFixed(1)} L${pt} `;
+  });
+  const ticks = [0, 0.25, 0.5, 0.75, 1].map(t => new Date(t0 + t * span + 9 * 3600000).toISOString().slice(0, 10));
+  return {start, solid: solid.trim(), gaps: gaps.trim(), area: `${full.trim()} L${W} ${H} L0 ${H} Z`, min, max, X: k => X(k - start), Y, ticks};
+}
+
+// 차트 좌표 (예전 계산: 테스트 호환용)
 export function trendGeometry(closes, pis, rangeDays) {
   const start = Math.max(0, closes.length - rangeDays), c = closes.slice(start), W = 1000, H = 300, PAD = 12;
   const min = Math.min(...c), max = Math.max(...c);
@@ -188,7 +209,8 @@ export function trendGeometry(closes, pis, rangeDays) {
 export function trendSection(model, prices, {coverageFrom, details = new Map(), news = []} = {}) {
   if (prices.length < 30) return '';
   const events = trendEvents(model.rows, prices, {details});
-  const keep = prices.slice(-RANGES['1년']), offset = prices.length - keep.length;
+  const yearFrom = Date.parse(prices.at(-1).date) - RANGES['1년'] * 86400000;
+  const keep = prices.filter(p => Date.parse(p.date) >= yearFrom), offset = prices.length - keep.length;
   const piOf = d => { const r = computeReaction(prices, d); return r ? Math.min(r.baseIdx + 1, prices.length - 1) - offset : -1; };
   const days = newsByDay(news);
   // 공시 이벤트: 같은 날·다음 날 뉴스 붙이기
@@ -203,10 +225,9 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
     all.push({kind: 'news', date: day, type: '뉴스', color: NEWS_COLOR, summary: list[0].title, lines: [], more: 0, url: list[0].url, news: list.slice(0, NEWS_PER_DAY), pre5: pct(r?.pre5), d1: pct(r?.d1), pi: piOf(day)});
   }
   all.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'news') - (b.kind === 'news'));
-  const chart = trendGeometry(keep.map(x => x.close), [], RANGES[DEFAULT_RANGE]);
-  const startIdx = keep.length - Math.min(RANGES[DEFAULT_RANGE], keep.length);
+  const chart = timePath(keep.map(x => [x.date, x.close]), RANGES[DEFAULT_RANGE]);
   const last = prices.at(-1), prev = prices.at(-2), chg = prev ? last.close / prev.close - 1 : null;
-  const ticks = [0, 0.25, 0.5, 0.75, 1].map(t => dot(keep[startIdx + Math.round(t * (keep.length - 1 - startIdx))].date.slice(5)));
+  const ticks = chart.ticks.map(d => dot(d.slice(5)));
   const types = [...Object.keys(TREND_TYPES).filter(t => events.some(ev => ev.type === t)), ...(all.some(x => x.kind === 'news') ? ['뉴스'] : [])];
   const colorOf = t => (t === '뉴스' ? NEWS_COLOR : TREND_TYPES[t].color);
   const publicData = {prices: keep.map(x => [x.date, x.close]), ranges: RANGES, range: DEFAULT_RANGE, priority: PRIORITY, events: all};
@@ -215,7 +236,7 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
 <div class="trend__head"><div><p class="trend__eyebrow">${e(model.code)} · PRICE &amp; EVENTS</p><h2 class="trend__title" id="trend-title">${e(model.name)} 주가동향</h2><p class="trend__lede">차트의 점은 공시·뉴스가 있었던 날이에요. 숫자는 그날 이벤트 수, 누르면 내용을 볼 수 있어요.</p></div>
 <div class="trend__price"><strong>${won(last.close)}</strong><span class="${tone(chg)}">${pct(chg)}</span><small>${dot(last.date)} 종가 기준</small></div></div>
 <div class="trend__filters" role="group" aria-label="이벤트 종류">${types.map(t => `<button type="button" class="trend-chip" data-filter="${e(t)}" aria-pressed="true"><i class="trend-dot" style="--ev:${colorOf(t)}"></i>${e(t)}</button>`).join('')}<div class="trend-range">${Object.keys(RANGES).map(r => `<button type="button" data-range="${r}" aria-pressed="${r === DEFAULT_RANGE}">${r}</button>`).join('')}</div></div>
-<div class="trend-chart"><div class="trend-chart__plot"><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><g class="trend-chart__grid"><line x1="0" y1="0" x2="1000" y2="0"/><line x1="0" y1="100" x2="1000" y2="100"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="0" y1="300" x2="1000" y2="300"/></g><path class="trend-chart__area" d="${chart.line} L1000 300 L0 300 Z"/><path class="trend-chart__line" d="${chart.line}"/><line class="trend-chart__guide" x1="0" y1="0" x2="0" y2="300"/></svg>
+<div class="trend-chart"><div class="trend-chart__plot"><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><g class="trend-chart__grid"><line x1="0" y1="0" x2="1000" y2="0"/><line x1="0" y1="100" x2="1000" y2="100"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="0" y1="300" x2="1000" y2="300"/></g><path class="trend-chart__area" d="${chart.area}"/><path class="trend-chart__line" d="${chart.solid}"/><path class="trend-chart__gap" d="${chart.gaps}"/><line class="trend-chart__guide" x1="0" y1="0" x2="0" y2="300"/></svg>
 <div class="trend-marks"></div>
 <div class="trend-tip" role="tooltip" hidden></div></div>
 <div class="trend-chart__y" aria-hidden="true"><span>${won(chart.max)}</span><span>${won((chart.max + chart.min) / 2)}</span><span>${won(chart.min)}</span></div>
@@ -225,7 +246,7 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
 <div class="trend-row trend-row--head" aria-hidden="true"><span>날짜</span><span>구분</span><span>내용</span><span>다음 날 주가</span></div>
 ${rows}
 </div>
-<p class="trend__notice">주가 변화는 공시·뉴스 전후의 과거 관찰값이며 원인이나 향후 주가를 뜻하지 않습니다. 뉴스는 제목과 원문 링크만 보여주며 저작권은 각 언론사에 있습니다. 투자 권유가 아닙니다.</p>
+<p class="trend__notice">차트의 점선은 가격 데이터가 비어 있는 기간입니다. 주가 변화는 공시·뉴스 전후의 과거 관찰값이며 원인이나 향후 주가를 뜻하지 않습니다. 뉴스는 제목과 원문 링크만 보여주며 저작권은 각 언론사에 있습니다. 투자 권유가 아닙니다.</p>
 <script type="application/json" id="trend-data">${JSON.stringify(publicData).replace(/</g, '\\u003c')}</script>
 </section>`;
 }
