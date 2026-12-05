@@ -63,7 +63,6 @@ const DOTS = [
   ['home-tour', '둘러보기', null],
   ['report-data', '공시 데이터', null],
   ['home-calendar', '주요 일정', null],
-  ['report-verification', '검증', null],
   ['home-insights', '인사이트', '.rn-editor-grid'],
   ['home-daily', '데일리 노트', '.rn-daily-list'],
   ['home-faq', '자주 묻는 질문', '.rn-home-faq'],
@@ -81,6 +80,7 @@ export function applyHomeColumn(dir) {
   d.querySelector('#report-stock')?.remove();
   // 리포트는 아직 준비 전이라 메인에서 뺀다
   d.querySelector('#report-reports')?.remove();
+  d.querySelector('#report-verification')?.remove();
   d.querySelector('.home-ticker')?.remove();
   d.querySelector('.home-dots')?.remove();
   main.classList.add('home-column');
