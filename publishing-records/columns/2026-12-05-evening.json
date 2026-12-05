@@ -2,7 +2,13 @@
   "date": "2026-12-05",
   "slot": "evening",
   "scheduledAt": "2026-12-05T21:00:00+09:00",
-  "status": "prepared",
+  "status": "published",
+  "workflowRunId": 47519114183,
+  "commit": "c5c4496075e39a0aa0cda1aa8a8fab1458814d24",
+  "responsiveWidths": [1280, 375],
+  "testsPassed": 18,
+  "indexNowManifestIncludesUrl": true,
+  "indexNow": {"status": 200, "urlCount": 220, "receivedAt": "2026-12-05T12:28:11Z", "indexingGuaranteed": false},
   "url": "https://leeandnote.com/blog/issues/ces-innovation-awards-commercialization/",
   "contentSha256": "78b91f66050b3346aafc80f03f3432c37603ad0d972d176aaf8d6de48d175ad6",
   "verificationMethod": "source_checked_ai_editorial_v1",
@@ -29,5 +35,27 @@
       "content_sha256": "2e92b9fb4d8feabb09edd53447aa3d6816323d440f80d7b6a23b1a509a07afed",
       "capture_method": "raw_html_utf8"
     }
-  ]
+  ],
+  "publicVerifiedAt": "2026-12-05T12:29:22.000Z",
+  "verificationClock": "HTTP Date header",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-05T12:24:39.559Z",
+    "modifiedAt": "2026-12-05T12:24:39.559Z",
+    "noteHash": "78b91f66050b3346aafc80f03f3432c37603ad0d972d176aaf8d6de48d175ad6"
+  },
+  "checks": {
+    "http": 200,
+    "canonical": true,
+    "image": true,
+    "rss": true,
+    "sitemap": true,
+    "noteHash": true,
+    "shell": true,
+    "presentation": true,
+    "tables": true,
+    "figure": true,
+    "noTopDisclaimer": true,
+    "references": true,
+    "related": true
+  }
 }
