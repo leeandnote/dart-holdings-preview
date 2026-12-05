@@ -1,28 +1,40 @@
-// 주가동향: 구간 전환(3개월·1년), 차트 점·뉴스 띠 hover 요약, 타임라인 연동 강조, 클릭하면 "그날 무슨 일이 있었나" 상세
-// 좌표 계산은 stock_trend.mjs의 trendGeometry와 같은 규칙을 따른다.
+// 주가동향: 날짜마다 점 하나(여러 건이면 숫자), hover 요약, 클릭하면 그날의 공시·뉴스 전체, 3개월·1년 전환, 유형 필터
 const root = document.querySelector('.trend');
 if (root) {
   const data = JSON.parse(document.getElementById('trend-data').textContent);
   const {prices, ranges, events} = data;
+  const priority = data.priority || [];
   const closes = prices.map(p => p[1]);
+  const plot = root.querySelector('.trend-chart__plot');
+  const layer = root.querySelector('.trend-marks');
   const tip = root.querySelector('.trend-tip');
   const guide = root.querySelector('.trend-chart__guide');
   const detail = root.querySelector('.trend-detail');
   const [area, line] = root.querySelectorAll('.trend-chart__area, .trend-chart__line');
   const yLabels = root.querySelectorAll('.trend-chart__y span');
   const xLabels = root.querySelector('.trend-chart__x');
-  const marks = [...root.querySelectorAll('.trend-mark')];
   const rows = [...root.querySelectorAll('.trend-row[data-ev]')];
-  const pins = marks;
   const off = new Set();
-  let range = data.range;
+  let range = data.range, selectedPi = null, marks = [];
   const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const tone = v => (v.startsWith('+') ? 'is-up' : v.startsWith('-') ? 'is-down' : '');
   const dot = d => d.replaceAll('-', '.');
   const won = v => Math.round(v).toLocaleString('ko-KR');
-  const pinOf = j => pins.find(m => Number(m.dataset.ev) === j);
   const safeUrl = u => (/^https?:\/\//i.test(u) ? esc(u) : '#');
+  const rank = t => { const i = priority.indexOf(t); return i < 0 ? 99 : i; };
   guide.style.display = 'none';
+
+  // 날짜(차트 위치)별로 묶기: 보이는 유형만
+  const groupsNow = () => {
+    const m = new Map();
+    events.forEach((ev, j) => {
+      if (ev.pi < 0 || off.has(ev.type)) return;
+      if (!m.has(ev.pi)) m.set(ev.pi, []);
+      m.get(ev.pi).push(j);
+    });
+    for (const list of m.values()) list.sort((a, b) => rank(events[a].type) - rank(events[b].type));
+    return m;
+  };
 
   function render() {
     const days = ranges[range], start = Math.max(0, closes.length - days), c = closes.slice(start);
@@ -34,36 +46,47 @@ if (root) {
     [max, (max + min) / 2, min].forEach((v, k) => { yLabels[k].textContent = won(v); });
     const label = days > 100 ? s => dot(s.slice(0, 7)) : s => dot(s.slice(5));
     xLabels.innerHTML = [0, 0.25, 0.5, 0.75, 1].map(t => `<span>${label(prices[start + Math.round(t * (c.length - 1))][0])}</span>`).join('');
-    const seen = new Map();
-    pins.forEach(m => {
-      const ev = events[m.dataset.ev], i = ev.pi - start;
-      const show = ev.pi >= 0 && i >= 0 && !off.has(ev.type);
-      m.hidden = !show;
-      if (!show) return;
-      m.style.left = (X(i) / 10).toFixed(2) + '%';
-      const stack = seen.get(i) || 0;
-      seen.set(i, stack + 1);
-      m.style.top = ((Y(c[i]) / H) * 100).toFixed(2) + '%';
-      m.style.setProperty('--stack', stack);
-    });
+    const frag = document.createDocumentFragment();
+    marks = [];
+    for (const [pi, list] of groupsNow()) {
+      const i = pi - start;
+      if (i < 0) continue;
+      const lead = events[list[0]], n = list.length;
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'trend-mark' + (n > 1 ? ' is-multi' : '') + (pi === selectedPi ? ' is-selected' : '');
+      b.style.setProperty('--ev', lead.color);
+      b.style.left = (X(i) / 10).toFixed(2) + '%';
+      b.style.top = ((Y(c[i]) / H) * 100).toFixed(2) + '%';
+      b.dataset.pi = pi;
+      if (n > 1) b.textContent = n > 9 ? '9+' : String(n);
+      b.setAttribute('aria-label', `${dot(lead.date)} ${n > 1 ? `이벤트 ${n}건: ` : ''}${lead.summary}`);
+      b.addEventListener('mouseenter', () => highlight(pi, true));
+      b.addEventListener('mouseleave', () => highlight(pi, false));
+      b.addEventListener('focus', () => highlight(pi, true));
+      b.addEventListener('blur', () => highlight(pi, false));
+      b.addEventListener('click', () => select(pi));
+      frag.append(b);
+      marks.push(b);
+    }
+    layer.replaceChildren(frag);
     rows.forEach(r => { r.hidden = off.has(r.dataset.type); });
   }
 
-  const newsList = (list, cls) => (list.length ? `<ul class="${cls}">${list.map(n => `<li><a href="${safeUrl(n.url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(n.title)}</a>${n.publisher ? `<small>${esc(n.publisher)}</small>` : ''}</li>`).join('')}</ul>` : '');
+  const listOf = pi => (groupsNow().get(pi) || []);
+  const markOf = pi => marks.find(m => Number(m.dataset.pi) === pi);
+  const newsList = list => `<ul class="trend-detail__news">${list.map(n => `<li><a href="${safeUrl(n.url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(n.title)}</a>${n.publisher ? `<small>${esc(n.publisher)}</small>` : ''}</li>`).join('')}</ul>`;
 
-  function highlight(j, on) {
-    const m = pinOf(j);
+  function highlight(pi, on) {
+    const m = markOf(pi), ids = listOf(pi);
     m?.classList.toggle('is-hover', on);
-    rows.forEach(r => { if (Number(r.dataset.ev) === j) r.classList.toggle('is-hover', on); });
-    if (!on || !m || m.hidden) { tip.hidden = true; guide.style.display = 'none'; return; }
-    const ev = events[j], left = parseFloat(m.style.left);
-    const top = parseFloat(m.style.top) - Number(m.style.getPropertyValue('--stack') || 0) * 6;
-    const lines = ev.lines.slice(0, 3).map(l => `<li>${esc(l)}</li>`).join('');
-    tip.innerHTML = `<div class="trend-tip__meta"><span class="trend-tip__tag" style="--ev:${ev.color}">${esc(ev.type)}</span><span>${dot(ev.date)}</span></div>
-      <strong>${esc(ev.summary)}</strong>${lines ? `<ul class="trend-tip__lines">${lines}</ul>` : ''}
-      ${ev.kind === 'disclosure' && ev.news.length ? `<p class="trend-tip__news">뉴스 · ${esc(ev.news[0].title)}</p>` : ''}
-      ${ev.kind === 'news' && ev.news.length > 1 ? `<p class="trend-tip__news">외 ${ev.news.length - 1}건</p>` : ''}
-      <small>다음 날 주가 <b class="${tone(ev.d1)}">${esc(ev.d1)}</b> · 클릭하면 자세히</small>`;
+    rows.forEach(r => { if (ids.includes(Number(r.dataset.ev))) r.classList.toggle('is-hover', on); });
+    if (!on || !m) { tip.hidden = true; guide.style.display = 'none'; return; }
+    const left = parseFloat(m.style.left), top = parseFloat(m.style.top), first = events[ids[0]];
+    const items = ids.slice(0, 4).map(j => { const ev = events[j]; return `<li><span class="trend-tip__tag" style="--ev:${ev.color}">${esc(ev.type)}</span>${esc(ev.summary)}</li>`; }).join('');
+    tip.innerHTML = `<div class="trend-tip__meta"><span>${dot(first.date)}</span>${ids.length > 1 ? `<span>이벤트 ${ids.length}건</span>` : ''}</div>
+      <ul class="trend-tip__events">${items}</ul>${ids.length > 4 ? `<p class="trend-tip__news">외 ${ids.length - 4}건</p>` : ''}
+      <small>다음 날 주가 <b class="${tone(first.d1)}">${esc(first.d1)}</b> · 클릭하면 자세히</small>`;
     tip.style.left = left + '%';
     tip.style.top = top + '%';
     tip.dataset.x = left > 72 ? 'end' : left < 22 ? 'start' : 'mid';
@@ -74,33 +97,39 @@ if (root) {
     guide.style.display = '';
   }
 
-  function select(j) {
-    pins.forEach(m => m.classList.toggle('is-selected', Number(m.dataset.ev) === j));
-    rows.forEach(r => r.classList.toggle('is-selected', Number(r.dataset.ev) === j));
-    const ev = events[j];
-    if (!ev) { detail.innerHTML = ''; return; }
-    const lines = ev.lines.map(l => `<li>${esc(l)}</li>`).join('') + (ev.more ? `<li class="is-more">외 ${ev.more}건은 DART 원문에서 확인할 수 있어요</li>` : '');
-    detail.innerHTML = `<header><span class="trend-tip__tag" style="--ev:${ev.color}">${esc(ev.type)}</span><time>${dot(ev.date)}</time></header>
-      <h3>${esc(ev.summary)}</h3>
-      ${lines && ev.kind === 'disclosure' ? `<div class="trend-detail__block"><h4>공시 내용</h4><ul class="trend-detail__lines">${lines}</ul><a class="trend-detail__src" href="${safeUrl(ev.url)}" target="_blank" rel="noopener noreferrer">DART 원문 보기 →</a></div>` : ''}
-      ${ev.news.length ? `<div class="trend-detail__block"><h4>${ev.kind === 'news' ? '이날 나온 뉴스' : '같은 날·다음 날 뉴스'}</h4>${newsList(ev.news, 'trend-detail__news')}</div>` : (ev.kind === 'disclosure' ? '<p class="trend-detail__empty">이 무렵 모아 둔 뉴스가 아직 없어요.</p>' : '')}
-      <p class="trend-detail__price">주가 · 이벤트 전 5일 <b>${esc(ev.pre5)}</b> · 다음 날 <b class="${tone(ev.d1)}">${esc(ev.d1)}</b></p>`;
+  function select(pi) {
+    selectedPi = pi;
+    marks.forEach(m => m.classList.toggle('is-selected', Number(m.dataset.pi) === pi));
+    const ids = listOf(pi);
+    rows.forEach(r => r.classList.toggle('is-selected', ids.includes(Number(r.dataset.ev))));
+    if (!ids.length) { detail.innerHTML = ''; return; }
+    const first = events[ids[0]];
+    const blocks = ids.map(j => {
+      const ev = events[j];
+      if (ev.kind === 'news') return `<div class="trend-detail__block"><h4><span class="trend-tip__tag" style="--ev:${ev.color}">뉴스</span> 이날 나온 기사</h4>${newsList(ev.news)}</div>`;
+      const lines = ev.lines.map(l => `<li>${esc(l)}</li>`).join('') + (ev.more ? `<li class="is-more">외 ${ev.more}건은 DART 원문에서 확인할 수 있어요</li>` : '');
+      return `<div class="trend-detail__block"><h4><span class="trend-tip__tag" style="--ev:${ev.color}">${esc(ev.type)}</span> ${esc(ev.summary)}</h4>${lines ? `<ul class="trend-detail__lines">${lines}</ul>` : ''}<a class="trend-detail__src" href="${safeUrl(ev.url)}" target="_blank" rel="noopener noreferrer">DART 원문 보기 →</a></div>`;
+    }).join('');
+    detail.innerHTML = `<header><time>${dot(first.date)}</time><span>${ids.length > 1 ? `이날 이벤트 ${ids.length}건` : ''}</span></header>
+      <h3>${esc(first.summary)}</h3>${blocks}
+      <p class="trend-detail__price">주가 · 이벤트 전 5일 <b>${esc(first.pre5)}</b> · 다음 날 <b class="${tone(first.d1)}">${esc(first.d1)}</b></p>`;
   }
 
-  [...pins, ...rows].forEach(el => {
-    const j = Number(el.dataset.ev);
-    el.addEventListener('mouseenter', () => highlight(j, true));
-    el.addEventListener('mouseleave', () => highlight(j, false));
-    el.addEventListener('focus', () => highlight(j, true));
-    el.addEventListener('blur', () => highlight(j, false));
-    el.addEventListener('click', () => select(j));
+  rows.forEach(r => {
+    const pi = events[Number(r.dataset.ev)].pi;
+    r.addEventListener('mouseenter', () => highlight(pi, true));
+    r.addEventListener('mouseleave', () => highlight(pi, false));
+    r.addEventListener('click', () => { select(pi); plot.scrollIntoView({block: 'nearest', behavior: 'smooth'}); });
   });
+
+  const latestPi = () => { const keys = [...groupsNow().keys()]; return keys.length ? Math.max(...keys) : null; };
 
   root.querySelectorAll('[data-filter]').forEach(chip => chip.addEventListener('click', () => {
     const on = chip.getAttribute('aria-pressed') !== 'true';
     chip.setAttribute('aria-pressed', String(on));
     if (on) off.delete(chip.dataset.filter); else off.add(chip.dataset.filter);
     render();
+    if (selectedPi !== null) select(listOf(selectedPi).length ? selectedPi : latestPi());
   }));
 
   root.querySelectorAll('[data-range]').forEach(btn => btn.addEventListener('click', () => {
@@ -110,6 +139,6 @@ if (root) {
   }));
 
   render();
-  const latest = events.reduce((best, ev, j) => (ev.pi >= 0 && ev.kind === 'disclosure' ? j : best), -1);
-  if (latest >= 0) select(latest);
+  const pi0 = latestPi();
+  if (pi0 !== null) select(pi0);
 }

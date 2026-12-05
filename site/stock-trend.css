@@ -120,3 +120,26 @@
 .trend-detail__price b{font-family:Alata,sans-serif;font-weight:400;color:var(--ink)}
 .trend-detail__price .is-up{color:var(--brand)}.trend-detail__price .is-down{color:var(--blue)}
 .trend-row__title span{min-width:0}
+
+/* 2026-12 개편 2: 날짜마다 점 하나, 여러 건이면 숫자 */
+.trend-marks{position:absolute;inset:0;pointer-events:none}
+.trend-marks .trend-mark{pointer-events:auto}
+.trend-mark.is-multi{width:22px;height:22px;display:flex;align-items:center;justify-content:center;font:800 11px/1 Pretendard,'Noto Sans KR',sans-serif;color:#fff;border-width:2px}
+.trend-mark.is-multi.is-selected,.trend-mark.is-multi.is-hover{transform:translate(-50%,-50%) scale(1.2)}
+.trend-tip__events{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.trend-tip__events li{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.45;font-weight:600}
+.trend-tip__events .trend-tip__tag{flex:none;font-size:11px;padding:1px 6px}
+.trend-detail header span{font-size:13px;font-weight:700;color:var(--brand)}
+.trend-detail__block h4{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:15px;color:var(--ink)}
+.trend-detail__block h4 .trend-tip__tag{font-size:11px}
+/* /stocks/ 목록 */
+.stocks-tabs{display:flex;gap:8px;margin:0 0 24px}
+.stocks-tabs a{height:40px;padding:0 16px;display:flex;align-items:center;border:1px solid #D9DDE3;border-radius:999px;color:#111418;text-decoration:none;font-weight:700;font-size:14px}
+.stocks-list{list-style:none;margin:12px 0 40px;padding:0;border-top:1px solid #111418}
+.stocks-list a{display:grid;grid-template-columns:minmax(140px,1.1fr) minmax(120px,.8fr) minmax(0,2.2fr);gap:16px;align-items:center;min-height:56px;padding:8px 12px;border-bottom:1px solid #ECEEF1;color:#111418;text-decoration:none}
+.stocks-list a:hover{background:#F7F8FA}
+.stocks-list__name{display:flex;flex-direction:column;gap:2px}.stocks-list__name strong{font-size:15px}.stocks-list__name small{font-family:Alata,sans-serif;font-size:12px;color:#5B6069}
+.stocks-list__price{font-family:Alata,sans-serif;font-size:15px}.stocks-list__price em{font-style:normal;font-size:13px;margin-left:4px}
+.stocks-list__event{display:flex;align-items:center;gap:8px;font-size:13px;color:#3F444C;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stocks-note{font-size:13px;color:#5B6069}
+@media(max-width:640px){.stocks-list a{grid-template-columns:1fr auto}.stocks-list__event{grid-column:1/-1}}

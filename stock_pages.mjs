@@ -6,7 +6,7 @@ import {signalRecords} from './renewal_data.mjs';
 import {articleCatalog} from './related_articles.mjs';
 import {pageHtml,writePage} from './note_series.mjs';
 import {calendarData,kstToday} from './site/calendar-events.mjs';
-import {TREND_CODES,readPrices,trendSection,trendEvents,stocksIndexBody,loadTrendContext} from './stock_trend.mjs';
+import {trendUniverse,readPrices,trendSection,trendEvents,stocksIndexBody,loadTrendContext} from './stock_trend.mjs';
 export const stockType=r=>/대량|5%/.test(r.title||r.category||'')?'지분보고':/임원|주요주주/.test(r.title||r.category||'')?'임원보고':/공급|판매|contracts/.test(r.title||r.category||'')?'수주':/투자판단|major-events/.test(r.title||r.category||'')?'투자판단':'기타';
 const date=s=>s.replace(/^(\d{4})(\d{2})(\d{2})$/,'$1.$2.$3');
 export function stockModel(rows,today){
@@ -21,7 +21,7 @@ export function buildStockPages(dir,{today=kstToday()}={}){
  const latest=path.join(dir,'data/latest.json');if(fs.existsSync(latest))for(const r of JSON.parse(fs.readFileSync(latest,'utf8')).rows||[])rows.push({code:r['종목코드'],name:r['종목명'],receiptNo:r['접수번호'],date:r['접수일'],title:r['보고서명']||'5%보고',url:r.DART_URL,category:'5%보고'});
  const models=stockModel(rows,today),catalog=articleCatalog(dir).filter(p=>p.group==='issues');
  const auto=path.join(dir,'data/calendar-auto.json'),calendar=calendarData(fs.existsSync(auto)?JSON.parse(fs.readFileSync(auto,'utf8')):{}).events;
- const trendCards=[];
+ const trendCards=[],trendInfo=new Map(trendUniverse(dir).map(x=>[x.code,x]));
  for(const m of models){
   const recent=m.rows.filter(r=>!r.historyOnly&&r.date>=new Date(Date.parse(today+'T00:00:00Z')-29*86400000).toISOString().slice(0,10).replaceAll('-',''));
   const changes=m.rows.filter(r=>Number.isFinite(r.shareDelta)||Number.isFinite(r.delta)).slice(0,12);
@@ -29,13 +29,13 @@ export function buildStockPages(dir,{today=kstToday()}={}){
   const events=calendar.filter(v=>v.date>=today&&(v.stockCode===m.code||v.stock_code===m.code||v.code===m.code)).slice(0,6);
   const types=[...new Set(recent.map(stockType))];
   const description=`${m.name} 최근 수집 공시 ${recent.length}건. 접수일·공시 유형·DART 원문과 지분·임원 변동을 확인합니다.`;
-  const prices=TREND_CODES.includes(m.code)?readPrices(dir,m.code):[],ctx=prices.length?loadTrendContext(dir,m.code):null,trend=prices.length?trendSection(m,prices,{coverageFrom:coverage.get(m.code),...ctx}):'';
-  if(trend)trendCards.push({code:m.code,name:m.name,close:prices.at(-1).close,chg:prices.length>1?prices.at(-1).close/prices.at(-2).close-1:null,latest:trendEvents(m.rows,prices,ctx).at(-1)});
+  const tu=trendInfo.get(m.code),prices=tu?readPrices(dir,m.code):[],ctx=prices.length?loadTrendContext(dir,m.code):null,trend=prices.length?trendSection(m,prices,{coverageFrom:coverage.get(m.code),...ctx}):'';
+  if(trend)trendCards.push({code:m.code,name:m.name,market:tu.market,rank:tu.rank,close:prices.at(-1).close,chg:prices.length>1?prices.at(-1).close/prices.at(-2).close-1:null,latest:trendEvents(m.rows,prices,ctx).at(-1)});
   const body=`<header class="stock-heading"><p>${e(m.code)} / DISCLOSURES</p><h1>${e(m.name)}</h1><p>${e(description)}</p><small>기준일 ${today} · 수집된 공개 자료 기준</small></header>${trend}<section><h2>최근 공시</h2><div class="stock-filters" role="group" aria-label="공시 유형">${['전체',...types].map((t,i)=>`<button type="button" data-stock-filter="${e(t)}" aria-pressed="${!i}">${e(t)}</button>`).join('')}</div><ul class="stock-disclosures">${recent.map(r=>`<li data-stock-type="${e(stockType(r))}"><time>${date(r.date)}</time><span>${e(stockType(r))}</span><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${r.receiptNo}" target="_blank" rel="noopener noreferrer">${e(r.title||r.reason||r.category||'공시 원문')}</a><p>${e(stockType(r))} 공시가 접수되었습니다. 세부 조건과 정정 여부는 원문을 확인하세요.</p></li>`).join('')}</ul></section>${changes.length?`<section><h2>지분·임원 변동</h2><ul>${changes.map(r=>`<li><time>${date(r.date)}</time> · ${e(r.reporter||'')} · ${e(Number.isFinite(r.shareDelta)?`보유주식수 변동 ${r.shareDelta.toLocaleString('ko')}주`:`보유비율 변동 ${r.delta}%p`)} <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${r.receiptNo}">원문</a></li>`).join('')}</ul></section>`:''}${related.length?`<section><h2>관련 인사이트</h2><ul>${related.map(p=>`<li><a href="${p.url}">${e(p.title)}</a></li>`).join('')}</ul></section>`:''}${events.length?`<section><h2>다가오는 일정</h2><ul>${events.map(v=>`<li><a href="/calendar?date=${v.date}">${v.date} ${e(v.title)}</a></li>`).join('')}</ul></section>`:''}<p><a class="stock-telegram" href="https://t.me/leeandnote">텔레그램 실시간 공시 알림 →</a></p><p>투자 권유가 아닙니다. 수집 공시 수는 거래 횟수와 다릅니다.</p>`;
-  const url=`/stock/${m.code}/`,html=pageHtml(m.name+' 공시',url,body,{'@context':'https://schema.org','@type':'CollectionPage',name:m.name+' 공시',url:'https://leeandnote.com'+url},description,m.noindex).replace('</head>','<link rel="stylesheet" href="/stock-pages.css"><script type="module" src="/stock-pages.mjs"></script>'+(trend?'<link rel="stylesheet" href="/stock-trend.css?v=20261205d"><script type="module" src="/stock-trend.mjs?v=20261205d"></script>':'')+'</head>');
+  const url=`/stock/${m.code}/`,html=pageHtml(m.name+' 공시',url,body,{'@context':'https://schema.org','@type':'CollectionPage',name:m.name+' 공시',url:'https://leeandnote.com'+url},description,m.noindex).replace('</head>','<link rel="stylesheet" href="/stock-pages.css"><script type="module" src="/stock-pages.mjs"></script>'+(trend?'<link rel="stylesheet" href="/stock-trend.css?v=20261205g"><script type="module" src="/stock-trend.mjs?v=20261205g"></script>':'')+'</head>');
   writePage(dir,url,html);
  }
- if(trendCards.length){const desc='주가 차트 위에 공시와 뉴스를 올려 그날 무슨 일이 있었는지 종목별로 봅니다.';writePage(dir,'/stocks/',pageHtml('주가동향','/stocks/',stocksIndexBody(trendCards),{'@context':'https://schema.org','@type':'CollectionPage',name:'주가동향',url:'https://leeandnote.com/stocks/'},desc,false).replace('</head>','<link rel="stylesheet" href="/stock-pages.css"><link rel="stylesheet" href="/stock-trend.css?v=20261205d"></head>'));}
+ if(trendCards.length){const desc='주가 차트 위에 공시와 뉴스를 올려 그날 무슨 일이 있었는지 종목별로 봅니다.';writePage(dir,'/stocks/',pageHtml('주가동향','/stocks/',stocksIndexBody(trendCards),{'@context':'https://schema.org','@type':'CollectionPage',name:'주가동향',url:'https://leeandnote.com/stocks/'},desc,false).replace('</head>','<link rel="stylesheet" href="/stock-pages.css"><link rel="stylesheet" href="/stock-trend.css?v=20261205g"></head>'));}
  fs.writeFileSync(path.join(dir,'data/stock-index.json'),JSON.stringify(models.map(m=>({code:m.code,name:m.name,url:`/stock/${m.code}/`}))));
  return models;
 }

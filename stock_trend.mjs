@@ -8,8 +8,37 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {escapeHtml as e} from './renewal_search.mjs';
 
-// 처음에는 삼성전자만. 넓힐 때 이 목록에 종목코드를 추가한다.
-export const TREND_CODES = ['005930'];
+// 대상 종목: 시장별 최근 60거래일 평균 거래대금 상위 (코스피 200 · 코스닥 150).
+// 공식 KOSPI200·KOSDAQ150 구성 종목 목록이 저장소에 없어 거래대금으로 대신 고른다. 우선주·스팩은 뺀다.
+export const UNIVERSE = {KOSPI: 200, KOSDAQ: 150};
+const ALWAYS = ['005930'];
+const universeCache = new Map();
+export function trendUniverse(dir) {
+  if (universeCache.has(dir)) return universeCache.get(dir);
+  const market = new Map(), names = new Map();
+  const note = (code, mk, name) => { if (/^\d{6}$/.test(code || '')) { if (/^(KOSPI|KOSDAQ)$/.test(mk || '')) market.set(code, mk); if (name && !names.has(code)) names.set(code, String(name).trim()); } };
+  const read = f => { try { return JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch { return null; } };
+  for (const r of read('data/latest.json')?.rows || []) note(r['종목코드'], r['시장'], r['종목명']);
+  for (const r of read('data/disclosure_signals.json')?.rows || []) note(r['종목코드'], r['시장'], r['종목명']);
+  const daily = path.join(dir, 'data/blog-disclosures');
+  if (fs.existsSync(daily)) for (const f of fs.readdirSync(daily).filter(n => /^\d{8}\.json$/.test(n))) for (const r of read('data/blog-disclosures/' + f) || []) note(r.code, r.market, r.name);
+  const ranked = {KOSPI: [], KOSDAQ: []};
+  for (const [code, mk] of market) {
+    if (code[5] !== '0' || /스팩|SPAC/i.test(names.get(code) || '')) continue;
+    const p = readPrices(dir, code);
+    if (p.length < 120) continue;
+    const recent = p.slice(-60), value = recent.reduce((s, x) => s + x.close * (x.volume || 0), 0) / recent.length;
+    if (value > 0) ranked[mk].push({code, market: mk, name: names.get(code), value});
+  }
+  const list = [];
+  for (const mk of Object.keys(UNIVERSE)) ranked[mk].sort((a, b) => b.value - a.value).slice(0, UNIVERSE[mk]).forEach((x, i) => list.push({...x, rank: i + 1}));
+  for (const code of ALWAYS) if (!list.some(x => x.code === code) && readPrices(dir, code).length) list.unshift({code, market: market.get(code) || 'KOSPI', name: names.get(code), value: 0, rank: 0});
+  universeCache.set(dir, list);
+  return list;
+}
+export const trendCodes = dir => trendUniverse(dir).map(x => x.code);
+// 같은 날 여러 이벤트가 있을 때 점 색을 정하는 순서 (앞일수록 우선)
+export const PRIORITY = ['지분보고', '수주', '투자판단', '실적', '주식·지배구조', '임원보고', '뉴스', '기타'];
 export const RANGES = {'3개월': 63, '1년': 250}; // 거래일
 const DEFAULT_RANGE = '3개월';
 const ORIGIN = 'https://leeandnote.com';
@@ -72,7 +101,7 @@ const PLAIN_TITLES = [
   [/대규모기업집단현황공시(\[.*\])?/, '대규모기업집단 현황 공시'], [/동일인등출자계열회사와의상품ㆍ?용역거래(변경)?/, '계열사와의 상품·용역 거래$1'],
   [/특수관계인과의보험거래/, '특수관계인과의 보험 거래'], [/영업\(잠정\)실적/, '잠정 실적 발표'], [/매출액또는손익구조/, '매출·손익 30% 이상 변동'],
   [/자기주식취득결정/, '자사주 취득 결정'], [/자기주식처분결정/, '자사주 처분 결정'], [/주식소각결정/, '주식 소각 결정'], [/현금ㆍ?현물배당결정/, '배당 결정'],
-  [/단일판매ㆍ?공급계약체결/, '단일판매·공급계약 체결'], [/유상증자결정/, '유상증자 결정'], [/무상증자결정/, '무상증자 결정'], [/전환사채권발행결정/, '전환사채(CB) 발행 결정']
+  [/단일판매ㆍ?공급계약체결/, '단일판매·공급계약 체결'], [/풍문또는보도에대한해명\((미확정|확정)\)(\(.*\))?/, '풍문·보도 해명($1)'], [/조회공시요구\(풍문또는보도\)/, '풍문·보도 조회공시 요구'], [/유상증자결정/, '유상증자 결정'], [/무상증자결정/, '무상증자 결정'], [/전환사채권발행결정/, '전환사채(CB) 발행 결정']
 ];
 export const plainTitle = t => { let x = String(t || '').replace(/\s+/g, '').replace(/^\[기재정정\]/, ''); const fix = /^\[기재정정\]/.test(String(t || '').trim()); for (const [re, to] of PLAIN_TITLES) if (re.test(x)) { x = x.replace(re, to).replace(/변경$/, ' 변경'); break; } return (fix ? '[정정] ' : '') + (x === String(t || '').replace(/\s+/g, '') ? clean(t) : x); };
 const person = s => { const t = clean(s); return /^[가-힣](\s[가-힣])+$/.test(t) ? t.replace(/\s/g, '') : t; };
@@ -174,27 +203,20 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
     all.push({kind: 'news', date: day, type: '뉴스', color: NEWS_COLOR, summary: list[0].title, lines: [], more: 0, url: list[0].url, news: list.slice(0, NEWS_PER_DAY), pre5: pct(r?.pre5), d1: pct(r?.d1), pi: piOf(day)});
   }
   all.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'news') - (b.kind === 'news'));
-  const chart = trendGeometry(keep.map(x => x.close), all.map(x => x.pi), RANGES[DEFAULT_RANGE]);
-  const markOf = new Map(all.map((x, j) => [j, chart.marks[j]]));
+  const chart = trendGeometry(keep.map(x => x.close), [], RANGES[DEFAULT_RANGE]);
   const startIdx = keep.length - Math.min(RANGES[DEFAULT_RANGE], keep.length);
   const last = prices.at(-1), prev = prices.at(-2), chg = prev ? last.close / prev.close - 1 : null;
   const ticks = [0, 0.25, 0.5, 0.75, 1].map(t => dot(keep[startIdx + Math.round(t * (keep.length - 1 - startIdx))].date.slice(5)));
   const types = [...Object.keys(TREND_TYPES).filter(t => events.some(ev => ev.type === t)), ...(all.some(x => x.kind === 'news') ? ['뉴스'] : [])];
   const colorOf = t => (t === '뉴스' ? NEWS_COLOR : TREND_TYPES[t].color);
-  const publicData = {prices: keep.map(x => [x.date, x.close]), ranges: RANGES, range: DEFAULT_RANGE, events: all};
-  const markHtml = all.map((ev, j) => {
-    if (ev.pi < 0) return '';
-    const label = e(dot(ev.date) + ' ' + ev.summary);
-    const m = markOf.get(j);
-    return `<button type="button" class="trend-mark" style="--ev:${ev.color};--stack:${m ? m.stack : 0};left:${m ? m.left : 0}%;top:${m ? m.top : 0}%" data-ev="${j}" data-type="${e(ev.type)}" aria-label="${label}"${m ? '' : ' hidden'}></button>`;
-  }).join('');
+  const publicData = {prices: keep.map(x => [x.date, x.close]), ranges: RANGES, range: DEFAULT_RANGE, priority: PRIORITY, events: all};
   const rows = all.map((ev, j) => ({ev, j})).reverse().map(({ev, j}) => `<button type="button" class="trend-row" data-ev="${j}" data-type="${e(ev.type)}"><span class="trend-row__date">${dot(ev.date)}</span><span class="trend-row__kind" style="--ev:${ev.color}">${e(ev.type)}</span><span class="trend-row__title"><i class="trend-dot" style="--ev:${ev.color}"></i><span>${e(ev.summary)}</span></span><span class="trend-row__d1 ${tone(Number.parseFloat(ev.d1) / 100)}">${e(ev.d1)}</span></button>`).join('\n');
   return `<section class="trend" id="trend" data-stock="${e(model.code)}" aria-labelledby="trend-title">
-<div class="trend__head"><div><p class="trend__eyebrow">${e(model.code)} · PRICE &amp; EVENTS</p><h2 class="trend__title" id="trend-title">${e(model.name)} 주가동향</h2><p class="trend__lede">차트의 점을 누르면 그날 무슨 공시와 뉴스가 있었는지 볼 수 있어요.</p></div>
+<div class="trend__head"><div><p class="trend__eyebrow">${e(model.code)} · PRICE &amp; EVENTS</p><h2 class="trend__title" id="trend-title">${e(model.name)} 주가동향</h2><p class="trend__lede">차트의 점은 공시·뉴스가 있었던 날이에요. 숫자는 그날 이벤트 수, 누르면 내용을 볼 수 있어요.</p></div>
 <div class="trend__price"><strong>${won(last.close)}</strong><span class="${tone(chg)}">${pct(chg)}</span><small>${dot(last.date)} 종가 기준</small></div></div>
 <div class="trend__filters" role="group" aria-label="이벤트 종류">${types.map(t => `<button type="button" class="trend-chip" data-filter="${e(t)}" aria-pressed="true"><i class="trend-dot" style="--ev:${colorOf(t)}"></i>${e(t)}</button>`).join('')}<div class="trend-range">${Object.keys(RANGES).map(r => `<button type="button" data-range="${r}" aria-pressed="${r === DEFAULT_RANGE}">${r}</button>`).join('')}</div></div>
 <div class="trend-chart"><div class="trend-chart__plot"><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><g class="trend-chart__grid"><line x1="0" y1="0" x2="1000" y2="0"/><line x1="0" y1="100" x2="1000" y2="100"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="0" y1="300" x2="1000" y2="300"/></g><path class="trend-chart__area" d="${chart.line} L1000 300 L0 300 Z"/><path class="trend-chart__line" d="${chart.line}"/><line class="trend-chart__guide" x1="0" y1="0" x2="0" y2="300"/></svg>
-${markHtml}
+<div class="trend-marks"></div>
 <div class="trend-tip" role="tooltip" hidden></div></div>
 <div class="trend-chart__y" aria-hidden="true"><span>${won(chart.max)}</span><span>${won((chart.max + chart.min) / 2)}</span><span>${won(chart.min)}</span></div>
 <div class="trend-chart__x" aria-hidden="true">${ticks.map(t => `<span>${t}</span>`).join('')}</div></div>
@@ -259,14 +281,15 @@ export function backfillQueries(dir, code, name, limit = 18) {
 }
 
 // 이전에 발행된 뉴스 파일(사이트에 올라가 있는 것)에 새 뉴스를 더해 data/news/<code>.json으로 쓴다.
-export async function fetchTrendNews(dir, {codes = TREND_CODES, env = process.env, request = fetch, names} = {}) {
+export async function fetchTrendNews(dir, {codes = trendCodes(dir), env = process.env, request = fetch, names, concurrency = 6, backfillBudget = 120} = {}) {
   const index = path.join(dir, 'data/stock-index.json');
   const nameOf = names || (fs.existsSync(index) ? Object.fromEntries(JSON.parse(fs.readFileSync(index, 'utf8')).map(s => [s.code, s.name])) : {});
   const out = {};
-  for (const code of codes) {
+  let budget = backfillBudget;
+  const work = async code => {
     const corp = path.join(dir, 'data/corp', code + '.json');
     const name = nameOf[code] || (fs.existsSync(corp) ? JSON.parse(fs.readFileSync(corp, 'utf8')).name : null);
-    if (!name) continue;
+    if (!name) return;
     let previous = [], tried = new Set(), calls = 0;
     try { const r = await request(`${ORIGIN}/data/news/${code}.json`, {signal: AbortSignal.timeout(15000)}); if (r.ok) { const j = await r.json(); previous = j.items || []; tried = new Set(j.tried || []); } } catch {}
     let fresh = [], status = 'unconfigured';
@@ -280,7 +303,7 @@ export async function fetchTrendNews(dir, {codes = TREND_CODES, env = process.en
           fresh.push(...page);
           calls++;
           const oldest = page.reduce((m, n) => (n.date < m ? n.date : m), '9999');
-          if (!page.length || (newestKept && oldest <= newestKept)) break;
+          if (!page.length || !newestKept || oldest <= newestKept) break; // 처음이거나 이어지면 1페이지로 끝
         }
         // 처음 수집할 때만 관련도순 1회
         if (!previous.length) { fresh.push(...await naverNews(q, {sort: 'sim', env, request})); calls++; }
@@ -288,6 +311,8 @@ export async function fetchTrendNews(dir, {codes = TREND_CODES, env = process.en
         const covered = new Set(previous.map(n => new Date(Date.parse(n.date) + 9 * 3600000).toISOString().slice(0, 10)));
         for (const {query, date} of backfillQueries(dir, code, name)) {
           if (covered.has(date) || tried.has(query + '|' + date)) continue;
+          if (budget <= 0) break; // 빌드당 지난 기사 검색 총량 제한 (다음 빌드에서 이어서)
+          budget--;
           tried.add(query + '|' + date);
           const near = (await naverNews(query, {sort: 'sim', display: 50, env, request})).filter(x => Math.abs(Date.parse(x.date) - Date.parse(date + 'T00:00:00+09:00')) <= 3 * 86400000);
           fresh.push(...near);
@@ -300,14 +325,22 @@ export async function fetchTrendNews(dir, {codes = TREND_CODES, env = process.en
     fs.mkdirSync(path.join(dir, 'data/news'), {recursive: true});
     fs.writeFileSync(path.join(dir, 'data/news', code + '.json'), JSON.stringify({code, name, updatedAt: new Date().toISOString(), items, tried: [...tried].slice(-300)}));
     out[code] = {status, calls, previous: previous.length, fresh: fresh.length, kept: items.length};
-  }
-  return out;
+  };
+  const queue = [...codes];
+  await Promise.all(Array.from({length: Math.max(1, concurrency)}, async () => { while (queue.length) await work(queue.shift()); }));
+  const all = Object.values(out);
+  return {stocks: all.length, calls: all.reduce((n, x) => n + x.calls, 0), ready: all.filter(x => x.status === 'ready').length, kept: all.reduce((n, x) => n + x.kept, 0), samsung: out['005930']};
 }
 
-// /stocks/ 주가동향 첫 화면
+// /stocks/ 주가동향 첫 화면: 시장별, 거래대금 순
 export function stocksIndexBody(cards) {
-  return `<header class="stock-heading"><p>PRICE &amp; EVENTS</p><h1>주가동향</h1><p>주가 차트 위에 공시와 뉴스를 올려, 그날 무슨 일이 있었는지 종목별로 봅니다.</p></header>
+  const group = mk => cards.filter(c => c.market === mk).sort((a, b) => (a.rank || 999) - (b.rank || 999));
+  const list = items => `<ul class="stocks-list">${items.map(c => `<li><a href="/stock/${e(c.code)}/#trend"><span class="stocks-list__name"><strong>${e(c.name)}</strong><small>${e(c.code)}</small></span><span class="stocks-list__price">${won(c.close)} <em class="${tone(c.chg)}">${pct(c.chg)}</em></span><span class="stocks-list__event">${c.latest ? `<i class="trend-dot" style="--ev:${c.latest.color}"></i>${dot(c.latest.date)} · ${e(c.latest.summary)}` : '최근 공시 없음'}</span></a></li>`).join('')}</ul>`;
+  const kospi = group('KOSPI'), kosdaq = group('KOSDAQ');
+  return `<header class="stock-heading"><p>PRICE &amp; EVENTS</p><h1>주가동향</h1><p>주가 차트 위에 공시와 뉴스를 올려, 그날 무슨 일이 있었는지 종목별로 봅니다. 코스피·코스닥 거래대금 상위 ${cards.length}종목.</p></header>
 <form class="stocks-search" action="/search/" method="get" role="search"><label for="stocks-q">종목명 · 종목코드</label><div><input id="stocks-q" name="q" type="search" required maxlength="40" autocomplete="off" placeholder="예: 삼성전자, 005930"><button type="submit">검색</button></div></form>
-<section aria-labelledby="stocks-list-title"><h2 id="stocks-list-title">주가동향을 볼 수 있는 종목</h2><ul class="stocks-cards">${cards.map(c => `<li><a href="/stock/${e(c.code)}/#trend"><span class="stocks-cards__code">${e(c.code)}</span><strong>${e(c.name)}</strong><span class="stocks-cards__price">${won(c.close)} <em class="${tone(c.chg)}">${pct(c.chg)}</em></span><small>${c.latest ? `${dot(c.latest.date)} · ${e(c.latest.summary)}` : '최근 공시 없음'}</small></a></li>`).join('')}</ul></section>
-<p>종목은 계속 추가됩니다. 투자 권유가 아닙니다.</p>`;
+<nav class="stocks-tabs" aria-label="시장"><a href="#kospi">코스피 ${kospi.length}</a><a href="#kosdaq">코스닥 ${kosdaq.length}</a></nav>
+<section id="kospi" aria-labelledby="kospi-title"><h2 id="kospi-title">코스피 · 거래대금 상위 ${kospi.length}</h2>${list(kospi)}</section>
+<section id="kosdaq" aria-labelledby="kosdaq-title"><h2 id="kosdaq-title">코스닥 · 거래대금 상위 ${kosdaq.length}</h2>${list(kosdaq)}</section>
+<p class="stocks-note">최근 60거래일 평균 거래대금으로 고른 종목이며 공식 KOSPI200·KOSDAQ150 구성과 다를 수 있습니다. 우선주·스팩은 제외했습니다. 투자 권유가 아닙니다.</p>`;
 }

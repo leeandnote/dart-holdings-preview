@@ -88,7 +88,24 @@ test('news collection is incremental: one page when caught up, no repeated backf
       return {ok: true, json: async () => ({items: [{title: '삼성전자 새 기사', originallink: 'https://x.example/new' + naverCalls, pubDate: now}, {title: '삼성전자 이어지는 기사', originallink: 'https://x.example/older', pubDate: new Date(Date.now() - 7200000).toUTCString()}]})};
     };
     const r = await fetchTrendNews(dir, {codes: ['005930'], names: {'005930': '삼성전자'}, env: {NAVER_CLIENT_ID: 'i', NAVER_CLIENT_SECRET: 's'}, request});
-    assert.equal(r['005930'].calls, 1);
+    assert.equal(r.samsung.calls, 1);
     assert.equal(naverCalls, 1);
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});
+
+test('universe: top trading value per market, no preferred shares or SPACs', async () => {
+  const {trendUniverse} = await import('./stock_trend.mjs');
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'uni-'));
+  try {
+    fs.mkdirSync(path.join(dir, 'data/prices'), {recursive: true});
+    const px = (code, value) => fs.writeFileSync(path.join(dir, 'data/prices', code + '.js'), `window.__PRICE_CHUNKS__=window.__PRICE_CHUNKS__||{};window.__PRICE_CHUNKS__['${code}'] = ${JSON.stringify(Array.from({length: 130}, (_, i) => ({date: new Date(Date.UTC(2026, 0, 1 + i)).toISOString().slice(0, 10), close: 1000, volume: value})))};`);
+    px('000010', 5); px('000020', 9); px('000025', 99); px('000030', 50); px('000040', 7);
+    fs.writeFileSync(path.join(dir, 'data/latest.json'), JSON.stringify({rows: [
+      {'종목코드': '000010', '시장': 'KOSPI', '종목명': '가'}, {'종목코드': '000020', '시장': 'KOSPI', '종목명': '나'}, {'종목코드': '000025', '시장': 'KOSPI', '종목명': '나우'},
+      {'종목코드': '000030', '시장': 'KOSDAQ', '종목명': '다스팩1호'}, {'종목코드': '000040', '시장': 'KOSDAQ', '종목명': '라'}]}));
+    const u = trendUniverse(dir);
+    assert.deepEqual(u.filter(x => x.market === 'KOSPI').map(x => x.code), ['000020', '000010']);
+    assert.deepEqual(u.filter(x => x.market === 'KOSDAQ').map(x => x.code), ['000040']);
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });
