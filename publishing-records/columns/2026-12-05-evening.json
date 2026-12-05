@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-05",
+  "slot": "evening",
+  "scheduledAt": "2026-12-05T21:00:00+09:00",
+  "status": "prepared",
+  "url": "https://leeandnote.com/blog/issues/ces-innovation-awards-commercialization/",
+  "contentSha256": "78b91f66050b3346aafc80f03f3432c37603ad0d972d176aaf8d6de48d175ad6",
+  "verificationMethod": "source_checked_ai_editorial_v1",
+  "metrics": {
+    "chars": 2540,
+    "figures": 1,
+    "tables": 2,
+    "faq": 0
+  },
+  "sources": [
+    {
+      "title": "CTA, CES Innovation Awards Program",
+      "url": "https://www.ces.tech/ces-innovation-awards/innovation-awards/",
+      "checked_at": "2026-12-05",
+      "official": true,
+      "content_sha256": "7e33b45eb779c600b824ee9a11855213b69076cdddde3911f124a51ee6279e6a",
+      "capture_method": "raw_html_utf8"
+    },
+    {
+      "title": "CTA, CES Innovation Awards 2027 Honorees (2026.11.09)",
+      "url": "https://www.ces.tech/press-releases/cta-announces-ces-innovation-awards-2027-honorees",
+      "checked_at": "2026-12-05",
+      "official": true,
+      "content_sha256": "2e92b9fb4d8feabb09edd53447aa3d6816323d440f80d7b6a23b1a509a07afed",
+      "capture_method": "raw_html_utf8"
+    }
+  ]
+}
