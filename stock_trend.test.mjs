@@ -120,3 +120,11 @@ test('chart x-axis follows real dates and draws missing-price stretches as gaps'
   assert.equal((g.solid.match(/M/g) || []).length, 2);  // 실선은 빈 구간에서 끊김
   assert.equal(timePath(rows, 10).start, 2);            // 최근 10일만
 });
+
+test('stock badge: first letter, stable color per code', async () => {
+  const {badgeInitial, stockBadge} = await import('./stock_trend.mjs');
+  assert.equal(badgeInitial('삼성전자'), '삼');
+  assert.equal(badgeInitial('SK하이닉스'), 'SK');
+  assert.equal(badgeInitial('NAVER'), 'NA');
+  assert.equal(stockBadge('005930', '삼성전자'), stockBadge('005930', '삼성전자'));
+});

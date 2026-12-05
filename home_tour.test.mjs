@@ -46,3 +46,18 @@ test('tour is inserted right after the hero, once, with versioned assets', () =>
 test('no tour when there is not enough data', () => {
   assert.equal(tourHtml([]), '');
 });
+
+test('hero becomes the timeline entrance: headline, search, stats, content links', () => {
+  const dir = fixture();
+  try {
+    fs.writeFileSync(path.join(dir, 'index.html'), '<html><head></head><body><main><section id="report-top"><h1>공시를 데이터로 읽습니다</h1><div class="hd-metrics"><div><strong data-count="8779">8,779</strong></div></div></section><section id="next"></section></main><script type="application/json" id="report-question-data">[]</script></body></html>');
+    applyHomeTour(dir); applyHomeTour(dir);
+    const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+    assert.match(html, /종목에 무슨 일이 있었는지/);
+    assert.doesNotMatch(html, /공시를 데이터로/);
+    assert.match(html, /<b>8,779<\/b>건 공시/);
+    assert.equal((html.match(/class="home-hero__search"/g) || []).length, 1);
+    assert.match(html, /href="\/stocks\/">차트 타임라인/);
+    assert.doesNotMatch(html, /report-question-data/);
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});

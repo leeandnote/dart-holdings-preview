@@ -1,4 +1,4 @@
-// 주가동향: 종목 페이지 맨 위에 "가격 차트 + 그날 무슨 일이 있었나(공시·뉴스)" 섹션을 만든다.
+// 차트 타임라인: 종목 페이지 맨 위에 "가격 차트 + 그날 무슨 일이 있었나(공시·뉴스)" 섹션을 만든다.
 // 입력은 사이트가 이미 갖고 있는 파일과 빌드 때 모으는 뉴스만 쓴다.
 //   가격: data/prices/<code>.js  (window.__PRICE_CHUNKS__['<code>'] = [{date, open, high, low, close, volume}])
 //   공시: stock_pages.mjs의 stockModel 행 (title, date=YYYYMMDD, receiptNo, reporter, reporterType, shareDelta ...)
@@ -233,7 +233,7 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
   const publicData = {prices: keep.map(x => [x.date, x.close]), ranges: RANGES, range: DEFAULT_RANGE, priority: PRIORITY, events: all};
   const rows = all.map((ev, j) => ({ev, j})).reverse().map(({ev, j}) => `<button type="button" class="trend-row" data-ev="${j}" data-type="${e(ev.type)}"><span class="trend-row__date">${dot(ev.date)}</span><span class="trend-row__kind" style="--ev:${ev.color}">${e(ev.type)}</span><span class="trend-row__title"><i class="trend-dot" style="--ev:${ev.color}"></i><span>${e(ev.summary)}</span></span><span class="trend-row__d1 ${tone(Number.parseFloat(ev.d1) / 100)}">${e(ev.d1)}</span></button>`).join('\n');
   return `<section class="trend" id="trend" data-stock="${e(model.code)}" aria-labelledby="trend-title">
-<div class="trend__head"><div><p class="trend__eyebrow">${e(model.code)} · PRICE &amp; EVENTS</p><h2 class="trend__title" id="trend-title">${e(model.name)} 주가동향</h2><p class="trend__lede">차트의 점은 공시·뉴스가 있었던 날이에요. 숫자는 그날 이벤트 수, 누르면 내용을 볼 수 있어요.</p></div>
+<div class="trend__head"><div><p class="trend__eyebrow">${e(model.code)} · CHART TIMELINE</p><h2 class="trend__title" id="trend-title">${stockBadge(model.code, model.name)}${e(model.name)} 차트 타임라인</h2><p class="trend__lede">차트의 점은 공시·뉴스가 있었던 날이에요. 숫자는 그날 이벤트 수, 누르면 내용을 볼 수 있어요.</p></div>
 <div class="trend__price"><strong>${won(last.close)}</strong><span class="${tone(chg)}">${pct(chg)}</span><small>${dot(last.date)} 종가 기준</small></div></div>
 <div class="trend__filters" role="group" aria-label="이벤트 종류">${types.map(t => `<button type="button" class="trend-chip" data-filter="${e(t)}" aria-pressed="true"><i class="trend-dot" style="--ev:${colorOf(t)}"></i>${e(t)}</button>`).join('')}<div class="trend-range">${Object.keys(RANGES).map(r => `<button type="button" data-range="${r}" aria-pressed="${r === DEFAULT_RANGE}">${r}</button>`).join('')}</div></div>
 <div class="trend-chart"><div class="trend-chart__plot"><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><g class="trend-chart__grid"><line x1="0" y1="0" x2="1000" y2="0"/><line x1="0" y1="100" x2="1000" y2="100"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="0" y1="300" x2="1000" y2="300"/></g><path class="trend-chart__area" d="${chart.area}"/><path class="trend-chart__line" d="${chart.solid}"/><path class="trend-chart__gap" d="${chart.gaps}"/><line class="trend-chart__guide" x1="0" y1="0" x2="0" y2="300"/></svg>
@@ -353,12 +353,25 @@ export async function fetchTrendNews(dir, {codes = trendCodes(dir), env = proces
   return {stocks: all.length, calls: all.reduce((n, x) => n + x.calls, 0), ready: all.filter(x => x.status === 'ready').length, kept: all.reduce((n, x) => n + x.kept, 0), samsung: out['005930']};
 }
 
-// /stocks/ 주가동향 첫 화면: 시장별, 거래대금 순
+
+// 종목 배지: 공식 로고 대신 종목명 첫 글자 + 종목코드로 정해지는 차분한 색 (로고 이미지 저작권·출처 문제 없이 목록을 구분)
+const BADGE_COLORS = ['#3B5BDB', '#0B7285', '#2B8A3E', '#5F3DC4', '#C2255C', '#E8590C', '#1864AB', '#087F5B', '#862E9C', '#A61E4D', '#5C7CFA', '#495057'];
+export function badgeInitial(name) {
+  const t = String(name || '').replace(/^\(주\)|\(주\)$|주식회사/g, '').trim();
+  const m = t.match(/^[A-Za-z]+/);
+  return m ? m[0].slice(0, 2).toUpperCase() : t.slice(0, 1);
+}
+export function stockBadge(code, name, cls = 'stock-badge') {
+  const k = [...String(code)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % BADGE_COLORS.length;
+  return `<span class="${cls}" style="--badge:${BADGE_COLORS[k]}" aria-hidden="true">${e(badgeInitial(name))}</span>`;
+}
+
+// /stocks/ 차트 타임라인 첫 화면: 시장별, 거래대금 순
 export function stocksIndexBody(cards) {
   const group = mk => cards.filter(c => c.market === mk).sort((a, b) => (a.rank || 999) - (b.rank || 999));
-  const list = items => `<ul class="stocks-list">${items.map(c => `<li><a href="/stock/${e(c.code)}/#trend"><span class="stocks-list__name"><strong>${e(c.name)}</strong><small>${e(c.code)}</small></span><span class="stocks-list__price">${won(c.close)} <em class="${tone(c.chg)}">${pct(c.chg)}</em></span><span class="stocks-list__event">${c.latest ? `<i class="trend-dot" style="--ev:${c.latest.color}"></i>${dot(c.latest.date)} · ${e(c.latest.summary)}` : '최근 공시 없음'}</span></a></li>`).join('')}</ul>`;
+  const list = items => `<ul class="stocks-list">${items.map(c => `<li><a href="/stock/${e(c.code)}/#trend">${stockBadge(c.code, c.name)}<span class="stocks-list__name"><strong>${e(c.name)}</strong><small>${e(c.code)}</small></span><span class="stocks-list__price">${won(c.close)} <em class="${tone(c.chg)}">${pct(c.chg)}</em></span><span class="stocks-list__event">${c.latest ? `<i class="trend-dot" style="--ev:${c.latest.color}"></i>${dot(c.latest.date)} · ${e(c.latest.summary)}` : '최근 공시 없음'}</span></a></li>`).join('')}</ul>`;
   const kospi = group('KOSPI'), kosdaq = group('KOSDAQ');
-  return `<header class="stock-heading"><p>PRICE &amp; EVENTS</p><h1>주가동향</h1><p>주가 차트 위에 공시와 뉴스를 올려, 그날 무슨 일이 있었는지 종목별로 봅니다. 코스피·코스닥 거래대금 상위 ${cards.length}종목.</p></header>
+  return `<header class="stock-heading"><p>CHART TIMELINE</p><h1>차트 타임라인</h1><p>주가 차트 위에 공시와 뉴스를 올려, 그날 무슨 일이 있었는지 종목별로 봅니다. 코스피·코스닥 거래대금 상위 ${cards.length}종목.</p></header>
 <form class="stocks-search" action="/search/" method="get" role="search"><label for="stocks-q">종목명 · 종목코드</label><div><input id="stocks-q" name="q" type="search" required maxlength="40" autocomplete="off" placeholder="예: 삼성전자, 005930"><button type="submit">검색</button></div></form>
 <nav class="stocks-tabs" aria-label="시장"><a href="#kospi">코스피 ${kospi.length}</a><a href="#kosdaq">코스닥 ${kosdaq.length}</a></nav>
 <section id="kospi" aria-labelledby="kospi-title"><h2 id="kospi-title">코스피 · 거래대금 상위 ${kospi.length}</h2>${list(kospi)}</section>

@@ -145,3 +145,9 @@
 @media(max-width:640px){.stocks-list a{grid-template-columns:1fr auto}.stocks-list__event{grid-column:1/-1}}
 
 .trend-chart__gap{fill:none;stroke:#9AA0A8;stroke-width:1.5;stroke-dasharray:4 5;vector-effect:non-scaling-stroke}
+/* 종목 배지 (로고 자리) */
+.stock-badge{display:inline-flex;flex:none;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:var(--badge,#495057);color:#fff;font-size:15px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.stocks-list a{grid-template-columns:36px minmax(120px,1fr) minmax(120px,.8fr) minmax(0,2.2fr);gap:14px}
+.trend__title{display:flex;align-items:center;gap:12px}
+.trend__title .stock-badge{width:40px;height:40px;font-size:17px;border-radius:12px}
+@media(max-width:640px){.stocks-list a{grid-template-columns:36px 1fr auto}.stocks-list__event{grid-column:2/-1}}

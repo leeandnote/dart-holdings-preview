@@ -44,3 +44,14 @@ if (tour) {
   show(0);
   requestAnimationFrame(tick);
 }
+
+// 메인 검색: 차트 타임라인이 있는 종목은 바로 그 페이지로, 아니면 기존 검색으로
+{
+  const form = document.querySelector('.home-hero__search');
+  const list = JSON.parse(document.querySelector('#home-hero-stocks')?.textContent || '[]');
+  form?.addEventListener('submit', ev => {
+    const v = form.q.value.trim().replace(/\s*\(\d{6}\)$/, '');
+    const hit = list.find(([c, n]) => v === c || v === n) || list.find(([, n]) => n.replace(/\s/g, '') === v.replace(/\s/g, ''));
+    if (hit) { ev.preventDefault(); location.href = `/stock/${hit[0]}/#trend`; }
+  });
+}

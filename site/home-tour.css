@@ -66,3 +66,21 @@ a.home-tour__row:hover{background:#F7F8FA}
  .home-tour__bar small{display:none}
 }
 @media(prefers-reduced-motion:reduce){.home-tour__panel.is-in .home-tour__row,.home-tour__panel.is-in .home-tour__spark,.home-tour__panel.is-in .home-tour__dot{animation:none}}
+/* 메인 첫 화면: 차트 타임라인 입구 */
+.hd-home #report-top.home-hero{padding-block:72px 48px}
+.hd-home #report-top>h1.home-hero__title{max-width:900px;font-size:clamp(32px,4.6vw,54px);line-height:1.18;margin:18px auto 0}
+#report-top>.home-hero__sub{max-width:640px;margin:16px auto 0;color:#5B6069;font-family:inherit;font-size:17px;font-weight:400;line-height:1.6}
+.home-hero__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.home-hero__search{display:flex;gap:8px;max-width:640px;margin:32px auto 0;padding:8px;border:1px solid #D9DDE3;border-radius:16px;background:#fff;box-shadow:0 12px 32px rgba(20,24,32,.08)}
+.home-hero__search:focus-within{border-color:#E8430A;box-shadow:0 0 0 4px rgba(232,67,10,.12),0 12px 32px rgba(20,24,32,.08)}
+.home-hero__search input{flex:1;min-width:0;height:48px;padding:0 14px;border:0;outline:0;background:transparent;font:inherit;font-size:16px;color:#111418}
+.home-hero__search button{flex:none;height:48px;padding:0 20px;border:0;border-radius:11px;background:#111418;color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.home-hero__search button:hover{background:#E8430A}
+#report-top>.home-hero__stats{font-family:inherit;font-weight:400;line-height:1.5;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px 10px;margin:20px auto 0;color:#5B6069;font-size:14px}
+.home-hero__stats b{margin-right:2px;color:#111418;font-family:Alata,sans-serif;font-size:17px;font-weight:400}
+.home-hero__stats i{font-style:normal;color:#B5BAC2}
+.home-hero__links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:760px;margin:24px auto 0}
+.hd-home .report-soft .home-hero__links a{padding:8px 14px;border:1px solid #E1E4E8;border-radius:999px;background:#fff;color:#2B3038;font-size:14px;font-weight:600;text-decoration:none}
+.hd-home .report-soft .home-hero__links a:first-child{border-color:#F4C7B3;background:#FFF4EE;color:#C2410C}
+.hd-home .report-soft .home-hero__links a:hover{border-color:#111418;color:#111418}
+@media(max-width:700px){.hd-home #report-top.home-hero{padding-block:44px 32px}#report-top>.home-hero__sub{font-size:15px}.home-hero__search button{padding:0 14px;font-size:14px}.home-hero__links{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.home-hero__links a{flex:none}}

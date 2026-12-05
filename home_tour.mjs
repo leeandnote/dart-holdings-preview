@@ -4,9 +4,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
-import {readPrices, trendEvents, loadTrendContext, computeReaction, PRIORITY, newsByDay, NEWS_COLOR, timePath} from './stock_trend.mjs';
+import {trendUniverse, stockBadge, readPrices, trendEvents, loadTrendContext, computeReaction, PRIORITY, newsByDay, NEWS_COLOR, timePath} from './stock_trend.mjs';
 
-export const TOUR_VERSION = '20261205c';
+export const TOUR_VERSION = '20261205d';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const dot = d => String(d).replace(/^(\d{4})-?(\d{2})-?(\d{2})$/, '$1.$2.$3');
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
@@ -63,7 +63,7 @@ export function tourSteps(dir) {
       title: '주가에 영향을 줄 경영 사항', desc: '임상·기술이전·대규모 투자 같은 투자판단 공시를 한곳에 모았어요.',
       rows: day.slice(0, 5).map(r => ({name: r.name, meta: person(r.reporter), value: String(r.reason || '').trim().slice(0, 16), tone: 0}))});
   }
-  // 주가동향 (삼성전자): 차트 위 어느 날 공시·뉴스가 있었는지가 핵심이라 첫 단계로 둔다
+  // 차트 타임라인 (삼성전자): 차트 위 어느 날 공시·뉴스가 있었는지가 핵심이라 첫 단계로 둔다
   const prices = readPrices(dir, '005930');
   if (prices.length > 70) {
     const corp = readJson(path.join(dir, 'data/corp/005930.json'), {});
@@ -82,11 +82,30 @@ export function tourSteps(dir) {
     for (const [day] of newsByDay(ctx.news)) add(day, '뉴스', NEWS_COLOR);
     const dots = [...days].map(([i, list]) => { list.sort((a, b) => PRIORITY.indexOf(a.type) - PRIORITY.indexOf(b.type)); return {x: (X(i) / 10).toFixed(2), y: ((Y(keep[i].close) / 160) * 100).toFixed(2), color: list[0].color, n: list.length}; });
     const recent = events.slice(-4).reverse();
-    steps.unshift({key: 'trend', label: '주가동향', href: '/stock/005930/#trend', head: '삼성전자 주가동향', sub: `최근 3개월 · 이벤트 ${days.size}일`, col: '그날 무슨 일이',
+    steps.unshift({key: 'trend', label: '타임라인', href: '/stock/005930/#trend', head: '삼성전자 차트 타임라인', sub: `최근 3개월 · 이벤트 ${days.size}일`, col: '그날 무슨 일이',
       title: '차트 위 어느 날, 무슨 공시와 뉴스가 있었나', desc: '주가 차트에 공시와 뉴스를 점으로 올려, 언제 무슨 일이 있었는지 한눈에 봐요.', spark, sparkGaps, sparkArea, dots,
       rows: recent.map(ev => ({name: dot(ev.date), meta: '', value: ev.summary, tone: 0, wide: true}))});
   }
   return steps;
+}
+
+// 메인 첫 화면: 사이트 전체(차트 타임라인·공시 4종·일정·블로그)로 들어가는 입구. 검색 + 실제 숫자 + 바로가기
+export const HERO_LINKS = [['/stocks/', '차트 타임라인'], ['/5percent', '5% 지분보고'], ['/executives', '임원·주요주주'], ['/contracts', '대형수주'], ['/major-events', '투자판단'], ['/calendar', '주요일정'], ['/blog/', '블로그']];
+export function heroHtml({stocks = [], disclosures = 0, news = 0}) {
+  const n = v => Number(v).toLocaleString('ko-KR');
+  const stats = [stocks.length ? `<span><b>${n(stocks.length)}</b>종목</span>` : '', disclosures ? `<span data-stat="disclosures" data-count="${disclosures}"><b>${n(disclosures)}</b>건 공시</span>` : '', news ? `<span><b>${n(news)}</b>건 뉴스</span>` : '', '<span>매일 업데이트</span>'].filter(Boolean).join('<i aria-hidden="true">·</i>');
+  return `<p class="hd-eyebrow">LEE&amp;NOTE / CHART TIMELINE</p>
+<h1 class="home-hero__title">종목에 무슨 일이 있었는지,<br><u>차트 위에서</u> 한눈에</h1>
+<p class="home-hero__sub">코스피·코스닥 주요 종목의 주가 차트 위에 공시와 뉴스를 날짜별로 올렸습니다.</p>
+<form class="home-hero__search" action="/search/" method="get" role="search"><label class="home-hero__sr" for="home-hero-q">종목명 또는 종목코드</label><input id="home-hero-q" name="q" type="search" list="home-hero-options" required maxlength="40" autocomplete="off" placeholder="종목명 또는 코드 (예: 삼성전자)"><button type="submit">타임라인 보기</button><datalist id="home-hero-options">${stocks.map(s => `<option value="${e(s.name)}">${e(s.code)}</option>`).join('')}</datalist></form>
+<p class="home-hero__stats">${stats}</p>
+<nav class="home-hero__links" aria-label="콘텐츠 바로가기">${HERO_LINKS.map(([href, t]) => `<a href="${href}">${t}</a>`).join('')}</nav>
+<script type="application/json" id="home-hero-stocks">${JSON.stringify(stocks.map(s => [s.code, s.name])).replaceAll('<', '\\u003c')}</script>`;
+}
+function newsCount(dir, codes) {
+  let total = 0;
+  for (const c of codes) total += (readJson(path.join(dir, 'data/news', c + '.json'), {}).items || []).length;
+  return total;
 }
 
 const icon = {
@@ -126,6 +145,11 @@ export function applyHomeTour(dir) {
   const html = tourHtml(tourSteps(dir));
   const hero = document.querySelector('#report-top');
   if (!html || !hero) return 0;
+  const disclosures = num(hero.querySelector('[data-stat="disclosures"]')?.dataset.count || hero.querySelector('.hd-metrics [data-count]')?.dataset.count || 0);
+  const stocks = trendUniverse(dir);
+  hero.classList.add('home-hero');
+  hero.innerHTML = heroHtml({stocks, disclosures, news: newsCount(dir, stocks.map(s => s.code))});
+  document.querySelector('#report-question-data')?.remove();
   hero.insertAdjacentHTML('afterend', html);
   if (!document.querySelector('link[href^="/home-tour.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = `/home-tour.css?v=${TOUR_VERSION}`; document.head.append(l); }
   if (!document.querySelector('script[src^="/home-tour.mjs"]')) { const s = document.createElement('script'); s.type = 'module'; s.src = `/home-tour.mjs?v=${TOUR_VERSION}`; document.body.append(s); }
