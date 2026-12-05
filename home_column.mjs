@@ -66,7 +66,6 @@ const DOTS = [
   ['report-verification', '검증', null],
   ['home-insights', '인사이트', '.rn-editor-grid'],
   ['home-daily', '데일리 노트', '.rn-daily-list'],
-  ['report-reports', '리포트', null],
   ['home-faq', '자주 묻는 질문', '.rn-home-faq'],
 ];
 
@@ -80,6 +79,8 @@ export function applyHomeColumn(dir) {
   // 헤더 아래 섹션 메뉴 줄과, 첫 화면 검색과 겹치는 '종목 하나부터' 섹션은 뺀다
   d.querySelector('nav.report-anchor')?.remove();
   d.querySelector('#report-stock')?.remove();
+  // 리포트는 아직 준비 전이라 메인에서 뺀다
+  d.querySelector('#report-reports')?.remove();
   d.querySelector('.home-ticker')?.remove();
   d.querySelector('.home-dots')?.remove();
   main.classList.add('home-column');

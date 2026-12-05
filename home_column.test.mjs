@@ -16,7 +16,7 @@ function fixture() {
     {name: '삼성전자', code: '005930', reporter: '이 재 용', shareDeltaText: '+95주', category: '임원·주요주주', date: '20261204', receiptNo: '20261204000002'}]));
   fs.writeFileSync(path.join(dir, 'data/disclosure_signals.json'), JSON.stringify({rows: [
     {'접수일': '20261204', '공시유형': '단일판매·공급계약', '종목명': 'D사', '종목코드': '000004', '계약금액': 227560800000, '매출대비비율': 11.11, '접수번호': '20261204000003'}]}));
-  fs.writeFileSync(path.join(dir, 'index.html'), '<html><head></head><body><main><nav class="report-anchor"><a href="#x">데이터</a></nav><header id="report-top"></header><section id="report-data"></section><section id="report-stock"></section><section class="rn-home-faq"></section></main></body></html>');
+  fs.writeFileSync(path.join(dir, 'index.html'), '<html><head></head><body><main><nav class="report-anchor"><a href="#x">데이터</a></nav><header id="report-top"></header><section id="report-data"></section><section id="report-stock"></section><section id="report-reports"></section><section class="rn-home-faq"></section></main></body></html>');
   return dir;
 }
 
@@ -38,7 +38,7 @@ test('home column: section menu removed, one ticker, dots for present sections, 
   try {
     applyHomeColumn(dir); const r = applyHomeColumn(dir);
     const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
-    assert.doesNotMatch(html, /report-anchor|id="report-stock"/);
+    assert.doesNotMatch(html, /report-anchor|id="report-stock"|id="report-reports"/);
     assert.equal((html.match(/class="home-ticker"/g) || []).length, 1);
     assert.ok(html.indexOf('home-ticker') < html.indexOf('id="report-top"'));
     assert.equal(r.dots, 3);
