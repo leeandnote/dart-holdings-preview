@@ -58,7 +58,8 @@ body.hd-home{background:#F6F7F9;overflow-x:clip}
 .data-tile__num b{font-family:Alata,sans-serif;font-size:34px;font-weight:400;line-height:1;color:#111418}
 .data-tile__num span{margin-left:auto;font-size:12px;color:#8A9099}
 .data-tile__cmp{margin:0;font-size:13px;color:#5B6069}.data-tile__cmp em{font-style:normal;font-weight:700}.data-tile__cmp .up{color:#D92D20}.data-tile__cmp .down{color:#1F5BFF}
-.data-tile__chart{margin:8px 0 0}.data-tile__chart svg{display:block;width:100%;height:auto;overflow:visible}
+.data-tile__chart{margin:8px 0 0}.data-tile__chart svg{display:block;width:100%;max-width:380px;height:auto;overflow:visible}
+@media (max-width:560px){.hd-home .home-column .rn-category-grid{grid-template-columns:1fr}}
 .data-tile__chart rect{fill:#C9CED6}.data-tile__chart rect.is-last{fill:#E8430A}
 .data-tile__chart .base{stroke:#D9DDE3}.data-tile__chart .avg{stroke:#8A9099;stroke-dasharray:3 4}
 .data-tile__chart text{font-family:Alata,sans-serif;font-size:11px;fill:#8A9099}.data-tile__chart text.is-last{fill:#C2410C}.data-tile__chart .avg-label{font-family:inherit;font-size:10px}
@@ -127,7 +128,6 @@ body.hd-home{background:#F6F7F9;overflow-x:clip}
 /* ── 좁은 화면 ── */
 @media (max-width:820px){
   .hd-home .home-column>section:not(.home-ticker):not(#home-tour):not(.rn-subscription){padding:24px 20px;border-radius:16px}
-  .hd-home .home-column .rn-category-grid{grid-template-columns:1fr}
   .ins-list a{grid-template-columns:112px minmax(0,1fr);gap:14px}.ins-list img,.ins-noimg{width:112px}.ins-sub{display:none}.ins-body strong{font-size:15px}
   .hd-home .home-column>section.home-subscribe{flex-wrap:wrap;padding:16px 18px}
   .hd-home .home-column #report-verification ol{grid-template-columns:repeat(2,minmax(0,1fr))}
