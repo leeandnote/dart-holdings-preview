@@ -1,5 +1,5 @@
 /* 메인 정리: 최근 공시 띠 · 760px 한 줄 카드 · 오른쪽 점 내비 */
-body.hd-home{background:#F6F7F9}
+body.hd-home{background:#F6F7F9;overflow-x:clip}
 
 /* ── 최근 공시 띠 (헤더 바로 아래, 화면 가로 전체) ── */
 .home-ticker{position:relative;display:flex;align-items:center;gap:0;width:100vw;margin:0 0 0 calc(50% - 50vw);height:44px;background:#fff;border-bottom:1px solid #E6E8EC;font-size:13px;color:#2B3038;overflow:hidden}
