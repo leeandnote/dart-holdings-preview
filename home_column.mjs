@@ -5,7 +5,7 @@ import path from 'node:path';
 import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 
-export const COLUMN_VERSION = '20261205b';
+export const COLUMN_VERSION = '20261205c';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
 const person = s => { const t = String(s || '').replace(/\s+/g, ' ').trim(); return /^[가-힣](\s[가-힣])+$/.test(t) ? t.replace(/\s/g, '') : t; };
@@ -63,10 +63,60 @@ const DOTS = [
   ['home-tour', '둘러보기', null],
   ['report-data', '공시 데이터', null],
   ['home-calendar', '주요 일정', null],
-  ['home-insights', '인사이트', '.rn-editor-grid'],
-  ['home-daily', '데일리 노트', '.rn-daily-list'],
+  ['home-insights', '인사이트', null],
   ['home-faq', '자주 묻는 질문', '.rn-home-faq'],
 ];
+
+// 공시 데이터 칸: "하루 접수 건수" 막대 + 평균선 + 첫날·마지막날 표시, 오늘 막대만 주황
+export function dataTileHtml({title, href, date, count, days = [], chips = []}) {
+  const n = v => Number(v).toLocaleString('ko-KR');
+  const prev = days.slice(0, -1), avg = prev.length ? prev.reduce((a, d) => a + d.count, 0) / prev.length : 0;
+  const diff = avg ? Math.round((count / avg - 1) * 100) : null;
+  const W = 300, H = 92, top = 16, base = 70, max = Math.max(1, ...days.map(d => d.count)), bw = days.length ? Math.min(18, (W - 8) / days.length - 6) : 0;
+  const x = i => 4 + (i + 0.5) * ((W - 8) / Math.max(1, days.length));
+  const y = v => base - (v / max) * (base - top);
+  const bars = days.map((d, i) => `<rect x="${(x(i) - bw / 2).toFixed(1)}" y="${y(d.count).toFixed(1)}" width="${bw.toFixed(1)}" height="${(base - y(d.count)).toFixed(1)}" rx="2" class="${i === days.length - 1 ? 'is-last' : ''}"><title>${e(d.label)} · ${n(d.count)}건</title></rect>`).join('');
+  const last = days.length - 1;
+  const chart = days.length > 1 ? `<figure class="data-tile__chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${e(title)} 최근 ${days.length}거래일 하루 접수 건수">${avg ? `<line x1="0" x2="${W}" y1="${y(avg).toFixed(1)}" y2="${y(avg).toFixed(1)}" class="avg"/><text x="0" y="${(y(avg) - 4).toFixed(1)}" class="avg-label">평균 ${n(Math.round(avg))}</text>` : ''}${bars}<line x1="0" x2="${W}" y1="${base}" y2="${base}" class="base"/><text x="${x(0).toFixed(1)}" y="${H - 4}" text-anchor="middle">${e(days[0].label)}</text><text x="${x(last).toFixed(1)}" y="${H - 4}" text-anchor="middle" class="is-last">${e(days[last].label)}</text></svg><figcaption>막대 하나 = 하루 접수 건수 · 최근 ${days.length}거래일</figcaption></figure>` : '';
+  return `<article class="data-tile"><h3><a href="${e(href)}">${e(title)} <span aria-hidden="true">→</span></a></h3>
+<p class="data-tile__num"><b>${n(count)}</b>건<span>${e(date)}</span></p>
+${diff === null ? '' : `<p class="data-tile__cmp">평소(하루 평균 ${n(Math.round(avg))}건)보다 <em class="${diff >= 0 ? 'up' : 'down'}">${diff >= 0 ? '+' : ''}${diff}%</em></p>`}
+${chart}
+${chips.length ? `<p class="data-tile__chips"><small>많이 나온 종목</small>${chips.map(c => c.href ? `<a href="${e(c.href)}">${e(c.name)}</a>` : `<span>${e(c.name)}</span>`).join('')}</p>` : ''}</article>`;
+}
+export function readDataTile(a) {
+  const link = a.querySelector('h3 a');
+  const days = [...a.querySelectorAll('.hd-trend-data li')].map(li => { const m = li.textContent.match(/(\d{1,2}\.\d{1,2})\D+([\d,]+)건/); return m ? {label: m[1], count: Number(m[2].replace(/,/g, ''))} : null; }).filter(Boolean);
+  const count = Number((a.querySelector('strong')?.childNodes[0]?.textContent || a.querySelector('strong')?.textContent || '0').replace(/[^\d]/g, '')) || 0;
+  return {title: (link?.textContent || '').replace(/→/g, '').trim(), href: link?.getAttribute('href') || '#', date: (a.querySelector('.hd-card-date')?.textContent || '').trim(), count, days,
+    chips: [...a.querySelectorAll('.rn-stock-chips a, .rn-stock-chips span')].slice(0, 3).map(c => ({name: c.textContent.trim(), href: c.getAttribute('href') || ''}))};
+}
+
+// 인사이트: 흩어진 큐레이션·시리즈 섹션을 하나로. 탭(최신·공시 해부·큰손 노트·기초 노트) + 가로형 목록
+const SERIES = {disclosure: ['공시 해부', '#E8430A'], investor: ['큰손 노트', '#1F5BFF'], basics: ['기초 노트', '#12A36B']};
+export function insightsHtml(groups) {
+  const all = Object.values(groups).flat();
+  const latest = [...new Map(all.map(c => [c.href, c])).values()].sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 4);
+  const tabs = [['latest', '최신 글', latest], ...Object.entries(SERIES).map(([k, [label]]) => [k, label, groups[k] || []])].filter(([, , list]) => list.length);
+  if (!tabs.length) return '';
+  const row = c => { const [label, color] = SERIES[c.series] || ['인사이트', '#5B6069']; return `<li><a href="${e(c.href)}">${c.img ? `<img src="${e(c.img)}" width="1200" height="630" alt="" loading="lazy">` : '<span class="ins-noimg"></span>'}<span class="ins-body"><span class="ins-meta" style="--c:${color}"><i></i>${e(label)}${c.no ? ` <b>no.${e(c.no)}</b>` : ''}</span><strong>${e(c.title)}</strong>${c.sub ? `<span class="ins-sub">${e(c.sub)}</span>` : ''}<span class="ins-date">${e([c.date, c.read].filter(Boolean).join(' · '))}</span></span></a></li>`; };
+  return `<section id="home-insights" class="hd-section home-insights" aria-labelledby="home-insights-title">
+<div class="hd-section-heading"><div><p class="hd-eyebrow">INSIGHT</p><h2 id="home-insights-title">공시로 읽는 시장 이야기</h2></div><a href="/blog/">블로그 전체 →</a></div>
+<div class="ins-tabs" role="tablist" aria-label="인사이트 분류">${tabs.map(([k, label], i) => `<button type="button" role="tab" id="ins-tab-${k}" aria-controls="ins-panel-${k}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${e(label)}</button>`).join('')}</div>
+${tabs.map(([k, , list], i) => `<ul class="ins-list" role="tabpanel" id="ins-panel-${k}" aria-labelledby="ins-tab-${k}"${i ? ' hidden' : ''}>${list.map(row).join('')}</ul>`).join('')}
+</section>`;
+}
+export function readInsightCard(card, series) {
+  const a = card.querySelector('h3 a'), badge = card.querySelector('.rn-note-badge')?.textContent || '', small = card.querySelector('small')?.textContent || '';
+  return {series, href: a?.getAttribute('href') || '#', title: (a?.textContent || '').trim(), sub: (card.querySelector('.rn-note-subtitle')?.textContent || '').trim(),
+    img: card.querySelector('img')?.getAttribute('src') || '', no: (badge.match(/no\.?\s*(\d+)/i) || [])[1] || '',
+    date: (card.querySelector('time')?.textContent || card.querySelector('time')?.getAttribute('datetime') || '').trim().slice(0, 10).replace(/-/g, '.'), read: (small.match(/(\d+분)/) || [])[1] || ''};
+}
+
+// 텔레그램 안내: 주황 큰 배너 대신 차분한 한 줄 카드
+export function subscribeHtml(href = 'https://t.me/leeandnote') {
+  return `<section class="home-subscribe" aria-label="텔레그램 알림"><span class="home-subscribe__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/><path d="m9 13 8-6"/></svg></span><p><strong>새 공시를 텔레그램으로 받아보세요</strong><span>지분·임원·수주 공시가 올라오면 바로 알려드려요.</span></p><a href="${e(href)}" target="_blank" rel="noopener noreferrer">채널 열기 →</a></section>`;
+}
 
 export function applyHomeColumn(dir) {
   const file = path.join(dir, 'index.html');
@@ -84,6 +134,28 @@ export function applyHomeColumn(dir) {
   d.querySelector('.home-ticker')?.remove();
   d.querySelector('.home-dots')?.remove();
   main.classList.add('home-column');
+  // 공시 데이터: 막대가 무엇인지 보이게 다시 그린다
+  const grid = d.querySelector('#report-data .rn-category-grid');
+  if (grid && !grid.querySelector('.data-tile')) grid.innerHTML = [...grid.children].filter(a => a.tagName === 'ARTICLE').map(a => dataTileHtml(readDataTile(a))).join('');
+  // 인사이트: 큐레이션·시리즈·시리즈 한눈에 → 하나로
+  if (!d.querySelector('section.home-insights')) {
+    d.querySelector('#home-insights')?.removeAttribute('id');
+    const browser = d.querySelector('#report-insights, .rn-series-browser');
+    const groups = {};
+    for (const k of Object.keys(SERIES)) groups[k] = [...(browser?.querySelectorAll(`#series-panel-${k} .rn-note-card`) || [])].map(c => readInsightCard(c, k));
+    const html = insightsHtml(groups);
+    const anchor = d.querySelector('#report-curation') || browser;
+    if (html && anchor) {
+      anchor.insertAdjacentHTML('beforebegin', html);
+      d.querySelector('#report-curation')?.remove(); browser?.remove();
+      d.querySelector('.rn-series-tiles')?.closest('section')?.remove();
+    }
+  }
+  // 최근 데일리 노트는 메인에서 뺀다 (블로그에 있음)
+  d.querySelector('.rn-daily-list')?.closest('section')?.remove();
+  // 텔레그램 배너는 한 줄 카드로
+  const sub = d.querySelector('.rn-subscription');
+  if (sub) { sub.insertAdjacentHTML('beforebegin', subscribeHtml(sub.querySelector('a')?.getAttribute('href') || undefined)); sub.remove(); }
   // 띠
   const items = tickerItems(dir);
   hero.insertAdjacentHTML('beforebegin', tickerHtml(items));

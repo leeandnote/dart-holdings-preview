@@ -46,3 +46,33 @@ test('home column: section menu removed, one ticker, dots for present sections, 
     assert.equal((html.match(/home-column\.css/g) || []).length, 1);
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });
+
+test('data tile: says what a bar is, compares with the usual day, highlights today', async () => {
+  const {dataTileHtml} = await import('./home_column.mjs');
+  const html = dataTileHtml({title: '5% 지분보고', href: '/5percent', date: '12.04 접수', count: 80, days: [{label: '12.02', count: 40}, {label: '12.03', count: 40}, {label: '12.04', count: 80}], chips: [{name: 'A사', href: '/stock/000001/'}, {name: 'B사', href: ''}]});
+  assert.match(html, /막대 하나 = 하루 접수 건수 · 최근 3거래일/);
+  assert.match(html, /평소\(하루 평균 40건\)보다 <em class="up">\+100%<\/em>/);
+  assert.equal((html.match(/class="is-last"/g) || []).length, 2);
+  assert.match(html, /<a href="\/stock\/000001\/">A사<\/a><span>B사<\/span>/);
+});
+
+test('home: series sections merge into one insights block, daily notes out, calm telegram card', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'col2-'));
+  try {
+    const card = (k, no, title, date) => `<article class="rn-note-card"><img src="/a.png"><p class="rn-note-badge">${k.toUpperCase()} no.${no}</p><h3><a href="/blog/issues/${k}${no}/">${title}</a></h3><small>${date ? `<time datetime="${date}">${date}</time> · ` : ''}3분</small></article>`;
+    fs.writeFileSync(path.join(dir, 'index.html'), `<html><head></head><body><main><header id="report-top"></header>
+<section id="report-curation"></section>
+<section id="report-insights" class="rn-series-browser"><div id="series-panel-disclosure">${card('disclosure', 6, '유상증자', '2026-11-25')}</div><div id="series-panel-investor">${card('investor', 3, '삼성전자 임원', '')}</div><div id="series-panel-basics">${card('basics', 8, 'CES', '2026-12-05')}</div></section>
+<section><h2>시리즈 한눈에</h2><div class="rn-series-tiles"></div></section>
+<section id="home-daily"><ul class="rn-daily-list"><li>x</li></ul></section>
+<section class="rn-subscription"><h2>새로운 공시</h2><a href="https://t.me/leeandnote">텔레그램</a><img src="/fox.png"></section></main></body></html>`);
+    applyHomeColumn(dir); applyHomeColumn(dir);
+    const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+    assert.equal((html.match(/class="hd-section home-insights"/g) || []).length, 1);
+    assert.doesNotMatch(html, /report-curation|rn-series-browser|rn-series-tiles|rn-daily-list|rn-subscription/);
+    assert.match(html, /role="tab" id="ins-tab-latest"/);
+    assert.ok(html.indexOf('CES') < html.indexOf('유상증자'), '최신 글이 먼저');
+    assert.match(html, /class="home-subscribe"/);
+    assert.equal((html.match(/home-subscribe"/g) || []).length, 1);
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});

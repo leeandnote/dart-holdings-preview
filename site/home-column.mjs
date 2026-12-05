@@ -34,3 +34,23 @@ if (links.length && 'IntersectionObserver' in window) {
   sections.forEach(s => io.observe(s));
   links[0].setAttribute('aria-current', '');
 }
+
+// 인사이트 탭
+{
+  const tabs = [...document.querySelectorAll('.ins-tabs [role="tab"]')];
+  const select = t => {
+    for (const x of tabs) {
+      const on = x === t;
+      x.setAttribute('aria-selected', String(on)); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls'))?.toggleAttribute('hidden', !on);
+    }
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', ev => {
+      const k = {ArrowRight: 1, ArrowLeft: -1}[ev.key];
+      if (!k) return;
+      ev.preventDefault(); const n = tabs[(i + k + tabs.length) % tabs.length]; select(n); n.focus();
+    });
+  });
+}
