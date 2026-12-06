@@ -8,7 +8,7 @@ const state = {
   to: "",
   search: "",
   page: 1,
-  pageSize: 20,
+  pageSize: (typeof matchMedia === "function" && matchMedia("(max-width: 760px)").matches ? 10 : 20),
   chartRange: "1y",
   columnFilters: {},
   sortKey: "",
@@ -622,7 +622,7 @@ function commitRoute(options = {}) {
   if (state.to && state.to !== toDateInput(state.meta?.endDe)) params.set("to", state.to);
   if (state.search) params.set("q", state.search);
   if (state.page > 1) params.set("page", String(state.page));
-  if (state.pageSize && state.pageSize !== 20) params.set("pageSize", String(state.pageSize));
+  if (state.pageSize && state.pageSize !== (typeof matchMedia === "function" && matchMedia("(max-width: 760px)").matches ? 10 : 20)) params.set("pageSize", String(state.pageSize));
   if (state.sortKey) params.set("sort", state.sortKey);
   if (state.sortDir) params.set("dir", state.sortDir);
   const next = `${location.pathname}${params.toString() ? `?${params}` : ""}`;

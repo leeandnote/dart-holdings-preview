@@ -12,6 +12,7 @@ export const DASHBOARDS = {
 };
 
 const TELEGRAM = 'https://t.me/leeandnote';
+export const MOBILE_VERSION = '20261206a';
 
 export function sourceLine(meta) {
   return `<p class="dash-source"><span>출처</span><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">금융감독원 전자공시시스템(DART)</a> · ${meta.report} · 모든 행은 DART 원문으로 연결됩니다</p>`;
@@ -62,6 +63,8 @@ export function applyDashboardExtras(dir) {
     if (h1 && !d.querySelector('.dash-source')) (h1.parentElement.querySelector('.muted, p:last-child') || h1).insertAdjacentHTML('afterend', sourceLine(meta));
     if (!d.querySelector('.dash-extras')) main.insertAdjacentHTML('beforeend', bottomHtml(meta));
     if (!d.getElementById('dash-extras-css')) d.head.insertAdjacentHTML('beforeend', CSS);
+    if (!d.querySelector('link[href^="/dashboard-mobile.css"]')) d.head.insertAdjacentHTML('beforeend', `<link rel="stylesheet" href="/dashboard-mobile.css?v=${MOBILE_VERSION}">`);
+    if (!d.querySelector('script[src^="/dashboard-mobile.js"]')) d.body.insertAdjacentHTML('beforeend', `<script src="/dashboard-mobile.js?v=${MOBILE_VERSION}" defer></script>`);
     fs.writeFileSync(f, d.toString());
     changed++;
   }

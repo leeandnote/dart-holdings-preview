@@ -11,7 +11,7 @@ const contractState = {
   sortKey: "date",
   sortDir: "desc",
   page: 1,
-  pageSize: 20,
+  pageSize: (typeof matchMedia === "function" && matchMedia("(max-width: 760px)").matches ? 10 : 20),
   visibleColumns: new Set(["stock", "date", "counterparty", "amount", "salesRatio", "recentSales", "period", "price"]),
 };
 
