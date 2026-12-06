@@ -77,6 +77,8 @@ on:
       - "stock_trend.mjs"
       - "home_tour.mjs"
       - "home_column.mjs"
+      - "movers.mjs"
+      - "verify-search-pages.mjs"
       - "stock_pages.mjs"
       - "generate_daily_blog.mjs"
       - "generate_blog_archive.mjs"

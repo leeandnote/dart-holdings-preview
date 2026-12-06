@@ -5,7 +5,7 @@ import path from 'node:path';
 import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 
-export const COLUMN_VERSION = '20261206a';
+export const COLUMN_VERSION = '20261206b';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
 const person = s => { const t = String(s || '').replace(/\s+/g, ' ').trim(); return /^[가-힣](\s[가-힣])+$/.test(t) ? t.replace(/\s/g, '') : t; };
@@ -18,7 +18,8 @@ function stockHref(dir, code, fallback) {
   return fallback || '';
 }
 
-export function tickerItems(dir, {limit = 24} = {}) {
+// 최근 공시(5%·임원·대형수주)를 날짜 내림차순으로. 띠와 '등락 종목과 그날 뉴스'가 같이 쓴다
+export function recentDisclosures(dir) {
   const items = [];
   for (const r of readJson(path.join(dir, 'data/latest.json'), {}).rows || []) {
     if (!r['접수일'] || !r['종목명']) continue;
@@ -42,9 +43,10 @@ export function tickerItems(dir, {limit = 24} = {}) {
   const seen = new Set();
   return items.filter(x => /^\d{8}$/.test(String(x.date)))
     .sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.no).localeCompare(String(a.no)))
-    .filter(x => { const k = x.no || x.kind + x.name + x.text; if (seen.has(k)) return false; seen.add(k); return true; })
-    .slice(0, limit)
-    .map(x => ({...x, href: stockHref(dir, x.code, x.url)}));
+    .filter(x => { const k = x.no || x.kind + x.name + x.text; if (seen.has(k)) return false; seen.add(k); return true; });
+}
+export function tickerItems(dir, {limit = 24} = {}) {
+  return recentDisclosures(dir).slice(0, limit).map(x => ({...x, href: stockHref(dir, x.code, x.url)}));
 }
 
 export function tickerHtml(items) {
@@ -61,6 +63,7 @@ export function tickerHtml(items) {
 const DOTS = [
   ['report-top', '처음', null],
   ['home-tour', '둘러보기', null],
+  ['home-movers', '등락 종목', null],
   ['report-data', '공시 데이터', null],
   ['home-calendar', '주요 일정', null],
   ['home-insights', '인사이트', null],
@@ -166,7 +169,7 @@ export function applyHomeColumn(dir) {
   }
   const dots = DOTS.filter(([id]) => d.getElementById(id));
   main.insertAdjacentHTML('beforeend', `<nav class="home-dots" aria-label="메인 섹션">${dots.map(([id, label]) => `<a href="#${id}" data-dot="${id}"><span>${e(label)}</span></a>`).join('')}</nav>`);
-  for (const [tag, attr, url] of [['link', 'href', `/home-column.css?v=${COLUMN_VERSION}`], ['script', 'src', `/home-column.mjs?v=${COLUMN_VERSION}`]]) {
+  for (const [tag, attr, url] of [['link', 'href', `/movers.css?v=${COLUMN_VERSION}`], ['link', 'href', `/home-column.css?v=${COLUMN_VERSION}`], ['script', 'src', `/home-column.mjs?v=${COLUMN_VERSION}`]]) {
     if (d.querySelector(`${tag}[${attr}^="${url.split('?')[0]}"]`)) continue;
     const n = d.createElement(tag);
     if (tag === 'link') { n.rel = 'stylesheet'; n.href = url; d.head.append(n); } else { n.type = 'module'; n.src = url; d.body.append(n); }

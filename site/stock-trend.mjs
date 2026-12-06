@@ -151,6 +151,10 @@ if (root) {
   }));
 
   render();
-  const pi0 = latestPi();
+  // 주소가 #trend-2026-12-04 처럼 날짜로 끝나면 그날을 바로 선택 (메인·등락 종목 페이지에서 넘어올 때)
+  const want = (location.hash.match(/^#trend-(\d{4}-\d{2}-\d{2})$/) || [])[1];
+  const hit = want ? events.find(ev => ev.date === want && ev.pi >= 0) : null;
+  const pi0 = hit ? hit.pi : latestPi();
   if (pi0 !== null) select(pi0);
+  if (want) requestAnimationFrame(() => root.scrollIntoView({block: 'start'}));
 }

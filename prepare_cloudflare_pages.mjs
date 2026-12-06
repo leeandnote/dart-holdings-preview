@@ -192,6 +192,8 @@ const {upgradeHomeReport}=await import('./home_report_layout.mjs');
 upgradeHomeReport(distDir,stockModels);
 const {applyHomeTour}=await import('./home_tour.mjs');
 console.log('HOME_TOUR_STEPS='+applyHomeTour(distDir));
+const {buildMovers}=await import('./movers.mjs');
+console.log('MOVERS='+JSON.stringify(buildMovers(distDir)));
 const {applyHomeColumn}=await import('./home_column.mjs');
 console.log('HOME_COLUMN='+JSON.stringify(applyHomeColumn(distDir)));
 console.log('RELATED_ARTICLES='+connectRelatedArticles(distDir));
