@@ -1,0 +1,73 @@
+name: Backfill chart timeline (1 year)
+
+on:
+  workflow_dispatch:
+    inputs:
+      prices:
+        description: "Re-download 1 year of closes for the 350 timeline stocks (fills gaps)"
+        type: boolean
+        default: true
+      disclosures:
+        description: "Download 1 year of DART disclosure lists for the 350 timeline stocks"
+        type: boolean
+        default: true
+      news_budget:
+        description: "Past-news searches in the deploy that follows"
+        type: string
+        default: "2500"
+  schedule:
+    # 매달 1일 새벽(한국 시간 03:40)에 1년치를 다시 맞춘다
+    - cron: "40 18 1 * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: leeandnote-backfill-trend
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      DART_API_KEY: ${{ secrets.DART_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Prices (1 year)
+        if: github.event_name == 'schedule' || inputs.prices
+        run: node backfill_trend_history.mjs --prices
+
+      - name: DART disclosures (1 year)
+        if: github.event_name == 'schedule' || inputs.disclosures
+        run: node backfill_trend_history.mjs --disclosures
+
+      - name: Commit
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/prices site/data/trend-history
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "Backfill chart timeline: 1 year of prices and disclosures"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep $((i * 10))
+          done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # GITHUB_TOKEN으로 한 push는 배포를 깨우지 않으므로 직접 배포를 돌린다 (지난 기사 검색 예산을 크게)
+      - name: Deploy
+        if: steps.commit.outputs.changed == 'true'
+        run: gh workflow run site-deploy.yml --ref main -f published_only=true -f news_budget="${{ inputs.news_budget || '2500' }}"

@@ -35,9 +35,9 @@ if (links.length && 'IntersectionObserver' in window) {
   links[0].setAttribute('aria-current', '');
 }
 
-// 인사이트 탭
-{
-  const tabs = [...document.querySelectorAll('.ins-tabs [role="tab"]')];
+// 메인 탭(인사이트·등락 종목): 탭 묶음마다 따로
+for (const list of document.querySelectorAll('.home-column [role="tablist"]')) {
+  const tabs = [...list.querySelectorAll('[role="tab"]')];
   const select = t => {
     for (const x of tabs) {
       const on = x === t;

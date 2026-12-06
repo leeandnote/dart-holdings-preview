@@ -87,3 +87,20 @@ a.home-tour__row:hover{background:#F7F8FA}
 /* 둘러보기가 차트 타임라인 하나일 때: 왼쪽 단계 목록·진행 막대·다음 버튼 없이 */
 .home-tour--single .home-tour__panels{flex:1;min-width:0}
 .home-tour--single .home-tour__caption{flex:1;min-width:0}
+/* 첫 화면 위 컨셉 슬로건: 테두리 없이 글자만 */
+.hd-home #report-top>.home-hero__slogan{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;color:#C2410C;font-family:Alata,sans-serif;font-size:13px;letter-spacing:.18em}
+.hd-home #report-top>.home-hero__slogan::before,.hd-home #report-top>.home-hero__slogan::after{content:'';width:28px;height:1px;background:currentColor;opacity:.45}
+.hd-home .home-column #report-top.report-band{padding-bottom:56px}
+.home-hero__updated{display:inline-flex;align-items:center;gap:6px;color:#5B6069}
+.home-hero__updated i{width:7px;height:7px;border-radius:9px;background:#16A34A;box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+.home-hero__updated time{font-family:Alata,sans-serif;color:#111418}
+#report-top>.home-hero__sub{max-width:720px}
+/* 타임라인 슬라이드: 선이 왼쪽에서 그려지고, 점은 선이 지나간 뒤 차례로 */
+.home-tour__panel.is-in .home-tour__spark{animation:home-tour-draw 1.5s cubic-bezier(.3,.6,.2,1) both}
+@keyframes home-tour-draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.home-tour__panel.is-in .home-tour__dot{animation-delay:calc(var(--x,0) * 14ms + 200ms)}
+.home-tour__badge{width:22px!important;height:22px!important;font-size:10px!important;border-radius:999px!important;flex:none}
+.home-tour__badge.has-logo{box-shadow:inset 0 0 0 1px rgba(17,20,24,.08)}
+.stock-badge{display:inline-flex;align-items:center;justify-content:center;background:var(--badge,#495057);color:#fff;font-weight:800}
+.stock-badge.has-logo{background:transparent;overflow:hidden}.stock-badge.has-logo img{display:block;width:100%;height:100%}
+.home-tour--slides .home-tour__panels{flex:1;min-width:0}

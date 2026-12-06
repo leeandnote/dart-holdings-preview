@@ -1,0 +1,39 @@
+/* 공시 대시보드 모바일: 카드는 핵심 세 줄만, 누르면 펼침 / 큐레이션 줄이기 / 설명 접기 */
+@media (max-width:760px){
+  /* 5%·임원 카드 */
+  .holdingCard.holdingCardStack{position:relative;padding:12px 14px 28px!important;cursor:pointer}
+  .holdingCard .holdingMainLine{padding:0!important;margin:0!important}
+  .holdingCard .holdingMainLine{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:none!important;grid-template-areas:"stock change" "reporter rcept" "reason reason"!important;gap:8px 12px!important;align-items:center}
+  .holdingCard.is-open .holdingMainLine{grid-template-areas:"stock change" "reporter rcept" "reason reason" "obligation obligation" "trend trend" "event current" "trade delta"!important}
+  .holdingCard [data-col="obligationDate"]{grid-area:obligation!important}.holdingCard [data-col="trend3m"]{grid-area:trend!important}.holdingCard [data-col="eventClose"]{grid-area:event!important}.holdingCard [data-col="currentClose"]{grid-area:current!important}.holdingCard [data-col="tradeValue"]{grid-area:trade!important}.holdingCard [data-col="delta"]{grid-area:delta!important}.holdingCard .holdingMainLine [data-col="priceGap"]{display:none!important}
+  .holdingCard .holdingMainLine>*{min-width:0;margin:0!important;padding:0!important;border:0!important;text-align:left!important}
+  .holdingCard .scanStock{grid-area:stock!important}
+  .holdingCard .scanStock .stockButton{width:auto!important;min-width:0}
+  .holdingCard [data-col="shareChange"]{grid-area:change!important;text-align:right!important}
+  .holdingCard [data-col="shareChange"] strong{font-size:16px}
+  .holdingCard [data-col="reporter"]{grid-area:reporter!important;display:flex!important;align-items:center;gap:6px}
+  .holdingCard [data-col="reason"]{grid-area:reason!important;display:flex!important;gap:6px;align-items:baseline;overflow:hidden;white-space:nowrap}
+  .holdingCard [data-col="reason"] em{overflow:hidden;text-overflow:ellipsis}
+  .holdingCard [data-col="rcept"]{grid-area:rcept!important;display:flex!important;gap:6px;align-items:baseline;justify-content:flex-end}
+  .holdingCard :is([data-col="shareChange"],[data-col="reporter"],[data-col="reason"],[data-col="rcept"]) .fieldLabel{display:none!important}
+  .holdingCard:not(.is-open) .holdingMainLine>.scanField:not([data-col="shareChange"]):not([data-col="reporter"]):not([data-col="reason"]):not([data-col="rcept"]){display:none!important}
+  .holdingCard.is-open .holdingMainLine>.scanField:not([data-col="shareChange"]):not([data-col="reporter"]):not([data-col="reason"]):not([data-col="rcept"]){padding-top:8px!important;border-top:1px solid #ECEEF1!important}
+  .holdingCard .holdingDetailLine{display:none!important}
+  /* 대형수주 카드 */
+  .contractMobileCard{position:relative;padding-bottom:30px!important;cursor:pointer}
+  .contractMobileCard .contractMobileBody{gap:6px!important}
+  .contractMobileCard:not(.is-open) .contractMobileField:nth-child(n+3):not(:last-child){display:none!important}
+  .contractMobileCard:not(.is-open) .contractMobileParty strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .contractMobileCard:not(.is-open) .contractMobileParty em{display:none}
+  /* 펼치기 표시 */
+  .holdingCard.holdingCardStack::after,.contractMobileCard::after{content:'자세히 ▾';position:absolute;right:14px;bottom:8px;color:#8A9099;font-size:12px;font-weight:600}
+  .holdingCard.holdingCardStack.is-open::after,.contractMobileCard.is-open::after{content:'접기 ▴'}
+  /* 핵심 변동 큐레이션: 각 칸 상위 3개, 옆으로 넘김 */
+  .topRankings .rankList>*:nth-child(n+4),.topRankings ol>li:nth-child(n+4),.topRankings .rankItem:nth-child(n+4){display:none!important}
+  /* 아래 설명 글은 제목만, 눌러서 펼침 */
+  .infoEssay .dm-fold>*:not(h2):not(h3){display:none}
+  .infoEssay .dm-fold.is-open>*{display:revert}
+  .infoEssay .dm-fold>:is(h2,h3){cursor:pointer;position:relative;padding-right:22px}
+  .infoEssay .dm-fold>:is(h2,h3)::after{content:'▾';position:absolute;right:0;color:#8A9099}
+  .infoEssay .dm-fold.is-open>:is(h2,h3)::after{content:'▴'}
+}

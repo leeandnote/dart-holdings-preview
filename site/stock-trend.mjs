@@ -39,6 +39,7 @@ if (root) {
   const gapPath = root.querySelector('.trend-chart__gap');
   const DAY = 86400000, GAP_DAYS = 10;
   function render() {
+    plot.classList.toggle('is-dense', ranges[range] > 120); // 1년: 점을 작게, 숫자는 숨김
     const days = ranges[range], end = Date.parse(prices.at(-1)[0]), from = end - days * DAY;
     let start = prices.findIndex(p => Date.parse(p[0]) >= from);
     if (start < 0) start = 0;
@@ -114,6 +115,8 @@ if (root) {
     marks.forEach(m => m.classList.toggle('is-selected', Number(m.dataset.pi) === pi));
     const ids = listOf(pi);
     rows.forEach(r => r.classList.toggle('is-selected', ids.includes(Number(r.dataset.ev))));
+    const box = root.querySelector('.trend-list__rows'), on = rows.find(r => r.classList.contains('is-selected'));
+    if (box && on && (on.offsetTop < box.scrollTop || on.offsetTop > box.scrollTop + box.clientHeight - 40)) box.scrollTop = on.offsetTop - 8;
     if (!ids.length) { detail.innerHTML = ''; return; }
     const first = events[ids[0]];
     const blocks = ids.map(j => {
@@ -151,6 +154,10 @@ if (root) {
   }));
 
   render();
-  const pi0 = latestPi();
+  // 주소가 #trend-2026-12-04 처럼 날짜로 끝나면 그날을 바로 선택 (메인·등락 종목 페이지에서 넘어올 때)
+  const want = (location.hash.match(/^#trend-(\d{4}-\d{2}-\d{2})$/) || [])[1];
+  const hit = want ? events.find(ev => ev.date === want && ev.pi >= 0) : null;
+  const pi0 = hit ? hit.pi : latestPi();
   if (pi0 !== null) select(pi0);
+  if (want) requestAnimationFrame(() => root.scrollIntoView({block: 'start'}));
 }

@@ -8,7 +8,7 @@ const state = {
   to: "",
   search: "",
   page: 1,
-  pageSize: 10,
+  pageSize: (typeof matchMedia === "function" && matchMedia("(max-width: 760px)").matches ? 10 : 20),
   chartRange: "1y",
   columnFilters: {},
   sortKey: "",
@@ -76,7 +76,7 @@ document.getElementById("searchInput").addEventListener("input", (event) => {
   render();
 });
 document.getElementById("pageSize").addEventListener("change", (event) => {
-  state.pageSize = Number(event.target.value) || 10;
+  state.pageSize = Number(event.target.value) || 20;
   resetPage();
   saveListState();
   render();
@@ -598,7 +598,7 @@ function restoreListState() {
     state.to = snapshot.to || state.to;
     state.search = snapshot.search || "";
     state.page = Number(snapshot.page) || 1;
-    state.pageSize = Number(snapshot.pageSize) || 10;
+    state.pageSize = Number(snapshot.pageSize) || 20;
     state.sortKey = snapshot.sortKey || "";
     state.sortDir = snapshot.sortDir || "";
     state.columnFilters = snapshot.columnFilters && typeof snapshot.columnFilters === "object" ? snapshot.columnFilters : {};
@@ -622,7 +622,7 @@ function commitRoute(options = {}) {
   if (state.to && state.to !== toDateInput(state.meta?.endDe)) params.set("to", state.to);
   if (state.search) params.set("q", state.search);
   if (state.page > 1) params.set("page", String(state.page));
-  if (state.pageSize && state.pageSize !== 10) params.set("pageSize", String(state.pageSize));
+  if (state.pageSize && state.pageSize !== (typeof matchMedia === "function" && matchMedia("(max-width: 760px)").matches ? 10 : 20)) params.set("pageSize", String(state.pageSize));
   if (state.sortKey) params.set("sort", state.sortKey);
   if (state.sortDir) params.set("dir", state.sortDir);
   const next = `${location.pathname}${params.toString() ? `?${params}` : ""}`;
@@ -677,7 +677,7 @@ function setupStocks() {
 function render() {
   const visibleRows = filteredRows();
   const scope = state.meta?.scope || "KOSPI/KOSDAQ";
-  document.getElementById("title").textContent = holdingsKind === "executive" ? "임원보고 스캐너" : "5%보고 스캐너";
+  document.getElementById("title").textContent = holdingsKind === "executive" ? "임원·주요주주 공시" : "5%·대주주 공시";
   document.getElementById("period").textContent = `데이터 갱신일: ${state.meta?.generatedAt || "-"}`;
 
   document.getElementById("chartPanel").classList.add("hidden");

@@ -187,3 +187,19 @@ body.rn-article #rn-related a:hover strong{text-decoration:underline}
  .rn-subnav span{display:none}
  .rn-subnav b{font-size:14px;font-weight:600}
 }
+
+/* ── 2026-12 공통 틀: 헤더·본문·푸터가 같은 폭, 페이지 제목은 한 가지 모양 ── */
+:root{--frame:1360px;--gut:clamp(16px,3vw,40px)}
+#rn-header .rn-nav-inner{box-sizing:border-box;max-width:calc(var(--frame) + var(--gut) * 2)!important;padding-inline:var(--gut)!important}
+body.rn-site:not(.rn-article) main{box-sizing:border-box;width:100%;max-width:calc(var(--frame) + var(--gut) * 2)!important;margin-inline:auto!important;padding-inline:var(--gut)!important}
+.rn-footer>div{box-sizing:border-box;max-width:calc(var(--frame) + var(--gut) * 2)!important;margin-inline:auto!important;padding-inline:var(--gut)!important}
+/* 본문 안에서 따로 좁혀 두었던 덩어리는 틀을 따른다 */
+main .mv-heading,main .mv-days,main .mv-day,main .mv-foot{max-width:none!important;margin-inline:0!important;padding-inline:0!important}
+/* 페이지 제목: 작은 영문 라벨 · 제목 · 설명 · 기준일 */
+main header.stock-heading,main header.rn-discovery-heading:not(.hd-hero),main header.rn-series-heading,main .pageHero,main header.rn-page-head{box-sizing:border-box;max-width:none!important;margin:0 0 28px!important;padding:44px 0 24px!important;border:0!important;border-bottom:1px solid #E6E8EC!important;background:none!important;box-shadow:none!important;text-align:left!important}
+main .pageHero>div{padding:0!important;margin:0!important}
+:is(main header.stock-heading,main header.rn-discovery-heading:not(.hd-hero),main header.rn-series-heading,main .pageHero>div,main header.rn-page-head)>p:first-child,main .pageHero .eyebrow{margin:0 0 8px!important;padding:0!important;border:0!important;background:none!important;color:#C2410C!important;font-family:Alata,sans-serif!important;font-size:13px!important;font-weight:400!important;line-height:1.4!important;letter-spacing:.12em!important;text-transform:uppercase}
+:is(main header.stock-heading,main header.rn-discovery-heading:not(.hd-hero),main header.rn-series-heading,main .pageHero,main header.rn-page-head) h1{margin:0!important;color:#111418!important;font-size:clamp(26px,2.6vw,34px)!important;font-weight:700!important;line-height:1.25!important;letter-spacing:-.02em!important}
+:is(main header.stock-heading,main header.rn-discovery-heading:not(.hd-hero),main header.rn-series-heading,main .pageHero>div,main header.rn-page-head)>h1+p{max-width:760px;margin:10px 0 0!important;color:#5B6069!important;font-size:15px!important;line-height:1.6!important}
+:is(main header.stock-heading,main header.rn-series-heading,main .pageHero>div,main header.rn-page-head)>p+p,:is(main header.stock-heading,main header.rn-series-heading,main header.rn-page-head)>small,main .pageHero .muted{display:block;margin:6px 0 0!important;color:#8A9099!important;font-size:13px!important}
+.rn-footer{padding-inline:0!important}

@@ -7,6 +7,10 @@ on:
         description: "Publish reviewed series notes while preserving existing daily articles; do not recollect disclosures."
         type: boolean
         default: true
+      news_budget:
+        description: "Past-news searches for the chart timeline in this run (default 120)."
+        type: string
+        default: "120"
   schedule:
     - cron: '0 21 * * *'
     - cron: '0 12 * * *'
@@ -81,6 +85,13 @@ on:
       - "stock_trend.mjs"
       - "home_tour.mjs"
       - "home_column.mjs"
+      - "movers.mjs"
+      - "blog_categories.mjs"
+      - "page_heads.mjs"
+      - "dashboard_extras.mjs"
+      - "daily_presentation.mjs"
+      - "renewal_article.mjs"
+      - "verify-search-pages.mjs"
       - "stock_pages.mjs"
       - "generate_daily_blog.mjs"
       - "generate_blog_archive.mjs"
@@ -101,6 +112,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
+      TREND_NEWS_BUDGET: ${{ inputs.news_budget || '120' }}
       NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
       NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

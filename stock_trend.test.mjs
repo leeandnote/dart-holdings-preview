@@ -128,3 +128,15 @@ test('stock badge: first letter, stable color per code', async () => {
   assert.equal(badgeInitial('NAVER'), 'NA');
   assert.equal(stockBadge('005930', '삼성전자'), stockBadge('005930', '삼성전자'));
 });
+
+test('stock badge uses the company logo when the build has one', async () => {
+  const {useLogos, stockBadge} = await import('./stock_trend.mjs');
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'logo-'));
+  try {
+    fs.mkdirSync(path.join(dir, 'logos')); fs.writeFileSync(path.join(dir, 'logos/005930.svg'), '<svg/>');
+    assert.equal(useLogos(dir), 1);
+    assert.match(stockBadge('005930', '삼성전자'), /has-logo"[^>]*><img src="\/logos\/005930\.svg"/);
+    assert.match(stockBadge('000660', 'SK하이닉스'), />SK</);
+  } finally { useLogos(path.join(dir, 'none')); fs.rmSync(dir, {recursive: true, force: true}); }
+});

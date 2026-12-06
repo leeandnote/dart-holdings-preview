@@ -45,7 +45,7 @@ export function applyArticleDesign(document) {
   applyBlogShell(document);
   const canonical=document.querySelector('link[rel="canonical"]')?.href||'';
   const dailyGroup=canonical.match(/\/blog\/(5percent|executives|contracts|major-events)\//)?.[1];
-  const dailyCrumb=()=>`<a href="/">홈</a><span>›</span><a href="/daily/">데일리 노트</a><span>›</span><a href="/blog/${dailyGroup}/">${categories[dailyGroup]}</a>`;
+  const dailyCrumb=()=>`<a href="/">홈</a><span>›</span><a href="/daily/">데일리 시황</a><span>›</span><a href="/blog/${dailyGroup}/">${categories[dailyGroup]}</a>`;
   if(dailyGroup){
     const crumbs=[...article.querySelectorAll('.rn-breadcrumb,.articleBreadcrumb')];
     crumbs.slice(1).forEach(n=>n.remove());
