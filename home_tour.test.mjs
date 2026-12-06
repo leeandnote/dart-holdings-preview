@@ -57,8 +57,15 @@ test('hero becomes the timeline entrance: headline, search, stats, content links
     assert.doesNotMatch(html, /공시를 데이터로/);
     assert.match(html, /<b>8,779<\/b>건 공시/);
     assert.equal((html.match(/class="home-hero__search"/g) || []).length, 1);
-    assert.match(html, /home-hero__slogan">EVERY DISCLOSURE, ON THE CHART/);
+    assert.match(html, /home-hero__slogan">DISCLOSURES &amp; NEWS, ON ONE CHART/);
     assert.doesNotMatch(html, /home-hero__links/);
     assert.doesNotMatch(html, /report-question-data/);
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});
+
+test('hero shows the last update time in KST and the price close date', async () => {
+  const {heroHtml} = await import('./home_tour.mjs');
+  const html = heroHtml({stocks: [{code: '005930', name: '삼성전자'}], updatedAt: new Date('2026-12-06T08:58:00Z'), closeDate: '2026-12-04'});
+  assert.match(html, /최종 업데이트 <time datetime="2026-12-06T08:58:00.000Z">2026\.12\.06 17:58<\/time> · 주가 12\.04 종가 기준/);
+  assert.match(html, /DISCLOSURES &amp; NEWS, ON ONE CHART/);
 });

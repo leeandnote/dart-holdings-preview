@@ -91,3 +91,7 @@ a.home-tour__row:hover{background:#F7F8FA}
 .hd-home #report-top>.home-hero__slogan{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;color:#C2410C;font-family:Alata,sans-serif;font-size:13px;letter-spacing:.18em}
 .hd-home #report-top>.home-hero__slogan::before,.hd-home #report-top>.home-hero__slogan::after{content:'';width:28px;height:1px;background:currentColor;opacity:.45}
 .hd-home .home-column #report-top.report-band{padding-bottom:56px}
+.home-hero__updated{display:inline-flex;align-items:center;gap:6px;color:#5B6069}
+.home-hero__updated i{width:7px;height:7px;border-radius:9px;background:#16A34A;box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+.home-hero__updated time{font-family:Alata,sans-serif;color:#111418}
+#report-top>.home-hero__sub{max-width:720px}
