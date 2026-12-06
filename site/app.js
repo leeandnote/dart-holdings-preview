@@ -677,7 +677,7 @@ function setupStocks() {
 function render() {
   const visibleRows = filteredRows();
   const scope = state.meta?.scope || "KOSPI/KOSDAQ";
-  document.getElementById("title").textContent = holdingsKind === "executive" ? "임원보고 스캐너" : "5%보고 스캐너";
+  document.getElementById("title").textContent = holdingsKind === "executive" ? "임원보고 스캐너" : "5%·대주주 공시";
   document.getElementById("period").textContent = `데이터 갱신일: ${state.meta?.generatedAt || "-"}`;
 
   document.getElementById("chartPanel").classList.add("hidden");
