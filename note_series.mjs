@@ -6,6 +6,7 @@ import {marked} from 'marked';
 import {parseHTML} from 'linkedom';
 import {renderBlogShell} from './blog_article_shell.mjs';
 import {tidyNotePresentation} from './note_presentation.mjs';
+import {released} from './reserve_release.mjs';
 import {terms} from './term_pages.mjs';
 const existingTerms=new Set(terms.map(t=>t.slug));
 
@@ -104,7 +105,7 @@ export function validateNote(note,now=new Date().toISOString()){
   const r=m.review;
   const humanApproved=r?.status==='approved'&&typeof r.reviewer==='string'&&r.reviewer.trim()&&timestamp(r.reviewed_at)&&Date.parse(r.reviewed_at)<=Date.parse(now)&&r.content_sha256===noteHash(note);
   if(!humanApproved&&!validAutomatedReview(note,now))errors.push('human approval missing or content changed after review');
-  const due=timestamp(m.publish_at)&&Date.parse(m.publish_at)<=Date.parse(now);
+  const due=m.reserve?.enabled===true?released(note,noteHash(note),now):timestamp(m.publish_at)&&Date.parse(m.publish_at)<=Date.parse(now);
   return {html,metrics,errors,due,ready:errors.length===0,readingMinutes:Math.max(1,Math.ceil(chars/500))};
 }
 export function loadNotes(root='content/notes'){

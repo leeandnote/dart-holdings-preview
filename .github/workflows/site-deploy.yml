@@ -8,7 +8,8 @@ on:
         type: boolean
         default: true
   schedule:
-    - cron: '0 22 * * *'
+    - cron: '0 21 * * *'
+    - cron: '0 12 * * *'
   push:
     branches:
       - main
@@ -55,7 +56,10 @@ on:
       - "note_series.mjs"
       - "series_pages.mjs"
       - "series_covers.mjs"
-      - "check_note_queue.mjs"
+        - "check_note_queue.mjs"
+        - "reserve_release.mjs"
+        - "reserve_release.test.mjs"
+        - "reserve_publish.mjs"
       - "preserve_published_articles.mjs"
       - "issue_quality.mjs"
       - "disclosure_questions.mjs"
@@ -86,7 +90,7 @@ on:
       - ".github/workflows/site-deploy.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: leeandnote-site-deploy
@@ -133,6 +137,14 @@ jobs:
 
       - name: Restore private series manuscripts
         run: node private_notes.mjs
+
+      - name: Select one verified reserve column
+        if: github.event_name == 'schedule'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node reserve_publish.mjs --finish
+          node reserve_publish.mjs
 
       - name: Rebuild recent daily blog pages
         if: github.event_name == 'workflow_dispatch' && inputs.published_only != true
@@ -201,6 +213,7 @@ jobs:
           node --test renewal_data.test.mjs
           node --test convex_read_cache.test.mjs
           node --test note_series.test.mjs series_integration.test.mjs
+          node --test reserve_release.test.mjs automated_notes.test.mjs
           node --test home_dashboard.test.mjs
           node --test home_report_layout.test.mjs
           node --test home_styles.test.mjs
@@ -209,3 +222,8 @@ jobs:
 
       - name: Notify IndexNow after deployment
         run: node notify_indexnow.mjs
+
+      - name: Verify reserve publication ledger
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node reserve_publish.mjs --finish
