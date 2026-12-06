@@ -84,6 +84,7 @@ on:
       - "movers.mjs"
       - "blog_categories.mjs"
       - "page_heads.mjs"
+      - "dashboard_extras.mjs"
       - "daily_presentation.mjs"
       - "renewal_article.mjs"
       - "verify-search-pages.mjs"
