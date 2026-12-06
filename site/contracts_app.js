@@ -11,7 +11,7 @@ const contractState = {
   sortKey: "date",
   sortDir: "desc",
   page: 1,
-  pageSize: 10,
+  pageSize: 20,
   visibleColumns: new Set(["stock", "date", "counterparty", "amount", "salesRatio", "recentSales", "period", "price"]),
 };
 
@@ -270,7 +270,7 @@ function bindContracts() {
     renderContracts();
   });
   $("contractPageSize")?.addEventListener("change", (event) => {
-    contractState.pageSize = Number(event.target.value) || 10;
+    contractState.pageSize = Number(event.target.value) || 20;
     contractState.page = 1;
     renderContracts();
   });

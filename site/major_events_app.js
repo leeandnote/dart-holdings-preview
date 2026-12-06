@@ -8,7 +8,7 @@ const majorEventColumns = [
 ];
 const majorEventState = {
   rows: [], search: new URLSearchParams(location.search).get("q")?.trim() || "", market: "all", type: "all", from: "", to: "",
-  sort: "date", page: 1, pageSize: 10,
+  sort: "date", page: 1, pageSize: 20,
   visibleColumns: new Set(majorEventColumns.map((column) => column.key)),
 };
 
@@ -461,7 +461,7 @@ async function initializeMajorEvents() {
   majorEventEl("majorEventFrom").addEventListener("change", (event) => { majorEventState.from = event.target.value; majorEventState.page = 1; renderMajorEvents(); });
   majorEventEl("majorEventTo").addEventListener("change", (event) => { majorEventState.to = event.target.value; majorEventState.page = 1; renderMajorEvents(); });
   majorEventEl("majorEventSort").addEventListener("change", (event) => { majorEventState.sort = event.target.value; majorEventState.page = 1; renderMajorEvents(); });
-  majorEventEl("majorEventPageSize").addEventListener("change", (event) => { majorEventState.pageSize = Number(event.target.value) || 10; majorEventState.page = 1; renderMajorEvents(); });
+  majorEventEl("majorEventPageSize").addEventListener("change", (event) => { majorEventState.pageSize = Number(event.target.value) || 20; majorEventState.page = 1; renderMajorEvents(); });
   majorEventEl("majorEventFilterBtn").addEventListener("click", () => setMajorEventModal("majorEventFilterModal", true));
   majorEventEl("majorEventColumnsBtn").addEventListener("click", () => setMajorEventModal("majorEventColumnsModal", true));
   majorEventEl("majorEventXlsBtn").addEventListener("click", downloadMajorEventsExcel);
