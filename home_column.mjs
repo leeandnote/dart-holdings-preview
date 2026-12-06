@@ -5,7 +5,7 @@ import path from 'node:path';
 import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 
-export const COLUMN_VERSION = '20261206c';
+export const COLUMN_VERSION = '20261206d';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
 const person = s => { const t = String(s || '').replace(/\s+/g, ' ').trim(); return /^[가-힣](\s[가-힣])+$/.test(t) ? t.replace(/\s/g, '') : t; };
@@ -94,11 +94,13 @@ export function dataShowcaseHtml(pages = DATA_PAGES, {shotDate = '2026.12.06'} =
 }
 
 // 인사이트: 흩어진 큐레이션·시리즈 섹션을 하나로. 탭(최신·공시 해부·큰손 노트·기초 노트) + 가로형 목록
-const SERIES = {disclosure: ['공시 해부', '#E8430A'], investor: ['큰손 노트', '#1F5BFF'], basics: ['기초 노트', '#12A36B']};
+// 시리즈 → 블로그 카테고리(공시용어사전 · 위클리 공시)
+const SERIES = {disclosure: ['공시용어사전 · 공시 해부', '#E8430A'], basics: ['공시용어사전 · 시장 기초', '#E8430A'], investor: ['위클리 공시 · 큰손 노트', '#1F5BFF']};
+const CATS = [['dictionary', '공시용어사전', ['disclosure', 'basics']], ['weekly', '위클리 공시', ['investor']]];
 export function insightsHtml(groups) {
   const all = Object.values(groups).flat();
   const latest = [...new Map(all.map(c => [c.href, c])).values()].sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 4);
-  const tabs = [['latest', '최신 글', latest], ...Object.entries(SERIES).map(([k, [label]]) => [k, label, groups[k] || []])].filter(([, , list]) => list.length);
+  const tabs = [['latest', '최신 글', latest], ...CATS.map(([k, label, keys]) => [k, label, keys.flatMap(x => groups[x] || []).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 4)])].filter(([, , list]) => list.length);
   if (!tabs.length) return '';
   const row = c => { const [label, color] = SERIES[c.series] || ['인사이트', '#5B6069']; return `<li><a href="${e(c.href)}">${c.img ? `<img src="${e(c.img)}" width="1200" height="630" alt="" loading="lazy">` : '<span class="ins-noimg"></span>'}<span class="ins-body"><span class="ins-meta" style="--c:${color}"><i></i>${e(label)}${c.no ? ` <b>no.${e(c.no)}</b>` : ''}</span><strong>${e(c.title)}</strong>${c.sub ? `<span class="ins-sub">${e(c.sub)}</span>` : ''}<span class="ins-date">${e([c.date, c.read].filter(Boolean).join(' · '))}</span></span></a></li>`; };
   return `<section id="home-insights" class="hd-section home-insights" aria-labelledby="home-insights-title">

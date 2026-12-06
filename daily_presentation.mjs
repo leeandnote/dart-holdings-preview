@@ -77,7 +77,7 @@ export function rebuildDailyPresentation(dir,{today=new Date(Date.now()+9*360000
     const {document:d}=parseHTML(fs.readFileSync(page.file,'utf8'));
     for(const script of d.querySelectorAll('script[type="application/ld+json"]')){
       const j=JSON.parse(script.textContent);
-      for(const n of (Array.isArray(j)?j:j['@graph']||[j]))if(n['@type']==='BreadcrumbList')n.itemListElement=[['홈','/'],['데일리 노트','/daily/'],[dailyLabels[page.group],`/blog/${page.group}/`]].map(([name,url],i)=>({'@type':'ListItem',position:i+1,name,item:'https://leeandnote.com'+url}));
+      for(const n of (Array.isArray(j)?j:j['@graph']||[j]))if(n['@type']==='BreadcrumbList')n.itemListElement=[['홈','/'],['데일리 시황','/daily/'],[dailyLabels[page.group],`/blog/${page.group}/`]].map(([name,url],i)=>({'@type':'ListItem',position:i+1,name,item:'https://leeandnote.com'+url}));
       script.textContent=JSON.stringify(j).replaceAll('<','\\u003c');
     }
     fs.writeFileSync(page.file,d.toString());
@@ -107,7 +107,7 @@ export function rebuildDailyPresentation(dir,{today=new Date(Date.now()+9*360000
   }
   const catalog=articleCatalog(dir).filter(p=>dailyLabels[p.group]).sort((a,b)=>b.date.localeCompare(a.date)||a.group.localeCompare(b.group));
   const months=[...new Set(catalog.map(p=>p.date.slice(0,7)))];
-  const body=`<header><h1>데일리 노트</h1></header><nav aria-label="접수 월">${months.map(m=>`<a href="#month-${m}">${m}</a>`).join(' · ')}</nav>${months.map(m=>`<section id="month-${m}"><h2>${m}</h2><ul>${catalog.filter(p=>p.date.startsWith(m)).map(p=>`<li><a href="${p.url}">${e(p.title)}</a></li>`).join('')}</ul></section>`).join('')}`;
-  writePage(dir,'/daily/',pageHtml('데일리 노트','/daily/',body,{'@context':'https://schema.org','@type':'CollectionPage',name:'데일리 노트',url:'https://leeandnote.com/daily/'},'접수일별 5%보고, 임원보고, 수주와 투자판단 공시 요약.').replace('</head>','<link rel="stylesheet" href="/renewal-discovery.css"></head>'));
+  const body=`<header><h1>데일리 시황</h1></header><nav aria-label="접수 월">${months.map(m=>`<a href="#month-${m}">${m}</a>`).join(' · ')}</nav>${months.map(m=>`<section id="month-${m}"><h2>${m}</h2><ul>${catalog.filter(p=>p.date.startsWith(m)).map(p=>`<li><a href="${p.url}">${e(p.title)}</a></li>`).join('')}</ul></section>`).join('')}`;
+  writePage(dir,'/daily/',pageHtml('데일리 시황','/daily/',body,{'@context':'https://schema.org','@type':'CollectionPage',name:'데일리 시황',url:'https://leeandnote.com/daily/'},'접수일별 5%보고, 임원보고, 수주와 투자판단 공시 요약.').replace('</head>','<link rel="stylesheet" href="/renewal-discovery.css"></head>'));
   return {changes,held};
 }

@@ -1,0 +1,38 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {applyBlogCategories, categoryOf} from './blog_categories.mjs';
+
+const card = (badge, slug, title) => `<article class="rn-note-card"><a href="/blog/issues/${slug}/" class="rn-note-cover"><img src="/a.png"></a><div><p class="rn-note-badge">${badge}</p><h3><a href="/blog/issues/${slug}/">${title}</a></h3><small>3분</small></div></article>`;
+
+test('series map to the three categories', () => {
+  assert.equal(categoryOf('disclosure'), 'dictionary');
+  assert.equal(categoryOf('basics'), 'dictionary');
+  assert.equal(categoryOf('investor'), 'weekly');
+  assert.equal(categoryOf('weekly'), 'weekly');
+});
+
+test('blog home: tabs, dictionary/weekly/daily sections, relabelled cards, category pages, daily renamed', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bc-'));
+  try {
+    fs.mkdirSync(path.join(dir, 'blog'), {recursive: true}); fs.mkdirSync(path.join(dir, 'daily'), {recursive: true});
+    fs.writeFileSync(path.join(dir, 'blog/index.html'), `<html><head><title>블로그</title></head><body><main><header class="rn-discovery-heading"><p>INSIGHT</p><h1>공시로 읽는 시장 이야기</h1></header><nav class="rn-category-tabs"><a href="/blog/">전체</a><a href="/series/disclosure/">공시 해부</a></nav>
+<div class="rn-editor-grid rn-series-grid">${card('DISCLOSURE no.06', 'rights', '유상증자')}${card('INVESTOR no.04', 'vip', 'VIP자산운용')}${card('BASICS no.07', 'bond', '금리와 채권')}</div>
+<section id="daily-notes"><h2>데일리 노트</h2><ul class="rn-daily-list"><li><a href="/blog/5percent/x/">12.04 5%보고</a></li></ul><nav class="rn-pagination"><a href="/blog/">1</a></nav></section></main></body></html>`);
+    fs.writeFileSync(path.join(dir, 'daily/index.html'), '<html><head><title>데일리 노트 | 리앤노트</title></head><body><main><header><h1>데일리 노트</h1></header></main></body></html>');
+    const r = applyBlogCategories(dir);
+    assert.deepEqual([r.dictionary, r.weekly], [2, 1]);
+    const html = fs.readFileSync(path.join(dir, 'blog/index.html'), 'utf8');
+    assert.match(html, /<a href="\/blog\/dictionary\/">공시용어사전<\/a><a href="\/blog\/weekly\/">위클리 공시<\/a><a href="\/daily\/">데일리 시황<\/a>/);
+    assert.match(html, /<b>공시용어사전<\/b> · 공시 해부 <span>no\.06<\/span>/);
+    assert.match(html, /<b>위클리 공시<\/b> · 큰손 노트/);
+    assert.match(html, /<b>공시용어사전<\/b> · 시장 기초/);
+    assert.match(html, /rn-daily-list/); assert.match(html, /rn-editor-grid/);
+    assert.doesNotMatch(html, /기초 노트|데일리 노트<\/h2>/);
+    const dict = fs.readFileSync(path.join(dir, 'blog/dictionary/index.html'), 'utf8');
+    assert.match(dict, /<h3 class="bc-sub">공시 해부<small>1편/); assert.match(dict, /<h3 class="bc-sub">시장 기초<small>1편/);
+    assert.match(fs.readFileSync(path.join(dir, 'daily/index.html'), 'utf8'), /<h1>데일리 시황<\/h1>/);
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});
