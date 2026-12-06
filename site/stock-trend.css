@@ -158,3 +158,6 @@
 .trend-chart__plot.is-dense .trend-mark.is-multi{width:11px;height:11px}
 .trend-chart__plot.is-dense .trend-mark.is-selected,.trend-chart__plot.is-dense .trend-mark.is-hover{width:20px;height:20px;font-size:10px;color:#fff;z-index:3}
 .trend-chart__plot.is-dense .trend-mark{--lift:calc(var(--stack,0) * -10px)}
+/* 종목 페이지 '최근 공시' (지분·임원 변동 합침) */
+.stock-disclosures .stock-change{margin:4px 0 0;color:#3F444C;font-size:13px;font-weight:600}
+main h2 small{margin-left:6px;color:#8A9099;font-size:.6em;font-weight:500}
