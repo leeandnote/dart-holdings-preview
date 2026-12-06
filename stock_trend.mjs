@@ -361,8 +361,16 @@ export function badgeInitial(name) {
   const m = t.match(/^[A-Za-z]+/);
   return m ? m[0].slice(0, 2).toUpperCase() : t.slice(0, 1);
 }
+// 회사 로고(/logos/종목코드.svg)가 있으면 로고, 없으면 첫 글자 배지. useLogos(dir)로 빌드 폴더의 로고 목록을 읽는다
+let LOGOS = null;
+export function useLogos(dir) {
+  const folder = path.join(dir, 'logos');
+  LOGOS = fs.existsSync(folder) ? new Set(fs.readdirSync(folder).filter(f => /^[0-9A-Z]{6}\.svg$/.test(f)).map(f => f.slice(0, 6))) : new Set();
+  return LOGOS.size;
+}
 export function stockBadge(code, name, cls = 'stock-badge') {
   const k = [...String(code)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % BADGE_COLORS.length;
+  if (LOGOS?.has(String(code))) return `<span class="${cls} has-logo" aria-hidden="true"><img src="/logos/${e(code)}.svg" width="40" height="40" alt="" loading="lazy"></span>`;
   return `<span class="${cls}" style="--badge:${BADGE_COLORS[k]}" aria-hidden="true">${e(badgeInitial(name))}</span>`;
 }
 

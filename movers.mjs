@@ -4,11 +4,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
-import {trendUniverse, readPrices, stockBadge} from './stock_trend.mjs';
+import {trendUniverse, readPrices, stockBadge, useLogos} from './stock_trend.mjs';
 import {recentDisclosures} from './home_column.mjs';
 import {pageHtml, writePage} from './note_series.mjs';
 
-export const MOVERS_VERSION = '20261206a';
+export const MOVERS_VERSION = '20261206b';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const kstDay = iso => new Date(Date.parse(iso) + 9 * 3600000).toISOString().slice(0, 10);
 const squash = s => String(s || '').replace(/\s+/g, '').toLowerCase();
@@ -106,11 +106,12 @@ ${days.map(panel).join('')}
 }
 
 export function buildMovers(dir) {
+  useLogos(dir);
   const data = moversData(dir);
   if (!data.length) return {days: 0, home: false};
   const desc = '최근 거래일마다 크게 오르고 내린 종목과 그날 나온 뉴스·공시를 함께 봅니다.';
   writePage(dir, '/movers/', pageHtml('등락 종목과 그날 뉴스', '/movers/', moversPageBody(data), {'@context': 'https://schema.org', '@type': 'CollectionPage', name: '등락 종목과 그날 뉴스', url: 'https://leeandnote.com/movers/'}, desc, false)
-    .replace('</head>', `<link rel="stylesheet" href="/stock-trend.css?v=20261206a"><link rel="stylesheet" href="/movers.css?v=${MOVERS_VERSION}"><script type="module" src="/movers.mjs?v=${MOVERS_VERSION}"></script></head>`));
+    .replace('</head>', `<link rel="stylesheet" href="/stock-trend.css?v=20261206b"><link rel="stylesheet" href="/movers.css?v=${MOVERS_VERSION}"><script type="module" src="/movers.mjs?v=${MOVERS_VERSION}"></script></head>`));
   // 메인: 공시 데이터 바로 위
   const file = path.join(dir, 'index.html');
   let home = false;
