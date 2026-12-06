@@ -244,7 +244,7 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
 <article class="trend-detail" aria-live="polite"></article>
 <div class="trend-list"><div class="trend-list__head"><h3>그날 무슨 일이 있었나</h3><span>공시 ${events.length}건${all.length > events.length ? ` · 뉴스 ${all.length - events.length}일` : ''}${coverageFrom ? ` · 공시 ${dot(iso(coverageFrom))}부터 수집` : ''}</span></div>
 <div class="trend-row trend-row--head" aria-hidden="true"><span>날짜</span><span>구분</span><span>내용</span><span>다음 날 주가</span></div>
-${rows}
+<div class="trend-list__rows">${rows}</div>
 </div>
 <p class="trend__notice">차트의 점선은 가격 데이터가 비어 있는 기간입니다. 주가 변화는 공시·뉴스 전후의 과거 관찰값이며 원인이나 향후 주가를 뜻하지 않습니다. 뉴스는 제목과 원문 링크만 보여주며 저작권은 각 언론사에 있습니다. 투자 권유가 아닙니다.</p>
 <script type="application/json" id="trend-data">${JSON.stringify(publicData).replace(/</g, '\\u003c')}</script>
@@ -287,7 +287,7 @@ async function naverNews(query, {sort = 'date', start = 1, display = 100, env, r
 }
 
 // 뉴스가 없는 지난 날짜를 채우기 위한 검색어: 큰 지분 변동의 주인공, 5% 보고자, 실적·자사주 같은 주제
-export function backfillQueries(dir, code, name, limit = 18) {
+export function backfillQueries(dir, code, name, limit = 24) {
   const rows = [], out = [], seen = new Set();
   const folder = path.join(dir, 'data/blog-disclosures');
   if (fs.existsSync(folder)) for (const f of fs.readdirSync(folder).filter(n => /^\d{8}\.json$/.test(n))) { try { rows.push(...JSON.parse(fs.readFileSync(path.join(folder, f), 'utf8')).filter(r => r.code === code)); } catch {} }
@@ -295,6 +295,14 @@ export function backfillQueries(dir, code, name, limit = 18) {
   if (fs.existsSync(corp)) { try { rows.push(...(JSON.parse(fs.readFileSync(corp, 'utf8')).disclosures || [])); } catch {} }
   const add = (term, d) => { const key = term + d; if (!term || seen.has(key) || out.length >= limit) return; seen.add(key); out.push({query: `"${name}" ${term}`, date: iso(d)}); };
   rows.filter(r => Number.isFinite(r.shareDelta)).sort((a, b) => Math.abs(b.shareDelta) - Math.abs(a.shareDelta)).slice(0, 5).forEach(r => { add(person(r.reporter), r.date); add(person(r.reporter) + ' 지분', r.date); add(person(r.reporter) + ' 매입', r.date); });
+  // 1년치 공시 목록(있으면)
+  const hist = path.join(dir, 'data/trend-history', code + '.json');
+  if (fs.existsSync(hist)) { try { rows.push(...(JSON.parse(fs.readFileSync(hist, 'utf8')).rows || [])); } catch {} }
+  // 1년 중 하루에 크게 움직인 날(±7% 이상, 큰 순서로 6일)
+  const px = readPrices(dir, code);
+  px.slice(1).map((p, i) => ({date: p.date.replace(/-/g, ''), chg: p.close / px[i].close - 1, gap: Date.parse(p.date) - Date.parse(px[i].date)}))
+    .filter(x => x.gap <= 7 * 86400000 && Math.abs(x.chg) >= 0.07).sort((a, b) => Math.abs(b.chg) - Math.abs(a.chg)).slice(0, 6)
+    .forEach(x => add(x.chg > 0 ? '급등' : '급락', x.date));
   rows.filter(r => /대량보유|5%/.test(r.title || r.category || '')).forEach(r => add(person(r.reporter), r.date));
   const topics = [[/잠정\)?실적|분기보고서|매출액또는손익/, '실적'], [/자기주식|소각/, '자사주'], [/배당/, '배당'], [/공급계약/, '수주'], [/최대주주/, '최대주주'], [/기업설명회/, 'IR']];
   rows.forEach(r => { const t = String(r.title || '').replace(/\s/g, ''); const hit = topics.find(([re]) => re.test(t)); if (hit) add(hit[1], r.date); });

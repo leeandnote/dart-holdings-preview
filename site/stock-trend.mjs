@@ -114,6 +114,8 @@ if (root) {
     marks.forEach(m => m.classList.toggle('is-selected', Number(m.dataset.pi) === pi));
     const ids = listOf(pi);
     rows.forEach(r => r.classList.toggle('is-selected', ids.includes(Number(r.dataset.ev))));
+    const box = root.querySelector('.trend-list__rows'), on = rows.find(r => r.classList.contains('is-selected'));
+    if (box && on && (on.offsetTop < box.scrollTop || on.offsetTop > box.scrollTop + box.clientHeight - 40)) box.scrollTop = on.offsetTop - 8;
     if (!ids.length) { detail.innerHTML = ''; return; }
     const first = events[ids[0]];
     const blocks = ids.map(j => {
