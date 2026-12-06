@@ -70,11 +70,9 @@ test('hero shows the last update time in KST and the price close date', async ()
   assert.match(html, /DISCLOSURES &amp; NEWS, ON ONE CHART/);
 });
 
-test('hero lists data sources and infrastructure as plain text links', async () => {
+test('hero has no source strip', async () => {
   const {heroHtml} = await import('./home_tour.mjs');
-  const html = heroHtml({stocks: []});
-  for (const t of ['DATA FROM', 'BUILT ON', 'https://dart.fss.or.kr', 'https://www.cloudflare.com', 'https://github.com', 'https://www.gabia.com']) assert.ok(html.includes(t), t);
-  assert.doesNotMatch(html.match(/<div class="home-sources"[\s\S]*?<\/div>/)[0], /<img/);
+  assert.doesNotMatch(heroHtml({stocks: []}), /home-sources/);
 });
 
 test('timeline slides: no side list when every view is a stock chart', async () => {

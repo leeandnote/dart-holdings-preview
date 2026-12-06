@@ -6,7 +6,7 @@ import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 import {trendUniverse, stockBadge, useLogos, readPrices, trendEvents, loadTrendContext, computeReaction, PRIORITY, newsByDay, NEWS_COLOR, timePath} from './stock_trend.mjs';
 
-export const TOUR_VERSION = '20261206e';
+export const TOUR_VERSION = '20261206f';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const dot = d => String(d).replace(/^(\d{4})-?(\d{2})-?(\d{2})$/, '$1.$2.$3');
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
@@ -97,9 +97,6 @@ export function tourSteps(dir) {
 // 메인 첫 화면: 사이트 전체(차트 타임라인·공시 4종·일정·블로그)로 들어가는 입구. 검색 + 실제 숫자 + 바로가기
 export const HERO_LINKS = [['/stocks/', '차트 타임라인'], ['/5percent', '5% 지분보고'], ['/executives', '임원·주요주주'], ['/contracts', '대형수주'], ['/major-events', '투자판단'], ['/calendar', '주요일정'], ['/blog/', '블로그']];
 
-// 출처·인프라 한 줄: 제휴가 아니라 '이 데이터로, 이 위에서 만든다'는 사실만. 공식 로고 이미지 대신 글자로
-const SOURCE = (href, html, cls = '') => `<a class="home-sources__item${cls}" href="${href}" target="_blank" rel="noopener noreferrer nofollow">${html}</a>`;
-const SOURCES_HTML = `<div class="home-sources" aria-label="데이터 출처와 인프라"><span class="home-sources__label">DATA FROM</span>${SOURCE('https://dart.fss.or.kr', '<small>금융감독원</small> DART', ' is-dart')}${SOURCE('https://opendart.fss.or.kr', 'Open<b>DART</b>')}${SOURCE('https://www.naver.com', 'NAVER <small>뉴스</small>', ' is-naver')}${SOURCE('https://finance.yahoo.com', 'yahoo<b>!</b> finance', ' is-yahoo')}<i aria-hidden="true"></i><span class="home-sources__label">BUILT ON</span>${SOURCE('https://www.cloudflare.com', 'Cloudflare', ' is-cf')}${SOURCE('https://github.com', 'GitHub', ' is-gh')}${SOURCE('https://www.gabia.com', 'gabia', ' is-gabia')}</div>`;
 const kstStamp = d => { const k = new Date(d.getTime() + 9 * 3600000).toISOString(); return `${k.slice(0, 10).replace(/-/g, '.')} ${k.slice(11, 16)}`; };
 export function heroHtml({stocks = [], disclosures = 0, news = 0, updatedAt = null, closeDate = ''}) {
   const n = v => Number(v).toLocaleString('ko-KR');
@@ -109,7 +106,6 @@ export function heroHtml({stocks = [], disclosures = 0, news = 0, updatedAt = nu
 <p class="home-hero__sub">DART 공시와 그날의 뉴스를 코스피·코스닥 주요 종목의 주가 차트 위에 날짜별로 올렸습니다.<br>지분 변동부터 수주, 실적, 임원 매매까지 어느 날 무슨 일이 있었는지 한 화면에서 확인하세요.</p>
 <form class="home-hero__search" action="/search/" method="get" role="search"><label class="home-hero__sr" for="home-hero-q">종목명 또는 종목코드</label><input id="home-hero-q" name="q" type="search" list="home-hero-options" required maxlength="40" autocomplete="off" placeholder="종목명 또는 코드 (예: 삼성전자)"><button type="submit">타임라인 보기</button><datalist id="home-hero-options">${stocks.map(s => `<option value="${e(s.name)}">${e(s.code)}</option>`).join('')}</datalist></form>
 <p class="home-hero__stats">${stats}</p>
-${SOURCES_HTML}
 <script type="application/json" id="home-hero-stocks">${JSON.stringify(stocks.map(s => [s.code, s.name])).replaceAll('<', '\\u003c')}</script>`;
 }
 function newsCount(dir, codes) {
