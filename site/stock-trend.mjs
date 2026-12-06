@@ -39,6 +39,7 @@ if (root) {
   const gapPath = root.querySelector('.trend-chart__gap');
   const DAY = 86400000, GAP_DAYS = 10;
   function render() {
+    plot.classList.toggle('is-dense', ranges[range] > 120); // 1년: 점을 작게, 숫자는 숨김
     const days = ranges[range], end = Date.parse(prices.at(-1)[0]), from = end - days * DAY;
     let start = prices.findIndex(p => Date.parse(p[0]) >= from);
     if (start < 0) start = 0;

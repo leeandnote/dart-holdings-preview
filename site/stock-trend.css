@@ -153,3 +153,8 @@
 @media(max-width:640px){.stocks-list a{grid-template-columns:36px 1fr auto}.stocks-list__event{grid-column:2/-1}}
 .stock-badge.has-logo{background:transparent;border-radius:999px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(17,20,24,.06)}.stock-badge.has-logo img{display:block;width:100%;height:100%}
 .trend-list__rows{position:relative;max-height:560px;overflow-y:auto;overscroll-behavior:contain}
+/* 1년 보기: 점이 선을 덮지 않게 작게, 건수 숫자는 숨기고 선택·마우스 올림 때만 크게 */
+.trend-chart__plot.is-dense .trend-mark,.trend-chart__plot.is-dense .trend-mark.is-multi{width:9px;height:9px;border-width:1.5px;box-shadow:0 0 0 1.5px #fff;font-size:0;color:transparent}
+.trend-chart__plot.is-dense .trend-mark.is-multi{width:11px;height:11px}
+.trend-chart__plot.is-dense .trend-mark.is-selected,.trend-chart__plot.is-dense .trend-mark.is-hover{width:20px;height:20px;font-size:10px;color:#fff;z-index:3}
+.trend-chart__plot.is-dense .trend-mark{--lift:calc(var(--stack,0) * -10px)}
