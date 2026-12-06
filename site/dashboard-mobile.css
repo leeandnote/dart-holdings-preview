@@ -1,26 +1,34 @@
-/* 공시 대시보드 모바일: 카드는 핵심 세 줄만, 누르면 펼침 / 큐레이션 줄이기 / 설명 접기 */
+/* 공시 대시보드 모바일: 5%·임원은 한 줄 표, 대형수주 카드는 누르면 펼침 / 큐레이션 줄이기 / 설명 접기 */
 @media (max-width:760px){
-  /* 5%·임원 카드 */
-  .holdingCard.holdingCardStack{position:relative;padding:12px 14px 28px!important;cursor:pointer}
-  .holdingCard .holdingMainLine{padding:0!important;margin:0!important}
-  .holdingCard .holdingMainLine{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:none!important;grid-template-areas:"stock change" "reporter reporter" "reason reason" "rcept rcept"!important;gap:8px 12px!important;align-items:center}
-  .holdingCard.is-open .holdingMainLine{grid-template-areas:"stock change" "reporter reporter" "reason reason" "rcept rcept" "obligation obligation" "trend trend" "event current" "trade delta"!important}
-  .holdingCard [data-col="obligationDate"]{grid-area:obligation!important}.holdingCard [data-col="trend3m"]{grid-area:trend!important}.holdingCard [data-col="eventClose"]{grid-area:event!important}.holdingCard [data-col="currentClose"]{grid-area:current!important}.holdingCard [data-col="tradeValue"]{grid-area:trade!important}.holdingCard [data-col="delta"]{grid-area:delta!important}.holdingCard .holdingMainLine [data-col="priceGap"]{display:none!important}
-  .holdingCard .holdingMainLine>*{min-width:0;margin:0!important;padding:0!important;border:0!important;text-align:left!important}
-  .holdingCard .scanStock{grid-area:stock!important}
-  .holdingCard .scanStock .stockButton{width:auto!important;min-width:0}
-  .holdingCard [data-col="shareChange"]{grid-area:change!important;text-align:right!important}
-  .holdingCard [data-col="shareChange"] strong{font-size:16px}
-  .holdingCard [data-col="reporter"]{grid-area:reporter!important;display:flex!important;align-items:center;gap:6px;overflow:hidden;white-space:nowrap}
-  .holdingCard [data-col="reason"]{grid-area:reason!important;display:flex!important;gap:6px;align-items:baseline;overflow:hidden;white-space:nowrap}
-  .holdingCard [data-col="reason"] em{overflow:hidden;text-overflow:ellipsis}
-  .holdingCard [data-col="rcept"]{grid-area:rcept!important;display:flex!important;gap:6px;align-items:baseline;justify-content:flex-start}
-  .holdingCard .holdingMainLine .fieldLabel{display:inline-block!important;flex:none;margin:0 6px 0 0!important;color:#8A9099!important;font-size:11px!important;font-weight:600!important;letter-spacing:0!important;white-space:nowrap}
-  .holdingCard [data-col="shareChange"] .fieldLabel{display:block!important;margin:0 0 2px!important}
-  .holdingCard.is-open .holdingMainLine>.scanField:not([data-col="shareChange"]):not([data-col="reporter"]):not([data-col="reason"]):not([data-col="rcept"]) .fieldLabel{display:block!important;margin:0 0 3px!important}
-  .holdingCard:not(.is-open) .holdingMainLine>.scanField:not([data-col="shareChange"]):not([data-col="reporter"]):not([data-col="reason"]):not([data-col="rcept"]){display:none!important}
-  .holdingCard.is-open .holdingMainLine>.scanField:not([data-col="shareChange"]):not([data-col="reporter"]):not([data-col="reason"]):not([data-col="rcept"]){padding-top:8px!important;border-top:1px solid #ECEEF1!important}
-  .holdingCard .holdingDetailLine{display:none!important}
+  /* 5%·임원: 투자판단처럼 한 줄 표 + 옆으로 스크롤, 종목 칸 고정 */
+  .holdingsCards{display:block!important;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #E4E7EB;border-radius:12px;background:#fff;gap:0!important;padding:0!important}
+  .holdingsCards>.holdingHeader,.holdingsCards>.holdingCard .holdingMainLine{display:flex!important;width:max-content!important;min-width:100%;grid-template-columns:none!important;grid-template-areas:none!important;gap:0!important;margin:0!important;padding:0!important}
+  .holdingsCards>.holdingHeader{position:static!important;background:#111827!important;border:0!important;border-radius:0!important}
+  .holdingsCards>.holdingHeader>*{flex:none;display:flex!important;flex-direction:column;justify-content:center;align-items:center;padding:10px 8px!important;color:#fff!important;font-size:12px!important;font-weight:700;text-align:center;border:0!important;background:transparent!important;white-space:nowrap}
+  .holdingsCards>.holdingHeader>* small{font-size:10px;opacity:.7;font-weight:500}
+  .holdingsCards>.holdingCard{display:block!important;margin:0!important;padding:0!important;border:0!important;border-bottom:1px solid #ECEEF1!important;border-radius:0!important;box-shadow:none!important;background:#fff!important;width:max-content;min-width:100%}
+  .holdingsCards>.holdingCard .holdingDetailLine{display:none!important}
+  .holdingsCards>.holdingCard .holdingMainLine>*{flex:none;display:flex!important;flex-direction:column;justify-content:center;align-items:center;gap:2px;padding:10px 8px!important;margin:0!important;border:0!important;text-align:center!important;min-width:0;overflow:hidden;font-size:13px}
+  .holdingsCards>.holdingCard .holdingMainLine .fieldLabel{display:none!important}
+  .holdingsCards>.holdingCard .holdingMainLine>* :is(strong,em){display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .holdingsCards>.holdingCard .holdingMainLine>* em{font-size:11px;font-style:normal;color:#6B7280}
+  /* 칸 순서·너비: 종목 | 직전→이번 | 주주/제출인 | 보고사유 | 접수일 | 보고의무발생일 | 종가 2개 | 금액 | 주식수 */
+  .holdingHeader>:nth-child(1),.holdingMainLine>.scanStock{order:0;width:150px;position:sticky!important;left:0;z-index:1;flex-direction:row!important;justify-content:flex-start!important;gap:8px!important;text-align:left!important}
+  .holdingHeader>:nth-child(1){background:#111827!important}
+  .holdingMainLine>.scanStock{background:#fff!important;box-shadow:1px 0 0 #ECEEF1}
+  .holdingMainLine>.scanStock .stockButton{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+  .holdingMainLine>.scanStock .subText{display:block;font-size:11px}
+  .holdingHeader>:nth-child(5),.holdingMainLine>[data-col="shareChange"]{order:1;width:124px}
+  .holdingHeader>:nth-child(4),.holdingMainLine>[data-col="reporter"]{order:2;width:132px}
+  .holdingHeader>:nth-child(7),.holdingMainLine>[data-col="reason"]{order:3;width:150px}
+  .holdingHeader>:nth-child(3),.holdingMainLine>[data-col="rcept"]{order:4;width:92px}
+  .holdingHeader>:nth-child(2),.holdingMainLine>[data-col="obligationDate"]{order:5;width:100px}
+  .holdingHeader>:nth-child(8),.holdingMainLine>[data-col="eventClose"]{order:6;width:110px}
+  .holdingHeader>:nth-child(9),.holdingMainLine>[data-col="currentClose"]{order:7;width:96px}
+  .holdingHeader>:nth-child(11),.holdingMainLine>[data-col="tradeValue"]{order:8;width:96px}
+  .holdingHeader>:nth-child(12),.holdingMainLine>[data-col="delta"]{order:9;width:110px}
+  .holdingsCards>.holdingHeader>:is(:nth-child(6),:nth-child(10)),.holdingsCards>.holdingCard .holdingMainLine>:is([data-col="trend3m"],[data-col="priceGap"]){display:none!important}
+  .holdingsCards>.holdingCard,.holdingsCards>.holdingCard .holdingMainLine{overflow:visible!important;width:max-content!important;max-width:none!important}
   /* 대형수주 카드 */
   .contractMobileCard{position:relative;padding-bottom:30px!important;cursor:pointer}
   .contractMobileCard .contractMobileBody{gap:6px!important}
@@ -28,8 +36,8 @@
   .contractMobileCard:not(.is-open) .contractMobileParty strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .contractMobileCard:not(.is-open) .contractMobileParty em{display:none}
   /* 펼치기 표시 */
-  .holdingCard.holdingCardStack::after,.contractMobileCard::after{content:'자세히 ▾';position:absolute;right:14px;bottom:8px;color:#8A9099;font-size:12px;font-weight:600}
-  .holdingCard.holdingCardStack.is-open::after,.contractMobileCard.is-open::after{content:'접기 ▴'}
+  .contractMobileCard::after{content:'자세히 ▾';position:absolute;right:14px;bottom:8px;color:#8A9099;font-size:12px;font-weight:600}
+  .contractMobileCard.is-open::after{content:'접기 ▴'}
   /* 핵심 변동 큐레이션: 각 칸 상위 3개, 옆으로 넘김 */
   .topRankings .rankList>*:nth-child(n+4),.topRankings ol>li:nth-child(n+4),.topRankings .rankItem:nth-child(n+4){display:none!important}
   /* 아래 설명 글은 제목만, 눌러서 펼침 */

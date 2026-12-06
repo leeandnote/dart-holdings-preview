@@ -4,7 +4,7 @@
   document.addEventListener('click', ev => {
     if (!mobile()) return;
     if (ev.target.closest('a, button, select, input, label')) return;
-    const card = ev.target.closest('.holdingCard.holdingCardStack, .contractMobileCard');
+    const card = ev.target.closest('.contractMobileCard');
     if (card) { card.classList.toggle('is-open'); return; }
     const head = ev.target.closest('.infoEssay .dm-fold > h2, .infoEssay .dm-fold > h3');
     if (head) head.parentElement.classList.toggle('is-open');
