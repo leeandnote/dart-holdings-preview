@@ -6,7 +6,7 @@ import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 import {trendUniverse, stockBadge, useLogos, readPrices, trendEvents, loadTrendContext, computeReaction, PRIORITY, newsByDay, NEWS_COLOR, timePath} from './stock_trend.mjs';
 
-export const TOUR_VERSION = '20261206f';
+export const TOUR_VERSION = '20261206g';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const dot = d => String(d).replace(/^(\d{4})-?(\d{2})-?(\d{2})$/, '$1.$2.$3');
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
@@ -104,7 +104,7 @@ export function heroHtml({stocks = [], disclosures = 0, news = 0, updatedAt = nu
   return `<p class="home-hero__slogan">DISCLOSURES &amp; NEWS, ON ONE CHART</p>
 <h1 class="home-hero__title">종목에 무슨 일이 있었는지,<br><u>차트 위에서</u> 한눈에</h1>
 <p class="home-hero__sub">DART 공시와 그날의 뉴스를 코스피·코스닥 주요 종목의 주가 차트 위에 날짜별로 올렸습니다.<br>지분 변동부터 수주, 실적, 임원 매매까지 어느 날 무슨 일이 있었는지 한 화면에서 확인하세요.</p>
-<form class="home-hero__search" action="/search/" method="get" role="search"><label class="home-hero__sr" for="home-hero-q">종목명 또는 종목코드</label><input id="home-hero-q" name="q" type="search" list="home-hero-options" required maxlength="40" autocomplete="off" placeholder="종목명 또는 코드 (예: 삼성전자)"><button type="submit">타임라인 보기</button><datalist id="home-hero-options">${stocks.map(s => `<option value="${e(s.name)}">${e(s.code)}</option>`).join('')}</datalist></form>
+<form class="home-hero__search" action="/search/" method="get" role="search"><label class="home-hero__sr" for="home-hero-q">종목명 또는 종목코드</label><input id="home-hero-q" name="q" type="search" list="home-hero-options" required maxlength="40" autocomplete="off" placeholder="종목명·코드 (예: 삼성전자)"><button type="submit">타임라인 보기</button><datalist id="home-hero-options">${stocks.map(s => `<option value="${e(s.name)}">${e(s.code)}</option>`).join('')}</datalist></form>
 <p class="home-hero__stats">${stats}</p>
 <script type="application/json" id="home-hero-stocks">${JSON.stringify(stocks.map(s => [s.code, s.name])).replaceAll('<', '\\u003c')}</script>`;
 }

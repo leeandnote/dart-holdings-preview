@@ -149,3 +149,29 @@ body.hd-home{background:#F6F7F9;overflow-x:clip}
   .hd-home .home-column .report-preview{grid-template-columns:1fr}
 }
 
+/* 한글 줄바꿈: 단어 중간에서 끊지 않기 */
+body.hd-home main{word-break:keep-all;overflow-wrap:break-word}
+body.hd-home main :is(h1,h2,h3){text-wrap:balance}
+body.hd-home main p{text-wrap:pretty}
+#report-top>.home-hero__sub{text-wrap:balance}
+@media (max-width:700px){
+  .hd-home #report-top>.home-hero__slogan{gap:8px;font-size:11px;letter-spacing:.1em;white-space:nowrap}
+  .hd-home #report-top>.home-hero__slogan::before,.hd-home #report-top>.home-hero__slogan::after{width:14px}
+  .hd-home #report-top>h1.home-hero__title{font-size:29px;margin-top:14px}
+  #report-top>.home-hero__sub{font-size:14px;line-height:1.65;margin-top:14px}
+  #report-top>.home-hero__stats{gap:4px 8px;font-size:13px}
+  .home-hero__stats b{font-size:15px}
+  .home-hero__stats>i:nth-of-type(3){display:none}
+  .home-hero__stats .home-hero__updated{flex-basis:100%;justify-content:center;font-size:12px}
+  .home-hero__search input{font-size:15px}
+  .hd-home .home-column>section>h2,.hd-home .home-column :is(.hd-section-heading,.rn-section-heading) h2,.hd-home .home-column .rn-home-faq h2{font-size:20px!important;line-height:1.35!important}
+  .hd-home .home-column .rn-home-faq summary{font-size:15px}
+  .hd-home .home-subscribe{flex-wrap:wrap;gap:12px 14px}
+  .hd-home .home-subscribe>p{flex:1 1 0!important;min-width:0}
+  .hd-home .home-subscribe>a{flex:1 1 100%!important;text-align:center;margin:0!important}
+  .hd-home .home-column .hd-section-heading,.hd-home .home-column .rn-section-heading{flex-direction:column;align-items:flex-start;gap:6px}
+  .home-tour__row.is-wide{grid-template-columns:84px minmax(0,1fr);gap:10px;padding:6px 10px}
+  .home-tour__row.is-wide b,.home-tour__row.is-wide>span:first-child{font-size:13px}
+  .home-tour__row.is-wide>span:last-child{font-size:13px;line-height:1.45}
+  .home-tour__row--head span{font-size:12px!important}
+}
