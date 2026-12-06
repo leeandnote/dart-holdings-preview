@@ -23,7 +23,7 @@ else if (tour) {
     const g = guides[k]; if (!g) return;
     const r = rowsOf[k][f];
     if (!r) { g.classList.remove('is-on'); return; }
-    g.style.left = r.dataset.x + '%'; g.style.setProperty('--y', r.dataset.y + '%'); g.classList.add('is-on');
+    g.style.left = r.dataset.x + '%'; g.style.setProperty('--y', r.dataset.y + '%'); g.classList.toggle('is-left', Number(r.dataset.x) > 60); const b = g.querySelector('b'); if (b) b.textContent = r.querySelector('b')?.textContent.slice(5) || ''; g.classList.add('is-on');
   }
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let step = 0, elapsed = 0, paused = reduced, visible = false, last = performance.now();

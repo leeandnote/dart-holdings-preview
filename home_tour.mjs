@@ -6,7 +6,7 @@ import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 import {trendUniverse, stockBadge, useLogos, readPrices, trendEvents, loadTrendContext, computeReaction, PRIORITY, newsByDay, NEWS_COLOR, timePath} from './stock_trend.mjs';
 
-export const TOUR_VERSION = '20261206h';
+export const TOUR_VERSION = '20261206i';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const dot = d => String(d).replace(/^(\d{4})-?(\d{2})-?(\d{2})$/, '$1.$2.$3');
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
@@ -133,7 +133,7 @@ export function tourHtml(steps) {
 ${single || slides ? '' : `<nav class="home-tour__views" aria-label="둘러보기 단계"><p>VIEWS</p>${steps.map((s, i) => `<button type="button" data-step="${i}" aria-pressed="${i === 0}">${s.code ? stockBadge(s.code, s.label, 'stock-badge home-tour__badge') : `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icon[s.key]}"/></svg>`}${e(s.label)}</button>`).join('')}</nav>`}
 <div class="home-tour__panels">${steps.map((s, i) => `<div class="home-tour__panel" data-panel="${i}"${i ? ' hidden' : ''}>
 <div class="home-tour__head"><strong>${e(s.head)}</strong><span class="home-tour__live">LIVE</span><small>${e(s.sub)}</small></div>
-${s.spark ? `<div class="home-tour__chart"><svg class="home-tour__spark" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"><path class="area" d="${s.sparkArea}"/><path d="${s.spark}"/><path class="gap" d="${s.sparkGaps}"/></svg><span class="home-tour__sweep" aria-hidden="true"></span><span class="home-tour__guide" aria-hidden="true"></span>${(s.dots || []).map((d, k) => `<i class="home-tour__dot${d.n > 1 ? ' is-multi' : ''}" style="--ev:${d.color};left:${d.x}%;top:${d.y}%;--k:${k};--x:${d.x}">${d.n > 1 ? (d.n > 9 ? '9+' : d.n) : ''}</i>`).join('')}</div>` : ''}
+${s.spark ? `<div class="home-tour__chart"><svg class="home-tour__spark" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"><path class="area" d="${s.sparkArea}"/><path d="${s.spark}"/><path class="gap" d="${s.sparkGaps}"/></svg><span class="home-tour__sweep" aria-hidden="true"></span><span class="home-tour__guide" aria-hidden="true"><b></b></span>${(s.dots || []).map((d, k) => `<i class="home-tour__dot${d.n > 1 ? ' is-multi' : ''}" style="--ev:${d.color};left:${d.x}%;top:${d.y}%;--k:${k};--x:${d.x}">${d.n > 1 ? (d.n > 9 ? '9+' : d.n) : ''}</i>`).join('')}</div>` : ''}
 <div class="home-tour__table"><div class="home-tour__row home-tour__row--head"><span>${s.rows[0]?.wide ? '날짜' : '종목'}</span><span>${e(s.col)}</span></div>
 ${s.rows.map((r, k) => `<a class="home-tour__row${r.wide ? ' is-wide' : ''}" href="${e(s.href)}" style="--k:${k}"${r.at ? ` data-x="${r.at.x}" data-y="${r.at.y}"` : ''}><span><b>${e(r.name)}</b>${r.meta ? `<small>${e(r.meta)}</small>` : ''}</span><span class="${r.tone > 0 ? 'is-up' : r.tone < 0 ? 'is-down' : ''}">${e(r.value)}</span></a>`).join('')}
 </div></div>`).join('')}</div>
