@@ -6,7 +6,7 @@ import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 import {trendUniverse, stockBadge, readPrices, trendEvents, loadTrendContext, computeReaction, PRIORITY, newsByDay, NEWS_COLOR, timePath} from './stock_trend.mjs';
 
-export const TOUR_VERSION = '20261206a';
+export const TOUR_VERSION = '20261206b';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const dot = d => String(d).replace(/^(\d{4})-?(\d{2})-?(\d{2})$/, '$1.$2.$3');
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
@@ -94,12 +94,11 @@ export const HERO_LINKS = [['/stocks/', '차트 타임라인'], ['/5percent', '5
 export function heroHtml({stocks = [], disclosures = 0, news = 0}) {
   const n = v => Number(v).toLocaleString('ko-KR');
   const stats = [stocks.length ? `<span><b>${n(stocks.length)}</b>종목</span>` : '', disclosures ? `<span data-stat="disclosures" data-count="${disclosures}"><b>${n(disclosures)}</b>건 공시</span>` : '', news ? `<span><b>${n(news)}</b>건 뉴스</span>` : '', '<span>매일 업데이트</span>'].filter(Boolean).join('<i aria-hidden="true">·</i>');
-  return `<p class="hd-eyebrow">LEE&amp;NOTE / CHART TIMELINE</p>
+  return `<p class="home-hero__slogan">EVERY DISCLOSURE, ON THE CHART</p>
 <h1 class="home-hero__title">종목에 무슨 일이 있었는지,<br><u>차트 위에서</u> 한눈에</h1>
 <p class="home-hero__sub">코스피·코스닥 주요 종목의 주가 차트 위에 공시와 뉴스를 날짜별로 올렸습니다.</p>
 <form class="home-hero__search" action="/search/" method="get" role="search"><label class="home-hero__sr" for="home-hero-q">종목명 또는 종목코드</label><input id="home-hero-q" name="q" type="search" list="home-hero-options" required maxlength="40" autocomplete="off" placeholder="종목명 또는 코드 (예: 삼성전자)"><button type="submit">타임라인 보기</button><datalist id="home-hero-options">${stocks.map(s => `<option value="${e(s.name)}">${e(s.code)}</option>`).join('')}</datalist></form>
 <p class="home-hero__stats">${stats}</p>
-<nav class="home-hero__links" aria-label="콘텐츠 바로가기">${HERO_LINKS.map(([href, t]) => `<a href="${href}">${t}</a>`).join('')}</nav>
 <script type="application/json" id="home-hero-stocks">${JSON.stringify(stocks.map(s => [s.code, s.name])).replaceAll('<', '\\u003c')}</script>`;
 }
 function newsCount(dir, codes) {

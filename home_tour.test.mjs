@@ -57,7 +57,8 @@ test('hero becomes the timeline entrance: headline, search, stats, content links
     assert.doesNotMatch(html, /공시를 데이터로/);
     assert.match(html, /<b>8,779<\/b>건 공시/);
     assert.equal((html.match(/class="home-hero__search"/g) || []).length, 1);
-    assert.match(html, /href="\/stocks\/">차트 타임라인/);
+    assert.match(html, /home-hero__slogan">EVERY DISCLOSURE, ON THE CHART/);
+    assert.doesNotMatch(html, /home-hero__links/);
     assert.doesNotMatch(html, /report-question-data/);
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });
