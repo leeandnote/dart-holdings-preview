@@ -36,7 +36,9 @@
 .home-tour__row--head{min-height:0;padding-bottom:8px;border-bottom:1px solid #ECEEF1;border-radius:0;font-size:12px;font-weight:700;color:var(--sub)}
 .home-tour__row--head span:last-child,.home-tour__row>span:last-child{text-align:right}
 .home-tour__row.is-wide>span:last-child{text-align:left;font-family:inherit;font-size:14px;font-weight:600}
-.home-tour__row:first-of-type:not(.home-tour__row--head){background:#FFF4EE}
+.home-tour__row:not(.home-tour__row--head){transition:background .35s ease}
+.home-tour__row.is-focus{background:#FFF4EE}
+@media(prefers-reduced-motion:reduce){.home-tour__row:first-of-type:not(.home-tour__row--head){background:#FFF4EE}}
 a.home-tour__row:hover{background:#F7F8FA}
 .home-tour__row>span:first-child{display:flex;flex-direction:column;gap:2px;min-width:0}
 .home-tour__row b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -104,3 +106,16 @@ a.home-tour__row:hover{background:#F7F8FA}
 .stock-badge{display:inline-flex;align-items:center;justify-content:center;background:var(--badge,#495057);color:#fff;font-weight:800}
 .stock-badge.has-logo{background:transparent;overflow:hidden}.stock-badge.has-logo img{display:block;width:100%;height:100%}
 .home-tour--slides .home-tour__panels{flex:1;min-width:0}
+
+/* 차트 애니메이션: 선을 따라가는 주황 세로선, 점이 뜰 때 한 번 퍼지는 원, 목록과 함께 날짜를 짚는 점선 */
+.home-tour__sweep{position:absolute;top:-6px;bottom:0;left:0;width:2px;margin-left:-1px;background:#E8430A;border-radius:2px;opacity:0;pointer-events:none}
+.home-tour__panel.is-in .home-tour__sweep{animation:home-tour-sweep 1.5s cubic-bezier(.3,.6,.2,1) both}
+@keyframes home-tour-sweep{0%{left:0;opacity:.85}90%{left:100%;opacity:.85}100%{left:100%;opacity:0}}
+.home-tour__dot::after{content:'';position:absolute;inset:-3px;border-radius:999px;border:2px solid var(--ev);opacity:0;pointer-events:none}
+.home-tour__panel.is-in .home-tour__dot::after{animation:home-tour-ring .9s ease-out both;animation-delay:calc(var(--x,0) * 14ms + 260ms)}
+@keyframes home-tour-ring{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+.home-tour__guide{position:absolute;top:-6px;bottom:0;left:0;width:0;border-left:1.5px dashed rgba(232,67,10,.65);opacity:0;transition:left .55s cubic-bezier(.3,.6,.2,1),opacity .3s;pointer-events:none}
+.home-tour__guide.is-on{opacity:1}
+.home-tour__guide::before{content:'';position:absolute;left:-10px;top:var(--y,50%);width:20px;height:20px;margin-top:-10px;border-radius:999px;background:rgba(232,67,10,.14);transition:top .55s cubic-bezier(.3,.6,.2,1)}
+.home-tour__guide::after{content:'';position:absolute;left:-8px;top:var(--y,50%);width:16px;height:16px;margin-top:-8px;border-radius:999px;border:2px solid #E8430A;animation:home-tour-ring 1.4s ease-out infinite;transition:top .55s cubic-bezier(.3,.6,.2,1)}
+@media(prefers-reduced-motion:reduce){.home-tour__sweep,.home-tour__guide{display:none}.home-tour__panel.is-in .home-tour__dot::after{animation:none}}

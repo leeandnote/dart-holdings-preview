@@ -6,7 +6,7 @@ import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 import {trendUniverse, stockBadge, useLogos, readPrices, trendEvents, loadTrendContext, computeReaction, PRIORITY, newsByDay, NEWS_COLOR, timePath} from './stock_trend.mjs';
 
-export const TOUR_VERSION = '20261206g';
+export const TOUR_VERSION = '20261206h';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const dot = d => String(d).replace(/^(\d{4})-?(\d{2})-?(\d{2})$/, '$1.$2.$3');
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
@@ -36,7 +36,9 @@ function trendStep(dir, code, name, daily) {
   const X = i => g.X(i + g.start), Y = v => g.Y(v);
   // 날짜별로 묶어 점 하나 (색은 우선순위가 높은 유형)
   const days = new Map();
-  const add = (date, type, color) => { const r = computeReaction(prices, date); if (!r) return; const i = Math.min(r.baseIdx + 1, prices.length - 1) - off; if (i < 0) return; if (!days.has(i)) days.set(i, []); days.get(i).push({type, color}); };
+  const dayIdx = date => { const r = computeReaction(prices, date); if (!r) return -1; return Math.min(r.baseIdx + 1, prices.length - 1) - off; };
+  const pos = i => (i < 0 ? null : {x: (X(i) / 10).toFixed(2), y: ((Y(keep[i].close) / 160) * 100).toFixed(2)});
+  const add = (date, type, color) => { const i = dayIdx(date); if (i < 0) return; if (!days.has(i)) days.set(i, []); days.get(i).push({type, color}); };
   events.forEach(ev => add(ev.date, ev.type, ev.color));
   for (const [day] of newsByDay(ctx.news)) add(day, '뉴스', NEWS_COLOR);
   const dots = [...days].map(([i, list]) => { list.sort((a, b) => PRIORITY.indexOf(a.type) - PRIORITY.indexOf(b.type)); return {x: (X(i) / 10).toFixed(2), y: ((Y(keep[i].close) / 160) * 100).toFixed(2), color: list[0].color, n: list.length}; });
@@ -44,7 +46,7 @@ function trendStep(dir, code, name, daily) {
   const last = prices.at(-1), chg = prices.length > 1 ? last.close / prices.at(-2).close - 1 : 0;
   return {key: 'trend', code, label: name, href: `/stock/${code}/#trend`, head: `${name} 차트 타임라인`, sub: `${Math.round(last.close).toLocaleString('ko-KR')}원 ${chg >= 0 ? '+' : ''}${(chg * 100).toFixed(1)}% · 최근 3개월 · 이벤트 ${days.size}일`, col: '그날 무슨 일이',
     title: '차트 위 어느 날, 무슨 공시와 뉴스가 있었나', desc: '주가 차트에 공시와 뉴스를 점으로 올려, 언제 무슨 일이 있었는지 한눈에 봐요.', spark: g.solid, sparkGaps: g.gaps, sparkArea: g.area, dots,
-    rows: recent.map(ev => ({name: dot(ev.date), meta: '', value: ev.summary, tone: 0, wide: true}))};
+    rows: recent.map(ev => ({name: dot(ev.date), meta: '', value: ev.summary, tone: 0, wide: true, at: pos(dayIdx(ev.date))}))};
 }
 
 export function tourSteps(dir) {
@@ -131,9 +133,9 @@ export function tourHtml(steps) {
 ${single || slides ? '' : `<nav class="home-tour__views" aria-label="둘러보기 단계"><p>VIEWS</p>${steps.map((s, i) => `<button type="button" data-step="${i}" aria-pressed="${i === 0}">${s.code ? stockBadge(s.code, s.label, 'stock-badge home-tour__badge') : `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icon[s.key]}"/></svg>`}${e(s.label)}</button>`).join('')}</nav>`}
 <div class="home-tour__panels">${steps.map((s, i) => `<div class="home-tour__panel" data-panel="${i}"${i ? ' hidden' : ''}>
 <div class="home-tour__head"><strong>${e(s.head)}</strong><span class="home-tour__live">LIVE</span><small>${e(s.sub)}</small></div>
-${s.spark ? `<div class="home-tour__chart"><svg class="home-tour__spark" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"><path class="area" d="${s.sparkArea}"/><path d="${s.spark}"/><path class="gap" d="${s.sparkGaps}"/></svg>${(s.dots || []).map((d, k) => `<i class="home-tour__dot${d.n > 1 ? ' is-multi' : ''}" style="--ev:${d.color};left:${d.x}%;top:${d.y}%;--k:${k};--x:${d.x}">${d.n > 1 ? (d.n > 9 ? '9+' : d.n) : ''}</i>`).join('')}</div>` : ''}
+${s.spark ? `<div class="home-tour__chart"><svg class="home-tour__spark" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"><path class="area" d="${s.sparkArea}"/><path d="${s.spark}"/><path class="gap" d="${s.sparkGaps}"/></svg><span class="home-tour__sweep" aria-hidden="true"></span><span class="home-tour__guide" aria-hidden="true"></span>${(s.dots || []).map((d, k) => `<i class="home-tour__dot${d.n > 1 ? ' is-multi' : ''}" style="--ev:${d.color};left:${d.x}%;top:${d.y}%;--k:${k};--x:${d.x}">${d.n > 1 ? (d.n > 9 ? '9+' : d.n) : ''}</i>`).join('')}</div>` : ''}
 <div class="home-tour__table"><div class="home-tour__row home-tour__row--head"><span>${s.rows[0]?.wide ? '날짜' : '종목'}</span><span>${e(s.col)}</span></div>
-${s.rows.map((r, k) => `<a class="home-tour__row${r.wide ? ' is-wide' : ''}" href="${e(s.href)}" style="--k:${k}"><span><b>${e(r.name)}</b>${r.meta ? `<small>${e(r.meta)}</small>` : ''}</span><span class="${r.tone > 0 ? 'is-up' : r.tone < 0 ? 'is-down' : ''}">${e(r.value)}</span></a>`).join('')}
+${s.rows.map((r, k) => `<a class="home-tour__row${r.wide ? ' is-wide' : ''}" href="${e(s.href)}" style="--k:${k}"${r.at ? ` data-x="${r.at.x}" data-y="${r.at.y}"` : ''}><span><b>${e(r.name)}</b>${r.meta ? `<small>${e(r.meta)}</small>` : ''}</span><span class="${r.tone > 0 ? 'is-up' : r.tone < 0 ? 'is-down' : ''}">${e(r.value)}</span></a>`).join('')}
 </div></div>`).join('')}</div>
 </div>
 ${single ? '' : `<div class="home-tour__progress" aria-hidden="true">${steps.map((_, i) => `<i data-seg="${i}"><b></b></i>`).join('')}</div>`}

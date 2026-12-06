@@ -10,7 +10,21 @@ else if (tour) {
   const segs = [...tour.querySelectorAll('[data-seg] b')];
   const count = tour.querySelector('.home-tour__count b');
   const pauseBtn = tour.querySelector('.home-tour__pause');
-  const DURATION = 5000, n = panels.length;
+  // 선 그리기(약 2초) 뒤 아래 목록을 한 줄씩 짚으며 차트의 그날 위치를 점선으로 표시
+  const DRAW = 2000, FOCUS = 1700;
+  const rowsOf = panels.map(p => [...p.querySelectorAll('.home-tour__row[data-x]')]);
+  const guides = panels.map(p => p.querySelector('.home-tour__guide'));
+  const durOf = k => Math.max(5000, DRAW + rowsOf[k].length * FOCUS + 300);
+  const n = panels.length;
+  let focused = -2;
+  function focus(k, f) {
+    if (f === focused) return; focused = f;
+    rowsOf[k].forEach((r, j) => r.classList.toggle('is-focus', j === f));
+    const g = guides[k]; if (!g) return;
+    const r = rowsOf[k][f];
+    if (!r) { g.classList.remove('is-on'); return; }
+    g.style.left = r.dataset.x + '%'; g.style.setProperty('--y', r.dataset.y + '%'); g.classList.add('is-on');
+  }
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let step = 0, elapsed = 0, paused = reduced, visible = false, last = performance.now();
 
@@ -21,6 +35,7 @@ else if (tour) {
     panels[step].classList.remove('is-in'); void panels[step].offsetWidth; panels[step].classList.add('is-in');
     segs.forEach((s, k) => { s.style.width = k < step ? '100%' : '0%'; });
     count.textContent = String(step + 1).padStart(2, '0');
+    rowsOf.flat().forEach(r => r.classList.remove('is-focus')); guides.forEach(g => g?.classList.remove('is-on')); focused = -1;
   }
   function setPaused(p) {
     paused = p;
@@ -31,8 +46,10 @@ else if (tour) {
     const dt = now - last; last = now;
     if (!paused && visible) {
       elapsed += dt;
-      segs[step].style.width = Math.min(100, (elapsed / DURATION) * 100) + '%';
-      if (elapsed >= DURATION) show(step + 1);
+      const D = durOf(step);
+      segs[step].style.width = Math.min(100, (elapsed / D) * 100) + '%';
+      focus(step, elapsed < DRAW ? -1 : Math.min(rowsOf[step].length - 1, Math.floor((elapsed - DRAW) / FOCUS)));
+      if (elapsed >= D) show(step + 1);
     }
     requestAnimationFrame(tick);
   }
