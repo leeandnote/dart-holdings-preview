@@ -69,3 +69,10 @@ test('hero shows the last update time in KST and the price close date', async ()
   assert.match(html, /최종 업데이트 <time datetime="2026-12-06T08:58:00.000Z">2026\.12\.06 17:58<\/time> · 주가 12\.04 종가 기준/);
   assert.match(html, /DISCLOSURES &amp; NEWS, ON ONE CHART/);
 });
+
+test('hero lists data sources and infrastructure as plain text links', async () => {
+  const {heroHtml} = await import('./home_tour.mjs');
+  const html = heroHtml({stocks: []});
+  for (const t of ['DATA FROM', 'BUILT ON', 'https://dart.fss.or.kr', 'https://www.cloudflare.com', 'https://github.com', 'https://www.gabia.com']) assert.ok(html.includes(t), t);
+  assert.doesNotMatch(html.match(/<div class="home-sources"[\s\S]*?<\/div>/)[0], /<img/);
+});

@@ -95,3 +95,25 @@ a.home-tour__row:hover{background:#F7F8FA}
 .home-hero__updated i{width:7px;height:7px;border-radius:9px;background:#16A34A;box-shadow:0 0 0 3px rgba(22,163,74,.15)}
 .home-hero__updated time{font-family:Alata,sans-serif;color:#111418}
 #report-top>.home-hero__sub{max-width:720px}
+/* 타임라인 슬라이드: 선이 왼쪽에서 그려지고, 점은 선이 지나간 뒤 차례로 */
+.home-tour__panel.is-in .home-tour__spark{animation:home-tour-draw 1.5s cubic-bezier(.3,.6,.2,1) both}
+@keyframes home-tour-draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.home-tour__panel.is-in .home-tour__dot{animation-delay:calc(var(--x,0) * 14ms + 200ms)}
+.home-tour__badge{width:22px!important;height:22px!important;font-size:10px!important;border-radius:999px!important;flex:none}
+.home-tour__badge.has-logo{box-shadow:inset 0 0 0 1px rgba(17,20,24,.08)}
+.stock-badge{display:inline-flex;align-items:center;justify-content:center;background:var(--badge,#495057);color:#fff;font-weight:800}
+.stock-badge.has-logo{background:transparent;overflow:hidden}.stock-badge.has-logo img{display:block;width:100%;height:100%}
+/* 출처·인프라 한 줄 */
+.home-sources{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 22px;max-width:1040px;margin:26px auto 0;padding:16px 0 0;border-top:1px solid #ECEEF1}
+.home-sources__label{font-family:Alata,sans-serif;font-size:11px;letter-spacing:.16em;color:#8A9099}
+.home-sources>i{width:1px;height:16px;background:#D9DDE3}
+.hd-home .home-sources__item{display:inline-flex;align-items:baseline;gap:4px;color:#6B7280;font-size:16px;font-weight:800;letter-spacing:-.01em;text-decoration:none;filter:grayscale(1);opacity:.8;transition:opacity .15s,color .15s}
+.hd-home .home-sources__item:hover{opacity:1;color:#111418}
+.home-sources__item small{font-size:12px;font-weight:600}
+.home-sources__item b{font-weight:800}
+.home-sources__item.is-dart{font-family:Alata,sans-serif;font-weight:400;letter-spacing:.04em}
+.home-sources__item.is-naver{letter-spacing:.02em}
+.home-sources__item.is-yahoo{font-weight:800;font-style:italic;letter-spacing:-.03em}
+.home-sources__item.is-cf,.home-sources__item.is-gh{font-family:Alata,sans-serif;font-weight:400;font-size:18px}
+.home-sources__item.is-gabia{font-weight:700;font-size:18px;letter-spacing:-.02em}
+@media (max-width:700px){.home-sources{gap:8px 16px}.home-sources>i{display:none}.hd-home .home-sources__item{font-size:15px}}
