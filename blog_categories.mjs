@@ -1,4 +1,4 @@
-// 블로그를 세 카테고리로: 공시용어사전 · 위클리 공시 · 데일리 시황
+// 블로그를 세 카테고리로: 공시백과 · 위클리 공시 · 데일리 시황
 // 원고(시리즈)는 그대로 두고, 이미 만들어진 글 카드를 카테고리로 묶어 보여준다.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -8,20 +8,20 @@ import {series, pageHtml, writePage} from './note_series.mjs';
 import {moversData, pct} from './movers.mjs';
 
 export const CATEGORIES = {
-  dictionary: {name: '공시용어사전', eyebrow: 'DICTIONARY', url: '/blog/dictionary/', color: '#E8430A',
-    description: '공시 한 종류, 용어 하나, 제도 하나를 실제 공시 사례로 풀어 둔 사전입니다. 필요할 때 찾아 읽으세요.',
-    groups: [['disclosure', '공시 해부'], ['term', '용어 한 입'], ['policy', '제도 노트'], ['basics', '시장 기초']]},
+  dictionary: {name: '공시백과', eyebrow: 'ENCYCLOPEDIA', url: '/blog/encyclopedia/', color: '#E8430A',
+    description: '공시 규정과 용어, 제도와 공시 관련 정책 소식을 실제 공시 사례로 정리합니다. 필요할 때 찾아 읽으세요.',
+    groups: [['disclosure', '공시 해부'], ['term', '용어 한 입'], ['policy', '제도·정책']]},
   weekly: {name: '위클리 공시', eyebrow: 'WEEKLY', url: '/blog/weekly/', color: '#1F5BFF',
     description: '한 주 동안의 공시와 큰손의 지분 변화를 데이터로 정리합니다.',
     groups: [['weekly', '이번 주 공시'], ['investor', '큰손 노트'], ['calendar', '다음 주 캘린더']]},
   daily: {name: '데일리 시황', eyebrow: 'DAILY', url: '/daily/', color: '#0F766E',
-    description: '장이 끝난 뒤 그날 크게 움직인 종목, 뉴스, 공시를 사실 위주로 정리합니다.', groups: []},
+    description: '장이 끝난 뒤 그날 크게 움직인 종목, 뉴스, 공시를 사실 위주로 정리하고, 시장을 읽는 데 필요한 배경도 함께 다룹니다.', groups: [['basics', '시황 노트']]},
 };
 const BADGE_TO_SERIES = Object.fromEntries(Object.entries(series).map(([k, v]) => [v.badge, k]));
 export const categoryOf = key => Object.entries(CATEGORIES).find(([, c]) => c.groups.some(([g]) => g === key))?.[0] || null;
 export const seriesLabel = key => Object.values(CATEGORIES).flatMap(c => c.groups).find(([g]) => g === key)?.[1] || series[key]?.name || '';
 
-// 글 카드의 배지 "DISCLOSURE no.06" → "공시용어사전 · 공시 해부 no.06"
+// 글 카드의 배지 "DISCLOSURE no.06" → "공시백과 · 공시 해부 no.06"
 function relabel(card) {
   const b = card.querySelector('.rn-note-badge');
   if (!b || b.dataset.cat) return null;
@@ -70,7 +70,7 @@ export function applyBlogCategories(dir) {
   const {document: d} = parseHTML(fs.readFileSync(blog, 'utf8'));
   const grid = d.querySelector('.rn-series-grid, .rn-editor-grid');
   const cards = grid ? [...grid.querySelectorAll('article.rn-note-card')] : [];
-  const byCat = {dictionary: [], weekly: []};
+  const byCat = {dictionary: [], weekly: [], daily: []};
   for (const c of cards) { const r = relabel(c); if (r && byCat[r.cat]) byCat[r.cat].push({...r, html: c.outerHTML}); }
   const movers = moversData(dir);
   // 블로그 첫 화면: 카테고리마다 최신 3편, 데일리 시황은 지난 장 요약 + 데일리 목록
@@ -81,11 +81,11 @@ export function applyBlogCategories(dir) {
   const main = d.querySelector('main');
   const header = main?.querySelector('.rn-discovery-heading')?.outerHTML || '<header class="rn-discovery-heading"><p>INSIGHT</p><h1>공시로 읽는 시장 이야기</h1></header>';
   if (main) main.innerHTML = `${header}${tabsHtml('all')}${block('dictionary', byCat.dictionary)}${block('weekly', byCat.weekly)}
-<section class="bc-section" id="daily-notes" style="--cat:${CATEGORIES.daily.color}"><div class="bc-section__head"><h2><i></i>${CATEGORIES.daily.name}</h2><a href="/daily/">전체 보기 →</a></div><p>${CATEGORIES.daily.description}</p>${moversMiniHtml(movers)}${dailyList}${pager}</section>`;
+<section class="bc-section" id="daily-notes" style="--cat:${CATEGORIES.daily.color}"><div class="bc-section__head"><h2><i></i>${CATEGORIES.daily.name}</h2><a href="/daily/">전체 보기 →</a></div><p>${CATEGORIES.daily.description}</p>${moversMiniHtml(movers)}${byCat.daily.length ? `<h3 class="bc-sub">시황 노트<small>${byCat.daily.length}편</small></h3><div class="rn-editor-grid rn-series-grid">${byCat.daily.slice(0, 3).map(x => x.html).join('')}</div><h3 class="bc-sub">일별 공시 요약</h3>` : ''}${dailyList}${pager}</section>`;
   if (!d.head.innerHTML.includes('bc-section{')) d.head.insertAdjacentHTML('beforeend', CSS);
   fs.writeFileSync(blog, d.toString());
 
-  // 카테고리 페이지: 공시용어사전 · 위클리 공시
+  // 카테고리 페이지: 공시백과 · 위클리 공시
   for (const k of ['dictionary', 'weekly']) {
     const c = CATEGORIES[k], list = byCat[k];
     const subs = c.groups.map(([key, label]) => { const items = list.filter(x => x.key === key); return items.length ? `<h3 class="bc-sub">${label}<small>${items.length}편</small></h3><div class="rn-editor-grid rn-series-grid">${items.map(x => x.html).join('')}</div>` : ''; }).join('');
@@ -100,11 +100,12 @@ export function applyBlogCategories(dir) {
     const h1 = dd.querySelector('main h1');
     if (h1 && !dd.querySelector('.bc-movers')) {
       h1.textContent = '데일리 시황';
-      h1.insertAdjacentHTML('afterend', `<p class="bc-lead">${CATEGORIES.daily.description}</p>${tabsHtml('daily')}${moversMiniHtml(movers)}`);
+      h1.insertAdjacentHTML('afterend', `<p class="bc-lead">${CATEGORIES.daily.description}</p>${tabsHtml('daily')}${moversMiniHtml(movers)}${byCat.daily.length ? `<section class="bc-section"><h3 class="bc-sub">시황 노트<small>${byCat.daily.length}편</small></h3><div class="rn-editor-grid rn-series-grid">${byCat.daily.map(x => x.html).join('')}</div><h3 class="bc-sub">일별 공시 요약</h3></section>` : ''}`);
+      if (!dd.head.innerHTML.includes('/series.css')) dd.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="/series.css">');
       dd.title = dd.title.replace('데일리 노트', '데일리 시황');
       dd.head.insertAdjacentHTML('beforeend', CSS);
       fs.writeFileSync(dailyFile, dd.toString());
     }
   }
-  return {cards: cards.length, dictionary: byCat.dictionary.length, weekly: byCat.weekly.length};
+  return {cards: cards.length, dictionary: byCat.dictionary.length, weekly: byCat.weekly.length, daily: byCat.daily.length};
 }

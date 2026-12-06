@@ -9,7 +9,7 @@ const card = (badge, slug, title) => `<article class="rn-note-card"><a href="/bl
 
 test('series map to the three categories', () => {
   assert.equal(categoryOf('disclosure'), 'dictionary');
-  assert.equal(categoryOf('basics'), 'dictionary');
+  assert.equal(categoryOf('basics'), 'daily');
   assert.equal(categoryOf('investor'), 'weekly');
   assert.equal(categoryOf('weekly'), 'weekly');
 });
@@ -23,16 +23,17 @@ test('blog home: tabs, dictionary/weekly/daily sections, relabelled cards, categ
 <section id="daily-notes"><h2>데일리 노트</h2><ul class="rn-daily-list"><li><a href="/blog/5percent/x/">12.04 5%보고</a></li></ul><nav class="rn-pagination"><a href="/blog/">1</a></nav></section></main></body></html>`);
     fs.writeFileSync(path.join(dir, 'daily/index.html'), '<html><head><title>데일리 노트 | 리앤노트</title></head><body><main><header><h1>데일리 노트</h1></header></main></body></html>');
     const r = applyBlogCategories(dir);
-    assert.deepEqual([r.dictionary, r.weekly], [2, 1]);
+    assert.deepEqual([r.dictionary, r.weekly, r.daily], [1, 1, 1]);
     const html = fs.readFileSync(path.join(dir, 'blog/index.html'), 'utf8');
-    assert.match(html, /<a href="\/blog\/dictionary\/">공시용어사전<\/a><a href="\/blog\/weekly\/">위클리 공시<\/a><a href="\/daily\/">데일리 시황<\/a>/);
-    assert.match(html, /<b>공시용어사전<\/b> · 공시 해부 <span>no\.06<\/span>/);
+    assert.match(html, /<a href="\/blog\/encyclopedia\/">공시백과<\/a><a href="\/blog\/weekly\/">위클리 공시<\/a><a href="\/daily\/">데일리 시황<\/a>/);
+    assert.match(html, /<b>공시백과<\/b> · 공시 해부 <span>no\.06<\/span>/);
     assert.match(html, /<b>위클리 공시<\/b> · 큰손 노트/);
-    assert.match(html, /<b>공시용어사전<\/b> · 시장 기초/);
+    assert.match(html, /<b>데일리 시황<\/b> · 시황 노트/);
     assert.match(html, /rn-daily-list/); assert.match(html, /rn-editor-grid/);
     assert.doesNotMatch(html, /기초 노트|데일리 노트<\/h2>/);
-    const dict = fs.readFileSync(path.join(dir, 'blog/dictionary/index.html'), 'utf8');
-    assert.match(dict, /<h3 class="bc-sub">공시 해부<small>1편/); assert.match(dict, /<h3 class="bc-sub">시장 기초<small>1편/);
-    assert.match(fs.readFileSync(path.join(dir, 'daily/index.html'), 'utf8'), /<h1>데일리 시황<\/h1>/);
+    const dict = fs.readFileSync(path.join(dir, 'blog/encyclopedia/index.html'), 'utf8');
+    assert.match(dict, /<h3 class="bc-sub">공시 해부<small>1편/); assert.doesNotMatch(dict, /금리와 채권/);
+    const dl = fs.readFileSync(path.join(dir, 'daily/index.html'), 'utf8');
+    assert.match(dl, /<h1>데일리 시황<\/h1>/); assert.match(dl, /시황 노트<small>1편/); assert.match(dl, /금리와 채권/);
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });
