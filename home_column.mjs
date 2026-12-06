@@ -5,7 +5,7 @@ import path from 'node:path';
 import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 
-export const COLUMN_VERSION = '20261205d';
+export const COLUMN_VERSION = '20261206a';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
 const person = s => { const t = String(s || '').replace(/\s+/g, ' ').trim(); return /^[가-힣](\s[가-힣])+$/.test(t) ? t.replace(/\s/g, '') : t; };
@@ -67,29 +67,27 @@ const DOTS = [
   ['home-faq', '자주 묻는 질문', '.rn-home-faq'],
 ];
 
-// 공시 데이터 칸: "하루 접수 건수" 막대 + 평균선 + 첫날·마지막날 표시, 오늘 막대만 주황
-export function dataTileHtml({title, href, date, count, days = [], chips = []}) {
-  const n = v => Number(v).toLocaleString('ko-KR');
-  const prev = days.slice(0, -1), avg = prev.length ? prev.reduce((a, d) => a + d.count, 0) / prev.length : 0;
-  const diff = avg ? Math.round((count / avg - 1) * 100) : null;
-  const W = 300, H = 92, top = 16, base = 70, max = Math.max(1, ...days.map(d => d.count)), bw = days.length ? Math.min(18, (W - 8) / days.length - 6) : 0;
-  const x = i => 4 + (i + 0.5) * ((W - 8) / Math.max(1, days.length));
-  const y = v => base - (v / max) * (base - top);
-  const bars = days.map((d, i) => `<rect x="${(x(i) - bw / 2).toFixed(1)}" y="${y(d.count).toFixed(1)}" width="${bw.toFixed(1)}" height="${(base - y(d.count)).toFixed(1)}" rx="2" class="${i === days.length - 1 ? 'is-last' : ''}"><title>${e(d.label)} · ${n(d.count)}건</title></rect>`).join('');
-  const last = days.length - 1;
-  const chart = days.length > 1 ? `<figure class="data-tile__chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${e(title)} 최근 ${days.length}거래일 하루 접수 건수">${avg ? `<line x1="0" x2="${W}" y1="${y(avg).toFixed(1)}" y2="${y(avg).toFixed(1)}" class="avg"/><text x="0" y="${(y(avg) - 4).toFixed(1)}" class="avg-label">평균 ${n(Math.round(avg))}</text>` : ''}${bars}<line x1="0" x2="${W}" y1="${base}" y2="${base}" class="base"/><text x="${x(0).toFixed(1)}" y="${H - 4}" text-anchor="middle">${e(days[0].label)}</text><text x="${x(last).toFixed(1)}" y="${H - 4}" text-anchor="middle" class="is-last">${e(days[last].label)}</text></svg><figcaption>막대 하나 = 하루 접수 건수 · 최근 ${days.length}거래일</figcaption></figure>` : '';
-  return `<article class="data-tile"><h3><a href="${e(href)}">${e(title)} <span aria-hidden="true">→</span></a></h3>
-<p class="data-tile__num"><b>${n(count)}</b>건<span>${e(date)}</span></p>
-${diff === null ? '' : `<p class="data-tile__cmp">평소(하루 평균 ${n(Math.round(avg))}건)보다 <em class="${diff >= 0 ? 'up' : 'down'}">${diff >= 0 ? '+' : ''}${diff}%</em></p>`}
-${chart}
-${chips.length ? `<p class="data-tile__chips"><small>많이 나온 종목</small>${chips.map(c => c.href ? `<a href="${e(c.href)}">${e(c.name)}</a>` : `<span>${e(c.name)}</span>`).join('')}</p>` : ''}</article>`;
-}
-export function readDataTile(a) {
-  const link = a.querySelector('h3 a');
-  const days = [...a.querySelectorAll('.hd-trend-data li')].map(li => { const m = li.textContent.match(/(\d{1,2}\.\d{1,2})\D+([\d,]+)건/); return m ? {label: m[1], count: Number(m[2].replace(/,/g, ''))} : null; }).filter(Boolean);
-  const count = Number((a.querySelector('strong')?.childNodes[0]?.textContent || a.querySelector('strong')?.textContent || '0').replace(/[^\d]/g, '')) || 0;
-  return {title: (link?.textContent || '').replace(/→/g, '').trim(), href: link?.getAttribute('href') || '#', date: (a.querySelector('.hd-card-date')?.textContent || '').trim(), count, days,
-    chips: [...a.querySelectorAll('.rn-stock-chips a, .rn-stock-chips span')].slice(0, 3).map(c => ({name: c.textContent.trim(), href: c.getAttribute('href') || ''}))};
+// 공시 데이터: 네 가지 공시 페이지를 펼쳐 보는 목록. 펼친 항목에는 실제 페이지 화면 두 장이 번갈아 나온다.
+export const DATA_PAGES = [
+  {key: '5percent', href: '/5percent', title: '5% 지분보고', icon: 'M4 19V9m6 10V5m6 14v-7m4 7H2',
+    desc: '누가 5% 넘게 사고팔았는지, 지분율이 얼마에서 얼마로 바뀌었는지 제출인별로 봅니다. 자금 유입 규모와 신규 5% 진입 종목을 먼저 정리합니다.'},
+  {key: 'executives', href: '/executives', title: '임원·주요주주', icon: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0',
+    desc: '대표이사·임원·최대주주가 자기 회사 주식을 늘렸는지 줄였는지 확인합니다. 보유비율 변화와 추정 금액으로 큰 움직임을 먼저 보여줍니다.'},
+  {key: 'contracts', href: '/contracts', title: '대형수주', icon: 'M4 7h16v12H4zM9 7V5h6v2M4 12h16',
+    desc: '계약금액만이 아니라 최근 매출액 대비 비중과 계약 기간을 함께 놓고 수주의 크기를 비교합니다.'},
+  {key: 'major-events', href: '/major-events', title: '투자판단', icon: 'M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z',
+    desc: '임상·기술수출·주요 경영사항처럼 주가에 영향을 줄 수 있는 공시를 유형별로 모읍니다.'},
+];
+export function dataShowcaseHtml(pages = DATA_PAGES, {shotDate = '2026.12.06'} = {}) {
+  return `<p class="hd-eyebrow">DISCLOSURE DATA</p><h2>공시 데이터</h2>
+<p class="data-show__lead">DART 전자공시를 네 가지로 나눠 매일 정리합니다. 항목을 열면 실제 페이지 화면을 볼 수 있어요.</p>
+<div class="data-show">${pages.map((p, i) => `<details class="data-show__item" name="home-data"${i === 0 ? ' open' : ''}>
+<summary><span class="data-show__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${p.icon}"/></svg></span><strong>${e(p.title)}</strong><span class="data-show__chev" aria-hidden="true"></span></summary>
+<div class="data-show__body"><p>${e(p.desc)}</p><a class="data-show__more" href="${e(p.href)}">${e(p.title)} 페이지 보기 →</a>
+<a class="data-show__screen" href="${e(p.href)}" aria-label="${e(p.title)} 페이지 열기"><span class="data-show__chrome" aria-hidden="true"><i></i><i></i><i></i><span>leeandnote.com${e(p.href)}</span></span>
+<span class="data-show__frames"><img src="/assets/home/${p.key}-1.webp" width="800" height="500" alt="${e(p.title)} 페이지 첫 화면" loading="lazy"><img src="/assets/home/${p.key}-2.webp" width="800" height="500" alt="" loading="lazy" aria-hidden="true"></span></a>
+<small class="data-show__note">실제 페이지 화면 · ${e(shotDate)} 기준</small></div>
+</details>`).join('')}</div>`;
 }
 
 // 인사이트: 흩어진 큐레이션·시리즈 섹션을 하나로. 탭(최신·공시 해부·큰손 노트·기초 노트) + 가로형 목록
@@ -134,9 +132,9 @@ export function applyHomeColumn(dir) {
   d.querySelector('.home-ticker')?.remove();
   d.querySelector('.home-dots')?.remove();
   main.classList.add('home-column');
-  // 공시 데이터: 막대가 무엇인지 보이게 다시 그린다
-  const grid = d.querySelector('#report-data .rn-category-grid');
-  if (grid && !grid.querySelector('.data-tile')) grid.innerHTML = [...grid.children].filter(a => a.tagName === 'ARTICLE').map(a => dataTileHtml(readDataTile(a))).join('');
+  // 공시 데이터: 건수 대신 네 가지 공시 페이지의 실제 화면
+  const data = d.querySelector('#report-data');
+  if (data && !data.querySelector('.data-show')) data.innerHTML = dataShowcaseHtml();
   // 인사이트: 큐레이션·시리즈·시리즈 한눈에 → 하나로
   if (!d.querySelector('section.home-insights')) {
     d.querySelector('#home-insights')?.removeAttribute('id');

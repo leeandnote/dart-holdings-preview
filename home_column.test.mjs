@@ -47,13 +47,16 @@ test('home column: section menu removed, one ticker, dots for present sections, 
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });
 
-test('data tile: says what a bar is, compares with the usual day, highlights today', async () => {
-  const {dataTileHtml} = await import('./home_column.mjs');
-  const html = dataTileHtml({title: '5% 지분보고', href: '/5percent', date: '12.04 접수', count: 80, days: [{label: '12.02', count: 40}, {label: '12.03', count: 40}, {label: '12.04', count: 80}], chips: [{name: 'A사', href: '/stock/000001/'}, {name: 'B사', href: ''}]});
-  assert.match(html, /막대 하나 = 하루 접수 건수 · 최근 3거래일/);
-  assert.match(html, /평소\(하루 평균 40건\)보다 <em class="up">\+100%<\/em>/);
-  assert.equal((html.match(/class="is-last"/g) || []).length, 2);
-  assert.match(html, /<a href="\/stock\/000001\/">A사<\/a><span>B사<\/span>/);
+test('data section: four pages, first open, real page screens, no daily counts', async () => {
+  const {dataShowcaseHtml} = await import('./home_column.mjs');
+  const html = dataShowcaseHtml();
+  assert.equal((html.match(/<details class="data-show__item" name="home-data"/g) || []).length, 4);
+  assert.equal((html.match(/ open>/g) || []).length, 1);
+  for (const k of ['5percent', 'executives', 'contracts', 'major-events']) {
+    assert.match(html, new RegExp(`/assets/home/${k}-1\\.webp`));
+    assert.ok(fs.existsSync(path.join('site/assets/home', `${k}-2.webp`)), `${k} screen exists`);
+  }
+  assert.doesNotMatch(html, /건 접수|평소\(/);
 });
 
 test('home: series sections merge into one insights block, daily notes out, calm telegram card', () => {

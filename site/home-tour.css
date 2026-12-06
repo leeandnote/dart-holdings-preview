@@ -84,3 +84,6 @@ a.home-tour__row:hover{background:#F7F8FA}
 .hd-home .report-soft .home-hero__links a:first-child{border-color:#F4C7B3;background:#FFF4EE;color:#C2410C}
 .hd-home .report-soft .home-hero__links a:hover{border-color:#111418;color:#111418}
 @media(max-width:700px){.hd-home #report-top.home-hero{padding-block:44px 32px}#report-top>.home-hero__sub{font-size:15px}.home-hero__search button{padding:0 14px;font-size:14px}.home-hero__links{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.home-hero__links a{flex:none}}
+/* 둘러보기가 차트 타임라인 하나일 때: 왼쪽 단계 목록·진행 막대·다음 버튼 없이 */
+.home-tour--single .home-tour__panels{flex:1;min-width:0}
+.home-tour--single .home-tour__caption{flex:1;min-width:0}

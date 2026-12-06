@@ -6,7 +6,7 @@ import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 import {trendUniverse, stockBadge, readPrices, trendEvents, loadTrendContext, computeReaction, PRIORITY, newsByDay, NEWS_COLOR, timePath} from './stock_trend.mjs';
 
-export const TOUR_VERSION = '20261205d';
+export const TOUR_VERSION = '20261206a';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const dot = d => String(d).replace(/^(\d{4})-?(\d{2})-?(\d{2})$/, '$1.$2.$3');
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
@@ -114,13 +114,14 @@ const icon = {
 };
 
 export function tourHtml(steps) {
-  if (steps.length < 2) return '';
-  return `<section class="home-tour" id="home-tour" aria-labelledby="home-tour-title">
+  if (!steps.length) return '';
+  const single = steps.length === 1;
+  return `<section class="home-tour${single ? ' home-tour--single' : ''}" id="home-tour" aria-labelledby="home-tour-title">
 <h2 class="home-tour__sr" id="home-tour-title">리앤노트 둘러보기</h2>
 <div class="home-tour__frame">
-<div class="home-tour__bar"><strong>LEE&amp;NOTE<span>.</span></strong><i aria-hidden="true"></i><span>공시 데이터</span><small>실제 수집 데이터로 만든 화면</small></div>
+<div class="home-tour__bar"><strong>LEE&amp;NOTE<span>.</span></strong><i aria-hidden="true"></i><span>${single ? '차트 타임라인' : '공시 데이터'}</span><small>실제 수집 데이터로 만든 화면</small></div>
 <div class="home-tour__body">
-<nav class="home-tour__views" aria-label="둘러보기 단계"><p>VIEWS</p>${steps.map((s, i) => `<button type="button" data-step="${i}" aria-pressed="${i === 0}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icon[s.key]}"/></svg>${e(s.label)}</button>`).join('')}</nav>
+${single ? '' : `<nav class="home-tour__views" aria-label="둘러보기 단계"><p>VIEWS</p>${steps.map((s, i) => `<button type="button" data-step="${i}" aria-pressed="${i === 0}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icon[s.key]}"/></svg>${e(s.label)}</button>`).join('')}</nav>`}
 <div class="home-tour__panels">${steps.map((s, i) => `<div class="home-tour__panel" data-panel="${i}"${i ? ' hidden' : ''}>
 <div class="home-tour__head"><strong>${e(s.head)}</strong><span class="home-tour__live">LIVE</span><small>${e(s.sub)}</small></div>
 ${s.spark ? `<div class="home-tour__chart"><svg class="home-tour__spark" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"><path class="area" d="${s.sparkArea}"/><path d="${s.spark}"/><path class="gap" d="${s.sparkGaps}"/></svg>${(s.dots || []).map((d, k) => `<i class="home-tour__dot${d.n > 1 ? ' is-multi' : ''}" style="--ev:${d.color};left:${d.x}%;top:${d.y}%;--k:${k}">${d.n > 1 ? (d.n > 9 ? '9+' : d.n) : ''}</i>`).join('')}</div>` : ''}
@@ -128,10 +129,10 @@ ${s.spark ? `<div class="home-tour__chart"><svg class="home-tour__spark" viewBox
 ${s.rows.map((r, k) => `<a class="home-tour__row${r.wide ? ' is-wide' : ''}" href="${e(s.href)}" style="--k:${k}"><span><b>${e(r.name)}</b>${r.meta ? `<small>${e(r.meta)}</small>` : ''}</span><span class="${r.tone > 0 ? 'is-up' : r.tone < 0 ? 'is-down' : ''}">${e(r.value)}</span></a>`).join('')}
 </div></div>`).join('')}</div>
 </div>
-<div class="home-tour__progress" aria-hidden="true">${steps.map((_, i) => `<i data-seg="${i}"><b></b></i>`).join('')}</div>
+${single ? '' : `<div class="home-tour__progress" aria-hidden="true">${steps.map((_, i) => `<i data-seg="${i}"><b></b></i>`).join('')}</div>`}
 <div class="home-tour__foot"><div class="home-tour__caption">${steps.map((s, i) => `<div data-caption="${i}"${i ? ' hidden' : ''}><strong>${e(s.title)}</strong><p>${e(s.desc)}</p></div>`).join('')}</div>
-<span class="home-tour__count"><b>01</b> / ${String(steps.length).padStart(2, '0')}</span>
-<button type="button" class="home-tour__pause" aria-label="일시정지">Ⅱ</button><button type="button" class="home-tour__next">다음 →</button>
+${single ? '' : `<span class="home-tour__count"><b>01</b> / ${String(steps.length).padStart(2, '0')}</span>
+<button type="button" class="home-tour__pause" aria-label="일시정지">Ⅱ</button><button type="button" class="home-tour__next">다음 →</button>`}
 ${steps.map((s, i) => `<a class="home-tour__go" data-go="${i}" href="${e(s.href)}"${i ? ' hidden' : ''}>${e(s.label)} 보기 →</a>`).join('')}</div>
 </div></section>`;
 }
@@ -142,7 +143,9 @@ export function applyHomeTour(dir) {
   if (!fs.existsSync(file)) return 0;
   const {document} = parseHTML(fs.readFileSync(file, 'utf8'));
   document.querySelector('#home-tour')?.remove();
-  const html = tourHtml(tourSteps(dir));
+  // 메인 둘러보기는 차트 타임라인만 (공시 4종은 아래 '공시 데이터'에서 실제 화면으로 보여준다)
+  const all = tourSteps(dir);
+  const html = tourHtml(all.filter(s => s.key === 'trend').length ? all.filter(s => s.key === 'trend') : all);
   const hero = document.querySelector('#report-top');
   if (!html || !hero) return 0;
   const disclosures = num(hero.querySelector('[data-stat="disclosures"]')?.dataset.count || hero.querySelector('.hd-metrics [data-count]')?.dataset.count || 0);
