@@ -76,3 +76,12 @@ test('hero lists data sources and infrastructure as plain text links', async () 
   for (const t of ['DATA FROM', 'BUILT ON', 'https://dart.fss.or.kr', 'https://www.cloudflare.com', 'https://github.com', 'https://www.gabia.com']) assert.ok(html.includes(t), t);
   assert.doesNotMatch(html.match(/<div class="home-sources"[\s\S]*?<\/div>/)[0], /<img/);
 });
+
+test('timeline slides: no side list when every view is a stock chart', async () => {
+  const {tourHtml} = await import('./home_tour.mjs');
+  const step = (code, label) => ({key: 'trend', code, label, href: `/stock/${code}/#trend`, head: `${label} 차트 타임라인`, sub: '', col: '', title: 't', desc: 'd', rows: []});
+  const html = tourHtml([step('005930', '삼성전자'), step('000660', 'SK하이닉스')]);
+  assert.match(html, /home-tour--slides/);
+  assert.doesNotMatch(html, /home-tour__views/);
+  assert.equal((html.match(/data-panel=/g) || []).length, 2);
+});

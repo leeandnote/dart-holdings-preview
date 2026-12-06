@@ -117,3 +117,4 @@ a.home-tour__row:hover{background:#F7F8FA}
 .home-sources__item.is-cf,.home-sources__item.is-gh{font-family:Alata,sans-serif;font-weight:400;font-size:18px}
 .home-sources__item.is-gabia{font-weight:700;font-size:18px;letter-spacing:-.02em}
 @media (max-width:700px){.home-sources{gap:8px 16px}.home-sources>i{display:none}.hd-home .home-sources__item{font-size:15px}}
+.home-tour--slides .home-tour__panels{flex:1;min-width:0}

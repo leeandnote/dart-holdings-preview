@@ -6,7 +6,7 @@ import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 import {trendUniverse, stockBadge, useLogos, readPrices, trendEvents, loadTrendContext, computeReaction, PRIORITY, newsByDay, NEWS_COLOR, timePath} from './stock_trend.mjs';
 
-export const TOUR_VERSION = '20261206d';
+export const TOUR_VERSION = '20261206e';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const dot = d => String(d).replace(/^(\d{4})-?(\d{2})-?(\d{2})$/, '$1.$2.$3');
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
@@ -126,12 +126,13 @@ const icon = {
 export function tourHtml(steps) {
   if (!steps.length) return '';
   const single = steps.length === 1;
-  return `<section class="home-tour${single ? ' home-tour--single' : ''}" id="home-tour" aria-labelledby="home-tour-title">
+  const slides = !single && steps.every(x => x.key === 'trend'); // 대표 종목 차트를 넘겨 보여줄 때는 왼쪽 목록 없이
+  return `<section class="home-tour${single ? ' home-tour--single' : ''}${slides ? ' home-tour--slides' : ''}" id="home-tour" aria-labelledby="home-tour-title">
 <h2 class="home-tour__sr" id="home-tour-title">리앤노트 둘러보기</h2>
 <div class="home-tour__frame">
 <div class="home-tour__bar"><strong>LEE&amp;NOTE<span>.</span></strong><i aria-hidden="true"></i><span>${steps.every(x => x.key === 'trend') ? '차트 타임라인' : '공시 데이터'}</span><small>실제 수집 데이터로 만든 화면</small></div>
 <div class="home-tour__body">
-${single ? '' : `<nav class="home-tour__views" aria-label="둘러보기 단계"><p>VIEWS</p>${steps.map((s, i) => `<button type="button" data-step="${i}" aria-pressed="${i === 0}">${s.code ? stockBadge(s.code, s.label, 'stock-badge home-tour__badge') : `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icon[s.key]}"/></svg>`}${e(s.label)}</button>`).join('')}</nav>`}
+${single || slides ? '' : `<nav class="home-tour__views" aria-label="둘러보기 단계"><p>VIEWS</p>${steps.map((s, i) => `<button type="button" data-step="${i}" aria-pressed="${i === 0}">${s.code ? stockBadge(s.code, s.label, 'stock-badge home-tour__badge') : `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icon[s.key]}"/></svg>`}${e(s.label)}</button>`).join('')}</nav>`}
 <div class="home-tour__panels">${steps.map((s, i) => `<div class="home-tour__panel" data-panel="${i}"${i ? ' hidden' : ''}>
 <div class="home-tour__head"><strong>${e(s.head)}</strong><span class="home-tour__live">LIVE</span><small>${e(s.sub)}</small></div>
 ${s.spark ? `<div class="home-tour__chart"><svg class="home-tour__spark" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"><path class="area" d="${s.sparkArea}"/><path d="${s.spark}"/><path class="gap" d="${s.sparkGaps}"/></svg>${(s.dots || []).map((d, k) => `<i class="home-tour__dot${d.n > 1 ? ' is-multi' : ''}" style="--ev:${d.color};left:${d.x}%;top:${d.y}%;--k:${k};--x:${d.x}">${d.n > 1 ? (d.n > 9 ? '9+' : d.n) : ''}</i>`).join('')}</div>` : ''}

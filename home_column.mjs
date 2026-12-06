@@ -5,7 +5,7 @@ import path from 'node:path';
 import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 
-export const COLUMN_VERSION = '20261206f';
+export const COLUMN_VERSION = '20261206g';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
 const person = s => { const t = String(s || '').replace(/\s+/g, ' ').trim(); return /^[가-힣](\s[가-힣])+$/.test(t) ? t.replace(/\s/g, '') : t; };
@@ -81,6 +81,7 @@ export const DATA_PAGES = [
   {key: 'major-events', href: '/major-events', title: '투자판단', icon: 'M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z',
     desc: '임상·기술수출·주요 경영사항처럼 주가에 영향을 줄 수 있는 공시를 유형별로 모읍니다.'},
 ];
+const SHOT_VERSION = '20261206b';
 export function dataShowcaseHtml(pages = DATA_PAGES, {shotDate = '2026.12.06'} = {}) {
   return `<p class="hd-eyebrow">DISCLOSURE DATA</p><h2>공시 데이터</h2>
 <p class="data-show__lead">DART 전자공시를 네 가지로 나눠 매일 정리합니다. 항목을 열면 실제 페이지 화면을 볼 수 있어요.</p>
@@ -88,7 +89,7 @@ export function dataShowcaseHtml(pages = DATA_PAGES, {shotDate = '2026.12.06'} =
 <summary><span class="data-show__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${p.icon}"/></svg></span><strong>${e(p.title)}</strong><span class="data-show__chev" aria-hidden="true"></span></summary>
 <div class="data-show__body"><p>${e(p.desc)}</p><a class="data-show__more" href="${e(p.href)}">${e(p.title)} 페이지 보기 →</a>
 <a class="data-show__screen" href="${e(p.href)}" aria-label="${e(p.title)} 페이지 열기"><span class="data-show__chrome" aria-hidden="true"><i></i><i></i><i></i><span>leeandnote.com${e(p.href)}</span></span>
-<span class="data-show__frames"><img src="/assets/home/${p.key}-1.webp" width="800" height="500" alt="${e(p.title)} 페이지 첫 화면" loading="lazy"><img src="/assets/home/${p.key}-2.webp" width="800" height="500" alt="" loading="lazy" aria-hidden="true"></span></a>
+<span class="data-show__frames"><img src="/assets/home/${p.key}-1.webp?v=${SHOT_VERSION}" width="1600" height="1000" alt="${e(p.title)} 페이지 첫 화면" loading="lazy"><img src="/assets/home/${p.key}-2.webp?v=${SHOT_VERSION}" width="1600" height="1000" alt="" loading="lazy" aria-hidden="true"></span></a>
 <small class="data-show__note">실제 페이지 화면 · ${e(shotDate)} 기준</small></div>
 </details>`).join('')}</div>`;
 }
