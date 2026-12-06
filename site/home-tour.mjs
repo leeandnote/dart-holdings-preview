@@ -1,6 +1,8 @@
 // 메인 "사이트 둘러보기": 5초마다 다음 단계로, 화면에 보일 때만 재생, 움직임 줄이기 설정이면 자동 재생하지 않음
 const tour = document.querySelector('#home-tour');
-if (tour) {
+// 한 화면(차트 타임라인)만 있으면 점이 차례로 나타나는 애니메이션만 한 번
+if (tour?.classList.contains('home-tour--single')) tour.querySelector('[data-panel]')?.classList.add('is-in');
+else if (tour) {
   const views = [...tour.querySelectorAll('[data-step]')];
   const panels = [...tour.querySelectorAll('[data-panel]')];
   const captions = [...tour.querySelectorAll('[data-caption]')];

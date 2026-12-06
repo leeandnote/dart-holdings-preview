@@ -76,6 +76,7 @@ on:
       - "company_news.mjs"
       - "stock_trend.mjs"
       - "home_tour.mjs"
+      - "home_column.mjs"
       - "stock_pages.mjs"
       - "generate_daily_blog.mjs"
       - "generate_blog_archive.mjs"
