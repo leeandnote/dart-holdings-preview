@@ -12,7 +12,7 @@ export const DASHBOARDS = {
 };
 
 const TELEGRAM = 'https://t.me/leeandnote';
-export const MOBILE_VERSION = '20261206a';
+export const MOBILE_VERSION = '20261206b';
 
 export function sourceLine(meta) {
   return `<p class="dash-source"><span>출처</span><a href="https://dart.fss.or.kr" target="_blank" rel="noopener noreferrer">금융감독원 전자공시시스템(DART)</a> · ${meta.report} · 모든 행은 DART 원문으로 연결됩니다</p>`;

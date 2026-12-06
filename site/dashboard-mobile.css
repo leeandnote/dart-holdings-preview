@@ -3,19 +3,21 @@
   /* 5%·임원 카드 */
   .holdingCard.holdingCardStack{position:relative;padding:12px 14px 28px!important;cursor:pointer}
   .holdingCard .holdingMainLine{padding:0!important;margin:0!important}
-  .holdingCard .holdingMainLine{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:none!important;grid-template-areas:"stock change" "reporter rcept" "reason reason"!important;gap:8px 12px!important;align-items:center}
-  .holdingCard.is-open .holdingMainLine{grid-template-areas:"stock change" "reporter rcept" "reason reason" "obligation obligation" "trend trend" "event current" "trade delta"!important}
+  .holdingCard .holdingMainLine{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:none!important;grid-template-areas:"stock change" "reporter reporter" "reason reason" "rcept rcept"!important;gap:8px 12px!important;align-items:center}
+  .holdingCard.is-open .holdingMainLine{grid-template-areas:"stock change" "reporter reporter" "reason reason" "rcept rcept" "obligation obligation" "trend trend" "event current" "trade delta"!important}
   .holdingCard [data-col="obligationDate"]{grid-area:obligation!important}.holdingCard [data-col="trend3m"]{grid-area:trend!important}.holdingCard [data-col="eventClose"]{grid-area:event!important}.holdingCard [data-col="currentClose"]{grid-area:current!important}.holdingCard [data-col="tradeValue"]{grid-area:trade!important}.holdingCard [data-col="delta"]{grid-area:delta!important}.holdingCard .holdingMainLine [data-col="priceGap"]{display:none!important}
   .holdingCard .holdingMainLine>*{min-width:0;margin:0!important;padding:0!important;border:0!important;text-align:left!important}
   .holdingCard .scanStock{grid-area:stock!important}
   .holdingCard .scanStock .stockButton{width:auto!important;min-width:0}
   .holdingCard [data-col="shareChange"]{grid-area:change!important;text-align:right!important}
   .holdingCard [data-col="shareChange"] strong{font-size:16px}
-  .holdingCard [data-col="reporter"]{grid-area:reporter!important;display:flex!important;align-items:center;gap:6px}
+  .holdingCard [data-col="reporter"]{grid-area:reporter!important;display:flex!important;align-items:center;gap:6px;overflow:hidden;white-space:nowrap}
   .holdingCard [data-col="reason"]{grid-area:reason!important;display:flex!important;gap:6px;align-items:baseline;overflow:hidden;white-space:nowrap}
   .holdingCard [data-col="reason"] em{overflow:hidden;text-overflow:ellipsis}
-  .holdingCard [data-col="rcept"]{grid-area:rcept!important;display:flex!important;gap:6px;align-items:baseline;justify-content:flex-end}
-  .holdingCard :is([data-col="shareChange"],[data-col="reporter"],[data-col="reason"],[data-col="rcept"]) .fieldLabel{display:none!important}
+  .holdingCard [data-col="rcept"]{grid-area:rcept!important;display:flex!important;gap:6px;align-items:baseline;justify-content:flex-start}
+  .holdingCard .holdingMainLine .fieldLabel{display:inline-block!important;flex:none;margin:0 6px 0 0!important;color:#8A9099!important;font-size:11px!important;font-weight:600!important;letter-spacing:0!important;white-space:nowrap}
+  .holdingCard [data-col="shareChange"] .fieldLabel{display:block!important;margin:0 0 2px!important}
+  .holdingCard.is-open .holdingMainLine>.scanField:not([data-col="shareChange"]):not([data-col="reporter"]):not([data-col="reason"]):not([data-col="rcept"]) .fieldLabel{display:block!important;margin:0 0 3px!important}
   .holdingCard:not(.is-open) .holdingMainLine>.scanField:not([data-col="shareChange"]):not([data-col="reporter"]):not([data-col="reason"]):not([data-col="rcept"]){display:none!important}
   .holdingCard.is-open .holdingMainLine>.scanField:not([data-col="shareChange"]):not([data-col="reporter"]):not([data-col="reason"]):not([data-col="rcept"]){padding-top:8px!important;border-top:1px solid #ECEEF1!important}
   .holdingCard .holdingDetailLine{display:none!important}
