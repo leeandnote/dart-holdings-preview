@@ -48,6 +48,12 @@ const CSS = `<style id="dash-extras-css">
 .dash-trust li b{color:#111418}.dash-trust li span{color:#3F444C}
 .dash-trust__links{display:flex;flex-wrap:wrap;gap:16px;margin:14px 0 0}.dash-trust__links a{color:#C2410C;font-size:13px;font-weight:700;text-decoration:none}.dash-trust__links a:hover{text-decoration:underline}
 @media (max-width:860px){.dash-extras{grid-template-columns:1fr}}
+/* 하단 설명·출처 글씨 한 단계 작게 */
+main .infoEssayCard h2{font-size:16px}main .infoEssayCard p{font-size:13px;line-height:1.7}main .infoEssayWide{font-size:13px;line-height:1.7}
+.dash-alert,.dash-trust{padding:20px}.dash-alert strong{font-size:15px}.dash-alert p span{font-size:13px}.dash-alert a{font-size:13px}
+.dash-trust h2{font-size:16px}.dash-trust li{grid-template-columns:64px 1fr;font-size:13px}.dash-trust__links a{font-size:12px}
+@media (max-width:760px){main .infoEssayCard{padding:14px 16px}main .infoEssayCard h2{font-size:14px}main .infoEssayCard p{font-size:12.5px}main .infoEssayWide{padding:14px 16px;font-size:12px}
+.dash-alert,.dash-trust{padding:16px 18px}.dash-alert strong{font-size:14px}.dash-alert p span{font-size:12.5px}.dash-trust h2{font-size:15px;margin-bottom:10px}.dash-trust li{grid-template-columns:58px 1fr;gap:10px;font-size:12.5px;padding:8px 0}}
 </style>`;
 
 export function applyDashboardExtras(dir) {
