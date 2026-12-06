@@ -23,7 +23,7 @@ body.hd-home{background:#F6F7F9;overflow-x:clip}
 @media (max-width:700px){.home-ticker{height:40px}.home-ticker__label{padding-left:16px}.home-ticker__cta{display:none}}
 
 /* ── 760px 한 줄 ── */
-.hd-home .home-column{--col:760px}
+.hd-home .home-column{--col:1040px}
 .hd-home .home-column>section,.hd-home .home-column>header#report-top{max-width:var(--col);margin-inline:auto}
 .hd-home .home-column>section.home-ticker{max-width:none;width:100vw;margin:0 0 0 calc(50% - 50vw)}
 .hd-home .home-column #report-top.report-band{background:transparent;box-shadow:none;clip-path:none;padding-block:64px 40px}
@@ -139,7 +139,7 @@ body.hd-home{background:#F6F7F9;overflow-x:clip}
 .home-dots a span{position:absolute;top:50%;left:24px;padding:3px 8px;border-radius:6px;background:#111418;color:#fff;font-size:12px;white-space:nowrap;opacity:0;pointer-events:none;transform:translate(-4px,-50%);transition:opacity .15s,transform .15s}
 .home-dots a:hover span,.home-dots a:focus-visible span{opacity:1;transform:translate(0,-50%)}
 .home-dots a[aria-current]{height:28px}
-@media (max-width:1100px){.home-dots{display:none}}
+@media (max-width:1240px){.home-dots{display:none}}
 
 /* ── 좁은 화면 ── */
 @media (max-width:820px){

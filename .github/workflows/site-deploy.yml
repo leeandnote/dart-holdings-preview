@@ -83,6 +83,7 @@ on:
       - "home_column.mjs"
       - "movers.mjs"
       - "blog_categories.mjs"
+      - "page_heads.mjs"
       - "daily_presentation.mjs"
       - "renewal_article.mjs"
       - "verify-search-pages.mjs"
