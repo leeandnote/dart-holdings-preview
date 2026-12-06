@@ -132,6 +132,8 @@ export function applyHomeColumn(dir) {
   // 리포트는 아직 준비 전이라 메인에서 뺀다
   d.querySelector('#report-reports')?.remove();
   d.querySelector('#report-verification')?.remove();
+  // 맨 아래 글 링크 줄(주식 공시 보는 법 · JP모건 5% 지분 …)은 메인에서 뺀다
+  d.querySelector('nav.searchReadingLinks')?.remove();
   d.querySelector('.home-ticker')?.remove();
   d.querySelector('.home-dots')?.remove();
   main.classList.add('home-column');
