@@ -3,6 +3,10 @@ name: Deploy Lee&Note site
 on:
   workflow_dispatch:
     inputs:
+      release_reserve:
+        description: "Select one verified column only within its current KST publication window."
+        type: boolean
+        default: false
       published_only:
         description: "Publish reviewed series notes while preserving existing daily articles; do not recollect disclosures."
         type: boolean
@@ -12,8 +16,8 @@ on:
         type: string
         default: "120"
   schedule:
-    - cron: '0 21 * * *'
-    - cron: '0 12 * * *'
+    - cron: '17 21 * * *'
+    - cron: '17 12 * * *'
   push:
     branches:
       - main
@@ -151,7 +155,7 @@ jobs:
         run: node private_notes.mjs
 
       - name: Select one verified reserve column
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.release_reserve == true
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
@@ -226,6 +230,7 @@ jobs:
           node --test convex_read_cache.test.mjs
           node --test note_series.test.mjs series_integration.test.mjs
           node --test reserve_release.test.mjs automated_notes.test.mjs
+          node --test column_scheduler.test.mjs
           node --test home_dashboard.test.mjs
           node --test home_report_layout.test.mjs
           node --test home_styles.test.mjs

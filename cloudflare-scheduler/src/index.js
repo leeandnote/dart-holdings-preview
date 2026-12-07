@@ -1,3 +1,4 @@
+import {COLUMN_CRON, dispatchColumn} from './columns.js';
 const PRIMARY_CRON = "10 11 * * *";
 const BACKUP_CRON = "30 11 * * *";
 const INTRADAY_CRONS = [
@@ -86,6 +87,7 @@ async function backupPublish(env, timestamp, reportDate) {
 async function handleScheduled(controller, env) {
   if (!env.GITHUB_TOKEN) throw new Error("Missing GITHUB_TOKEN secret.");
   const reportDate = kstReportDate(controller.scheduledTime);
+  if (controller.cron === COLUMN_CRON) return dispatchColumn(env, controller.scheduledTime, githubHeaders(env));
   if (controller.cron === PRIMARY_CRON) return dispatchPublish(env, reportDate);
   if (controller.cron === BACKUP_CRON) return backupPublish(env, controller.scheduledTime, reportDate);
   // Convex owns intraday DART polling and Telegram deduplication. Keep these
@@ -135,6 +137,7 @@ export default {
       primary: PRIMARY_CRON,
       backup: BACKUP_CRON,
       intraday: INTRADAY_CRONS,
+      columns: COLUMN_CRON,
     });
   },
 };
