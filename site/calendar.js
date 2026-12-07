@@ -1,11 +1,11 @@
 import {calendarData,fetchCalendarData} from './calendar-events.mjs';
-import {categories,normalizeEvent,matchesCategory,zoneBadge,splitDay,compactTiming} from './calendar-model.mjs';
+import {categories,normalizeEvent,matchesCategory,zoneBadge,splitDay,compactTiming} from './calendar-model.mjs?v=20261207';
 const {sources,events}=calendarData();
-const labels={expiry:'선물·옵션 만기',index:'ETF·지수 정기변경',policy:'금리·중앙은행',macro:'물가·고용',growth:'성장·소비',earnings:'기업 실적',trade:'수출입',holiday:'휴장·단축거래',politics:'정치/지정학',industry:'산업/학회/정책'};
+const labels={expiry:'선물·옵션 만기',index:'ETF·지수 정기변경',policy:'금리·중앙은행',macro:'물가·고용',growth:'성장·소비',earnings:'기업 실적',trade:'수출입',holiday:'휴장·단축거래',politics:'정치/지정학',industry:'산업/학회/정책',corporate:'종목 일정(공시)'};
 function timing(e) { return e.time || (e.region === 'KR' ? '한국 날짜' : e.region === 'US' ? '미국 현지 날짜 · 시각 미정' : '출처 날짜 · 시각 미정'); }
 const $=id=>document.getElementById(id);
 const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-const requestedDate=new URLSearchParams(location.search).get('date');
+const params=new URLSearchParams(location.search),requestedDate=params.get('date');if(params.get('q'))$('search').value=params.get('q').slice(0,40);
 let month=/^\d{4}-\d{2}-\d{2}$/.test(requestedDate||'')?requestedDate.slice(0,7):today.slice(0,7),view=matchMedia('(max-width:700px)').matches?'list':'month';
 function element(tag,text,className){const e=document.createElement(tag);if(text)e.textContent=text;if(className)e.className=className;return e;}
 const typeFilter=$('type');
@@ -30,12 +30,14 @@ function eventTitle(e) {
   flag.height = 15;
   row.append(flag, element('span', e.title));
   if(e.provenance==='news')row.append(element('span','뉴스 기반','zoneBadge'));
+  if(e.provenance==='dart')row.append(element('span','공시','zoneBadge'));
   if (e.relatedSources) row.classList.add('isMajor');
   return row;
 }
 function show(event){$('detailType').textContent=labels[event.type];$('detailTitle').textContent=event.title;$('detailDate').textContent=event.date+' · '+timing(event);$('detailText').textContent=event.description;$('detailMeta').replaceChildren();const meta=[['상태',event.status],['출처',sources[event.source][0]],['출처 확인일',event.checkedAt || '2026-10-08'],['출처 시간대',event.zone]];if(event.localDate)meta.push(['현지 발표',event.localDate+' '+event.localTime]);for(const [label,value] of meta){$('detailMeta').append(element('dt',label),element('dd',value));}$('detailSource').href=sources[event.source][1];$('eventDialog').showModal();}
 function button(event,cls){const b=element('button','',cls);b.type='button';b.dataset.type=event.type;b.setAttribute('aria-label',event.date+' '+event.title);b.addEventListener('click',()=>{show(event);for(const key of event.relatedSources || []){const dd=element('dd');const a=element('a',sources[key][0]);a.href=sources[key][1];a.target='_blank';a.rel='noopener noreferrer';dd.append(a);$('detailMeta').append(element('dt','상품 규정'),dd);}});return b;}
-function matches(e){return matchesCategory(e,$('type').value)&&($('region').value==='all'||e.region===$('region').value)&&(e.title+' '+sources[e.source][0]+' '+e.relatedSectors.join(' ')+' '+(e.relatedStockCodes||[]).join(' ')).toLowerCase().includes($('search').value.trim().toLowerCase());}
+// 종목 공시 일정은 종목을 검색하거나 '종목 일정(공시)' 유형을 고를 때만 보여 거시 일정 달력이 붐비지 않게 한다.
+function matches(e){const q=$('search').value.trim();if(e.provenance==='dart'&&!q&&$('type').value!=='corporate')return false;return matchesCategory(e,$('type').value)&&($('region').value==='all'||e.region===$('region').value)&&(e.title+' '+sources[e.source][0]+' '+e.relatedSectors.join(' ')+' '+(e.relatedStockCodes||[]).join(' ')).toLowerCase().includes($('search').value.trim().toLowerCase());}
 function render() {
   const sort = (a,b) => a.date.localeCompare(b.date) || (a.instant || '').localeCompare(b.instant || '');
   const rows = events.filter(e => e.date.startsWith(month) && matches(e)).sort(sort);
@@ -99,7 +101,7 @@ function render() {
 const showBase=show;
 show=function(event){
   showBase(event);
-  $('detailSource').textContent=event.provenance==='news'?'뉴스 원문 확인 ↗':'공식 출처 확인 ↗';
+  $('detailSource').textContent=event.provenance==='news'?'뉴스 원문 확인 ↗':event.provenance==='dart'?'DART 공시 원문 확인 ↗':'공식 출처 확인 ↗';
   if(event.provenance==='news') $('detailMeta').append(element('dt','추출 근거'),element('dd',event.evidence));
   $('detailType').textContent=categories[event.category];
   for(const [label,value] of [['중요도',{high:'상',medium:'중',low:'하'}[event.importance]],['관련 업종',event.relatedSectors.join(' · ')||'미지정'],['표시 시간대',zoneBadge(event)]]) $('detailMeta').append(element('dt',label),element('dd',value));
@@ -113,4 +115,21 @@ fetchCalendarData().then(snapshot=>{
   const status=element('p',snapshot.updatedAt?'뉴스 일정 갱신: '+new Date(snapshot.updatedAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'})+' KST':'뉴스 자동 일정은 아직 연결되지 않았습니다.','calNotice');
   $('resultCount').after(status);
   if(requestedDate){const rows=events.filter(e=>e.date===requestedDate);if(rows.length)showDay(requestedDate,rows);}
+  return loadStockSchedules();
 }).catch(()=>{$('resultCount').after(element('p','뉴스 기반 일정을 불러오지 못했습니다. 기존 공식 일정만 표시합니다.','calNotice'));});
+
+// 차트 타임라인 종목의 DART 공시에서 뽑은 일정(IR·배당·주총·증자)을 달력에 합친다.
+async function loadStockSchedules(){
+  try{
+    const response=await fetch('/data/stock-schedules.json',{cache:'no-cache',signal:AbortSignal.timeout(6000)});
+    if(!response.ok)return;
+    const data=await response.json(),checked=(data.updatedAt||'').slice(0,10);
+    for(const v of data.events||[]){
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(v.date||'')||!/^\d{14}$/.test(v.receiptNo||''))continue;
+      const key='dart-'+v.receiptNo;
+      sources[key]=['DART 공시 원문 · '+v.title,'https://dart.fss.or.kr/dsaf001/main.do?rcpNo='+v.receiptNo];
+      events.push(normalizeEvent({date:v.date,title:v.name+' '+v.label,type:'corporate',category:'corporate',region:'KR',zone:'Asia/Seoul',time:v.time?v.time+' KST':undefined,source:key,status:'공시 기준',provenance:'dart',scope:'company',importance:'medium',relatedStockCodes:[v.code],checkedAt:checked,description:`${v.name}가 DART에 제출한 「${v.title}」 공시에 적힌 날짜입니다. 정정공시로 바뀔 수 있으니 원문을 함께 확인하세요.`}));
+    }
+    render();
+  }catch{}
+}

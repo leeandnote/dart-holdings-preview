@@ -1,12 +1,12 @@
 // @ts-check
-/** @typedef {'macro'|'politics'|'earnings'|'industry'|'expiry'|'index'|'holiday'} Category */
+/** @typedef {'macro'|'politics'|'earnings'|'industry'|'expiry'|'index'|'holiday'|'corporate'} Category */
 /** @typedef {{date:string,title:string,type:string,zone:string,category?:Category,importance?:'high'|'medium'|'low',relatedSectors?:string[],instant?:string,time?:string,relatedSources?:string[]}} CalendarEvent */
 /** @type {Record<Category,string>} */
-export const categories = {macro:'매크로/경제지표',politics:'정치/지정학',earnings:'주요 실적',industry:'산업/학회/정책',expiry:'선물·옵션 만기',index:'ETF·지수 정기변경',holiday:'휴장·단축거래'};
+export const categories = {macro:'매크로/경제지표',politics:'정치/지정학',earnings:'주요 실적',industry:'산업/학회/정책',expiry:'선물·옵션 만기',index:'ETF·지수 정기변경',holiday:'휴장·단축거래',corporate:'종목 일정(공시)'};
 /** @param {CalendarEvent} event */
 export function normalizeEvent(event) {
   /** @type {Record<string,Category>} */
-  const legacy = {policy:'macro',macro:'macro',growth:'macro',trade:'macro',earnings:'earnings',expiry:'expiry',index:'index',holiday:'holiday',politics:'politics',industry:'industry'};
+  const legacy = {policy:'macro',macro:'macro',growth:'macro',trade:'macro',earnings:'earnings',expiry:'expiry',index:'index',holiday:'holiday',politics:'politics',industry:'industry',corporate:'corporate'};
   return {...event,category:event.category || legacy[event.type] || 'industry',importance:event.importance || (event.relatedSources ? 'high' : 'medium'),relatedSectors:event.relatedSectors || []};
 }
 /** @param {CalendarEvent} event @param {string} category */
