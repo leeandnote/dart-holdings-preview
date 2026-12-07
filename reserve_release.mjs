@@ -1,5 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {parseHTML} from 'linkedom';
+
+export function publicationMetadata(html){
+  const {document}=parseHTML(html);
+  return {
+    canonical:document.querySelector('link[rel="canonical"]')?.getAttribute('href'),
+    image:document.querySelector('meta[property="og:image"]')?.getAttribute('content'),
+  };
+}
 
 export const recordDir='publishing-records/columns';
 export function records(dir=recordDir){

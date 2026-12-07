@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {loadNotes,validateNote,noteHash} from './note_series.mjs';
-import {records,recordDir,chooseReserve} from './reserve_release.mjs';
+import {records,recordDir,chooseReserve,publicationMetadata} from './reserve_release.mjs';
 
 const now=new Date().toISOString(),repo=process.env.GITHUB_REPOSITORY;
 const dry=process.argv.includes('--dry-run');
@@ -31,9 +31,8 @@ if(finish){
     const response=await fetch(r.url);if(!response.ok)throw Error('Published URL unavailable');
     const html=await response.text();
     if(!html.includes('blogShell')||!html.includes('blog-editorial.css'))throw Error('Published template mismatch');
-    const canonical=html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"/i)?.[1];
+    const {canonical,image}=publicationMetadata(html);
     if(canonical!==r.url)throw Error('Published canonical mismatch');
-    const image=html.match(/<meta\b[^>]*property="og:image"[^>]*content="([^"]+)"/i)?.[1];
     if(!image)throw Error('Published cover missing');
     const cover=await fetch(new URL(image,r.url),{signal:AbortSignal.timeout(30000)});
     if(!cover.ok||!cover.headers.get('content-type')?.startsWith('image/'))throw Error('Published cover unavailable');

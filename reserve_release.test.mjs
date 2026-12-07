@@ -4,7 +4,11 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {validateNote,noteHash,publishNotes,assertPrivateNotes} from './note_series.mjs';
-import {slotAt,chooseReserve,released} from './reserve_release.mjs';
+import {slotAt,chooseReserve,released,publicationMetadata} from './reserve_release.mjs';
+test('publication metadata supports reordered attributes and decoded URLs',()=>{
+ assert.deepEqual(publicationMetadata(`<html><head><link href='https://example.com/a/' rel='canonical'><meta content='https://example.com/a.png?x=1&amp;y=2' property='og:image'></head></html>`),{canonical:'https://example.com/a/',image:'https://example.com/a.png?x=1&y=2'});
+ assert.equal(publicationMetadata('<html></html>').image,undefined);
+});
 const now='2026-12-06T21:10:00Z';
 const make=(slug,priority=50,topic=slug)=>({slug,meta:{reserve:{enabled:true,topic,priority,not_before:'2026-12-01T00:00:00Z',expires_at:'2026-12-10T00:00:00Z'}}});
 const valid=()=>({ready:true}),hash=()=> 'verified-hash';
