@@ -83,6 +83,8 @@ on:
       - "blog_discovery.mjs"
       - "search_sitemaps.mjs"
       - "notify_indexnow.mjs"
+      - "seo_final.mjs"
+      - "seo_final.test.mjs"
       - "search_foundation.mjs"
       - "generate_disclosurepedia.mjs"
       - "company_news.mjs"
@@ -226,6 +228,7 @@ jobs:
           node --test daily_context.test.mjs
           node --test daily_presentation.test.mjs
           node --test stock_pages.test.mjs
+          node --test seo_final.test.mjs
           node --test renewal_data.test.mjs
           node --test convex_read_cache.test.mjs
           node --test note_series.test.mjs series_integration.test.mjs

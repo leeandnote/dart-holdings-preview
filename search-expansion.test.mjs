@@ -9,7 +9,7 @@ import { polishIssueHtml } from './issue_quality.mjs';
 
 test('home descriptions match requested copy on every social surface', () => {
   const {document} = parseHTML(metadata('<html><head></head><body></body></html>', 'index.html'));
-  const expected = 'DART 전자공시를 5% 지분보고, 임원·주요주주, 수주·공급계약, 투자판단으로 분류해 종목별 공시와 핵심 요약을 제공합니다.';
+  const expected = '종목에 무슨 일이 있었는지 주가 차트 위에서 한눈에. 5%보고·임원 지분변동·수주·투자판단 공시와 IR·배당 일정을 원문과 함께 봅니다.';
   for (const selector of ['meta[name="description"]','meta[property="og:description"]','meta[name="twitter:description"]']) assert.equal(document.querySelector(selector).content, expected);
   assert.ok(expected.length <= 80);
 });
