@@ -25,7 +25,7 @@ const wd=d=>'일월화수목금토'[new Date(d+'T00:00:00Z').getUTCDay()];
 export function scheduleSection(own,calendarEvents=[],name=''){
  const items=[...own.map(v=>({date:v.date,time:v.time,label:v.label,href:v.url,external:true,note:'DART 공시 원문'})),...calendarEvents.map(v=>({date:v.date,label:v.title,href:`/calendar?date=${v.date}`,note:'주요일정'}))].sort((a,b)=>a.date.localeCompare(b.date)||(a.time||'').localeCompare(b.time||''));
  if(!items.length)return '';
- return `<section class="stock-schedule"><h2>다가오는 일정 <small>${items.length}건</small></h2><ul>${items.map(v=>`<li><time datetime="${v.date}">${md(v.date)} (${wd(v.date)})${v.time?` ${e(v.time)}`:''}</time><a href="${e(v.href)}"${v.external?' target="_blank" rel="noopener noreferrer"':''}>${e(v.label)}</a><span>${v.note}</span></li>`).join('')}</ul><p>회사가 공시한 날짜 기준입니다. 일정은 정정공시로 바뀔 수 있으니 원문을 확인하세요.${name?` <a href="/calendar?q=${encodeURIComponent(name)}">주요일정 달력에서 보기 →</a>`:''}</p></section>`;
+ return `<section class="stock-schedule"><h2>다가오는 일정 <small>${items.length}건</small></h2><ul>${items.map(v=>`<li><time datetime="${v.date}">${md(v.date)} (${wd(v.date)})${v.time?` ${e(v.time)}`:''}</time><a href="${e(v.href)}"${v.external?' target="_blank" rel="noopener noreferrer"':''}>${e(v.label)}</a><span>${v.note}</span></li>`).join('')}</ul><p>회사가 공시한 날짜 기준입니다. 일정은 정정공시로 바뀔 수 있으니 원문을 확인하세요.${name?` <a href="/calendar?q=${encodeURIComponent(name)}#stock-schedule">주요일정에서 보기 →</a>`:''}</p></section>`;
 }
 export function buildStockPages(dir,{today=kstToday()}={}){
  useLogos(dir);
