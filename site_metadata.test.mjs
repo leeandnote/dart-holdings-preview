@@ -4,7 +4,7 @@ import { metadata } from './site_metadata.mjs';
 test('category metadata is unique and preserves body and verification tags', () => {
   const input='<html><head><title>Old</title><meta name="description" content="Old"><meta name="naver-site-verification" content="keep"><meta name="robots" content="noindex"></head><body>unchanged</body></html>';
   const output=metadata(input,'calendar/index.html');
-  assert.match(output,/증시 일정 · 금통위·FOMC/);
+  assert.match(output,/증시 일정 캘린더/);
   assert.match(output,/href="https:\/\/leeandnote.com\/calendar\/"/);
   assert.match(output,/content="noindex"/);
   assert.match(output,/content="keep"/);

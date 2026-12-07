@@ -54,8 +54,8 @@ test('전체 적용: 허브 메타와 OG가 함께 바뀌고 홈에 WebSite 구�
     const r = applyFinalSeo(dir);
     assert.equal(r.changed, 2);
     const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
-    assert.match(home, /<title>리앤노트 \| 주가 차트 위에 보는 종목 공시·뉴스 타임라인<\/title>/);
-    assert.match(home, /property="og:title" content="리앤노트 \| 주가 차트/);
+    assert.match(home, /<title>리앤노트 \| 주식 차트·공시·증시 일정을 한눈에 보는 주식 정보 사이트<\/title>/);
+    assert.match(home, /property="og:title" content="리앤노트 \| 주식 차트/);
     assert.match(home, /"@type":"WebSite"/);
     const stocks = fs.readFileSync(path.join(dir, 'stocks/index.html'), 'utf8');
     assert.match(stocks, /<meta name="description" content="코스피·코스닥 거래대금 상위/);

@@ -6,6 +6,7 @@ export const koreaSources = {
   customsRuleKr: ['관세청 · 수출입 통계 공표 주기', 'https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=2280&mi=10600&nttSn=10141577&nttSnUrl=862449616390be79d16b6d008088964d'],
   fscNewYear2026: ['금융위원회 · 2026년 새해부터 달라지는 금융제도', 'https://www.fsc.go.kr/no010101/85970'],
   bok2027: ['SBS Biz · 한은 금통위, 2027년 정기회의 개최 예정일 의결 (2026.10.29)', 'https://biz.sbs.co.kr/amp/article/20000343023'],
+  krxHoliday: ['한국거래소 · 증권시장 휴장일', 'https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp'],
   stoLaw: ['국가법령정보센터 · 전자증권법(법률 제21318호, 2026.2.3. 공포) 부칙', 'https://www.law.go.kr/법령/주식ㆍ사채등의전자등록에관한법률/(21318,20260203)'],
 };
 
@@ -44,4 +45,13 @@ const policy = [
   },
 ].map((event) => ({ ...base, ...event }));
 
-export const koreaEvents = [...stats, ...trade, ...policy];
+// 국내 증시 휴장일: 법정 공휴일과 거래소 연말 휴장 관행. 연말 휴장·배당락일은 거래소 연말 공지로 최종 확인한다.
+const holidays = [
+  ['2026-12-25', '국내 증시 휴장 (성탄절)', '공식 일정', '법정 공휴일로 유가증권·코스닥 시장이 휴장한다.'],
+  ['2026-12-31', '국내 증시 연말 휴장', '규칙 기준', '한국거래소는 매년 12월 31일을 연말 휴장일로 지정해 왔다. 2026년 최종 매매거래일은 12월 30일로 예상되며, 거래소 연말 공지로 확정한다.'],
+  ['2027-01-01', '국내 증시 휴장 (신정)', '공식 일정', '법정 공휴일로 휴장한다. 새해 첫 거래일은 개장식으로 정규장 시작 시각이 늦춰질 수 있어 거래소 공지를 확인한다.'],
+  ['2027-02-08', '국내 증시 휴장 (설날 연휴)', '공식 일정', '설날 연휴로 휴장한다.'],
+  ['2027-02-09', '국내 증시 휴장 (설날 대체휴일)', '공식 일정', '설날 대체공휴일로 휴장한다.'],
+].map(([date, title, status, description]) => ({...base, date, title, source: 'krxHoliday', status, type: 'holiday', category: 'holiday', time: undefined, description}));
+
+export const koreaEvents = [...stats, ...trade, ...policy, ...holidays];
