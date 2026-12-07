@@ -2,10 +2,16 @@
   "date": "2026-12-08",
   "slot": "morning",
   "scheduledAt": "2026-12-08T06:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/fomc-decisions-and-projections/",
   "contentSha256": "574b0ae15a8ee8a0edd0f250c159c2dd4c53cad18f104ae81dffd095913c31b4",
   "topic": "central-bank-reading",
   "selectedAt": "2026-12-07T21:00:56.420Z",
-  "expiresAt": "2026-12-14T23:59:59+09:00"
+  "expiresAt": "2026-12-14T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-07T21:25:52.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-07T21:01:59.225Z",
+    "modifiedAt": "2026-12-07T21:01:59.225Z",
+    "noteHash": "574b0ae15a8ee8a0edd0f250c159c2dd4c53cad18f104ae81dffd095913c31b4"
+  }
 }
