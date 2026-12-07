@@ -19,9 +19,15 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: pnpm
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
       - name: Reserve and persist request budget before any API calls
         run: |
           git config user.name 'github-actions[bot]'
@@ -37,7 +43,7 @@ jobs:
         run: node collect_stock_disclosures.mjs
       - name: Commit verified static files
         run: |
-          git add site/data/corp
+          git add site/data/corp site/data/stock-schedules.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh static stock disclosure snapshots'
             git pull --rebase origin main

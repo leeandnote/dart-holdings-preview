@@ -56,5 +56,18 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const result=await collectDisclosures({key:process.env.DART_API_KEY,day,maxCalls:budget.allowance});
     const count=saveStockSnapshots('site/data/corp',result.rows,day);
     console.log(`STOCK_SNAPSHOTS=${count}; CALLS=${result.calls}`);
+    // 종목별 일정: 차트 타임라인 종목의 일정 공시 원문만, 남은 예약 한도 안에서 최대 60건.
+    try{
+      const {trendCodes}=await import('./stock_trend.mjs');
+      const S=await import('./stock_schedules.mjs');
+      const old=S.readScheduleFile(S.SCHEDULE_FILE);
+      const candidates=S.scheduleCandidates('site/data/corp',trendCodes('site'));
+      const maxCalls=Math.max(0,Math.min(60,budget.allowance-result.calls));
+      const {parsed,calls}=await S.collectStockSchedules({key:process.env.DART_API_KEY,candidates,cache:old,maxCalls});
+      const kept=S.pruneParsed(parsed,day);
+      fs.writeFileSync(S.SCHEDULE_FILE+'.tmp',JSON.stringify({updatedAt:new Date().toISOString(),source:'OpenDART document.xml',parsed:kept,events:S.scheduleEvents(kept,{today:day})}));
+      fs.renameSync(S.SCHEDULE_FILE+'.tmp',S.SCHEDULE_FILE);
+      console.log(`STOCK_SCHEDULES candidates=${candidates.length}; CALLS=${calls}`);
+    }catch(error){console.log(`STOCK_SCHEDULES skipped: ${String(error?.message||error).replaceAll(process.env.DART_API_KEY||'#','***')}`);}
   }
 }

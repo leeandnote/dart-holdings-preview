@@ -18,6 +18,15 @@ export function stockModel(rows,today){
 // 1년치 공시 목록(backfill_trend_history.mjs가 만든 것): 차트 타임라인에만 더한다
 export function trendHistory(dir,code){const f=path.join(dir,'data/trend-history',code+'.json');if(!fs.existsSync(f))return null;try{const j=JSON.parse(fs.readFileSync(f,'utf8'));return {from:j.from,rows:(j.rows||[]).filter(r=>/^\d{8}$/.test(r.date))};}catch{return null;}}
 const changeLine=r=>{const who=String(r.reporter||'').replace(/\s+/g,' ').trim();const v=Number.isFinite(r.shareDelta)?`보유주식수 ${r.shareDelta>0?'+':''}${r.shareDelta.toLocaleString('ko')}주`:Number.isFinite(r.delta)?`보유비율 ${r.delta>0?'+':''}${r.delta}%p`:'';return [who,v].filter(Boolean).join(' · ');};
+export function readStockSchedules(dir){const f=path.join(dir,'data/stock-schedules.json');if(!fs.existsSync(f))return [];try{return (JSON.parse(fs.readFileSync(f,'utf8')).events||[]).filter(v=>/^\d{4}-\d{2}-\d{2}$/.test(v.date)&&/^\d{14}$/.test(v.receiptNo||''));}catch{return [];}}
+const md=d=>`${Number(d.slice(5,7))}.${Number(d.slice(8,10))}`;
+const wd=d=>'일월화수목금토'[new Date(d+'T00:00:00Z').getUTCDay()];
+// 종목 일정: DART 원문에서 뽑은 날짜(공시 링크) + 달력의 종목 관련 일정
+export function scheduleSection(own,calendarEvents=[]){
+ const items=[...own.map(v=>({date:v.date,time:v.time,label:v.label,href:v.url,external:true,note:'DART 공시 원문'})),...calendarEvents.map(v=>({date:v.date,label:v.title,href:`/calendar?date=${v.date}`,note:'주요일정'}))].sort((a,b)=>a.date.localeCompare(b.date)||(a.time||'').localeCompare(b.time||''));
+ if(!items.length)return '';
+ return `<section class="stock-schedule"><h2>다가오는 일정 <small>${items.length}건</small></h2><ul>${items.map(v=>`<li><time datetime="${v.date}">${md(v.date)} (${wd(v.date)})${v.time?` ${e(v.time)}`:''}</time><a href="${e(v.href)}"${v.external?' target="_blank" rel="noopener noreferrer"':''}>${e(v.label)}</a><span>${v.note}</span></li>`).join('')}</ul><p>회사가 공시한 날짜 기준입니다. 일정은 정정공시로 바뀔 수 있으니 원문을 확인하세요.</p></section>`;
+}
 export function buildStockPages(dir,{today=kstToday()}={}){
  useLogos(dir);
  const rows=[...disclosureRecords(dir),...signalRecords(dir)],folder=path.join(dir,'data/corp'),coverage=new Map();
@@ -26,22 +35,24 @@ export function buildStockPages(dir,{today=kstToday()}={}){
  const models=stockModel(rows,today),catalog=articleCatalog(dir).filter(p=>p.group==='issues');
  const auto=path.join(dir,'data/calendar-auto.json'),calendar=calendarData(fs.existsSync(auto)?JSON.parse(fs.readFileSync(auto,'utf8')):{}).events;
  const trendCards=[],trendInfo=new Map(trendUniverse(dir).map(x=>[x.code,x]));
+ const schedules=readStockSchedules(dir).filter(v=>v.date>=today);
  for(const m of models){
   const recent=m.rows.filter(r=>!r.historyOnly&&r.date>=new Date(Date.parse(today+'T00:00:00Z')-29*86400000).toISOString().slice(0,10).replaceAll('-',''));
   const changes=m.rows.filter(r=>Number.isFinite(r.shareDelta)||Number.isFinite(r.delta)).slice(0,12);
   const related=catalog.filter(p=>p.stocks.includes(m.code)||p.title.includes(m.name)).slice(0,3);
-  const events=calendar.filter(v=>v.date>=today&&(v.stockCode===m.code||v.stock_code===m.code||v.code===m.code)).slice(0,6);
+  const events=calendar.filter(v=>v.date>=today&&(v.stockCode===m.code||v.stock_code===m.code||v.code===m.code||(v.relatedStockCodes||[]).includes(m.code))).slice(0,6);
+  const own=trendInfo.has(m.code)?schedules.filter(v=>v.code===m.code).slice(0,8):[];
   // 최근 공시와 지분·임원 변동을 한 목록으로: 같은 접수번호는 하나, 변동 수치는 그 공시 아래 한 줄
   const merged=[...new Map([...recent,...changes].map(r=>[r.receiptNo||r.date+r.title,r])).values()].sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(b.receiptNo).localeCompare(String(a.receiptNo)));
   const types=[...new Set(merged.map(stockType))];
   const description=`${m.name} 최근 수집 공시 ${merged.length}건. 접수일·공시 유형·DART 원문과 지분·임원 변동을 한 목록에서 확인합니다.`;
   const tu=trendInfo.get(m.code),prices=tu?readPrices(dir,m.code):[],ctx=prices.length?loadTrendContext(dir,m.code):null,hist=tu?trendHistory(dir,m.code):null,mt=hist?{...m,rows:[...m.rows,...hist.rows.filter(r=>!m.rows.some(x=>x.receiptNo===r.receiptNo))]}:m,trend=prices.length?trendSection(mt,prices,{coverageFrom:hist?.from||coverage.get(m.code),...ctx}):'';
   if(trend)trendCards.push({code:m.code,name:m.name,market:tu.market,rank:tu.rank,close:prices.at(-1).close,chg:prices.length>1?prices.at(-1).close/prices.at(-2).close-1:null,latest:trendEvents(m.rows,prices,ctx).at(-1)});
-  const body=`<header class="stock-heading"><p>${e(m.code)} / DISCLOSURES</p><h1>${e(m.name)}</h1><p>${e(description)}</p><small>기준일 ${today} · 수집된 공개 자료 기준</small></header>${trend}<section><h2>최근 공시 <small>${merged.length}건</small></h2><div class="stock-filters" role="group" aria-label="공시 유형">${['전체',...types].map((t,i)=>`<button type="button" data-stock-filter="${e(t)}" aria-pressed="${!i}">${e(t)}</button>`).join('')}</div><ul class="stock-disclosures">${merged.map(r=>`<li data-stock-type="${e(stockType(r))}"><time>${date(r.date)}</time><span>${e(stockType(r))}</span><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${r.receiptNo}" target="_blank" rel="noopener noreferrer">${e(r.title||r.reason||r.category||'공시 원문')}</a>${changeLine(r)?`<p class="stock-change">${e(changeLine(r))}</p>`:''}</li>`).join('')}</ul></section>${related.length?`<section><h2>관련 인사이트</h2><ul>${related.map(p=>`<li><a href="${p.url}">${e(p.title)}</a></li>`).join('')}</ul></section>`:''}${events.length?`<section><h2>다가오는 일정</h2><ul>${events.map(v=>`<li><a href="/calendar?date=${v.date}">${v.date} ${e(v.title)}</a></li>`).join('')}</ul></section>`:''}<p><a class="stock-telegram" href="https://t.me/leeandnote">텔레그램 실시간 공시 알림 →</a></p><p>투자 권유가 아닙니다. 수집 공시 수는 거래 횟수와 다릅니다.</p>`;
-  const url=`/stock/${m.code}/`,html=pageHtml(m.name+' 공시',url,body,{'@context':'https://schema.org','@type':'CollectionPage',name:m.name+' 공시',url:'https://leeandnote.com'+url},description,m.noindex).replace('</head>','<link rel="stylesheet" href="/stock-pages.css"><script type="module" src="/stock-pages.mjs"></script>'+(trend?'<link rel="stylesheet" href="/stock-trend.css?v=20261206d"><script type="module" src="/stock-trend.mjs?v=20261206c"></script>':'')+'</head>');
+  const body=`<header class="stock-heading"><p>${e(m.code)} / DISCLOSURES</p><h1>${e(m.name)}</h1><p>${e(description)}</p><small>기준일 ${today} · 수집된 공개 자료 기준</small></header>${trend}${scheduleSection(own,events)}<section><h2>최근 공시 <small>${merged.length}건</small></h2><div class="stock-filters" role="group" aria-label="공시 유형">${['전체',...types].map((t,i)=>`<button type="button" data-stock-filter="${e(t)}" aria-pressed="${!i}">${e(t)}</button>`).join('')}</div><ul class="stock-disclosures">${merged.map(r=>`<li data-stock-type="${e(stockType(r))}"><time>${date(r.date)}</time><span>${e(stockType(r))}</span><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${r.receiptNo}" target="_blank" rel="noopener noreferrer">${e(r.title||r.reason||r.category||'공시 원문')}</a>${changeLine(r)?`<p class="stock-change">${e(changeLine(r))}</p>`:''}</li>`).join('')}</ul></section>${related.length?`<section><h2>관련 인사이트</h2><ul>${related.map(p=>`<li><a href="${p.url}">${e(p.title)}</a></li>`).join('')}</ul></section>`:''}<p><a class="stock-telegram" href="https://t.me/leeandnote">텔레그램 실시간 공시 알림 →</a></p><p>투자 권유가 아닙니다. 수집 공시 수는 거래 횟수와 다릅니다.</p>`;
+  const url=`/stock/${m.code}/`,html=pageHtml(m.name+' 공시',url,body,{'@context':'https://schema.org','@type':'CollectionPage',name:m.name+' 공시',url:'https://leeandnote.com'+url},description,m.noindex).replace('</head>','<link rel="stylesheet" href="/stock-pages.css?v=20261207"><script type="module" src="/stock-pages.mjs"></script>'+(trend?'<link rel="stylesheet" href="/stock-trend.css?v=20261206d"><script type="module" src="/stock-trend.mjs?v=20261206c"></script>':'')+'</head>');
   writePage(dir,url,html);
  }
- if(trendCards.length){const desc='주가 차트 위에 공시와 뉴스를 올려 그날 무슨 일이 있었는지 종목별로 봅니다.';writePage(dir,'/stocks/',pageHtml('차트 타임라인','/stocks/',stocksIndexBody(trendCards),{'@context':'https://schema.org','@type':'CollectionPage',name:'차트 타임라인',url:'https://leeandnote.com/stocks/'},desc,false).replace('</head>','<link rel="stylesheet" href="/stock-pages.css"><link rel="stylesheet" href="/stock-trend.css?v=20261206d"></head>'));}
+ if(trendCards.length){const desc='주가 차트 위에 공시와 뉴스를 올려 그날 무슨 일이 있었는지 종목별로 봅니다.';writePage(dir,'/stocks/',pageHtml('차트 타임라인','/stocks/',stocksIndexBody(trendCards),{'@context':'https://schema.org','@type':'CollectionPage',name:'차트 타임라인',url:'https://leeandnote.com/stocks/'},desc,false).replace('</head>','<link rel="stylesheet" href="/stock-pages.css?v=20261207"><link rel="stylesheet" href="/stock-trend.css?v=20261206d"></head>'));}
  fs.writeFileSync(path.join(dir,'data/stock-index.json'),JSON.stringify(models.map(m=>({code:m.code,name:m.name,url:`/stock/${m.code}/`}))));
  return models;
 }
