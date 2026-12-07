@@ -10,9 +10,6 @@ let month=/^\d{4}-\d{2}-\d{2}$/.test(requestedDate||'')?requestedDate.slice(0,7)
 function element(tag,text,className){const e=document.createElement(tag);if(text)e.textContent=text;if(className)e.className=className;return e;}
 const typeFilter=$('type');
 typeFilter.replaceChildren(new Option('전체 유형','all'),...Object.entries(categories).map(([key,label])=>new Option(label,key)));
-const scopeFilter=element('select');scopeFilter.id='scope';scopeFilter.setAttribute('aria-label','일정 범위');
-scopeFilter.append(new Option('전체 범위','all'),new Option('시장 전체','market'),new Option('종목별 일정','company'));
-typeFilter.after(scopeFilter);scopeFilter.addEventListener('change',render);
 const dayDialog=element('dialog');
 dayDialog.id='dayDialog';
 dayDialog.setAttribute('aria-labelledby','dayTitle');
@@ -38,7 +35,7 @@ function eventTitle(e) {
 }
 function show(event){$('detailType').textContent=labels[event.type];$('detailTitle').textContent=event.title;$('detailDate').textContent=event.date+' · '+timing(event);$('detailText').textContent=event.description;$('detailMeta').replaceChildren();const meta=[['상태',event.status],['출처',sources[event.source][0]],['출처 확인일',event.checkedAt || '2026-10-08'],['출처 시간대',event.zone]];if(event.localDate)meta.push(['현지 발표',event.localDate+' '+event.localTime]);for(const [label,value] of meta){$('detailMeta').append(element('dt',label),element('dd',value));}$('detailSource').href=sources[event.source][1];$('eventDialog').showModal();}
 function button(event,cls){const b=element('button','',cls);b.type='button';b.dataset.type=event.type;b.setAttribute('aria-label',event.date+' '+event.title);b.addEventListener('click',()=>{show(event);for(const key of event.relatedSources || []){const dd=element('dd');const a=element('a',sources[key][0]);a.href=sources[key][1];a.target='_blank';a.rel='noopener noreferrer';dd.append(a);$('detailMeta').append(element('dt','상품 규정'),dd);}});return b;}
-function matches(e){return (scopeFilter.value==='all'||(e.scope||'market')===scopeFilter.value)&&matchesCategory(e,$('type').value)&&($('region').value==='all'||e.region===$('region').value)&&(e.title+' '+sources[e.source][0]+' '+e.relatedSectors.join(' ')+' '+(e.relatedStockCodes||[]).join(' ')).toLowerCase().includes($('search').value.trim().toLowerCase());}
+function matches(e){return matchesCategory(e,$('type').value)&&($('region').value==='all'||e.region===$('region').value)&&(e.title+' '+sources[e.source][0]+' '+e.relatedSectors.join(' ')+' '+(e.relatedStockCodes||[]).join(' ')).toLowerCase().includes($('search').value.trim().toLowerCase());}
 function render() {
   const sort = (a,b) => a.date.localeCompare(b.date) || (a.instant || '').localeCompare(b.instant || '');
   const rows = events.filter(e => e.date.startsWith(month) && matches(e)).sort(sort);
@@ -86,7 +83,7 @@ function render() {
     $('agenda').append(b);
   }
   if (!rows.length) {
-    const notice = month<'2026-10'||month>'2026-12'?'이 달은 아직 검수한 일정이 없다. 일정이 없다는 뜻은 아니다.':'선택한 조건에 등록된 일정이 없다.';
+    const notice = month<'2026-10'||month>'2027-02'?'이 달은 아직 검수한 일정이 없다. 일정이 없다는 뜻은 아니다.':'선택한 조건에 등록된 일정이 없다.';
     $('agenda').append(element('p',notice,'calEmpty'));
     $('calendar').append(element('p',notice,'calEmpty'));
   }

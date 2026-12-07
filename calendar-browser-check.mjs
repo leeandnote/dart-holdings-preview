@@ -27,7 +27,7 @@ try {
   for(const [width,height] of [[1365,900],[390,844]]){
     await page.setViewportSize({width,height});
     await page.goto(`http://127.0.0.1:${server.address().port}/calendar.html`);
-    await page.locator('#scope').waitFor();
+    await page.locator('#search').waitFor();
     await page.getByText(/뉴스 일정 갱신:/).waitFor();
     // Pin the desired test month independent of the executing machine's date.
     for(let i=0;i<60 && await page.locator('#monthLabel').textContent()!=='2026년 11월';i++){
@@ -51,10 +51,8 @@ try {
     await busy.locator('.calMore').click();
     assert.ok(await page.locator('#dayDialog').getByRole('button',{name:/SMART ENERGY WEEK/}).count());
     await page.getByRole('button',{name:'일정 목록 닫기'}).click();
-    await page.locator('#scope').selectOption('company');
     await page.locator('#search').fill('005930');
     assert.equal(await page.locator('.calEvent').filter({hasText:'삼성전자 IR'}).count(),5);
-    await page.locator('#scope').selectOption('all');
     await page.locator('#search').fill('');
     await page.locator('#type').selectOption('politics');
     assert.equal(await page.locator('.calEvent').count(),3);
