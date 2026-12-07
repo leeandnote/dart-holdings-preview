@@ -159,6 +159,17 @@ async function main() {
     const file=path.join(dataDir,name);
     if(fs.existsSync(file)){const data=readJson(file);extraRows.push(...(Array.isArray(data)?data:data.rows||data.items||[]));}
   }
+  // 이미 가격 파일이 있는 종목(차트 타임라인 종목 등)도 함께 갱신한다. 시장 구분은 종목별 공시 스냅샷(corp_cls Y/K)에서 읽는다.
+  const corpDir=path.join(dataDir,'corp');
+  for(const file of fs.existsSync(priceDir)?fs.readdirSync(priceDir).filter(n=>/^\d{6}\.js$/.test(n)):[]){
+    const code=file.slice(0,6),corpFile=path.join(corpDir,code+'.json');
+    if(!fs.existsSync(corpFile))continue;
+    try{
+      const corp=readJson(corpFile),cls=(corp.disclosures||[]).find(d=>d.market)?.market;
+      const market=cls==='Y'?'KOSPI':cls==='K'?'KOSDAQ':'';
+      if(market)extraRows.push({code,market,name:corp.name||''});
+    }catch{}
+  }
   const allTargets=allPriceTargets([...(latest.rows||[]),...extraRows]);
   const targets=maxStocks>0?allTargets.slice(0,maxStocks):allTargets;
   const currentPrices = readWindowObject(currentPricesPath);
