@@ -83,6 +83,8 @@ on:
       - "blog_discovery.mjs"
       - "search_sitemaps.mjs"
       - "notify_indexnow.mjs"
+      - "update_recent_prices.js"
+      - "price_refresh_policy.mjs"
       - "seo_final.mjs"
       - "seo_final.test.mjs"
       - "search_foundation.mjs"
@@ -199,6 +201,12 @@ jobs:
       - name: Preserve current published disclosure snapshots
         if: github.event_name != 'workflow_dispatch' || inputs.published_only == true
         run: node preserve_published_data.mjs
+
+      - name: Refresh closing prices before build
+        # 배포할 때마다 마지막 장 마감 종가를 다시 받아 온다. 예약 작업이 늦거나 실패해도 옛 종가로 덮어쓰지 않게 한다.
+        continue-on-error: true
+        timeout-minutes: 12
+        run: node update_recent_prices.js --concurrency 8 --timeout-ms 15000
 
       - name: Build site output
         run: node prepare_cloudflare_pages.mjs --days=120

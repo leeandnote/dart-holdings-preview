@@ -85,6 +85,9 @@ Invoke-Step "2. Refresh contract disclosure signals" {
     }
     & $node (Join-Path $root "sync_convex_price_targets.mjs") --days 30
     if ($LASTEXITCODE -ne 0) { throw "Price target sync failed" }
+    # 전 종목 최근 종가(장 마감 기준)를 먼저 갱신한다. 실패해도 발행은 계속하고 아래 네이버 현재가로 보완한다.
+    & $node (Join-Path $root "update_recent_prices.js") --concurrency 8 --timeout-ms 15000
+    if ($LASTEXITCODE -ne 0) { Write-Warning "Recent close refresh failed; continuing with Naver current prices." }
     & $node (Join-Path $root "update_naver_current_prices.mjs") --concurrency 24
     if ($LASTEXITCODE -ne 0) { throw "Naver current price update failed" }
   }

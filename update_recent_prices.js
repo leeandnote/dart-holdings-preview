@@ -86,11 +86,19 @@ async function fetchCandles(stock) {
   const quote = result?.indicators?.quote?.[0];
   if (!timestamps.length || !quote) throw new Error("empty chart result");
   const items = [];
+  // Yahoo는 장 마감 직후 몇 시간 동안 마지막 일봉의 close를 null로 두고 meta.regularMarketPrice에만 종가를 준다.
+  // 마지막 일봉이 그 거래일(regularMarketTime)과 같은 날이면 meta 종가로 채운다.
+  const meta = result?.meta || {};
+  const kstDay = (seconds) => new Date((seconds + 9 * 60 * 60) * 1000).toISOString().slice(0, 10);
+  const marketDay = Number.isFinite(meta.regularMarketTime) ? kstDay(meta.regularMarketTime) : null;
   for (let i = 0; i < timestamps.length; i += 1) {
     const open = quote.open?.[i];
-    const high = quote.high?.[i];
-    const low = quote.low?.[i];
-    const close = quote.close?.[i];
+    const high = quote.high?.[i] ?? (i === timestamps.length - 1 ? meta.regularMarketDayHigh : null);
+    const low = quote.low?.[i] ?? (i === timestamps.length - 1 ? meta.regularMarketDayLow : null);
+    let close = quote.close?.[i];
+    if (close == null && i === timestamps.length - 1 && marketDay && kstDay(timestamps[i]) === marketDay && Number(meta.regularMarketPrice) > 0) {
+      close = meta.regularMarketPrice;
+    }
     if (open == null || high == null || low == null || close == null) continue;
     const date = new Date((timestamps[i] + 9 * 60 * 60) * 1000);
     const dateKey = date.toISOString().slice(0, 10);
