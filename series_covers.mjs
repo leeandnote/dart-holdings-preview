@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 import {Resvg} from '@resvg/resvg-js';
 import {series,escape as e,safeSlug} from './note_series.mjs';
 
@@ -56,5 +57,8 @@ export function renderCover(dir,note){
   const png=new Resvg(coverSvg(note),{font:{fontFiles,loadSystemFonts:false}}).render().asPng();
   const target=path.join(dir,'assets/series');fs.mkdirSync(target,{recursive:true});
   fs.writeFileSync(path.join(target,`${note.slug}.png`),png);
-  return `/assets/series/${note.slug}.png`;
+  const version=createHash('sha256').update(png).digest('hex').slice(0,12);
+  const filename=`${note.slug}-${version}.png`;
+  fs.writeFileSync(path.join(target,filename),png);
+  return `/assets/series/${filename}`;
 }
