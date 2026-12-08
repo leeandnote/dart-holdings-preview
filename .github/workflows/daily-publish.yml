@@ -136,6 +136,12 @@ jobs:
           }
           "REPORT_DATE=$inputDate" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
+      - name: Enforce daily summary publication time
+        if: ${{ inputs.send_telegram || inputs.post_x || inputs.post_threads || inputs.post_instagram || inputs.post_youtube }}
+        run: |
+          node --test daily_social_safety.test.mjs
+          node daily_social_safety.mjs "$REPORT_DATE"
+
       - name: Publish after data health check
         if: ${{ inputs.social_only != true }}
         shell: pwsh

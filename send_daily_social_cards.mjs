@@ -7,6 +7,7 @@ import crypto from "node:crypto";
 import { pathToFileURL } from "node:url";
 import { renderYouTubeShort, uploadYouTubeShort } from "./youtube_short.mjs";
 import { dailyLedger } from './daily_publish_ledger.mjs';
+import {assertDailySendWindow,ownershipMovement} from './daily_social_safety.mjs';
 
 const ROOT = process.cwd();
 const CONVEX_URL = "https://quiet-cardinal-118.convex.cloud";
@@ -894,7 +895,7 @@ function buildDailyCommentary({ fiveRows, executiveRows, contractRows, majorEven
   }
   const ownership = [...fiveRows].sort((a, b) => Math.abs(b.delta || 0) - Math.abs(a.delta || 0)).slice(0, 2);
   if (ownership.length) {
-    paragraphs.push(ownership.map((row) => `${koreanParticle(row.name, "은", "는")} ${row.reporter}의 보유비율이 ${pct(row.prev)}%에서 ${pct(row.cur)}%로 ${row.delta >= 0 ? "높아졌습니다" : "낮아졌습니다"}`).join(". ") + ".");
+    paragraphs.push(ownership.map((row) => `${koreanParticle(row.name, "은", "는")} ${row.reporter}의 보유비율은 ${pct(row.prev)}% → ${pct(row.cur)}%이며, ${ownershipMovement(row.prev,row.cur)}`).join(". ") + ".");
     ownership.forEach((row) => tags.add(hashtagName(row.name)));
   }
   const topAmount = [...contractRows].sort((a, b) => (b.amount || 0) - (a.amount || 0))[0];
@@ -1239,6 +1240,7 @@ async function withPublicSocialVideo(videoFile, action) {
 }
 
 async function main() {
+  if(!dryRun)assertDailySendWindow(ymd);
   const [fiveRaw, execRaw, extraExecRaw, contractRaw, majorEventRaw] = await Promise.all([
     convexQuery("dart:listDailyReportItems", { reportDate: ymd, limit: 500 }),
     convexQuery("dart:listExecutiveDailyReportItems", { reportDate: ymd, limit: 500 }),

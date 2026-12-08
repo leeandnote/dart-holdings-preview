@@ -23,8 +23,13 @@ jobs:
           REPOSITORY: ${{ github.repository }}
         run: |
           $kstNow = [DateTimeOffset]::UtcNow.ToOffset([TimeSpan]::FromHours(9))
-          # A delayed evening schedule can start after KST midnight.
-          $reportDay = if ($kstNow.Hour -lt 6) { $kstNow.AddDays(-1) } else { $kstNow }
+          # A delayed schedule must never become a new morning report.
+          $minute = $kstNow.Hour * 60 + $kstNow.Minute
+          if ($minute -lt 1210 -or $minute -ge 1290 -or $kstNow.DayOfWeek -in @('Saturday', 'Sunday')) {
+            Write-Host 'Outside 20:10-21:30 KST weekday fallback window; skipped.'
+            exit 0
+          }
+          $reportDay = $kstNow
           $reportDate = $reportDay.ToString("yyyyMMdd")
           $todayStartUtc = [DateTimeOffset]::new($reportDay.Date, [TimeSpan]::FromHours(9)).ToUniversalTime()
           $headers = @{
