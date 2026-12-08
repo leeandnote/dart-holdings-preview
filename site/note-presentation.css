@@ -5,6 +5,11 @@
 .blogShell [data-note-series] .note-process li:before{content:counter(note-step,decimal-leading-zero);display:block;color:#b23700;border-bottom:2px solid #ff5000;padding-bottom:8px;margin-bottom:12px;font-family:Alata,sans-serif;font-size:26px}
 .blogShell [data-note-series] .note-process p{font-size:14px;color:#555;line-height:1.7;margin:20px 0 0}
 .blogShell [data-note-series] .note-comparison thead th{background:#fff1e9;color:#0d0d0d;border-top:2px solid #ff5000}
+.blogShell [data-note-series] figure:has(.note-comparison){margin:32px 0;max-width:100%;overflow-x:auto}
+.blogShell [data-note-series] figure:has(.note-comparison) figcaption{font-size:16px;line-height:1.6;font-weight:600;margin-bottom:12px}
+.blogShell [data-note-series] .note-comparison{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
+.blogShell [data-note-series] .note-comparison th,.blogShell [data-note-series] .note-comparison td{padding:10px 8px;text-align:left;vertical-align:top;border-bottom:1px solid #ddd;overflow-wrap:break-word}
+.blogShell [data-note-series] figure:has(.note-comparison)>p{font-size:13px;line-height:1.7;color:#555}
 .blogShell [data-note-series] .note-comparison tbody td:last-child{font-weight:600;color:#9c3100}
 .blogShell [data-note-series] .note-production{border-top:1px solid #ddd;padding-top:16px;font-size:13px;color:#666;line-height:1.8}
 @media(max-width:600px){.blogShell [data-note-series] .note-process ol{grid-template-columns:1fr;gap:20px}.blogShell [data-note-series] .note-process li:before{font-size:22px}.blogShell [data-note-series] .note-process{margin:28px 0}}
