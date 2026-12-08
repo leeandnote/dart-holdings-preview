@@ -241,7 +241,7 @@ jobs:
           node --test convex_read_cache.test.mjs
           node --test note_series.test.mjs series_integration.test.mjs
           node --test reserve_release.test.mjs automated_notes.test.mjs
-          node --test column_scheduler.test.mjs
+          node --test column_scheduler.test.mjs series_covers.test.mjs
           node --test home_dashboard.test.mjs
           node --test home_report_layout.test.mjs
           node --test home_styles.test.mjs

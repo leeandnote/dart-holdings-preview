@@ -11,11 +11,11 @@ import {terms} from './term_pages.mjs';
 const existingTerms=new Set(terms.map(t=>t.slug));
 
 export const series = {
-  disclosure:{name:'공시 해부',badge:'DISCLOSURE',description:'공시 한 종류를 처음부터 끝까지 읽습니다.',min:5000,figures:2,references:2,faq:5,color:'#171b20',ink:'#ffffff'},
+  disclosure:{name:'공시백과',badge:'DISCLOSURE',description:'공시 한 종류를 처음부터 끝까지 읽습니다.',min:5000,figures:2,references:2,faq:5,color:'#F6F1EA',ink:'#0D0D0D'},
   term:{name:'용어 한 입',badge:'TERM',description:'실제 공시 사례로 용어 하나를 이해합니다.',min:1800,max:2500,tables:1,faq:3,color:'#fff0e7',ink:'#171b20'},
   policy:{name:'제도 노트',badge:'POLICY & LAW',description:'현행 법령과 정책을 원문으로 확인합니다.',min:4000,references:1,color:'#df4100',ink:'#ffffff'},
   investor:{name:'큰손 노트',badge:'INVESTOR',description:'기관과 펀드의 공시상 지분 변화를 살펴봅니다.',min:3000,figures:2,color:'#edf0f2',ink:'#171b20'},
-  weekly:{name:'이번 주 공시',badge:'WEEKLY EXHIBIT',description:'한 주의 공시를 데이터와 도표로 정리합니다.',min:3000,figures:5,color:'#171b20',ink:'#ffffff'},
+  weekly:{name:'위클리 공시',badge:'WEEKLY',description:'한 주의 공시를 데이터와 도표로 정리합니다.',min:3000,figures:5,color:'#0D0D0D',ink:'#F6F1EA'},
   basics:{name:'기초 노트',badge:'BASICS',description:'투자자가 알아둘 주식과 제도의 기초입니다.',min:2500,max:3500,color:'#f2f3f5',ink:'#171b20'},
   calendar:{name:'다음 주 캘린더',badge:'CALENDAR',description:'공식 출처로 확인한 다음 주 일정입니다.',min:1500,tables:1,color:'#ffffff',ink:'#171b20'},
 };

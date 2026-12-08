@@ -5,7 +5,7 @@ import {articleCatalog} from './related_articles.mjs';
 import {series,legacySeries,escape as e,pageHtml,writePage,origin,kstDate} from './note_series.mjs';
 import {renderCover} from './series_covers.mjs';
 
-const badge=n=>`${series[n.series].badge} no.${String(n.series_no).padStart(2,'0')}`;
+const badge=n=>`${series[n.series].name} · ${series[n.series].badge}`;
 const card=n=>`<article class="rn-note-card" data-series-no="${n.series_no}" data-published="${e(n.order||n.published||'')}"><a href="${n.url}" class="rn-note-cover" tabindex="-1" aria-hidden="true"><img src="${n.cover}" width="1200" height="630" alt="" loading="lazy"></a><div><p class="rn-note-badge">${e(badge(n))}</p><h3><a href="${n.url}">${e(n.title)}</a></h3><p class="rn-note-subtitle">${e(n.subtitle)}</p><small>${n.published?`${n.updated?'업데이트 ':''}<time datetime="${e(n.updated||n.published)}">${e(kstDate(n.updated||n.published))}</time> · `:''}${n.reading}분</small></div></article>`;
 const visibleSeries=(key,list)=>list.length>=2||(key==='basics'&&list.length>0);
 const tiles=(groups,covers)=>Object.entries(series).filter(([key])=>visibleSeries(key,groups[key])).map(([key,cfg])=>`<a class="rn-series-tile" href="/series/${key}/"><img src="${covers[key]}" width="1200" height="630" alt="" loading="lazy"><div><span class="rn-note-badge">${e(cfg.badge)}</span><h3>${cfg.name}</h3><p>${e(groups[key][0].title)}</p><small>${groups[key].length}편</small></div></a>`).join('');

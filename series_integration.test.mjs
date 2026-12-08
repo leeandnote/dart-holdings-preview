@@ -28,7 +28,7 @@ test('series hides empty tabs, renders covers/OG, landing schemas and stable leg
  }
  const result=buildSeries(dir);assert.equal(result.notes,2);
  const {document}=parseHTML(fs.readFileSync(path.join(dir,'index.html'),'utf8'));
- assert.equal(document.querySelectorAll('[role="tab"]').length,1);assert.equal(document.querySelector('[role="tab"]').textContent,'공시 해부');assert.ok(document.querySelector('[role="tabpanel"]:not([hidden]) .rn-note-card'));
+ assert.equal(document.querySelectorAll('[role="tab"]').length,1);assert.equal(document.querySelector('[role="tab"]').textContent,'공시백과');assert.ok(document.querySelector('[role="tabpanel"]:not([hidden]) .rn-note-card'));
  assert.equal(document.querySelectorAll('.rn-series-tile').length,1);
  const {document:landing}=parseHTML(fs.readFileSync(path.join(dir,'series/disclosure/index.html'),'utf8'));const schema=JSON.parse(landing.querySelector('script[type="application/ld+json"]').textContent);assert.equal(schema['@type'],'CollectionPage');assert.equal(schema.mainEntity.itemListElement.length,2);
  assert.match(fs.readFileSync(path.join(dir,'series/term/index.html'),'utf8'),/noindex, follow/);
