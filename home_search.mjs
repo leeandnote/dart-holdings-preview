@@ -1,3 +1,4 @@
+import { channelLinks } from './channel_menu.mjs';
 const origin = 'https://leeandnote.com';
 export const services = [
   ['5% 지분보고', '/5percent', '기관·주요주주의 대량보유 변동', '제출인, 보유 목적, 직전·이번 보유비율'],
@@ -14,7 +15,7 @@ export const faqs = [
 const esc = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 export function homeGraph() {
   return {'@context':'https://schema.org','@graph':[
-    {'@type':'Organization','@id':origin+'/#organization',name:'리앤노트',alternateName:'LEE&NOTE',url:origin+'/',logo:origin+'/assets/leeandnote-logo.png',sameAs:['https://t.me/leeandnote'],contactPoint:{'@type':'ContactPoint',url:origin+'/contact',contactType:'문의 및 데이터 오류 제보',availableLanguage:'ko'}},
+    {'@type':'Organization','@id':origin+'/#organization',name:'리앤노트',alternateName:'LEE&NOTE',url:origin+'/',logo:origin+'/assets/leeandnote-logo.png',sameAs:channelLinks,contactPoint:{'@type':'ContactPoint',url:origin+'/contact',contactType:'문의 및 데이터 오류 제보',availableLanguage:'ko'}},
     {'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'리앤노트',inLanguage:'ko-KR',publisher:{'@id':origin+'/#organization'}},
     {'@type':['WebPage','FAQPage'],'@id':origin+'/#webpage',url:origin+'/',name:'리앤노트 | 한국 주식 공시 검색과 비교',isPartOf:{'@id':origin+'/#website'},about:{'@id':origin+'/#organization'},inLanguage:'ko-KR',mainEntity:faqs.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))},
     ...services.map(([name,url,serviceType,description])=>({'@type':'Service','@id':origin+url+'#service',name,url:origin+url,serviceType,description,provider:{'@id':origin+'/#organization'},areaServed:{'@type':'Country',name:'대한민국'}}))

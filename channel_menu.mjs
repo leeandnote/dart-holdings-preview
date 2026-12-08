@@ -10,6 +10,9 @@ export const channels = [
   ['↗', '텔레그램', 'https://t.me/leeandnote'],
 ];
 
+// 구조화 데이터 sameAs용 공식 채널 주소 (메뉴와 같은 목록을 쓴다) + 카카오톡 문의 프로필
+export const channelLinks = [...channels.map(([, , url]) => url), 'https://open.kakao.com/me/leeandnote'];
+
 export function applyChannelMenu(html) {
   const { document } = parseHTML(html);
   if (!document.body) return html;

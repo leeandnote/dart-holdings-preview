@@ -62,3 +62,16 @@ test('전체 적용: 허브 메타와 OG가 함께 바뀌고 홈에 WebSite 구�
     assert.equal(applyFinalSeo(dir).changed, 0, '두 번 돌려도 바뀌지 않아야 한다');
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });
+
+test('Organization sameAs에 공식 채널이 모두 들어간다', async () => {
+  const {channelLinks} = await import('./channel_menu.mjs');
+  for (const u of ['https://t.me/leeandnote', 'https://www.instagram.com/leeandnote/', 'https://www.threads.com/@leeandnote', 'https://blog.naver.com/leeandnote', 'https://open.kakao.com/me/leeandnote']) assert.ok(channelLinks.includes(u), u);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'seo-'));
+  try {
+    fs.writeFileSync(path.join(dir, 'index.html'), '<html><head><title>x</title><link rel="canonical" href="https://leeandnote.com/"><script type="application/ld+json">{"@type":"Organization","sameAs":["https://t.me/leeandnote"]}</script></head><body></body></html>');
+    applyFinalSeo(dir);
+    const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+    assert.ok(!html.includes('"sameAs":["https://t.me/leeandnote"]'));
+    assert.match(html, /"sameAs":\["https:\/\/www\.instagram\.com\/leeandnote\/"/);
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});

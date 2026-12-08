@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {metadata, pages} from './site_metadata.mjs';
+import {channelLinks} from './channel_menu.mjs';
 
 const BRAND = '리앤노트';
 const esc = v => String(v).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -86,7 +87,7 @@ const HOME_SCHEMA = {
   '@context': 'https://schema.org',
   '@graph': [
     {'@type': 'WebSite', '@id': 'https://leeandnote.com/#website', name: '리앤노트', alternateName: 'LEE&NOTE', url: 'https://leeandnote.com/', inLanguage: 'ko-KR', publisher: {'@id': 'https://leeandnote.com/#organization'}},
-    {'@type': 'Organization', '@id': 'https://leeandnote.com/#organization', name: '리앤노트', alternateName: 'LEE&NOTE', url: 'https://leeandnote.com/', logo: 'https://leeandnote.com/assets/leeandnote-logo.png', sameAs: ['https://t.me/leeandnote']},
+    {'@type': 'Organization', '@id': 'https://leeandnote.com/#organization', name: '리앤노트', alternateName: 'LEE&NOTE', url: 'https://leeandnote.com/', logo: 'https://leeandnote.com/assets/leeandnote-logo.png', sameAs: channelLinks},
   ],
 };
 
@@ -114,6 +115,8 @@ export function applyFinalSeo(dist) {
       const title = unesc(html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '');
       if (title && brandTitle(title) !== title) html = setHead(html, brandTitle(title), unesc(html.match(/<meta\b[^>]*name=["']description["'][^>]*content=["']([^"']*)["']/i)?.[1] || ''));
     }
+    // 다른 생성기가 넣은 Organization의 sameAs가 텔레그램 하나뿐이면 전체 채널로 바꾼다
+    html = html.replace(/"sameAs":\["https:\/\/t\.me\/leeandnote"\]/g, '"sameAs":' + JSON.stringify(channelLinks));
     if (route === '/' && !/"WebSite"/.test(html)) html = html.replace(/<\/head>/i, `<script type="application/ld+json">${JSON.stringify(HOME_SCHEMA)}</script></head>`);
     // og/twitter/canonical을 확정된 title·description으로 다시 맞춘다
     html = metadata(html, relative).replace(/(<head\b[^>]*>)([\s\S]*?)(<\/head>)/i, (_, a, b, c) => a + b.replace(/\n\s*\n+/g, '\n') + c);
