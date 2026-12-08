@@ -86,6 +86,8 @@ on:
       - "update_recent_prices.js"
       - "price_refresh_policy.mjs"
       - "seo_final.mjs"
+      - "pwa_head.mjs"
+      - "pwa_head.test.mjs"
       - "seo_final.test.mjs"
       - "search_foundation.mjs"
       - "generate_disclosurepedia.mjs"
@@ -237,6 +239,7 @@ jobs:
           node --test daily_presentation.test.mjs
           node --test stock_pages.test.mjs
           node --test seo_final.test.mjs
+          node --test pwa_head.test.mjs
           node --test renewal_data.test.mjs
           node --test convex_read_cache.test.mjs
           node --test note_series.test.mjs series_integration.test.mjs

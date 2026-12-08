@@ -1,0 +1,25 @@
+{
+  "name": "리앤노트 - 주식 차트·공시·증시 일정",
+  "short_name": "리앤노트",
+  "description": "주가 차트 위에 공시·뉴스를 올려 급등·급락 이유를 보고, 대주주 지분변동·수주 공시와 증시 일정을 한곳에서 확인합니다.",
+  "id": "/",
+  "start_url": "/?source=homescreen",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ko",
+  "dir": "ltr",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["finance", "news"],
+  "icons": [
+    {"src": "/assets/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "차트 타임라인", "url": "/stocks/?source=homescreen", "icons": [{"src": "/assets/app/icon-192.png", "sizes": "192x192"}]},
+    {"name": "주요 일정", "url": "/calendar?source=homescreen", "icons": [{"src": "/assets/app/icon-192.png", "sizes": "192x192"}]},
+    {"name": "5%보고 공시", "url": "/5percent?source=homescreen", "icons": [{"src": "/assets/app/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

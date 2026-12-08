@@ -16,3 +16,14 @@
 
 /*.html
   Cache-Control: public, max-age=300
+
+/sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/pwa-install.js
+  Cache-Control: public, max-age=3600
