@@ -2188,8 +2188,11 @@ export const listMajorEventDailyReportItemsRange = query({
     const bgnDe = String(args.bgnDe ?? "00000000").replace(/\D/g, "").slice(0, 8);
     const endDe = String(args.endDe ?? "99999999").replace(/\D/g, "").slice(0, 8);
     const takeLimit = Math.min(Math.max(args.limit ?? 1000, 1), 3000);
-    const rows = await ctx.db.query("majorEventDailyReportItems").withIndex("by_reportDate").order("desc").take(takeLimit);
-    return rows.filter((row) => row.reportDate >= bgnDe && row.reportDate <= endDe);
+    // Bound the index scan to the requested dates so Database I/O scales with the range, not the table.
+    return await ctx.db.query("majorEventDailyReportItems")
+      .withIndex("by_reportDate", (q) => q.gte("reportDate", bgnDe).lte("reportDate", endDe))
+      .order("desc")
+      .take(takeLimit);
   },
 });
 
@@ -2739,8 +2742,11 @@ export const listDailyReportItemsRange = query({
     const bgnDe = String(args.bgnDe ?? "00000000").replace(/\D/g, "").slice(0, 8);
     const endDe = String(args.endDe ?? "99999999").replace(/\D/g, "").slice(0, 8);
     const takeLimit = Math.min(Math.max(args.limit ?? 3000, 1), 5000);
-    const rows = await ctx.db.query("dailyReportItems").withIndex("by_reportDate").order("desc").take(takeLimit);
-    return rows.filter((row) => row.reportDate >= bgnDe && row.reportDate <= endDe);
+    // Bound the index scan to the requested dates so Database I/O scales with the range, not the table.
+    return await ctx.db.query("dailyReportItems")
+      .withIndex("by_reportDate", (q) => q.gte("reportDate", bgnDe).lte("reportDate", endDe))
+      .order("desc")
+      .take(takeLimit);
   },
 });
 
@@ -2782,8 +2788,11 @@ export const listExecutiveDailyReportItemsRange = query({
     const bgnDe = String(args.bgnDe ?? "00000000").replace(/\D/g, "").slice(0, 8);
     const endDe = String(args.endDe ?? "99999999").replace(/\D/g, "").slice(0, 8);
     const takeLimit = Math.min(Math.max(args.limit ?? 3000, 1), 5000);
-    const rows = await ctx.db.query("executiveDailyReportItems").withIndex("by_reportDate").order("desc").take(takeLimit);
-    return rows.filter((row) => row.reportDate >= bgnDe && row.reportDate <= endDe);
+    // Bound the index scan to the requested dates so Database I/O scales with the range, not the table.
+    return await ctx.db.query("executiveDailyReportItems")
+      .withIndex("by_reportDate", (q) => q.gte("reportDate", bgnDe).lte("reportDate", endDe))
+      .order("desc")
+      .take(takeLimit);
   },
 });
 
@@ -2811,8 +2820,11 @@ export const listContractDailyReportItemsRange = query({
     const bgnDe = String(args.bgnDe ?? "00000000").replace(/\D/g, "").slice(0, 8);
     const endDe = String(args.endDe ?? "99999999").replace(/\D/g, "").slice(0, 8);
     const takeLimit = Math.min(Math.max(args.limit ?? 3000, 1), 5000);
-    const rows = await ctx.db.query("contractDailyReportItems").withIndex("by_reportDate").order("desc").take(takeLimit);
-    return rows.filter((row) => row.reportDate >= bgnDe && row.reportDate <= endDe);
+    // Bound the index scan to the requested dates so Database I/O scales with the range, not the table.
+    return await ctx.db.query("contractDailyReportItems")
+      .withIndex("by_reportDate", (q) => q.gte("reportDate", bgnDe).lte("reportDate", endDe))
+      .order("desc")
+      .take(takeLimit);
   },
 });
 

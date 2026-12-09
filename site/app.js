@@ -195,13 +195,13 @@ async function convexQuery(path, args = {}) {
   return payload.value;
 }
 
-async function loadConvexHoldingsPayload() {
+async function loadConvexHoldingsPayload(days = 120) {
   if (!canUseApi || !CONVEX_URL) return null;
   try {
     const today = new Date();
     const endDe = compactDate(today);
     const start = new Date(today);
-    start.setDate(start.getDate() - 120);
+    start.setDate(start.getDate() - days);
     const bgnDe = compactDate(start);
     let rows = [];
     try {
@@ -317,17 +317,31 @@ function formatGeneratedAt(date) {
 
 function startConvexAutoRefresh() {
   if (!canUseApi || convexRefreshTimer) return;
+  // DART is collected every 10 minutes, so refresh every 5 minutes and only read the
+  // last few days; merging keeps the older rows already on the page (saves Convex DB I/O).
   convexRefreshTimer = window.setInterval(async () => {
     if (document.visibilityState === "hidden") return;
-    const payload = await loadConvexHoldingsPayload();
-    if (!payload?.rows?.length) return;
-    state.meta = payload;
-    state.rows = (payload.rows || []).map(normalizeRow);
+    const recent = await loadConvexHoldingsPayload(3);
+    if (!recent?.rows?.length) return;
+    const rowKey = (row) => row.DART_URL && row.DART_URL !== "#" ? row.DART_URL : JSON.stringify(row);
+    const merged = new Map((state.meta?.rows || []).map((row) => [rowKey(row), row]));
+    const before = merged.size;
+    let changed = false;
+    for (const row of recent.rows) {
+      const key = rowKey(row);
+      if (JSON.stringify(merged.get(key)) !== JSON.stringify(row)) changed = true;
+      merged.set(key, row);
+    }
+    if (!changed && merged.size === before) return;
+    const rows = [...merged.values()].sort((a, b) => String(b["접수일"] || "").localeCompare(String(a["접수일"] || "")));
+    const dates = rows.map((row) => row["접수일"]).filter(Boolean).sort();
+    state.meta = { ...state.meta, ...recent, bgnDe: dates[0] || state.meta?.bgnDe, rows };
+    state.rows = rows.map(normalizeRow);
     setupStocks();
     syncControls();
     resetPage();
     render();
-  }, 60000);
+  }, 5 * 60 * 1000);
 }
 function normalizeDetailRows(value) {
   if (!value) return [];
