@@ -2,10 +2,16 @@
   "date": "2026-12-09",
   "slot": "evening",
   "scheduledAt": "2026-12-09T21:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/ipo-plan-versus-confirmed-offering/",
   "contentSha256": "faa40bb7f0bf4239bc50a9855b84cbcd12216ef78c4536dea1ecb0586daf89c8",
   "topic": "ipo-reading",
   "selectedAt": "2026-12-09T12:00:59.315Z",
-  "expiresAt": "2026-12-14T23:59:59+09:00"
+  "expiresAt": "2026-12-14T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-09T12:05:42.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-09T12:02:05.027Z",
+    "modifiedAt": "2026-12-09T12:02:05.027Z",
+    "noteHash": "faa40bb7f0bf4239bc50a9855b84cbcd12216ef78c4536dea1ecb0586daf89c8"
+  }
 }
