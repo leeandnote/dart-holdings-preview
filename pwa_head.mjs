@@ -10,7 +10,7 @@ export const PWA_HEAD = [
   '<meta name="apple-mobile-web-app-title" content="리앤노트">',
   '<meta name="apple-mobile-web-app-status-bar-style" content="default">',
   '<link rel="apple-touch-icon" sizes="180x180" href="/assets/app/icon-180.png">',
-  '<script src="/pwa-install.js?v=20261208" defer></script>',
+  '<script src="/pwa-install.js?v=20261209" defer></script>',
 ].join('');
 
 export function pwaHead(html) {
