@@ -2,10 +2,16 @@
   "date": "2026-12-10",
   "slot": "morning",
   "scheduledAt": "2026-12-10T06:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/rebalancing-weights-not-market-timing/",
   "contentSha256": "f10a168e6756a4c7be01929446b4466018e7938d62ef906c1fd9ebf62ad0c03c",
   "topic": "portfolio-weight-drift",
   "selectedAt": "2026-12-09T21:00:56.630Z",
-  "expiresAt": "2027-01-05T23:59:59+09:00"
+  "expiresAt": "2027-01-05T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-09T21:06:57.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-09T21:02:09.217Z",
+    "modifiedAt": "2026-12-09T21:02:09.217Z",
+    "noteHash": "f10a168e6756a4c7be01929446b4466018e7938d62ef906c1fd9ebf62ad0c03c"
+  }
 }
