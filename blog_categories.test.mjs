@@ -14,6 +14,19 @@ test('series map to the three categories', () => {
   assert.equal(categoryOf('weekly'), 'weekly');
 });
 
+test('cards with the unnumbered "name · BADGE" badge are still categorised', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bc-'));
+  try {
+    fs.mkdirSync(path.join(dir, 'blog'), {recursive: true});
+    fs.writeFileSync(path.join(dir, 'blog/index.html'), `<html><head><title>블로그</title></head><body><main><div class="rn-editor-grid rn-series-grid">${card('공시백과 · DISCLOSURE', 'rights', '유상증자')}${card('제도 노트 · POLICY &amp; LAW', 'law', '상법 개정')}${card('위클리 공시 · WEEKLY', 'w1', '이번 주 공시')}${card('기초 노트 · BASICS', 'bond', '금리와 채권')}</div></main></body></html>`);
+    const r = applyBlogCategories(dir);
+    assert.deepEqual([r.dictionary, r.weekly, r.daily], [2, 1, 1]);
+    const html = fs.readFileSync(path.join(dir, 'blog/index.html'), 'utf8');
+    assert.match(html, /<b>공시백과<\/b> · 공시 해부/);
+    assert.match(html, /유상증자/); assert.match(html, /이번 주 공시/);
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});
+
 test('blog home: tabs, dictionary/weekly/daily sections, relabelled cards, category pages, daily renamed', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bc-'));
   try {

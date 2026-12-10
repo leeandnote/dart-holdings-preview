@@ -25,8 +25,9 @@ export const seriesLabel = key => Object.values(CATEGORIES).flatMap(c => c.group
 function relabel(card) {
   const b = card.querySelector('.rn-note-badge');
   if (!b || b.dataset.cat) return null;
+  // 배지 형식: 예전 "DISCLOSURE no.06" / 넘버링 없는 현재 형식 "공시백과 · DISCLOSURE" 둘 다 처리
   const m = b.textContent.trim().match(/^(.+?)\s+no\.?\s*(\d+)$/i) || [null, b.textContent.trim(), ''];
-  const key = BADGE_TO_SERIES[m[1]];
+  const key = BADGE_TO_SERIES[m[1]] || m[1].split('·').map(s => s.trim()).map(s => BADGE_TO_SERIES[s]).find(Boolean);
   const cat = categoryOf(key);
   if (!cat) return null;
   b.dataset.cat = cat;
