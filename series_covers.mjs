@@ -10,7 +10,7 @@ export const coverThemes={
   policy:{background:'#E7E7E3',ink:'#0D0D0D',accent:'#FF5000'},
   investor:{background:'#232727',ink:'#F6F1EA',accent:'#FF5000'},
   weekly:{background:'#0D0D0D',ink:'#F6F1EA',accent:'#FF5000'},
-  basics:{background:'#F6F1EA',ink:'#0D0D0D',accent:'#52645B'},
+  basics:{background:'#FF5000',ink:'#FFFFFF',accent:'#0D0D0D'},
   calendar:{background:'#FAF8F4',ink:'#0D0D0D',accent:'#FF5000'},
 };
 const keywords={
