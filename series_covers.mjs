@@ -3,6 +3,10 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {Resvg} from '@resvg/resvg-js';
 import {series,escape as e,safeSlug} from './note_series.mjs';
+import {CATEGORIES,categoryOf} from './blog_categories.mjs';
+
+// 썸네일 라벨은 옛 시리즈명(기초 노트·큰손 노트 등) 대신 현재 블로그 카테고리명을 쓴다.
+export const coverLabels=key=>{const c=CATEGORIES[categoryOf(key)];return c?{badge:c.eyebrow,name:c.name}:{badge:series[key].badge,name:series[key].name};};
 
 export const coverThemes={
   disclosure:{background:'#F6F1EA',ink:'#0D0D0D',accent:'#FF5000'},
@@ -47,9 +51,9 @@ export function coverLayout(title){
 export function coverSvg(note){
   const cfg=series[note.series],theme=coverThemes[note.series];
   if(!cfg||!theme||!safeSlug(note.slug))throw new Error('Invalid cover metadata');
-  const {background,ink,accent}=theme,{lines,size}=coverLayout(coverTitle(note));
+  const label=coverLabels(note.series),{background,ink,accent}=theme,{lines,size}=coverLayout(coverTitle(note));
   const context=note.series==='calendar'||note.series==='weekly'?note.period||'':note.series==='policy'&&note.basis_date?`기준 ${note.basis_date}`:'';
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="${background}"/><path d="M72 119h1056M72 519h1056" stroke="${ink}" stroke-opacity=".18"/><rect x="72" y="64" width="8" height="30" fill="${accent}"/><text x="98" y="88" fill="${ink}" font-family="Alata" font-size="25">${e(cfg.badge)}</text><text x="1128" y="88" text-anchor="end" fill="${ink}" font-family="Noto Sans CJK KR" font-size="25">${e(cfg.name)}</text>${lines.map((line,i)=>`<text x="72" y="${lines.length===1?323:277+i*100}" fill="${ink}" font-family="Noto Sans CJK KR" font-weight="500" font-size="${size}">${e(line)}</text>`).join('')}<path d="M72 447h72" stroke="${accent}" stroke-width="6"/><text x="72" y="488" fill="${ink}" font-family="Noto Sans CJK KR" font-size="22">${e(context)}</text><text x="72" y="579" fill="${ink}" font-family="Alata" font-size="30">LEE&amp;NOTE<tspan fill="#FF5000">.</tspan></text><text x="1128" y="578" text-anchor="end" fill="${ink}" font-family="Alata" font-size="21">leeandnote.com</text></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="${background}"/><path d="M72 119h1056M72 519h1056" stroke="${ink}" stroke-opacity=".18"/><rect x="72" y="64" width="8" height="30" fill="${accent}"/><text x="98" y="88" fill="${ink}" font-family="Alata" font-size="25">${e(label.badge)}</text><text x="1128" y="88" text-anchor="end" fill="${ink}" font-family="Noto Sans CJK KR" font-size="25">${e(label.name)}</text>${lines.map((line,i)=>`<text x="72" y="${lines.length===1?323:277+i*100}" fill="${ink}" font-family="Noto Sans CJK KR" font-weight="500" font-size="${size}">${e(line)}</text>`).join('')}<path d="M72 447h72" stroke="${accent}" stroke-width="6"/><text x="72" y="488" fill="${ink}" font-family="Noto Sans CJK KR" font-size="22">${e(context)}</text><text x="72" y="579" fill="${ink}" font-family="Alata" font-size="30">LEE&amp;NOTE<tspan fill="#FF5000">.</tspan></text><text x="1128" y="578" text-anchor="end" fill="${ink}" font-family="Alata" font-size="21">leeandnote.com</text></svg>`;
 }
 export function renderCover(dir,note){
   const fontFiles=['Alata-Regular.ttf','NotoSansKR-Medium.otf'].map(n=>path.join(dir,'assets/fonts',n));
