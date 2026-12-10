@@ -2,10 +2,16 @@
   "date": "2026-12-10",
   "slot": "evening",
   "scheduledAt": "2026-12-10T21:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/profit-versus-operating-cash-flow/",
   "contentSha256": "fa3122a1bc006d28fc3d5dbe32c36bb5ab9de1ef3350c02d51ff24208e4aeef5",
   "topic": "earnings-cash-conversion",
   "selectedAt": "2026-12-10T12:00:54.773Z",
-  "expiresAt": "2027-01-05T23:59:59+09:00"
+  "expiresAt": "2027-01-05T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-10T12:05:50.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-10T12:02:06.054Z",
+    "modifiedAt": "2026-12-10T12:02:06.054Z",
+    "noteHash": "fa3122a1bc006d28fc3d5dbe32c36bb5ab9de1ef3350c02d51ff24208e4aeef5"
+  }
 }
