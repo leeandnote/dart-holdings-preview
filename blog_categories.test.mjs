@@ -22,7 +22,7 @@ test('cards with the unnumbered "name · BADGE" badge are still categorised', ()
     const r = applyBlogCategories(dir);
     assert.deepEqual([r.dictionary, r.weekly, r.daily], [2, 1, 1]);
     const html = fs.readFileSync(path.join(dir, 'blog/index.html'), 'utf8');
-    assert.match(html, /<b>공시백과<\/b> · 공시 해부/);
+    assert.match(html, /<b>공시백과<\/b><\/p>/);
     assert.match(html, /유상증자/); assert.match(html, /이번 주 공시/);
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });
@@ -39,14 +39,14 @@ test('blog home: tabs, dictionary/weekly/daily sections, relabelled cards, categ
     assert.deepEqual([r.dictionary, r.weekly, r.daily], [1, 1, 1]);
     const html = fs.readFileSync(path.join(dir, 'blog/index.html'), 'utf8');
     assert.match(html, /<a href="\/blog\/encyclopedia\/">공시백과<\/a><a href="\/blog\/weekly\/">위클리 공시<\/a><a href="\/daily\/">데일리 시황<\/a>/);
-    assert.match(html, /<b>공시백과<\/b> · 공시 해부 <span>no\.06<\/span>/);
-    assert.match(html, /<b>위클리 공시<\/b> · 큰손 노트/);
-    assert.match(html, /<b>데일리 시황<\/b> · 시황 노트/);
+    assert.match(html, /<b>공시백과<\/b><\/p>/); assert.doesNotMatch(html, /공시 해부|큰손 노트|시황 노트|no\.06/);
+    assert.match(html, /<b>위클리 공시<\/b>/);
+    assert.match(html, /<b>데일리 시황<\/b>/);
     assert.match(html, /rn-daily-list/); assert.match(html, /rn-editor-grid/);
     assert.doesNotMatch(html, /기초 노트|데일리 노트<\/h2>/);
     const dict = fs.readFileSync(path.join(dir, 'blog/encyclopedia/index.html'), 'utf8');
-    assert.match(dict, /<h3 class="bc-sub">공시 해부<small>1편/); assert.doesNotMatch(dict, /금리와 채권/);
+    assert.match(dict, /<h3 class="bc-sub">전체 글<small>1편/); assert.doesNotMatch(dict, /금리와 채권/);
     const dl = fs.readFileSync(path.join(dir, 'daily/index.html'), 'utf8');
-    assert.match(dl, /<h1>데일리 시황<\/h1>/); assert.match(dl, /시황 노트<small>1편/); assert.match(dl, /금리와 채권/);
+    assert.match(dl, /<h1>데일리 시황<\/h1>/); assert.match(dl, /최근 글<small>1편/); assert.match(dl, /금리와 채권/);
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });

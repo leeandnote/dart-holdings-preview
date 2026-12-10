@@ -32,7 +32,7 @@ function relabel(card) {
   if (!cat) return null;
   b.dataset.cat = cat;
   b.style.setProperty('--cat', CATEGORIES[cat].color);
-  b.innerHTML = `<b>${e(CATEGORIES[cat].name)}</b> · ${e(seriesLabel(key))}${m[2] ? ` <span>no.${e(m[2])}</span>` : ''}`;
+  b.innerHTML = `<b>${e(CATEGORIES[cat].name)}</b>`;
   return {key, cat};
 }
 
@@ -82,14 +82,14 @@ export function applyBlogCategories(dir) {
   const main = d.querySelector('main');
   const header = main?.querySelector('.rn-discovery-heading')?.outerHTML || '<header class="rn-discovery-heading"><p>INSIGHT</p><h1>공시로 읽는 시장 이야기</h1></header>';
   if (main) main.innerHTML = `${header}${tabsHtml('all')}${block('dictionary', byCat.dictionary)}${block('weekly', byCat.weekly)}
-<section class="bc-section" id="daily-notes" style="--cat:${CATEGORIES.daily.color}"><div class="bc-section__head"><h2><i></i>${CATEGORIES.daily.name}</h2><a href="/daily/">전체 보기 →</a></div><p>${CATEGORIES.daily.description}</p>${moversMiniHtml(movers)}${byCat.daily.length ? `<h3 class="bc-sub">시황 노트<small>${byCat.daily.length}편</small></h3><div class="rn-editor-grid rn-series-grid">${byCat.daily.slice(0, 3).map(x => x.html).join('')}</div><h3 class="bc-sub">일별 공시 요약</h3>` : ''}${dailyList}${pager}</section>`;
+<section class="bc-section" id="daily-notes" style="--cat:${CATEGORIES.daily.color}"><div class="bc-section__head"><h2><i></i>${CATEGORIES.daily.name}</h2><a href="/daily/">전체 보기 →</a></div><p>${CATEGORIES.daily.description}</p>${moversMiniHtml(movers)}${byCat.daily.length ? `<h3 class="bc-sub">최근 글<small>${byCat.daily.length}편</small></h3><div class="rn-editor-grid rn-series-grid">${byCat.daily.slice(0, 3).map(x => x.html).join('')}</div><h3 class="bc-sub">일별 공시 요약</h3>` : ''}${dailyList}${pager}</section>`;
   if (!d.head.innerHTML.includes('bc-section{')) d.head.insertAdjacentHTML('beforeend', CSS);
   fs.writeFileSync(blog, d.toString());
 
   // 카테고리 페이지: 공시백과 · 위클리 공시
   for (const k of ['dictionary', 'weekly']) {
     const c = CATEGORIES[k], list = byCat[k];
-    const subs = c.groups.map(([key, label]) => { const items = list.filter(x => x.key === key); return items.length ? `<h3 class="bc-sub">${label}<small>${items.length}편</small></h3><div class="rn-editor-grid rn-series-grid">${items.map(x => x.html).join('')}</div>` : ''; }).join('');
+    const subs = list.length ? `<h3 class="bc-sub">전체 글<small>${list.length}편</small></h3><div class="rn-editor-grid rn-series-grid">${list.map(x => x.html).join('')}</div>` : '';
     const body = `<header class="rn-discovery-heading"><p>${c.eyebrow}</p><h1>${c.name}</h1><p>${c.description}</p></header>${tabsHtml(k)}<section class="bc-section" style="--cat:${c.color}">${subs || '<p>곧 첫 글이 올라옵니다.</p>'}${k === 'dictionary' ? '<a class="bc-terms" href="/stock-terms">공시 용어 Q&amp;A 바로 가기 →</a>' : ''}</section>`;
     writePage(dir, c.url, pageHtml(c.name, c.url, body, {'@context': 'https://schema.org', '@type': 'CollectionPage', name: c.name, url: 'https://leeandnote.com' + c.url}, c.description, false).replace('</head>', CSS + '<link rel="stylesheet" href="/series.css"></head>'));
   }
@@ -101,7 +101,7 @@ export function applyBlogCategories(dir) {
     const h1 = dd.querySelector('main h1');
     if (h1 && !dd.querySelector('.bc-movers')) {
       h1.textContent = '데일리 시황';
-      h1.insertAdjacentHTML('afterend', `<p class="bc-lead">${CATEGORIES.daily.description}</p>${tabsHtml('daily')}${moversMiniHtml(movers)}${byCat.daily.length ? `<section class="bc-section"><h3 class="bc-sub">시황 노트<small>${byCat.daily.length}편</small></h3><div class="rn-editor-grid rn-series-grid">${byCat.daily.map(x => x.html).join('')}</div><h3 class="bc-sub">일별 공시 요약</h3></section>` : ''}`);
+      h1.insertAdjacentHTML('afterend', `<p class="bc-lead">${CATEGORIES.daily.description}</p>${tabsHtml('daily')}${moversMiniHtml(movers)}${byCat.daily.length ? `<section class="bc-section"><h3 class="bc-sub">최근 글<small>${byCat.daily.length}편</small></h3><div class="rn-editor-grid rn-series-grid">${byCat.daily.map(x => x.html).join('')}</div><h3 class="bc-sub">일별 공시 요약</h3></section>` : ''}`);
       if (!dd.head.innerHTML.includes('/series.css')) dd.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="/series.css">');
       dd.title = dd.title.replace('데일리 노트', '데일리 시황');
       dd.head.insertAdjacentHTML('beforeend', CSS);

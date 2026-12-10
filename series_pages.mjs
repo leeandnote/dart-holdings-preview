@@ -4,6 +4,7 @@ import {parseHTML} from 'linkedom';
 import {articleCatalog} from './related_articles.mjs';
 import {series,legacySeries,escape as e,pageHtml,writePage,origin,kstDate} from './note_series.mjs';
 import {renderCover} from './series_covers.mjs';
+import {CATEGORIES,categoryOf} from './blog_categories.mjs';
 
 const badge=n=>`${series[n.series].name} · ${series[n.series].badge}`;
 const card=n=>`<article class="rn-note-card" data-series-no="${n.series_no}" data-published="${e(n.order||n.published||'')}"><a href="${n.url}" class="rn-note-cover" tabindex="-1" aria-hidden="true"><img src="${n.cover}" width="1200" height="630" alt="" loading="lazy"></a><div><p class="rn-note-badge">${e(badge(n))}</p><h3><a href="${n.url}">${e(n.title)}</a></h3><p class="rn-note-subtitle">${e(n.subtitle)}</p><small>${n.published?`${n.updated?'업데이트 ':''}<time datetime="${e(n.updated||n.published)}">${e(kstDate(n.updated||n.published))}</time> · `:''}${n.reading}분</small></div></article>`;
@@ -29,7 +30,8 @@ export function buildSeries(dir,{published=[]}={}){
     decorate(document);
     document.querySelectorAll('article .rn-note-badge,.rn-series-related').forEach(n=>n.remove());
     const header=document.querySelector('.titleArea')||document.querySelector('article');
-    header.insertAdjacentHTML('afterbegin',`<p class="rn-note-badge"><a href="/series/${n.series}/">${e(badge(n))}</a></p>`);
+    const cat=CATEGORIES[categoryOf(n.series)];
+    header.insertAdjacentHTML('afterbegin',cat?`<p class="rn-note-badge"><a href="${cat.url}">${e(cat.name)}</a></p>`:`<p class="rn-note-badge"><a href="/series/${n.series}/">${e(badge(n))}</a></p>`);
     for(const [attr,key] of [['property','og:image'],['name','twitter:image']]){let meta=document.querySelector(`meta[${attr}="${key}"]`);if(!meta){meta=document.createElement('meta');meta.setAttribute(attr,key);document.head.append(meta);}meta.content=origin+n.cover;}
     for(const script of document.querySelectorAll('script[type="application/ld+json"]')){const j=JSON.parse(script.textContent);for(const node of j['@graph']||[j])if(node['@type']==='Article')node.image=origin+n.cover;script.textContent=JSON.stringify(j).replaceAll('<','\\u003c');}
     fs.writeFileSync(p.file,document.toString());

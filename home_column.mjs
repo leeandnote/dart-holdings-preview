@@ -96,7 +96,7 @@ export function dataShowcaseHtml(pages = DATA_PAGES, {shotDate = '2026.12.06'} =
 
 // 인사이트: 흩어진 큐레이션·시리즈 섹션을 하나로. 탭(최신·공시 해부·큰손 노트·기초 노트) + 가로형 목록
 // 시리즈 → 블로그 카테고리(공시백과 · 위클리 공시 · 데일리 시황)
-const SERIES = {disclosure: ['공시백과 · 공시 해부', '#E8430A'], basics: ['데일리 시황 · 시황 노트', '#0F766E'], investor: ['위클리 공시 · 큰손 노트', '#1F5BFF']};
+const SERIES = {disclosure: ['공시백과', '#E8430A'], basics: ['데일리 시황', '#0F766E'], investor: ['위클리 공시', '#1F5BFF']};
 const CATS = [['dictionary', '공시백과', ['disclosure']], ['weekly', '위클리 공시', ['investor']], ['daily', '데일리 시황', ['basics']]];
 export function insightsHtml(groups) {
   const all = Object.values(groups).flat();
