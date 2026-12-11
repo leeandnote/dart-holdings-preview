@@ -2,10 +2,16 @@
   "date": "2026-12-12",
   "slot": "morning",
   "scheduledAt": "2026-12-12T06:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/stock-split-price-and-value/",
   "contentSha256": "f7148ce2f1342594365bcfcbb2bf15ac5f697ce38798314a41b23b732f9141ee",
   "topic": "stock-split-price-unit",
   "selectedAt": "2026-12-11T21:00:53.539Z",
-  "expiresAt": "2027-01-06T23:59:59+09:00"
+  "expiresAt": "2027-01-06T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-11T21:05:36.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-11T21:02:02.797Z",
+    "modifiedAt": "2026-12-11T21:02:02.797Z",
+    "noteHash": "f7148ce2f1342594365bcfcbb2bf15ac5f697ce38798314a41b23b732f9141ee"
+  }
 }
