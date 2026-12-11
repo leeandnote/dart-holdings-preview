@@ -191,3 +191,23 @@ test('memo candidates: big moves with no disclosure or memo, nothing stored from
   assert.deepEqual(list.map(c => c.date), ['2026-03-03']);
   assert.match(list[0].search, /from20260303to20260304/);
 });
+
+test('big moves are explained by the market, co-moving stocks, or the stock alone', async () => {
+  const {classifyMove, explainMove} = await import('./stock_trend.mjs');
+  assert.equal(classifyMove(-0.095, -0.056, -0.096), '시장 전체 흐름');
+  assert.equal(classifyMove(-0.131, -0.041, -0.119), '같이 움직이는 종목과 동반');
+  assert.equal(classifyMove(0.115, 0.006, 0.001), '이 종목만 움직임');
+  assert.equal(classifyMove(0.1, -0.06, null), '이 종목만 움직임');
+  const moves = {market: new Map([['2026-02-20', 0.01]]), peers: new Map([['000001', [{code: 'A', name: '가', corr: 0.8}, {code: 'B', name: '나', corr: 0.7}]]]), ret: (c, d) => ({A: 0.09, B: 0.07})[c]};
+  const w = explainMove(moves, '000001', '2026-02-20', 0.12);
+  assert.equal(w.label, '같이 움직이는 종목과 동반');
+  assert.equal(Math.round(w.peerAvg * 1000), 80);
+  const px = prices.map(p => ({...p}));
+  px[50].close = px[49].close * 1.12;
+  for (let i = 51; i < px.length; i++) px[i].close = px[50].close + (i - 50);
+  const html = trendSection({code: '000001', name: '테스트', rows: []}, px, {moves: {...moves, market: new Map([[px[50].date, 0.01]]), ret: (c, d) => (d === px[50].date ? {A: 0.09, B: 0.07}[c] : undefined)}});
+  const data = JSON.parse(html.match(/id="trend-data">(.*?)<\/script>/s)[1]);
+  const move = data.events.find(ev => ev.kind === 'move');
+  assert.match(move.summary, /같이 움직이는 종목과 동반/);
+  assert.match(move.lines[1], /가 \+9\.0%, 나 \+7\.0%/);
+});

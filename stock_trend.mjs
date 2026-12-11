@@ -67,6 +67,50 @@ export function newsSearchUrl(name, isoDate) {
   return `https://search.naver.com/search.naver?where=news&query=${encodeURIComponent('"' + name + '"')}&sort=0&pd=3&ds=${a}&de=${b}&nso=so%3Ar%2Cp%3Afrom${a.replaceAll('.', '')}to${b.replaceAll('.', '')}`;
 }
 
+// ---------- 급등락 자동 설명 (주가만 사용) ----------
+// 공시 없이 크게 움직인 날을 시장 전체 / 같이 움직이는 종목 / 이 종목만 으로 나눈다.
+// 같이 움직이는 종목 = 타임라인 종목 중 최근 1년 일간 수익률 상관계수가 가장 높은 5곳 (0.4 이상).
+const moveCache = new Map();
+export function moveContext(dir) {
+  if (moveCache.has(dir)) return moveCache.get(dir);
+  const uni = trendUniverse(dir), names = new Map(uni.map(u => [u.code, u.name]));
+  const series = new Map();
+  for (const {code} of uni) {
+    const px = readPrices(dir, code).slice(-260), m = new Map();
+    for (let i = 1; i < px.length; i++) m.set(px[i].date, px[i].close / px[i - 1].close - 1);
+    if (m.size >= 60) series.set(code, m);
+  }
+  const dates = [...new Set([...series.values()].flatMap(m => [...m.keys()]))].sort().slice(-250);
+  const market = new Map();
+  for (const d of dates) { const v = [...series.values()].map(m => m.get(d)).filter(x => Number.isFinite(x) && Math.abs(x) < 0.31); if (v.length >= 30) market.set(d, v.reduce((a, b) => a + b, 0) / v.length); }
+  const codes = [...series.keys()], vec = new Map(codes.map(c => [c, dates.map(d => series.get(c).get(d))]));
+  const corr = (a, b) => { let n = 0, sa = 0, sb = 0, saa = 0, sbb = 0, sab = 0; for (let i = 0; i < a.length; i++) { const x = a[i], y = b[i]; if (!Number.isFinite(x) || !Number.isFinite(y)) continue; n++; sa += x; sb += y; saa += x * x; sbb += y * y; sab += x * y; } if (n < 60) return null; const cv = sab - sa * sb / n, va = saa - sa * sa / n, vb = sbb - sb * sb / n; return va > 0 && vb > 0 ? cv / Math.sqrt(va * vb) : null; };
+  const peers = new Map(codes.map(c => [c, []]));
+  for (let i = 0; i < codes.length; i++) for (let j = i + 1; j < codes.length; j++) {
+    const k = corr(vec.get(codes[i]), vec.get(codes[j]));
+    if (k === null || k < 0.4) continue;
+    peers.get(codes[i]).push({code: codes[j], corr: k}); peers.get(codes[j]).push({code: codes[i], corr: k});
+  }
+  for (const [c, list] of peers) peers.set(c, list.sort((a, b) => b.corr - a.corr).slice(0, 5).map(p => ({...p, name: names.get(p.code) || p.code})));
+  const ctx = {market, peers, ret: (code, d) => series.get(code)?.get(d)};
+  moveCache.set(dir, ctx);
+  return ctx;
+}
+// 같은 방향으로 이 종목 등락폭의 절반 이상 움직였으면 그 흐름을 따라간 것으로 본다
+export function classifyMove(chg, market, peerAvg) {
+  const follows = v => Number.isFinite(v) && Math.sign(v) === Math.sign(chg) && Math.abs(v) >= Math.abs(chg) * 0.5;
+  if (follows(market)) return '시장 전체 흐름';
+  if (follows(peerAvg)) return '같이 움직이는 종목과 동반';
+  return '이 종목만 움직임';
+}
+export function explainMove(moves, code, date, chg) {
+  if (!moves) return null;
+  const market = moves.market.get(date), peers = moves.peers.get(code) || [];
+  const pr = peers.map(p => ({...p, r: moves.ret(p.code, date)})).filter(p => Number.isFinite(p.r));
+  const peerAvg = pr.length ? pr.reduce((a, p) => a + p.r, 0) / pr.length : null;
+  return {label: classifyMove(chg, market, peerAvg), market, peerAvg, peers: pr};
+}
+
 // 리앤노트 메모 (data/notes.json)
 export function loadMemos(dir, code) {
   const f = path.join(dir, 'data/notes.json');
@@ -98,7 +142,9 @@ export function loadTrendContext(dir, code) {
   if (fs.existsSync(latest)) for (const r of JSON.parse(fs.readFileSync(latest, 'utf8')).rows || []) if (r['종목코드'] === code) details.set(r['접수번호'], r);
   const newsFile = path.join(dir, 'data/news', code + '.json');
   const news = fs.existsSync(newsFile) ? (JSON.parse(fs.readFileSync(newsFile, 'utf8')).items || []) : [];
-  return {details, news, memos: loadMemos(dir, code)};
+  let moves = null;
+  try { moves = moveContext(dir); } catch {}
+  return {details, news, memos: loadMemos(dir, code), moves};
 }
 
 // 기준가 = 이벤트 날짜 "이전" 마지막 거래일 종가
@@ -228,7 +274,7 @@ export function trendGeometry(closes, pis, rangeDays) {
   return {line, marks, min, max};
 }
 
-export function trendSection(model, prices, {coverageFrom, details = new Map(), news = [], memos = []} = {}) {
+export function trendSection(model, prices, {coverageFrom, details = new Map(), news = [], memos = [], moves = null} = {}) {
   if (prices.length < 30) return '';
   const events = trendEvents(model.rows, prices, {details});
   const yearFrom = Date.parse(prices.at(-1).date) - RANGES['1년'] * 86400000;
@@ -258,8 +304,9 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
     const d = keep[i].date, chg = keep[i].close / keep[i - 1].close - 1;
     // 전날 공시(장 마감 후 공시 포함)·메모가 있는 날도 이미 설명된 날로 본다
     if (Math.abs(chg) < MOVE_THRESHOLD || marked.has(d) || all.some(x => x.date === keep[i - 1].date && x.kind !== 'news')) continue;
-    const r = computeReaction(prices, d);
-    all.push({kind: 'move', date: d, type: '급등락', color: MOVE_COLOR, summary: `주가 ${pct(chg)} · 공시 없음`, lines: [], more: 0, url: '', pre5: pct(r?.pre5), d1: pct(r?.d1), pi: piOf(d)});
+    const r = computeReaction(prices, d), why = explainMove(moves, model.code, d, chg);
+    const lines = why ? [`타임라인 전체 종목 평균 ${pct(why.market)}`, ...(why.peers.length ? [`같이 움직이는 종목 평균 ${pct(why.peerAvg)} · ${why.peers.map(p => `${p.name} ${pct(p.r)}`).join(', ')}`] : [])] : [];
+    all.push({kind: 'move', date: d, type: '급등락', color: MOVE_COLOR, summary: `주가 ${pct(chg)} · ${why ? why.label : '공시 없음'}`, why: why?.label || '', lines, more: 0, url: '', pre5: pct(r?.pre5), d1: pct(r?.d1), pi: piOf(d)});
   }
   all.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'news') - (b.kind === 'news'));
   const chart = timePath(keep.map(x => [x.date, x.close]), RANGES[DEFAULT_RANGE]);
