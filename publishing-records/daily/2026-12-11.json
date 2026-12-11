@@ -44,8 +44,16 @@
       }
     },
     "youtube": {
-      "status": "attempting",
-      "at": "2026-12-11T11:30:33.776Z"
+      "status": "published",
+      "at": "2026-12-11T11:30:37.252Z",
+      "result": {
+        "videoId": "iqHi6SVQNmU",
+        "channelId": "UCkZgxvDM0elWuVsRN38tziw",
+        "channelTitle": "리앤노트 leeandnote",
+        "privacyStatus": "public",
+        "url": "https://www.youtube.com/shorts/iqHi6SVQNmU",
+        "fileName": "leeandnote-dart-2026-12-11.mp4"
+      }
     }
   }
 }
