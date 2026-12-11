@@ -140,3 +140,54 @@ test('stock badge uses the company logo when the build has one', async () => {
     assert.match(stockBadge('000660', 'SK하이닉스'), />SK</);
   } finally { useLogos(path.join(dir, 'none')); fs.rmSync(dir, {recursive: true, force: true}); }
 });
+
+test('news older than 21 days is dropped (Naver API terms)', async () => {
+  const {NEWS_KEEP_DAYS} = await import('./stock_trend.mjs');
+  assert.equal(NEWS_KEEP_DAYS, 21);
+  const now = Date.parse('2026-12-12T00:00:00Z');
+  const items = mergeNews([{title: '고영 수주', url: 'https://a.kr/1', date: '2026-11-10T00:00:00Z'}, {title: '고영 실적', url: 'https://a.kr/2', date: '2026-12-01T00:00:00Z'}], [], '고영', now);
+  assert.deepEqual(items.map(n => n.url), ['https://a.kr/2']);
+});
+
+test('memos stay on the timeline, big moves without disclosures get a marker, and days link to a news search', async () => {
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const {loadMemos, newsSearchUrl} = await import('./stock_trend.mjs');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'memo-'));
+  fs.mkdirSync(path.join(dir, 'data'));
+  fs.writeFileSync(path.join(dir, 'data/notes.json'), JSON.stringify({'000001': [{date: '2026-02-10', text: '1분기 실적 발표, 영업이익 +209%', url: 'https://dart.fss.or.kr/x', source: 'DART'}, {date: 'bad', text: 'x'}, {date: '2026-02-11', text: ' '}]}));
+  const memos = loadMemos(dir, '000001');
+  assert.equal(memos.length, 1);
+  const px = prices.map(p => ({...p}));
+  px[50].close = px[49].close * 1.12; // 2026-02-20: +12%, no disclosure
+  for (let i = 51; i < px.length; i++) px[i].close = px[50].close + (i - 50);
+  const html = trendSection({code: '000001', name: '테스트', rows: []}, px, {memos});
+  const data = JSON.parse(html.match(/<script type="application\/json" id="trend-data">(.*?)<\/script>/s)[1]);
+  const memo = data.events.find(ev => ev.kind === 'memo');
+  assert.equal(memo.summary, '1분기 실적 발표, 영업이익 +209%');
+  assert.equal(memo.url, 'https://dart.fss.or.kr/x');
+  const move = data.events.find(ev => ev.kind === 'move');
+  assert.equal(move.date, px[50].date);
+  assert.match(move.summary, /\+12\.0% · 공시 없음/);
+  assert.equal(data.name, '테스트');
+  assert.match(html, /메모 1건/);
+  const url = newsSearchUrl('고영', '2026-04-17');
+  assert.match(url, /search\.naver\.com/);
+  assert.match(url, /ds=2026\.04\.17&de=2026\.04\.18/);
+  assert.match(url, /from20260417to20260418/);
+});
+
+test('memo candidates: big moves with no disclosure or memo, nothing stored from news', async () => {
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const {memoCandidates} = await import('./memo_candidates.mjs');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cand-'));
+  for (const d of ['data/prices', 'data/trend-history', 'data/corp']) fs.mkdirSync(path.join(dir, d), {recursive: true});
+  const px = [['2026-03-02', 100], ['2026-03-03', 110], ['2026-03-04', 111], ['2026-03-05', 95], ['2026-03-06', 96], ['2026-03-09', 108]].map(([date, close]) => ({date, open: close, high: close, low: close, close, volume: 1}));
+  fs.writeFileSync(path.join(dir, 'data/prices/000001.js'), `window.__PRICE_CHUNKS__=window.__PRICE_CHUNKS__||{};window.__PRICE_CHUNKS__['000001'] = ${JSON.stringify(px)};`);
+  fs.writeFileSync(path.join(dir, 'data/trend-history/000001.json'), JSON.stringify({rows: [{date: '20260304', title: '연결재무제표기준영업(잠정)실적(공정공시)'}]}));
+  fs.writeFileSync(path.join(dir, 'data/corp/000001.json'), JSON.stringify({name: '테스트', disclosures: []}));
+  fs.writeFileSync(path.join(dir, 'data/notes.json'), JSON.stringify({'000001': [{date: '2026-03-09', text: '직접 쓴 메모'}]}));
+  const list = memoCandidates(dir, '000001', {days: 30});
+  // 03-03 +10%: 공시 없음 → 후보, 03-05 −14%: 전날 공시 → 제외, 03-09 +12.5%: 메모 있음 → 제외
+  assert.deepEqual(list.map(c => c.date), ['2026-03-03']);
+  assert.match(list[0].search, /from20260303to20260304/);
+});

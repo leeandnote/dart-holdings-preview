@@ -55,10 +55,10 @@ export function buildStockPages(dir,{today=kstToday()}={}){
   const seoDesc=trend
    ?`${m.name} 주가 차트 위에 공시와 뉴스를 날짜별로 올려 급등·급락 이유를 봅니다. 최근 공시 ${merged.length}건, ${nextEvent}대주주·임원 지분 변동을 DART 원문과 함께 확인하세요.`
    :`${m.name}(${m.code})의 최근 공시 ${merged.length}건을 모았습니다. 5%보고·임원 지분변동·공급계약·투자판단 공시의 접수일과 핵심 변동을 DART 원문으로 확인하세요.`;
-  const url=`/stock/${m.code}/`,html=pageHtml(seoTitle,url,body,{'@context':'https://schema.org','@type':'CollectionPage',name:m.name+' 공시',url:'https://leeandnote.com'+url},seoDesc,m.noindex).replace('</head>','<link rel="stylesheet" href="/stock-pages.css?v=20261207"><script type="module" src="/stock-pages.mjs"></script>'+(trend?'<link rel="stylesheet" href="/stock-trend.css?v=20261206d"><script type="module" src="/stock-trend.mjs?v=20261206c"></script>':'')+'</head>');
+  const url=`/stock/${m.code}/`,html=pageHtml(seoTitle,url,body,{'@context':'https://schema.org','@type':'CollectionPage',name:m.name+' 공시',url:'https://leeandnote.com'+url},seoDesc,m.noindex).replace('</head>','<link rel="stylesheet" href="/stock-pages.css?v=20261207"><script type="module" src="/stock-pages.mjs"></script>'+(trend?'<link rel="stylesheet" href="/stock-trend.css?v=20261212a"><script type="module" src="/stock-trend.mjs?v=20261212a"></script>':'')+'</head>');
   writePage(dir,url,html);
  }
- if(trendCards.length){const desc='주가 차트 위에 공시와 뉴스를 올려 그날 무슨 일이 있었는지 종목별로 봅니다.';writePage(dir,'/stocks/',pageHtml('차트 타임라인','/stocks/',stocksIndexBody(trendCards),{'@context':'https://schema.org','@type':'CollectionPage',name:'차트 타임라인',url:'https://leeandnote.com/stocks/'},desc,false).replace('</head>','<link rel="stylesheet" href="/stock-pages.css?v=20261207"><link rel="stylesheet" href="/stock-trend.css?v=20261206d"></head>'));}
+ if(trendCards.length){const desc='주가 차트 위에 공시와 뉴스를 올려 그날 무슨 일이 있었는지 종목별로 봅니다.';writePage(dir,'/stocks/',pageHtml('차트 타임라인','/stocks/',stocksIndexBody(trendCards),{'@context':'https://schema.org','@type':'CollectionPage',name:'차트 타임라인',url:'https://leeandnote.com/stocks/'},desc,false).replace('</head>','<link rel="stylesheet" href="/stock-pages.css?v=20261207"><link rel="stylesheet" href="/stock-trend.css?v=20261212a"></head>'));}
  fs.writeFileSync(path.join(dir,'data/stock-index.json'),JSON.stringify(models.map(m=>({code:m.code,name:m.name,url:`/stock/${m.code}/`}))));
  return models;
 }

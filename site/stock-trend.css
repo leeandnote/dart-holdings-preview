@@ -161,3 +161,7 @@
 /* 종목 페이지 '최근 공시' (지분·임원 변동 합침) */
 .stock-disclosures .stock-change{margin:4px 0 0;color:#3F444C;font-size:13px;font-weight:600}
 main h2 small{margin-left:6px;color:#8A9099;font-size:.6em;font-weight:500}
+
+.trend-detail__search{align-self:flex-start;font-size:13px;font-weight:600;color:#E8430A;text-decoration:none}.trend-detail__search:hover{text-decoration:underline}
+.trend-detail__hint{margin:0;font-size:13px;color:var(--sub)}
+.trend-detail__memo h4{line-height:1.5}

@@ -111,7 +111,7 @@ export function buildMovers(dir) {
   if (!data.length) return {days: 0, home: false};
   const desc = '최근 거래일마다 크게 오르고 내린 종목과 그날 나온 뉴스·공시를 함께 봅니다.';
   writePage(dir, '/movers/', pageHtml('등락 종목과 그날 뉴스', '/movers/', moversPageBody(data), {'@context': 'https://schema.org', '@type': 'CollectionPage', name: '등락 종목과 그날 뉴스', url: 'https://leeandnote.com/movers/'}, desc, false)
-    .replace('</head>', `<link rel="stylesheet" href="/stock-trend.css?v=20261206d"><link rel="stylesheet" href="/movers.css?v=${MOVERS_VERSION}"><script type="module" src="/movers.mjs?v=${MOVERS_VERSION}"></script></head>`));
+    .replace('</head>', `<link rel="stylesheet" href="/stock-trend.css?v=20261212a"><link rel="stylesheet" href="/movers.css?v=${MOVERS_VERSION}"><script type="module" src="/movers.mjs?v=${MOVERS_VERSION}"></script></head>`));
   // 메인: 공시 데이터 바로 위
   const file = path.join(dir, 'index.html');
   let home = false;

@@ -22,6 +22,8 @@ if (root) {
   const won = v => Math.round(v).toLocaleString('ko-KR');
   const safeUrl = u => (/^https?:\/\//i.test(u) ? esc(u) : '#');
   const rank = t => { const i = priority.indexOf(t); return i < 0 ? 99 : i; };
+  // 그날과 다음 날 기사로 네이버 뉴스 검색 (사이트에는 기사를 저장하지 않음)
+  const newsSearch = (name, d) => { const d2 = new Date(Date.parse(d + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10); const a = dot(d), b = dot(d2); return esc(`https://search.naver.com/search.naver?where=news&query=${encodeURIComponent('"' + name + '"')}&sort=0&pd=3&ds=${a}&de=${b}&nso=so%3Ar%2Cp%3Afrom${a.replaceAll('.', '')}to${b.replaceAll('.', '')}`); };
   guide.style.display = 'none';
 
   // 날짜(차트 위치)별로 묶기: 보이는 유형만
@@ -122,12 +124,15 @@ if (root) {
     const blocks = ids.map(j => {
       const ev = events[j];
       if (ev.kind === 'news') return `<div class="trend-detail__block"><h4><span class="trend-tip__tag" style="--ev:${ev.color}">뉴스</span> 이날 나온 기사</h4>${newsList(ev.news)}</div>`;
+      if (ev.kind === 'memo') return `<div class="trend-detail__block trend-detail__memo"><h4><span class="trend-tip__tag" style="--ev:${ev.color}">메모</span> ${esc(ev.summary)}</h4>${ev.url ? `<a class="trend-detail__src" href="${safeUrl(ev.url)}" target="_blank" rel="noopener noreferrer nofollow">${ev.source ? esc(ev.source) + ' ' : ''}원문 보기 →</a>` : ''}</div>`;
+      if (ev.kind === 'move') return `<div class="trend-detail__block"><h4><span class="trend-tip__tag" style="--ev:${ev.color}">급등락</span> ${esc(ev.summary)}</h4><p class="trend-detail__hint">이날은 공시가 없었어요. 아래 링크에서 그날 기사를 확인할 수 있어요.</p></div>`;
       const lines = ev.lines.map(l => `<li>${esc(l)}</li>`).join('') + (ev.more ? `<li class="is-more">외 ${ev.more}건은 DART 원문에서 확인할 수 있어요</li>` : '');
       return `<div class="trend-detail__block"><h4><span class="trend-tip__tag" style="--ev:${ev.color}">${esc(ev.type)}</span> ${esc(ev.summary)}</h4>${lines ? `<ul class="trend-detail__lines">${lines}</ul>` : ''}<a class="trend-detail__src" href="${safeUrl(ev.url)}" target="_blank" rel="noopener noreferrer">DART 원문 보기 →</a></div>`;
     }).join('');
     detail.innerHTML = `<header><time>${dot(first.date)}</time><span>${ids.length > 1 ? `이날 이벤트 ${ids.length}건` : ''}</span></header>
       <h3>${esc(first.summary)}</h3>${blocks}
-      <p class="trend-detail__price">주가 · 이벤트 전 5일 <b>${esc(first.pre5)}</b> · 다음 날 <b class="${tone(first.d1)}">${esc(first.d1)}</b></p>`;
+      <p class="trend-detail__price">주가 · 이벤트 전 5일 <b>${esc(first.pre5)}</b> · 다음 날 <b class="${tone(first.d1)}">${esc(first.d1)}</b></p>
+      ${data.name ? `<a class="trend-detail__search" href="${newsSearch(data.name, first.date)}" target="_blank" rel="noopener noreferrer nofollow">이날 ${esc(data.name)} 뉴스 네이버에서 보기 →</a>` : ''}`;
   }
 
   rows.forEach(r => {

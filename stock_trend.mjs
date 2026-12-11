@@ -3,7 +3,8 @@
 //   가격: data/prices/<code>.js  (window.__PRICE_CHUNKS__['<code>'] = [{date, open, high, low, close, volume}])
 //   공시: stock_pages.mjs의 stockModel 행 (title, date=YYYYMMDD, receiptNo, reporter, reporterType, shareDelta ...)
 //   5% 세부: data/latest.json (직전지분율·이번지분율·증감주식수·보고사유)
-//   뉴스: data/news/<code>.json (fetchTrendNews가 빌드 때 네이버 뉴스 검색 API로 모아 누적)
+//   뉴스: data/news/<code>.json (fetchTrendNews가 빌드 때 네이버 뉴스 검색 API로 모음. 네이버 API 약관(서버 보관 최대 21일)에 맞춰 최근 21일치만 둔다)
+//   메모: data/notes.json (리앤노트가 직접 쓴 한 줄 메모 + 원문 링크. 영구 보관) — {"<code>": [{date: 'YYYY-MM-DD', text, url, source}]}
 import fs from 'node:fs';
 import path from 'node:path';
 import {escapeHtml as e} from './renewal_search.mjs';
@@ -38,11 +39,13 @@ export function trendUniverse(dir) {
 }
 export const trendCodes = dir => trendUniverse(dir).map(x => x.code);
 // 같은 날 여러 이벤트가 있을 때 점 색을 정하는 순서 (앞일수록 우선)
-export const PRIORITY = ['지분보고', '수주', '투자판단', '실적', '주식·지배구조', '임원보고', '뉴스', '기타'];
+export const PRIORITY = ['메모', '지분보고', '수주', '투자판단', '실적', '주식·지배구조', '임원보고', '뉴스', '급등락', '기타'];
 export const RANGES = {'3개월': 92, '1년': 366}; // 달력 기준 일수 (가격 데이터가 빈 날이 있어도 실제 기간만큼 보이게)
 const DEFAULT_RANGE = '3개월';
 const ORIGIN = 'https://leeandnote.com';
-const NEWS_KEEP_DAYS = 400, NEWS_PER_DAY = 5;
+export const NEWS_KEEP_DAYS = 21; // 네이버 검색 API 약관: 서버 보관은 최대 21일
+const NEWS_PER_DAY = 5;
+export const MOVE_THRESHOLD = 0.07; // 공시·메모·뉴스 없이 이만큼 움직인 날은 '급등락'으로 표시
 
 export const TREND_TYPES = {
   '지분보고': {color: '#E8430A', test: t => /대량보유|5%/.test(t)},
@@ -54,6 +57,25 @@ export const TREND_TYPES = {
   '기타': {color: '#9AA0A8', test: () => true}
 };
 export const NEWS_COLOR = '#0EA5E9';
+export const MEMO_COLOR = '#DB2777';
+export const MOVE_COLOR = '#6B7280';
+
+// 그날(과 다음 날) 기사로 네이버 뉴스 검색을 여는 링크. 사이트에 기사를 저장하지 않고 검색 결과로 보낸다.
+export function newsSearchUrl(name, isoDate) {
+  const d2 = new Date(Date.parse(isoDate + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10);
+  const a = isoDate.replaceAll('-', '.'), b = d2.replaceAll('-', '.');
+  return `https://search.naver.com/search.naver?where=news&query=${encodeURIComponent('"' + name + '"')}&sort=0&pd=3&ds=${a}&de=${b}&nso=so%3Ar%2Cp%3Afrom${a.replaceAll('.', '')}to${b.replaceAll('.', '')}`;
+}
+
+// 리앤노트 메모 (data/notes.json)
+export function loadMemos(dir, code) {
+  const f = path.join(dir, 'data/notes.json');
+  if (!fs.existsSync(f)) return [];
+  try {
+    const list = JSON.parse(fs.readFileSync(f, 'utf8'))[code] || [];
+    return list.filter(m => /^\d{4}-\d{2}-\d{2}$/.test(m?.date || '') && String(m.text || '').trim()).map(m => ({date: m.date, text: String(m.text).trim(), url: /^https?:\/\//i.test(m.url || '') ? m.url : '', source: String(m.source || '').trim()}));
+  } catch { return []; }
+}
 export const trendType = title => {
   const t = String(title || '').replace(/\s/g, '');
   return Object.keys(TREND_TYPES).find(k => TREND_TYPES[k].test(t));
@@ -76,7 +98,7 @@ export function loadTrendContext(dir, code) {
   if (fs.existsSync(latest)) for (const r of JSON.parse(fs.readFileSync(latest, 'utf8')).rows || []) if (r['종목코드'] === code) details.set(r['접수번호'], r);
   const newsFile = path.join(dir, 'data/news', code + '.json');
   const news = fs.existsSync(newsFile) ? (JSON.parse(fs.readFileSync(newsFile, 'utf8')).items || []) : [];
-  return {details, news};
+  return {details, news, memos: loadMemos(dir, code)};
 }
 
 // 기준가 = 이벤트 날짜 "이전" 마지막 거래일 종가
@@ -206,7 +228,7 @@ export function trendGeometry(closes, pis, rangeDays) {
   return {line, marks, min, max};
 }
 
-export function trendSection(model, prices, {coverageFrom, details = new Map(), news = []} = {}) {
+export function trendSection(model, prices, {coverageFrom, details = new Map(), news = [], memos = []} = {}) {
   if (prices.length < 30) return '';
   const events = trendEvents(model.rows, prices, {details});
   const yearFrom = Date.parse(prices.at(-1).date) - RANGES['1년'] * 86400000;
@@ -224,16 +246,31 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
     const r = computeReaction(prices, day);
     all.push({kind: 'news', date: day, type: '뉴스', color: NEWS_COLOR, summary: list[0].title, lines: [], more: 0, url: list[0].url, news: list.slice(0, NEWS_PER_DAY), pre5: pct(r?.pre5), d1: pct(r?.d1), pi: piOf(day)});
   }
+  // 리앤노트 메모: 영구 보관, 원문 링크
+  for (const m of memos) {
+    if (m.date < keep[0].date) continue;
+    const r = computeReaction(prices, m.date);
+    all.push({kind: 'memo', date: m.date, type: '메모', color: MEMO_COLOR, summary: m.text, lines: [], more: 0, url: m.url, source: m.source, pre5: pct(r?.pre5), d1: pct(r?.d1), pi: piOf(m.date)});
+  }
+  // 공시·메모·뉴스가 없는데 크게 움직인 날
+  const marked = new Set(all.map(x => x.date));
+  for (let i = 1; i < keep.length; i++) {
+    const d = keep[i].date, chg = keep[i].close / keep[i - 1].close - 1;
+    // 전날 공시(장 마감 후 공시 포함)·메모가 있는 날도 이미 설명된 날로 본다
+    if (Math.abs(chg) < MOVE_THRESHOLD || marked.has(d) || all.some(x => x.date === keep[i - 1].date && x.kind !== 'news')) continue;
+    const r = computeReaction(prices, d);
+    all.push({kind: 'move', date: d, type: '급등락', color: MOVE_COLOR, summary: `주가 ${pct(chg)} · 공시 없음`, lines: [], more: 0, url: '', pre5: pct(r?.pre5), d1: pct(r?.d1), pi: piOf(d)});
+  }
   all.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'news') - (b.kind === 'news'));
   const chart = timePath(keep.map(x => [x.date, x.close]), RANGES[DEFAULT_RANGE]);
   const last = prices.at(-1), prev = prices.at(-2), chg = prev ? last.close / prev.close - 1 : null;
   const ticks = chart.ticks.map(d => dot(d.slice(5)));
-  const types = [...Object.keys(TREND_TYPES).filter(t => events.some(ev => ev.type === t)), ...(all.some(x => x.kind === 'news') ? ['뉴스'] : [])];
-  const colorOf = t => (t === '뉴스' ? NEWS_COLOR : TREND_TYPES[t].color);
-  const publicData = {prices: keep.map(x => [x.date, x.close]), ranges: RANGES, range: DEFAULT_RANGE, priority: PRIORITY, events: all};
+  const types = [...(all.some(x => x.kind === 'memo') ? ['메모'] : []), ...Object.keys(TREND_TYPES).filter(t => events.some(ev => ev.type === t)), ...(all.some(x => x.kind === 'news') ? ['뉴스'] : []), ...(all.some(x => x.kind === 'move') ? ['급등락'] : [])];
+  const colorOf = t => ({'뉴스': NEWS_COLOR, '메모': MEMO_COLOR, '급등락': MOVE_COLOR}[t] || TREND_TYPES[t].color);
+  const publicData = {name: model.name, prices: keep.map(x => [x.date, x.close]), ranges: RANGES, range: DEFAULT_RANGE, priority: PRIORITY, events: all};
   const rows = all.map((ev, j) => ({ev, j})).reverse().map(({ev, j}) => `<button type="button" class="trend-row" data-ev="${j}" data-type="${e(ev.type)}"><span class="trend-row__date">${dot(ev.date)}</span><span class="trend-row__kind" style="--ev:${ev.color}">${e(ev.type)}</span><span class="trend-row__title"><i class="trend-dot" style="--ev:${ev.color}"></i><span>${e(ev.summary)}</span></span><span class="trend-row__d1 ${tone(Number.parseFloat(ev.d1) / 100)}">${e(ev.d1)}</span></button>`).join('\n');
   return `<section class="trend" id="trend" data-stock="${e(model.code)}" aria-labelledby="trend-title">
-<div class="trend__head"><div><p class="trend__eyebrow">${e(model.code)} · CHART TIMELINE</p><h2 class="trend__title" id="trend-title">${stockBadge(model.code, model.name)}${e(model.name)} 차트 타임라인</h2><p class="trend__lede">차트의 점은 공시·뉴스가 있었던 날이에요. 숫자는 그날 이벤트 수, 누르면 내용을 볼 수 있어요.</p></div>
+<div class="trend__head"><div><p class="trend__eyebrow">${e(model.code)} · CHART TIMELINE</p><h2 class="trend__title" id="trend-title">${stockBadge(model.code, model.name)}${e(model.name)} 차트 타임라인</h2><p class="trend__lede">차트의 점은 공시·메모·뉴스가 있었거나 주가가 크게 움직인 날이에요. 숫자는 그날 이벤트 수, 누르면 내용을 볼 수 있어요.</p></div>
 <div class="trend__price"><strong>${won(last.close)}</strong><span class="${tone(chg)}">${pct(chg)}</span><small>${dot(last.date)} 종가 기준</small></div></div>
 <div class="trend__filters" role="group" aria-label="이벤트 종류">${types.map(t => `<button type="button" class="trend-chip" data-filter="${e(t)}" aria-pressed="true"><i class="trend-dot" style="--ev:${colorOf(t)}"></i>${e(t)}</button>`).join('')}<div class="trend-range">${Object.keys(RANGES).map(r => `<button type="button" data-range="${r}" aria-pressed="${r === DEFAULT_RANGE}">${r}</button>`).join('')}</div></div>
 <div class="trend-chart"><div class="trend-chart__plot"><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><g class="trend-chart__grid"><line x1="0" y1="0" x2="1000" y2="0"/><line x1="0" y1="100" x2="1000" y2="100"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="0" y1="300" x2="1000" y2="300"/></g><path class="trend-chart__area" d="${chart.area}"/><path class="trend-chart__line" d="${chart.solid}"/><path class="trend-chart__gap" d="${chart.gaps}"/><line class="trend-chart__guide" x1="0" y1="0" x2="0" y2="300"/></svg>
@@ -242,11 +279,11 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
 <div class="trend-chart__y" aria-hidden="true"><span>${won(chart.max)}</span><span>${won((chart.max + chart.min) / 2)}</span><span>${won(chart.min)}</span></div>
 <div class="trend-chart__x" aria-hidden="true">${ticks.map(t => `<span>${t}</span>`).join('')}</div></div>
 <article class="trend-detail" aria-live="polite"></article>
-<div class="trend-list"><div class="trend-list__head"><h3>그날 무슨 일이 있었나</h3><span>공시 ${events.length}건${all.length > events.length ? ` · 뉴스 ${all.length - events.length}일` : ''}${coverageFrom ? ` · 공시 ${dot(iso(coverageFrom))}부터 수집` : ''}</span></div>
+<div class="trend-list"><div class="trend-list__head"><h3>그날 무슨 일이 있었나</h3><span>공시 ${events.length}건${all.some(x => x.kind === 'memo') ? ` · 메모 ${all.filter(x => x.kind === 'memo').length}건` : ''}${all.some(x => x.kind === 'news') ? ` · 뉴스 ${all.filter(x => x.kind === 'news').length}일` : ''}${coverageFrom ? ` · 공시 ${dot(iso(coverageFrom))}부터 수집` : ''}</span></div>
 <div class="trend-row trend-row--head" aria-hidden="true"><span>날짜</span><span>구분</span><span>내용</span><span>다음 날 주가</span></div>
 <div class="trend-list__rows">${rows}</div>
 </div>
-<p class="trend__notice">차트의 점선은 가격 데이터가 비어 있는 기간입니다. 주가 변화는 공시·뉴스 전후의 과거 관찰값이며 원인이나 향후 주가를 뜻하지 않습니다. 뉴스는 제목과 원문 링크만 보여주며 저작권은 각 언론사에 있습니다. 투자 권유가 아닙니다.</p>
+<p class="trend__notice">차트의 점선은 가격 데이터가 비어 있는 기간입니다. 주가 변화는 공시·뉴스 전후의 과거 관찰값이며 원인이나 향후 주가를 뜻하지 않습니다. 뉴스는 최근 21일치의 제목과 원문 링크만 보여주며 저작권은 각 언론사에 있습니다. 그보다 오래된 날은 네이버 뉴스 검색으로 연결합니다. 메모는 리앤노트가 직접 정리한 내용입니다. 투자 권유가 아닙니다.</p>
 <script type="application/json" id="trend-data">${JSON.stringify(publicData).replace(/</g, '\\u003c')}</script>
 </section>`;
 }
@@ -310,7 +347,7 @@ export function backfillQueries(dir, code, name, limit = 24) {
 }
 
 // 이전에 발행된 뉴스 파일(사이트에 올라가 있는 것)에 새 뉴스를 더해 data/news/<code>.json으로 쓴다.
-export async function fetchTrendNews(dir, {codes = trendCodes(dir), env = process.env, request = fetch, names, concurrency = 6, backfillBudget = 120} = {}) {
+export async function fetchTrendNews(dir, {codes = trendCodes(dir), env = process.env, request = fetch, names, concurrency = 6, backfillBudget = 0} = {}) {
   const index = path.join(dir, 'data/stock-index.json');
   const nameOf = names || (fs.existsSync(index) ? Object.fromEntries(JSON.parse(fs.readFileSync(index, 'utf8')).map(s => [s.code, s.name])) : {});
   const out = {};
