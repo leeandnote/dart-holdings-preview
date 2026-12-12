@@ -1,0 +1,35 @@
+name: research-dart
+
+# 리포트 시안용 공시 원문 수집 (수동 실행 전용). 사이트·Convex·배포와 무관하며 결과는 실행 로그로만 남긴다.
+on:
+  workflow_dispatch:
+    inputs:
+      corps:
+        description: "DART corp codes, comma-separated"
+        type: string
+        required: true
+      from:
+        description: "Start date YYYYMMDD"
+        type: string
+        required: true
+      to:
+        description: "End date YYYYMMDD"
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      DART_API_KEY: ${{ secrets.DART_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull disclosures
+        run: node research/dart_pull.mjs --corps "${{ inputs.corps }}" --from "${{ inputs.from }}" --to "${{ inputs.to }}"
