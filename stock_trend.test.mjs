@@ -262,7 +262,9 @@ test('universe: a pinned list file is used as is; delisted stocks without prices
 });
 
 test('universe builder reads common shares from the DART share-count report', async () => {
-  const {commonShares, reportOrder, fetchShares} = await import('./build_trend_universe.mjs');
+  const {commonShares, reportOrder, fetchShares, plausibleCap} = await import('./build_trend_universe.mjs');
+  assert.equal(plausibleCap({mcap: 151e12, value: 7e7}), false, '거래대금에 비해 터무니없이 큰 시가총액은 버린다');
+  assert.equal(plausibleCap({mcap: 1.3e11, value: 7.3e6}), true, '거래가 적은 종목은 그대로');
   assert.equal(commonShares([{se: '보통주', istc_totqy: '68,603,950'}, {se: '우선주', istc_totqy: '100'}, {se: '합계', istc_totqy: '68,604,050'}]), 68603950);
   assert.deepEqual(reportOrder(new Date('2026-12-12'))[0], [2026, '11014']);
   assert.equal(commonShares([{se: '보통주', istc_totqy: '14,000,000,000', distb_stock_co: '139,000,000', tesstk_co: '1,000,000'}]), 140000000, '한도를 잘못 적은 보고서는 유통+자기주식으로');

@@ -7,6 +7,10 @@ on:
         description: "Rebuild the timeline stock list (keep current stocks, fill by market cap to KOSPI 400 / KOSDAQ 600)"
         type: boolean
         default: false
+      reuse_shares:
+        description: "With universe: reuse share counts already in the list (fewer DART calls)"
+        type: boolean
+        default: false
       reset_added:
         description: "With universe: keep only the original stocks and re-pick the market-cap additions"
         type: boolean
@@ -56,7 +60,7 @@ jobs:
       # 기존 종목은 유지하고 빈 자리만 시가총액 순으로 채운다 (매달 1일에도 다시 맞춰 상장폐지 등으로 빠진 자리를 채운다)
       - name: Timeline stock list (market cap)
         if: github.event_name == 'schedule' || inputs.universe
-        run: node build_trend_universe.mjs ${{ inputs.reset_added && '--reset-added' || '' }}
+        run: node build_trend_universe.mjs ${{ inputs.reset_added && '--reset-added' || '' }} ${{ inputs.reuse_shares && '--reuse-shares' || '' }}
 
       - name: Prices (1 year)
         if: github.event_name == 'schedule' || inputs.prices
