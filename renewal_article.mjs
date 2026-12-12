@@ -55,6 +55,8 @@ export function applyArticleDesign(document) {
   // Editorial enrichment can reinsert the legacy contents into a styled article.
   if(article.getAttribute('data-rn-article')==='2'){
     if(article.querySelector('.rn-compact-toc,.rn-toc'))body.querySelectorAll('.guideContents').forEach(n=>n.remove());
+    // 이미 발행된 글도 텔레그램 안내를 공통 카드로 바꾼다
+    article.querySelectorAll('.rn-article-cta:not(.ln-tg)').forEach(n=>{n.insertAdjacentHTML('afterend',telegramCtaHtml({className:'rn-article-cta'}));n.remove();});
     return null;
   }
   if(article.hasAttribute('data-rn-article')){

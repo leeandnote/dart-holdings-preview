@@ -75,3 +75,12 @@ test('metadata is consolidated and short guide contents become one disclosure',(
  const old=d.createElement('div');old.id='editorial-byline';old.textContent='작성·운영';d.querySelector('.blogHero').append(old);
  applyArticleDesign(d);assert.equal(d.querySelector('#editorial-byline'),null);assert.equal(d.querySelectorAll('.rn-author').length,1);assert.equal(d.querySelectorAll('.rn-compact-toc').length,1);assert.equal(d.querySelector('.guideContents'),null);assert.doesNotMatch(d.querySelector('.articleBody').textContent,/작성·편집:/);
 });
+
+test('published articles swap the old Telegram block for the shared card', () => {
+  const {document} = parseHTML('<html><body class="rn-article"><main><article data-rn-article="2"><div class="articleBody"><p>본문</p></div><section class="rn-article-cta"><h2>다음 공시도 놓치지 않도록</h2></section></article></main></body></html>');
+  applyArticleDesign(document);
+  assert.equal(document.querySelectorAll('.rn-article-cta').length, 1);
+  assert.ok(document.querySelector('.rn-article-cta.ln-tg .ln-tg__btn'));
+  applyArticleDesign(document);
+  assert.equal(document.querySelectorAll('.ln-tg').length, 1);
+});
