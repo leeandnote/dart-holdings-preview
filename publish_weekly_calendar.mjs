@@ -1,5 +1,6 @@
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import crypto from 'node:crypto';
+import {loadXConfig,oauth1Header} from './send_daily_social_cards.mjs';
 import {loadWeeklyIssue} from './weekly_issue.mjs';
 import {loadTelegramConfig,uploadXImage,createXPost,threadsFetch,waitForThreadsContainer,publishThreadsContainer,loadInstagramConfig,instagramFetch,waitForInstagramContainer} from './send_daily_social_cards.mjs';
 
@@ -70,6 +71,9 @@ for(const channel of ['telegram','x','threads','instagram']){
     let id;
     if(channel==='telegram'){
       const {token,chatId}=await loadTelegramConfig();
+      const chat=await fetch(`https://api.telegram.org/bot${token}/getChat`,{method:'POST',body:new URLSearchParams({chat_id:chatId})});
+      const info=await chat.json();
+      if(!chat.ok||info.result?.type!=='channel'||info.result.username!=='leeandnote')throw Error('Telegram identity check failed before sending');
       const form=new FormData();form.set('chat_id',chatId);form.set('caption',caption);form.set('photo',new Blob([image],{type:'image/png'}),`${week}.png`);
       const response=await fetch(`https://api.telegram.org/bot${token}/sendPhoto`,{method:'POST',body:form});
       const result=await response.json();
@@ -78,6 +82,12 @@ for(const channel of ['telegram','x','threads','instagram']){
       state.channels[channel].chatId=String(result.result.chat.id);
       if(result.result.chat.username)state.channels[channel].url=`https://t.me/${result.result.chat.username}/${id}`;
     }else if(channel==='x'){
+      const config=await loadXConfig();
+      const endpoint='https://api.x.com/2/users/me';
+      const authorization=config.oauth1?oauth1Header('GET',endpoint):'Bearer '+config.accessToken;
+      const profile=await fetch(endpoint,{headers:{authorization}});
+      const identity=await profile.json();
+      if(!profile.ok||identity.data?.username?.toLowerCase()!=='leeandnote')throw Error('X identity check failed before sending');
       const mediaId=await uploadXImage(file);id=await createXPost({text:shortCaption,mediaId});
       state.channels[channel].url=`https://x.com/i/status/${id}`;
     }else if(channel==='threads'){
