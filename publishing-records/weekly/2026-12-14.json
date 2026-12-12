@@ -15,9 +15,11 @@
       "error": "X identity check failed before sending"
     },
     "threads": {
-      "status": "attempting",
+      "status": "published",
       "at": "2026-12-12T13:27:26.312Z",
-      "container": "18111628409313883"
+      "container": "18111628409313883",
+      "id": "18117813548144791",
+      "completedAt": "2026-12-12T13:27:39.239Z"
     }
   }
 }
