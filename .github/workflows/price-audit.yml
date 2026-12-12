@@ -1,0 +1,53 @@
+name: price-audit
+
+# 일봉 점검: 가격 파일을 네이버 일봉과 맞춰 본다. 수동 실행 전용. fix를 켠 경우에만 고쳐서 커밋한다.
+on:
+  workflow_dispatch:
+    inputs:
+      fix:
+        description: "Replace wrong rows with Naver daily candles and commit"
+        type: boolean
+        default: false
+      universe_only:
+        description: "Only the chart timeline stocks"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Audit
+        run: node price_audit.mjs ${{ inputs.fix && '--fix' || '' }} ${{ inputs.universe_only && '--universe' || '' }} --report price-audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: price-audit
+          path: price-audit.json
+      - name: Commit
+        id: commit
+        if: inputs.fix
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/prices
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "Fix daily prices against Naver candles"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep $((i * 10))
+          done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Deploy
+        if: steps.commit.outputs.changed == 'true'
+        run: gh workflow run site-deploy.yml --ref main -f published_only=true

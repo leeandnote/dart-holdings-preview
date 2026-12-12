@@ -292,3 +292,20 @@ test('DART requests retry after a dropped connection, and fresh history files ar
     assert.deepEqual([r.skipped, r.done, calls], [1, 1, 1]);
   } finally { fs.rmSync(root, {recursive: true, force: true}); }
 });
+
+test('price audit: Naver candles parse, flat placeholder days are caught and replaced', async () => {
+  const {parseNaverSise, auditSeries, reconcile} = await import('./price_audit.mjs');
+  const naver = parseNaverSise(` [['날짜', '시가', '고가', '저가', '종가', '거래량', '외국인소진율'],
+["20261209", 58000, 59000, 57500, 58600, 116581, 3.1],
+["20261210", 59000, 66500, 58800, 65200, 900000, 3.2],
+["20261211", 66000, 84700, 65800, 84400, 1616828, 3.3]
+]`);
+  assert.equal(naver.length, 3);
+  assert.deepEqual(naver[1], {date: '2026-12-10', open: 59000, high: 66500, low: 58800, close: 65200, volume: 900000});
+  const ours = [{date: '2026-12-09', open: 58000, high: 59000, low: 57500, close: 58600, volume: 116581}, {date: '2026-12-10', open: 58600, high: 58600, low: 58600, close: 58600, volume: 0}, {date: '2026-12-11', open: 66000, high: 84700, low: 65800, close: 84400, volume: 1616828}];
+  assert.deepEqual(auditSeries(ours).map(x => x.type).sort(), ['flat', 'limit']);
+  const {items, diffs} = reconcile(ours, naver);
+  assert.equal(items[1].close, 65200);
+  assert.deepEqual(diffs.map(x => x.type), ['close']);
+  assert.deepEqual(auditSeries(items), [], '고친 뒤에는 문제가 없다');
+});
