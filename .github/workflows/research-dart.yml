@@ -7,15 +7,19 @@ on:
       corps:
         description: "DART corp codes, comma-separated"
         type: string
-        required: true
+        default: ""
+      docs:
+        description: "Receipt numbers to fetch in full (optional; skips the rest)"
+        type: string
+        default: ""
       from:
         description: "Start date YYYYMMDD"
         type: string
-        required: true
+        default: ""
       to:
         description: "End date YYYYMMDD"
         type: string
-        required: true
+        default: ""
 
 permissions:
   contents: read
@@ -32,4 +36,4 @@ jobs:
         with:
           node-version: 22
       - name: Pull disclosures
-        run: node research/dart_pull.mjs --corps "${{ inputs.corps }}" --from "${{ inputs.from }}" --to "${{ inputs.to }}"
+        run: node research/dart_pull.mjs --corps "${{ inputs.corps }}" --from "${{ inputs.from }}" --to "${{ inputs.to }}" --docs "${{ inputs.docs }}"

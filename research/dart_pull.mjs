@@ -67,6 +67,19 @@ const kindOf = nm => /대량보유/.test(nm) ? '5%' : /임원ㆍ주요주주/.te
 
 async function main() {
   if (!KEY) throw new Error('DART_API_KEY is missing');
+  // --docs: 지정한 문서만 표를 자르지 않고 전부 받는다
+  const DOCS = arg('--docs', '').split(',').filter(Boolean);
+  if (DOCS.length) {
+    const docs = {};
+    for (const no of DOCS) {
+      try {
+        const buf = await get('document.xml', {rcept_no: no}, {binary: true});
+        if (buf.slice(0, 2).toString() !== 'PK') { docs[no] = {error: buf.slice(0, 120).toString()}; continue; }
+        docs[no] = {tables: unzip(buf).filter(f => /\.xml$/i.test(f.name)).flatMap(f => xmlTables(decodeXml(f.data)))};
+      } catch (e) { docs[no] = {error: e.message}; }
+    }
+    return emit({docs, calls});
+  }
   const out = {from: FROM, to: TO, corps: {}};
   for (const corp of CORPS) {
     const c = out.corps[corp] = {list: [], docs: {}, fin: {}, status: {}, cb: []};
@@ -110,6 +123,10 @@ async function main() {
     console.log(`corp ${corp}: list ${c.list.length}, docs ${Object.keys(c.docs).length}, fin ${Object.keys(c.fin).length}, cb ${c.cb.length}`);
   }
   out.calls = calls;
+  emit(out);
+}
+
+function emit(out) {
   // 결과를 압축해 로그로 내보낸다 (아티팩트 없이 읽을 수 있게)
   const b64 = zlib.gzipSync(Buffer.from(JSON.stringify(out))).toString('base64');
   console.log(`DART_PULL_BEGIN calls=${calls} bytes=${b64.length}`);
