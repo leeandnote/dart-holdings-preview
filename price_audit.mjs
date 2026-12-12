@@ -110,5 +110,6 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   });
   report.stocks.sort((a, b) => b.close - a.close);
   console.log('PRICE_AUDIT=' + JSON.stringify({...report, stocks: report.stocks.length, failed: report.failed.length, failedSample: report.failed.slice(0, 5), worst: report.stocks.slice(0, 15)}));
+  for (const [c, d] of Object.entries(report.dump || {})) { const n = new Map(d.naver.map(x => [x.date, x])); console.log('DUMP ' + c + ' ' + d.ours.slice(-10).map(o => `${o.date}:${o.close}/${o.volume}|${n.get(o.date)?.close}/${n.get(o.date)?.volume}`).join(' ') + ' NAVER_LAST ' + d.naver.slice(-3).map(x => x.date + ':' + x.close).join(' ')); }
   if (arg('--report')) fs.writeFileSync(arg('--report'), JSON.stringify(report, null, 1));
 }
