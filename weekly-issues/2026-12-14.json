@@ -1,0 +1,68 @@
+{
+  "week": "2026-12-14",
+  "reviewedAt": "2026-12-12",
+  "highlights": [
+    "12/15 미국 생산자물가 발표",
+    "12/17~18 일본은행 금융정책회의",
+    "12/18 마이크론 실적 설명회 · 미국 옵션 만기"
+  ],
+  "sources": {
+    "ASH": "https://www.hematology.org/meetings/annual-meeting",
+    "BOJ": "https://www.boj.or.jp/en/about/calendar/index.htm",
+    "BLS": "https://www.bls.gov/schedule/2026/",
+    "Fed": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+    "Micron": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+    "OIC": "https://www.optionseducation.org/getcontentasset/78d096fb-a61e-4120-b84a-35b631b58c4b/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/2026-expiration-calendar-12-16-final.pdf"
+  },
+  "events": [
+    {
+      "date": "2026-12-14",
+      "country": "us",
+      "title": "미국혈액학회 연례회의",
+      "detail": "진행 중 · 12/12~15 현지 · 뉴올리언스",
+      "source": "ASH"
+    },
+    {
+      "date": "2026-12-14",
+      "country": "jp",
+      "title": "일본 단칸 기업경기조사",
+      "detail": "08:50 KST · 12월 조사 요약",
+      "source": "BOJ"
+    },
+    {
+      "date": "2026-12-15",
+      "country": "us",
+      "title": "미국 생산자물가지수",
+      "detail": "22:30 KST · 11월 PPI",
+      "source": "BLS"
+    },
+    {
+      "date": "2026-12-16",
+      "country": "us",
+      "title": "미국 산업생산·설비가동률",
+      "detail": "23:15 KST · 11월 실적",
+      "source": "Fed"
+    },
+    {
+      "date": "2026-12-17",
+      "country": "jp",
+      "title": "일본은행 금융정책결정회의",
+      "detail": "12/17~18 현지 · 18일 회의 종료",
+      "source": "BOJ"
+    },
+    {
+      "date": "2026-12-18",
+      "country": "us",
+      "title": "마이크론 실적 설명회",
+      "detail": "06:30 KST · 미국 현지 12/17",
+      "source": "Micron"
+    },
+    {
+      "date": "2026-12-18",
+      "country": "us",
+      "title": "미국 주식·지수 옵션 만기",
+      "detail": "12월 정기 만기 · 현지 날짜",
+      "source": "OIC"
+    }
+  ]
+}
