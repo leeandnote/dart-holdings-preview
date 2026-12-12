@@ -32,7 +32,7 @@ export function trendCandidates(dir) {
     const p = readPrices(dir, code);
     if (p.length < 120) continue;
     const recent = p.slice(-60), value = recent.reduce((s, x) => s + x.close * (x.volume || 0), 0) / recent.length;
-    if (value > 0) out.push({code, market: mk, name: names.get(code), value, close: p.at(-1).close});
+    if (value > 0) out.push({code, market: mk, name: names.get(code), value, close: p.at(-1).close, active: p.slice(-10).some(x => x.volume > 0)});
   }
   return out;
 }
@@ -42,13 +42,14 @@ export function legacyUniverse(dir, candidates = trendCandidates(dir)) {
   for (const mk of Object.keys(UNIVERSE)) candidates.filter(x => x.market === mk).sort((a, b) => b.value - a.value).slice(0, UNIVERSE[mk]).forEach((x, i) => list.push({...x, rank: i + 1}));
   return list;
 }
-// 기존 종목(base)은 모두 남기고, 시장별 목표 수까지 시가총액 큰 순으로 채운다. mcap이 없는 종목은 채우기 대상에서 뺀다.
+// 기존 종목(base)은 모두 남기고, 시장별 목표 수까지 시가총액 큰 순으로 채운다. mcap이 없거나 거래정지인 종목은 채우기 대상에서 뺀다.
 export function selectUniverse(candidates, base, {target = UNIVERSE_TARGET} = {}) {
   const keep = new Set(base), list = [];
   for (const mk of Object.keys(target)) {
     const pool = candidates.filter(x => x.market === mk);
     const kept = pool.filter(x => keep.has(x.code));
-    const add = pool.filter(x => !keep.has(x.code) && x.mcap > 0).sort((a, b) => b.mcap - a.mcap).slice(0, Math.max(0, target[mk] - kept.length));
+    const add = pool.filter(x => !keep.has(x.code) && x.mcap > 0 && x.active !== false) // 최근 10거래일 거래가 없는(거래정지) 종목은 새로 넣지 않는다
+      .sort((a, b) => b.mcap - a.mcap).slice(0, Math.max(0, target[mk] - kept.length));
     [...kept.map(x => ({...x, source: 'base'})), ...add.map(x => ({...x, source: 'mcap'}))]
       .sort((a, b) => (b.mcap || 0) - (a.mcap || 0)).forEach((x, i) => list.push({code: x.code, market: mk, name: x.name, mcap: x.mcap || null, source: x.source, rank: i + 1}));
   }

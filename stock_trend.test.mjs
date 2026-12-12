@@ -237,7 +237,7 @@ test('universe: existing stocks stay, empty seats fill by market cap per market'
   const c = [
     {code: '000010', market: 'KOSPI', name: 'A', mcap: 5}, {code: '000020', market: 'KOSPI', name: 'B', mcap: 900},
     {code: '000030', market: 'KOSPI', name: 'C', mcap: 500}, {code: '000040', market: 'KOSPI', name: 'D', mcap: 700},
-    {code: '000050', market: 'KOSDAQ', name: 'E', mcap: 0}, {code: '000060', market: 'KOSDAQ', name: 'F', mcap: 30}, {code: '000070', market: 'KOSDAQ', name: 'G', mcap: 10}];
+    {code: '000050', market: 'KOSDAQ', name: 'E', mcap: 0}, {code: '000060', market: 'KOSDAQ', name: 'F', mcap: 30}, {code: '000070', market: 'KOSDAQ', name: 'G', mcap: 10}, {code: '000080', market: 'KOSDAQ', name: '정지', mcap: 99, active: false}];
   const u = selectUniverse(c, ['000010', '000050'], {target: {KOSPI: 3, KOSDAQ: 2}});
   const k = u.filter(x => x.market === 'KOSPI');
   assert.deepEqual(k.map(x => x.code), ['000020', '000040', '000010'], '시가총액이 작아도 기존 종목은 남고, 시가총액 순으로 정렬');
@@ -265,6 +265,7 @@ test('universe builder reads common shares from the DART share-count report', as
   const {commonShares, reportOrder, fetchShares} = await import('./build_trend_universe.mjs');
   assert.equal(commonShares([{se: '보통주', istc_totqy: '68,603,950'}, {se: '우선주', istc_totqy: '100'}, {se: '합계', istc_totqy: '68,604,050'}]), 68603950);
   assert.deepEqual(reportOrder(new Date('2026-12-12'))[0], [2026, '11014']);
+  assert.equal(commonShares([{se: '보통주', istc_totqy: '14,000,000,000', distb_stock_co: '139,000,000', tesstk_co: '1,000,000'}]), 140000000, '한도를 잘못 적은 보고서는 유통+자기주식으로');
   const seen = [];
   const request = async url => { seen.push(url.match(/reprt_code=(\d+)/)[1]); return {json: async () => seen.length < 2 ? {status: '013'} : {status: '000', list: [{se: '보통주', istc_totqy: '1,000'}]}}; };
   const r = await fetchShares('00000001', {key: 'k', request, now: new Date('2026-12-12'), pause: 0, wait: [0]});

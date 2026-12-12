@@ -23,7 +23,10 @@ export function reportOrder(now = new Date()) {
 export const toNumber = v => { const n = Number(String(v ?? '').replace(/[^0-9.-]/g, '')); return Number.isFinite(n) ? n : 0; };
 export function commonShares(list = []) {
   const row = list.find(r => String(r.se || '').replace(/\s/g, '') === '보통주');
-  return row ? toNumber(row.istc_totqy) : 0;
+  if (!row) return 0;
+  // 발행주식총수 칸에 '발행할 주식의 총수'(정관상 한도)를 잘못 적은 보고서가 있어, 유통주식수+자기주식수와 3배 넘게 차이 나면 그쪽을 쓴다
+  const istc = toNumber(row.istc_totqy), held = toNumber(row.distb_stock_co) + toNumber(row.tesstk_co);
+  return held > 0 && istc > held * 3 ? held : istc;
 }
 
 export function corpCodes(root = ROOT) {
