@@ -10,8 +10,9 @@
       "completedAt": "2026-12-12T13:27:22.592Z"
     },
     "x": {
-      "status": "attempting",
-      "at": "2026-12-12T13:27:23.701Z"
+      "status": "needs_review",
+      "at": "2026-12-12T13:27:23.701Z",
+      "error": "X identity check failed before sending"
     }
   }
 }
