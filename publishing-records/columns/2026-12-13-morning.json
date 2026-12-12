@@ -2,10 +2,16 @@
   "date": "2026-12-13",
   "slot": "morning",
   "scheduledAt": "2026-12-13T06:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/market-cap-and-earnings-multiple/",
   "contentSha256": "b93815526349bbbce6d35a7b38c35abe11cc7e63f13db7d9d11d00b9e85c78db",
   "topic": "equity-valuation-multiples",
   "selectedAt": "2026-12-12T21:00:51.544Z",
-  "expiresAt": "2027-01-10T23:59:59+09:00"
+  "expiresAt": "2027-01-10T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-12T21:09:48.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-12T21:02:32.729Z",
+    "modifiedAt": "2026-12-12T21:02:32.729Z",
+    "noteHash": "b93815526349bbbce6d35a7b38c35abe11cc7e63f13db7d9d11d00b9e85c78db"
+  }
 }
