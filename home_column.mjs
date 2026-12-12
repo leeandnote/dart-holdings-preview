@@ -1,11 +1,12 @@
 // 메인 정리: 헤더 아래 실시간 공시 띠, 본문 760px 한 줄(카드), 오른쪽 점 내비.
 // 띠는 빌드 때 최근 공시(5%·임원·대형수주)로 만들고, "오늘/어제/N일 전"은 브라우저에서 계산한다.
+import {telegramCtaHtml, TELEGRAM_URL} from './telegram_cta.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {parseHTML} from 'linkedom';
 import {escapeHtml as e} from './renewal_search.mjs';
 
-export const COLUMN_VERSION = '20261206h';
+export const COLUMN_VERSION = '20261212t';
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };
 const num = v => Number(String(v ?? '').replace(/,/g, ''));
 const person = s => { const t = String(s || '').replace(/\s+/g, ' ').trim(); return /^[가-힣](\s[가-힣])+$/.test(t) ? t.replace(/\s/g, '') : t; };
@@ -117,9 +118,9 @@ export function readInsightCard(card, series) {
     date: (card.querySelector('time')?.textContent || card.querySelector('time')?.getAttribute('datetime') || '').trim().slice(0, 10).replace(/-/g, '.'), read: (small.match(/(\d+분)/) || [])[1] || ''};
 }
 
-// 텔레그램 안내: 주황 큰 배너 대신 차분한 한 줄 카드
-export function subscribeHtml(href = 'https://t.me/leeandnote') {
-  return `<section class="home-subscribe" aria-label="텔레그램 알림"><span class="home-subscribe__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/><path d="m9 13 8-6"/></svg></span><p><strong>새 공시를 텔레그램으로 받아보세요</strong><span>지분·임원·수주 공시가 올라오면 바로 알려드려요.</span></p><a href="${e(href)}" target="_blank" rel="noopener noreferrer">채널 열기 →</a></section>`;
+// 텔레그램 안내: 모든 페이지 공통 카드 (telegram_cta.mjs)
+export function subscribeHtml(href = TELEGRAM_URL) {
+  return telegramCtaHtml({href});
 }
 
 export function applyHomeColumn(dir) {

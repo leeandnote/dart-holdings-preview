@@ -75,7 +75,7 @@ test('home: series sections merge into one insights block, daily notes out, calm
     assert.doesNotMatch(html, /report-curation|rn-series-browser|rn-series-tiles|rn-daily-list|rn-subscription/);
     assert.match(html, /role="tab" id="ins-tab-latest"/);
     assert.ok(html.indexOf('CES') < html.indexOf('유상증자'), '최신 글이 먼저');
-    assert.match(html, /class="home-subscribe"/);
-    assert.equal((html.match(/home-subscribe"/g) || []).length, 1);
+    assert.match(html, /class="ln-tg"/);
+    assert.equal((html.match(/ln-tg"/g) || []).length, 1);
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });

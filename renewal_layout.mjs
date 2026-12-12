@@ -4,7 +4,7 @@ import { parseHTML } from 'linkedom';
 import { applyArticleDesign, auditHtml } from './renewal_article.mjs';
 
 // 스타일·스크립트를 바꾸면 이 버전을 올려 브라우저 캐시(최대 4시간)를 무효화한다.
-const RENEWAL_CSS = '/renewal.css?v=20261206b', RENEWAL_JS = '/renewal.js?v=20261206b';
+const RENEWAL_CSS = '/renewal.css?v=20261212t', RENEWAL_JS = '/renewal.js?v=20261206b';
 const icon = name => `<img src="/assets/icons/${name}.svg" alt="" width="22" height="22">`;
 const disclosureLinks = [['5%보고','/5percent','5% 이상 지분 보고를 종목·보고자별로'],['임원보고','/executives','임원·주요주주가 사고 판 주식 수'],['대형수주','/contracts','단일판매·공급계약을 계약 규모 순으로'],['투자판단','/major-events','임상·기술이전·대규모 투자 등']];
 const navHtml = () => `<a href="/stocks/">타임라인</a><div class="rn-nav-group"><button type="button" class="rn-nav-toggle" aria-expanded="false" aria-controls="rn-subnav-disclosure">공시</button><div class="rn-subnav" id="rn-subnav-disclosure">${disclosureLinks.map(([name,url,desc])=>`<a href="${url}"><b>${name}</b><span>${desc}</span></a>`).join('')}</div></div><a href="/calendar">주요일정</a><a href="/blog/">블로그</a>`;

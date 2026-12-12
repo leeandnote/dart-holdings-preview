@@ -99,14 +99,8 @@ body.hd-home{background:#F6F7F9;overflow-x:clip}
 .ins-date{font-size:12px;color:#8A9099}
 
 /* 텔레그램 안내 한 줄 */
-.hd-home .home-column>section.home-subscribe{display:flex;align-items:center;gap:16px;padding:18px 24px}
-.home-subscribe__icon{display:flex;flex:none;align-items:center;justify-content:center;width:40px;height:40px;border-radius:999px;background:#EAF4FD}
-.home-subscribe__icon svg{width:20px;height:20px;fill:none;stroke:#229ED9;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
-.home-subscribe p{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;margin:0}
-.home-subscribe strong{font-size:15px;color:#111418}.home-subscribe p span{font-size:13px;color:#5B6069}
-.hd-home .home-column .home-subscribe a{flex:none;padding:9px 14px;border:1px solid #D9DDE3;border-radius:10px;color:#111418;font-size:13px;font-weight:700;text-decoration:none}
-.hd-home .home-column .home-subscribe a:hover{border-color:#111418}
-
+.hd-home .home-column>.ln-tg{max-width:var(--col);margin:0 auto 20px}
+.hd-home .home-column .hd-home .home-column 
 /* 부품 3 · 태그: 사이트 안 알약 모양을 한 가지로 */
 .hd-home .home-column .report-preview li,.hd-home .home-column .rn-category-grid li a,.hd-home .home-column .rn-category-grid ul a{display:inline-flex;align-items:center;padding:4px 10px;border:1px solid #E1E4E8;border-radius:999px;background:#fff;color:#2B3038;font-size:12px;font-weight:600;text-decoration:none}
 
@@ -143,8 +137,7 @@ body.hd-home{background:#F6F7F9;overflow-x:clip}
 @media (max-width:820px){
   .hd-home .home-column>section:not(.home-ticker):not(#home-tour):not(.rn-subscription){padding:24px 20px;border-radius:16px}
   .ins-list a{grid-template-columns:112px minmax(0,1fr);gap:14px}.ins-list img,.ins-noimg{width:112px}.ins-sub{display:none}.ins-body strong{font-size:15px}
-  .hd-home .home-column>section.home-subscribe{flex-wrap:wrap;padding:16px 18px}
-  .hd-home .home-column #report-verification ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hd-home .home-column>section  .hd-home .home-column #report-verification ol{grid-template-columns:repeat(2,minmax(0,1fr))}
   .hd-home .home-column .rn-editor-grid{grid-template-columns:1fr}
   .hd-home .home-column .report-preview{grid-template-columns:1fr}
 }
@@ -166,10 +159,7 @@ body.hd-home main p{text-wrap:pretty}
   .home-hero__search input{font-size:15px}
   .hd-home .home-column>section>h2,.hd-home .home-column :is(.hd-section-heading,.rn-section-heading) h2,.hd-home .home-column .rn-home-faq h2{font-size:20px!important;line-height:1.35!important}
   .hd-home .home-column .rn-home-faq summary{font-size:15px}
-  .hd-home .home-subscribe{flex-wrap:wrap;gap:12px 14px}
-  .hd-home .home-subscribe>p{flex:1 1 0!important;min-width:0}
-  .hd-home .home-subscribe>a{flex:1 1 100%!important;text-align:center;margin:0!important}
-  .hd-home .home-column .hd-section-heading,.hd-home .home-column .rn-section-heading{flex-direction:column;align-items:flex-start;gap:6px}
+  .hd-home   .hd-home   .hd-home   .hd-home .home-column .hd-section-heading,.hd-home .home-column .rn-section-heading{flex-direction:column;align-items:flex-start;gap:6px}
   .home-tour__row.is-wide{grid-template-columns:84px minmax(0,1fr);gap:10px;padding:6px 10px}
   .home-tour__row.is-wide b,.home-tour__row.is-wide>span:first-child{font-size:13px}
   .home-tour__row.is-wide>span:last-child{font-size:13px;line-height:1.45}

@@ -1,3 +1,4 @@
+import {telegramCtaHtml} from './telegram_cta.mjs';
 import {parseHTML} from 'linkedom';
 import {applyBlogShell} from './blog_article_shell.mjs';
 
@@ -147,7 +148,7 @@ export function applyArticleDesign(document) {
       if(constants.length){const p=document.createElement('p');p.className='rn-table-context';p.textContent=constants.join(' · ');table.parentElement.before(p);}
     }
   });
-  const cta=document.createElement('section');cta.className='rn-article-cta';cta.innerHTML='<h2>다음 공시도 놓치지 않도록</h2><p>리앤노트 텔레그램에서 실시간 공시를 확인하세요.</p><a href="https://t.me/leeandnote" target="_blank" rel="noopener noreferrer">텔레그램 알림 받기 →</a>';
+  const holder=document.createElement('div');holder.innerHTML=telegramCtaHtml({className:'rn-article-cta'});const cta=holder.firstElementChild;
   const editor=document.createElement('section');editor.className='rn-editor-credit';editor.innerHTML='<h2><a href="/editor/fox/">리앤노트 편집팀</a></h2><p>DART 원문과 공식 자료를 바탕으로 공시를 정리합니다.</p><a href="/editor/fox/">편집팀의 해설 전체 보기 →</a>';article.append(editor);
   article.append(cta);
   const floating=document.createElement('aside');floating.className='rn-scroll-cta';floating.hidden=true;
