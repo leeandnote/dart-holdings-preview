@@ -1,0 +1,74 @@
+// 차트 타임라인 종목 목록(site/data/trend-universe.json)을 만든다.
+//   1) 기존 차트 종목은 모두 유지한다: 이미 고정 목록이 있으면 그 목록, 없으면 예전 방식(거래대금 상위 350) + 1년치 공시를 받아 둔 종목
+//   2) 빈 자리는 시장별 시가총액 큰 순으로 채운다 (코스피 400 · 코스닥 600, stock_trend.mjs UNIVERSE_TARGET)
+//   시가총액 = DART 주식총수현황(stockTotqySttus)의 보통주 발행주식총수 × 최근 종가. 종목당 1~3회 호출.
+// 사용: DART_API_KEY=... node build_trend_universe.mjs [--dry]
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {trendCandidates, legacyUniverse, selectUniverse, UNIVERSE_FILE, UNIVERSE_TARGET} from './stock_trend.mjs';
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), 'site');
+const readJson = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+// 최근 정기보고서 순서: 당해 3분기 → 반기 → 1분기 → 전년 사업보고서
+export function reportOrder(now = new Date()) {
+  const y = now.getUTCFullYear();
+  return [[y, '11014'], [y, '11012'], [y, '11013'], [y - 1, '11011'], [y - 1, '11014']];
+}
+export const toNumber = v => { const n = Number(String(v ?? '').replace(/[^0-9.-]/g, '')); return Number.isFinite(n) ? n : 0; };
+export function commonShares(list = []) {
+  const row = list.find(r => String(r.se || '').replace(/\s/g, '') === '보통주');
+  return row ? toNumber(row.istc_totqy) : 0;
+}
+
+export function corpCodes(root = ROOT) {
+  const map = new Map();
+  for (const c of readJson(path.join(root, 'data/latest.json'), {}).corps || []) if (c.stockCode && c.corpCode) map.set(c.stockCode, c.corpCode);
+  const dir = path.join(root, 'data/corp');
+  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir).filter(n => /^\d{6}\.json$/.test(n))) {
+    const code = f.slice(0, 6); if (map.has(code)) continue;
+    const j = readJson(path.join(dir, f), {}); const cc = j.corpCode || (j.disclosures || []).find(d => d.corpCode)?.corpCode;
+    if (cc) map.set(code, cc);
+  }
+  return map;
+}
+
+export async function fetchShares(corpCode, {key, request = fetch, now = new Date(), pause = 80} = {}) {
+  let calls = 0;
+  for (const [year, rc] of reportOrder(now)) {
+    const url = `https://opendart.fss.or.kr/api/stockTotqySttus.json?crtfc_key=${key}&corp_code=${corpCode}&bsns_year=${year}&reprt_code=${rc}`;
+    const j = await (await request(url, {signal: AbortSignal.timeout(20000)})).json();
+    calls++; await sleep(pause);
+    if (j.status === '020') throw new Error('DART 일일 한도 초과');
+    if (j.status !== '000') continue;
+    const shares = commonShares(j.list);
+    if (shares > 0) return {shares, basis: `${year}-${rc}`, calls};
+  }
+  return {shares: 0, basis: null, calls};
+}
+
+async function pool(items, n, fn) { let i = 0; await Promise.all(Array.from({length: n}, async () => { while (i < items.length) await fn(items[i++]); })); }
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const key = process.env.DART_API_KEY; if (!key) throw new Error('DART_API_KEY is missing');
+  const candidates = trendCandidates(ROOT);
+  const pinned = readJson(path.join(ROOT, UNIVERSE_FILE));
+  const historyDir = path.join(ROOT, 'data/trend-history');
+  const base = pinned?.list?.length
+    ? pinned.list.map(x => x.code)
+    : [...new Set([...legacyUniverse(ROOT, candidates).map(x => x.code), ...(fs.existsSync(historyDir) ? fs.readdirSync(historyDir).map(f => f.slice(0, 6)) : []), '005930'])];
+  const cc = corpCodes(ROOT), cached = new Map((pinned?.list || []).map(x => [x.code, x]));
+  let calls = 0; const errors = [];
+  await pool(candidates, 4, async c => {
+    const corp = cc.get(c.code); if (!corp) { errors.push(c.code + ':no corp code'); return; }
+    try { const r = await fetchShares(corp, {key}); calls += r.calls; c.shares = r.shares || cached.get(c.code)?.shares || 0; c.basis = r.basis; c.mcap = c.shares * c.close; }
+    catch (e) { errors.push(c.code + ':' + e.message); c.shares = cached.get(c.code)?.shares || 0; c.mcap = c.shares * c.close; }
+  });
+  const byCode = new Map(candidates.map(c => [c.code, c]));
+  const list = selectUniverse(candidates, base).map(x => ({...x, shares: byCode.get(x.code)?.shares || null}));
+  const summary = {candidates: candidates.length, base: base.length, baseKept: list.filter(x => x.source === 'base').length, added: list.filter(x => x.source === 'mcap').length, total: list.length, byMarket: Object.fromEntries(Object.keys(UNIVERSE_TARGET).map(m => [m, list.filter(x => x.market === m).length])), calls, errors: errors.length, sample: errors.slice(0, 5)};
+  console.log('UNIVERSE=' + JSON.stringify(summary));
+  if (!process.argv.includes('--dry')) fs.writeFileSync(path.join(ROOT, UNIVERSE_FILE), JSON.stringify({generatedAt: new Date().toISOString(), rule: '기존 차트 종목 유지 + 시장별 시가총액 순 (코스피 400 · 코스닥 600)', target: UNIVERSE_TARGET, list}, null, 0));
+}

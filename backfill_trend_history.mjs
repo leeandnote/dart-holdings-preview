@@ -1,5 +1,5 @@
 // 차트 타임라인 1년치 채우기 (GitHub Actions에서 한 번, 이후 한 달에 한 번)
-//  --prices       : 350종목 최근 1년 종가를 Yahoo에서 다시 받아 site/data/prices/<code>.js 에 합친다 (빈 구간 메우기)
+//  --prices       : 차트 타임라인 종목 최근 1년 종가를 Yahoo에서 다시 받아 site/data/prices/<code>.js 에 합친다 (빈 구간 메우기)
 //  --disclosures  : DART 공시 목록 1년치 → site/data/trend-history/<code>.json (차트에 쓰는 유형만)
 import fs from 'node:fs';
 import path from 'node:path';

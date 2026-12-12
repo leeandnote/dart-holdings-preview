@@ -211,3 +211,62 @@ test('big moves are explained by the market, co-moving stocks, or the stock alon
   assert.match(move.summary, /같이 움직이는 종목과 동반/);
   assert.match(move.lines[1], /가 \+9\.0%, 나 \+7\.0%/);
 });
+
+test('news: a stock searched within 4 hours is not searched again, even when builds pile up', async () => {
+  const {fetchTrendNews} = await import('./stock_trend.mjs');
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'news-'));
+  try {
+    const previous = {items: [{title: '삼성전자 기사', url: 'https://x.example/a', date: new Date(Date.now() - 3600000).toISOString()}], tried: [], fetchedAt: new Date(Date.now() - 3600000).toISOString()};
+    let naverCalls = 0;
+    const request = async url => url.startsWith('https://leeandnote.com/') ? {ok: true, json: async () => previous} : (naverCalls++, {ok: true, json: async () => ({items: []})});
+    const r = await fetchTrendNews(dir, {codes: ['005930'], names: {'005930': '삼성전자'}, env: {NAVER_CLIENT_ID: 'i', NAVER_CLIENT_SECRET: 's'}, request});
+    assert.equal(naverCalls, 0);
+    assert.equal(r.recent, 1);
+    const saved = JSON.parse(fs.readFileSync(path.join(dir, 'data/news/005930.json'), 'utf8'));
+    assert.equal(saved.items.length, 1, '지난 기사는 그대로 둔다');
+    assert.equal(saved.fetchedAt, previous.fetchedAt, '마지막 검색 시각은 바꾸지 않는다');
+    previous.fetchedAt = new Date(Date.now() - 5 * 3600000).toISOString();
+    await fetchTrendNews(dir, {codes: ['005930'], names: {'005930': '삼성전자'}, env: {NAVER_CLIENT_ID: 'i', NAVER_CLIENT_SECRET: 's'}, request});
+    assert.equal(naverCalls, 1, '4시간이 지나면 다시 검색한다');
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});
+
+test('universe: existing stocks stay, empty seats fill by market cap per market', async () => {
+  const {selectUniverse} = await import('./stock_trend.mjs');
+  const c = [
+    {code: '000010', market: 'KOSPI', name: 'A', mcap: 5}, {code: '000020', market: 'KOSPI', name: 'B', mcap: 900},
+    {code: '000030', market: 'KOSPI', name: 'C', mcap: 500}, {code: '000040', market: 'KOSPI', name: 'D', mcap: 700},
+    {code: '000050', market: 'KOSDAQ', name: 'E', mcap: 0}, {code: '000060', market: 'KOSDAQ', name: 'F', mcap: 30}, {code: '000070', market: 'KOSDAQ', name: 'G', mcap: 10}];
+  const u = selectUniverse(c, ['000010', '000050'], {target: {KOSPI: 3, KOSDAQ: 2}});
+  const k = u.filter(x => x.market === 'KOSPI');
+  assert.deepEqual(k.map(x => x.code), ['000020', '000040', '000010'], '시가총액이 작아도 기존 종목은 남고, 시가총액 순으로 정렬');
+  assert.deepEqual(k.map(x => x.source), ['mcap', 'mcap', 'base']);
+  assert.deepEqual(k.map(x => x.rank), [1, 2, 3]);
+  assert.deepEqual(u.filter(x => x.market === 'KOSDAQ').map(x => x.code), ['000060', '000050']);
+  assert.equal(selectUniverse(c, ['000010', '000020', '000030', '000040'], {target: {KOSPI: 2, KOSDAQ: 0}}).length, 4, '기존 종목이 목표보다 많아도 빼지 않는다');
+});
+
+test('universe: a pinned list file is used as is; delisted stocks without prices drop out', async () => {
+  const {trendUniverse} = await import('./stock_trend.mjs');
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'uni-'));
+  try {
+    fs.mkdirSync(path.join(dir, 'data/prices'), {recursive: true});
+    const px = code => fs.writeFileSync(path.join(dir, 'data/prices', code + '.js'), `window.__PRICE_CHUNKS__['${code}'] = ${JSON.stringify(Array.from({length: 80}, (_, i) => ({date: new Date(Date.UTC(2026, 0, 1 + i)).toISOString().slice(0, 10), close: 1000, volume: 1})))};`);
+    px('005930'); px('000010');
+    fs.writeFileSync(path.join(dir, 'data/trend-universe.json'), JSON.stringify({list: [
+      {code: '005930', market: 'KOSPI', name: '삼성전자', rank: 1, mcap: 9}, {code: '000010', market: 'KOSDAQ', name: '가', rank: 1, mcap: 2}, {code: '000099', market: 'KOSDAQ', name: '폐지', rank: 2, mcap: 1}]}));
+    assert.deepEqual(trendUniverse(dir).map(x => x.code), ['005930', '000010']);
+  } finally { fs.rmSync(dir, {recursive: true, force: true}); }
+});
+
+test('universe builder reads common shares from the DART share-count report', async () => {
+  const {commonShares, reportOrder, fetchShares} = await import('./build_trend_universe.mjs');
+  assert.equal(commonShares([{se: '보통주', istc_totqy: '68,603,950'}, {se: '우선주', istc_totqy: '100'}, {se: '합계', istc_totqy: '68,604,050'}]), 68603950);
+  assert.deepEqual(reportOrder(new Date('2026-12-12'))[0], [2026, '11014']);
+  const seen = [];
+  const request = async url => { seen.push(url.match(/reprt_code=(\d+)/)[1]); return {json: async () => seen.length < 2 ? {status: '013'} : {status: '000', list: [{se: '보통주', istc_totqy: '1,000'}]}}; };
+  const r = await fetchShares('00000001', {key: 'k', request, now: new Date('2026-12-12'), pause: 0});
+  assert.deepEqual([r.shares, r.basis, r.calls], [1000, '2026-11012', 2], '3분기 보고서가 없으면 반기 보고서로');
+});

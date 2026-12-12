@@ -9,13 +9,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {escapeHtml as e} from './renewal_search.mjs';
 
-// 대상 종목: 시장별 최근 60거래일 평균 거래대금 상위 (코스피 200 · 코스닥 150).
-// 공식 KOSPI200·KOSDAQ150 구성 종목 목록이 저장소에 없어 거래대금으로 대신 고른다. 우선주·스팩은 뺀다.
+// 대상 종목: data/trend-universe.json(build_trend_universe.mjs가 만든 고정 목록)이 있으면 그것을 쓴다.
+//   기존 차트 종목은 그대로 두고, 빈 자리는 시장별 시가총액 순으로 채운다 (코스피 400 · 코스닥 600).
+// 파일이 없으면 예전 방식: 시장별 최근 60거래일 평균 거래대금 상위 (코스피 200 · 코스닥 150). 우선주·스팩은 뺀다.
 export const UNIVERSE = {KOSPI: 200, KOSDAQ: 150};
+export const UNIVERSE_TARGET = {KOSPI: 400, KOSDAQ: 600};
+export const UNIVERSE_FILE = 'data/trend-universe.json';
 const ALWAYS = ['005930'];
 const universeCache = new Map();
-export function trendUniverse(dir) {
-  if (universeCache.has(dir)) return universeCache.get(dir);
+// 차트에 올릴 수 있는 종목 전체: 보통주 · 스팩 제외 · 가격 120일 이상. value = 최근 60거래일 평균 거래대금
+export function trendCandidates(dir) {
   const market = new Map(), names = new Map();
   const note = (code, mk, name) => { if (/^\d{6}$/.test(code || '')) { if (/^(KOSPI|KOSDAQ)$/.test(mk || '')) market.set(code, mk); if (name && !names.has(code)) names.set(code, String(name).trim()); } };
   const read = f => { try { return JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch { return null; } };
@@ -23,17 +26,42 @@ export function trendUniverse(dir) {
   for (const r of read('data/disclosure_signals.json')?.rows || []) note(r['종목코드'], r['시장'], r['종목명']);
   const daily = path.join(dir, 'data/blog-disclosures');
   if (fs.existsSync(daily)) for (const f of fs.readdirSync(daily).filter(n => /^\d{8}\.json$/.test(n))) for (const r of read('data/blog-disclosures/' + f) || []) note(r.code, r.market, r.name);
-  const ranked = {KOSPI: [], KOSDAQ: []};
+  const out = [];
   for (const [code, mk] of market) {
     if (code[5] !== '0' || /스팩|SPAC/i.test(names.get(code) || '')) continue;
     const p = readPrices(dir, code);
     if (p.length < 120) continue;
     const recent = p.slice(-60), value = recent.reduce((s, x) => s + x.close * (x.volume || 0), 0) / recent.length;
-    if (value > 0) ranked[mk].push({code, market: mk, name: names.get(code), value});
+    if (value > 0) out.push({code, market: mk, name: names.get(code), value, close: p.at(-1).close});
   }
+  return out;
+}
+// 예전 방식(거래대금 상위) 목록
+export function legacyUniverse(dir, candidates = trendCandidates(dir)) {
   const list = [];
-  for (const mk of Object.keys(UNIVERSE)) ranked[mk].sort((a, b) => b.value - a.value).slice(0, UNIVERSE[mk]).forEach((x, i) => list.push({...x, rank: i + 1}));
-  for (const code of ALWAYS) if (!list.some(x => x.code === code) && readPrices(dir, code).length) list.unshift({code, market: market.get(code) || 'KOSPI', name: names.get(code), value: 0, rank: 0});
+  for (const mk of Object.keys(UNIVERSE)) candidates.filter(x => x.market === mk).sort((a, b) => b.value - a.value).slice(0, UNIVERSE[mk]).forEach((x, i) => list.push({...x, rank: i + 1}));
+  return list;
+}
+// 기존 종목(base)은 모두 남기고, 시장별 목표 수까지 시가총액 큰 순으로 채운다. mcap이 없는 종목은 채우기 대상에서 뺀다.
+export function selectUniverse(candidates, base, {target = UNIVERSE_TARGET} = {}) {
+  const keep = new Set(base), list = [];
+  for (const mk of Object.keys(target)) {
+    const pool = candidates.filter(x => x.market === mk);
+    const kept = pool.filter(x => keep.has(x.code));
+    const add = pool.filter(x => !keep.has(x.code) && x.mcap > 0).sort((a, b) => b.mcap - a.mcap).slice(0, Math.max(0, target[mk] - kept.length));
+    [...kept.map(x => ({...x, source: 'base'})), ...add.map(x => ({...x, source: 'mcap'}))]
+      .sort((a, b) => (b.mcap || 0) - (a.mcap || 0)).forEach((x, i) => list.push({code: x.code, market: mk, name: x.name, mcap: x.mcap || null, source: x.source, rank: i + 1}));
+  }
+  return list;
+}
+export function trendUniverse(dir) {
+  if (universeCache.has(dir)) return universeCache.get(dir);
+  let pinned = null;
+  try { pinned = JSON.parse(fs.readFileSync(path.join(dir, UNIVERSE_FILE), 'utf8')); } catch {}
+  let list;
+  if (pinned?.list?.length) list = pinned.list.filter(x => readPrices(dir, x.code).length >= 60).map(x => ({code: x.code, market: x.market, name: x.name, rank: x.rank, value: x.mcap || 0}));
+  else list = legacyUniverse(dir);
+  for (const code of ALWAYS) if (!list.some(x => x.code === code) && readPrices(dir, code).length) list.unshift({code, market: 'KOSPI', name: '삼성전자', value: 0, rank: 0});
   universeCache.set(dir, list);
   return list;
 }
@@ -44,6 +72,7 @@ export const RANGES = {'3개월': 92, '1년': 366}; // 달력 기준 일수 (가
 const DEFAULT_RANGE = '3개월';
 const ORIGIN = 'https://leeandnote.com';
 export const NEWS_KEEP_DAYS = 21; // 네이버 검색 API 약관: 서버 보관은 최대 21일
+export const NEWS_REFRESH_HOURS = 4; // 빌드가 몰려도 종목당 4시간에 한 번만 새로 검색한다 (하루 호출 한도 25,000회)
 const NEWS_PER_DAY = 5;
 export const MOVE_THRESHOLD = 0.07; // 공시·메모·뉴스 없이 이만큼 움직인 날은 '급등락'으로 표시
 
@@ -403,10 +432,12 @@ export async function fetchTrendNews(dir, {codes = trendCodes(dir), env = proces
     const corp = path.join(dir, 'data/corp', code + '.json');
     const name = nameOf[code] || (fs.existsSync(corp) ? JSON.parse(fs.readFileSync(corp, 'utf8')).name : null);
     if (!name) return;
-    let previous = [], tried = new Set(), calls = 0;
-    try { const r = await request(`${ORIGIN}/data/news/${code}.json`, {signal: AbortSignal.timeout(15000)}); if (r.ok) { const j = await r.json(); previous = j.items || []; tried = new Set(j.tried || []); } } catch {}
+    let previous = [], tried = new Set(), calls = 0, lastFetched = 0;
+    try { const r = await request(`${ORIGIN}/data/news/${code}.json`, {signal: AbortSignal.timeout(15000)}); if (r.ok) { const j = await r.json(); previous = j.items || []; tried = new Set(j.tried || []); lastFetched = Date.parse(j.fetchedAt || '') || 0; } } catch {}
     let fresh = [], status = 'unconfigured';
-    if (env.NAVER_CLIENT_ID && env.NAVER_CLIENT_SECRET) {
+    const recent = previous.length && Date.now() - lastFetched < NEWS_REFRESH_HOURS * 3600000;
+    if (recent) status = 'recent';
+    else if (env.NAVER_CLIENT_ID && env.NAVER_CLIENT_SECRET) {
       try {
         const q = `"${name}"`;
         // 호출 최소화: 최신 1페이지만 받고, 지난번 수집분과 이어지지 않을 때만 다음 페이지를 더 받는다
@@ -436,13 +467,13 @@ export async function fetchTrendNews(dir, {codes = trendCodes(dir), env = proces
     }
     const items = mergeNews(previous, fresh, name);
     fs.mkdirSync(path.join(dir, 'data/news'), {recursive: true});
-    fs.writeFileSync(path.join(dir, 'data/news', code + '.json'), JSON.stringify({code, name, updatedAt: new Date().toISOString(), items, tried: [...tried].slice(-300)}));
+    fs.writeFileSync(path.join(dir, 'data/news', code + '.json'), JSON.stringify({code, name, updatedAt: new Date().toISOString(), fetchedAt: status === 'ready' ? new Date().toISOString() : (lastFetched ? new Date(lastFetched).toISOString() : null), items, tried: [...tried].slice(-300)}));
     out[code] = {status, calls, previous: previous.length, fresh: fresh.length, kept: items.length};
   };
   const queue = [...codes];
   await Promise.all(Array.from({length: Math.max(1, concurrency)}, async () => { while (queue.length) await work(queue.shift()); }));
   const all = Object.values(out);
-  return {stocks: all.length, calls: all.reduce((n, x) => n + x.calls, 0), ready: all.filter(x => x.status === 'ready').length, kept: all.reduce((n, x) => n + x.kept, 0), samsung: out['005930']};
+  return {stocks: all.length, calls: all.reduce((n, x) => n + x.calls, 0), ready: all.filter(x => x.status === 'ready').length, recent: all.filter(x => x.status === 'recent').length, kept: all.reduce((n, x) => n + x.kept, 0), samsung: out['005930']};
 }
 
 
@@ -466,15 +497,15 @@ export function stockBadge(code, name, cls = 'stock-badge') {
   return `<span class="${cls}" style="--badge:${BADGE_COLORS[k]}" aria-hidden="true">${e(badgeInitial(name))}</span>`;
 }
 
-// /stocks/ 차트 타임라인 첫 화면: 시장별, 거래대금 순
+// /stocks/ 차트 타임라인 첫 화면: 시장별, 시가총액 순 (고정 목록이 없으면 거래대금 순)
 export function stocksIndexBody(cards) {
   const group = mk => cards.filter(c => c.market === mk).sort((a, b) => (a.rank || 999) - (b.rank || 999));
   const list = items => `<ul class="stocks-list">${items.map(c => `<li><a href="/stock/${e(c.code)}/#trend">${stockBadge(c.code, c.name)}<span class="stocks-list__name"><strong>${e(c.name)}</strong><small>${e(c.code)}</small></span><span class="stocks-list__price">${won(c.close)} <em class="${tone(c.chg)}">${pct(c.chg)}</em></span><span class="stocks-list__event">${c.latest ? `<i class="trend-dot" style="--ev:${c.latest.color}"></i>${dot(c.latest.date)} · ${e(c.latest.summary)}` : '최근 공시 없음'}</span></a></li>`).join('')}</ul>`;
   const kospi = group('KOSPI'), kosdaq = group('KOSDAQ');
-  return `<header class="stock-heading"><p>CHART TIMELINE</p><h1>차트 타임라인</h1><p>주가 차트 위에 공시와 뉴스를 올려, 그날 무슨 일이 있었는지 종목별로 봅니다. 코스피·코스닥 거래대금 상위 ${cards.length}종목.</p></header>
+  return `<header class="stock-heading"><p>CHART TIMELINE</p><h1>차트 타임라인</h1><p>주가 차트 위에 공시와 뉴스를 올려, 그날 무슨 일이 있었는지 종목별로 봅니다. 코스피·코스닥 주요 ${cards.length}종목.</p></header>
 <form class="stocks-search" action="/search/" method="get" role="search"><label for="stocks-q">종목명 · 종목코드</label><div><input id="stocks-q" name="q" type="search" required maxlength="40" autocomplete="off" placeholder="예: 삼성전자, 005930"><button type="submit">검색</button></div></form>
 <nav class="stocks-tabs" aria-label="시장"><a href="#kospi">코스피 ${kospi.length}</a><a href="#kosdaq">코스닥 ${kosdaq.length}</a></nav>
-<section id="kospi" aria-labelledby="kospi-title"><h2 id="kospi-title">코스피 · 거래대금 상위 ${kospi.length}</h2>${list(kospi)}</section>
-<section id="kosdaq" aria-labelledby="kosdaq-title"><h2 id="kosdaq-title">코스닥 · 거래대금 상위 ${kosdaq.length}</h2>${list(kosdaq)}</section>
-<p class="stocks-note">최근 60거래일 평균 거래대금으로 고른 종목이며 공식 KOSPI200·KOSDAQ150 구성과 다를 수 있습니다. 우선주·스팩은 제외했습니다. 투자 권유가 아닙니다.</p>`;
+<section id="kospi" aria-labelledby="kospi-title"><h2 id="kospi-title">코스피 ${kospi.length}종목</h2>${list(kospi)}</section>
+<section id="kosdaq" aria-labelledby="kosdaq-title"><h2 id="kosdaq-title">코스닥 ${kosdaq.length}종목</h2>${list(kosdaq)}</section>
+<p class="stocks-note">시장별 시가총액 상위 종목과 거래대금 상위 종목을 함께 담았고, 시가총액 순으로 정렬했습니다. 공식 지수 구성과 다를 수 있으며 우선주·스팩은 제외했습니다. 투자 권유가 아닙니다.</p>`;
 }

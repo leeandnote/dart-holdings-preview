@@ -88,7 +88,7 @@ export function moversSectionHtml(data, {limit = 5} = {}) {
 <div class="hd-section-heading"><div><p class="hd-eyebrow">MARKET MOVERS · ${e(d.label)}</p><h2 id="home-movers-title">지난 장, 크게 움직인 종목과 그날 뉴스</h2></div><a href="/movers/">전체 보기 →</a></div>
 <div class="ins-tabs mv-tabs" role="tablist" aria-label="상승·하락"><button type="button" role="tab" id="mv-home-tab-up" aria-controls="mv-home-up" aria-selected="true">많이 오른 종목</button><button type="button" role="tab" id="mv-home-tab-down" aria-controls="mv-home-down" aria-selected="false" tabindex="-1">많이 내린 종목</button></div>
 ${list(d.up, 'up')}${list(d.down, 'down')}
-<p class="mv-note">${e(d.label)} 종가 기준 · 거래대금 상위 350종목 중 · 뉴스는 제목에 종목명이 들어간 기사만 · 누르면 그날 차트로 이동</p>
+<p class="mv-note">${e(d.label)} 종가 기준 · 차트 타임라인 종목 중 · 뉴스는 제목에 종목명이 들어간 기사만 · 누르면 그날 차트로 이동</p>
 </section>`;
 }
 
@@ -102,7 +102,7 @@ export function moversPageBody(data) {
   return `<header class="stock-heading mv-heading"><p>MARKET MOVERS</p><h1>등락 종목과 그날 뉴스</h1><p>최근 거래일마다 크게 오르고 내린 종목과, 그날 나온 뉴스·공시를 함께 봅니다. 줄을 누르면 기사와 공시가 펼쳐지고, 차트 타임라인에서 그날로 바로 갈 수 있어요.</p></header>
 <div class="mv-days" role="tablist" aria-label="거래일">${tabs}</div>
 ${days.map(panel).join('')}
-<p class="mv-foot">등락률은 전 거래일 종가 대비이며 코스피·코스닥 거래대금 상위 350종목 안에서 계산합니다. 뉴스는 제목에 종목명이 들어간 기사의 제목과 링크만 보여주며, 기사가 등락의 원인이라는 뜻은 아닙니다. 투자 권유가 아닙니다.</p>`;
+<p class="mv-foot">등락률은 전 거래일 종가 대비이며 차트 타임라인 종목(코스피 약 400 · 코스닥 약 600, 시가총액·거래대금 상위) 안에서 계산합니다. 뉴스는 제목에 종목명이 들어간 기사의 제목과 링크만 보여주며, 기사가 등락의 원인이라는 뜻은 아닙니다. 투자 권유가 아닙니다.</p>`;
 }
 
 export function buildMovers(dir) {

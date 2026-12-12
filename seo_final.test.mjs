@@ -58,7 +58,7 @@ test('전체 적용: 허브 메타와 OG가 함께 바뀌고 홈에 WebSite 구�
     assert.match(home, /property="og:title" content="리앤노트 \| 주식 차트/);
     assert.match(home, /"@type":"WebSite"/);
     const stocks = fs.readFileSync(path.join(dir, 'stocks/index.html'), 'utf8');
-    assert.match(stocks, /<meta name="description" content="코스피·코스닥 거래대금 상위/);
+    assert.match(stocks, /<meta name="description" content="코스피·코스닥 시가총액·거래대금 상위/);
     assert.equal(applyFinalSeo(dir).changed, 0, '두 번 돌려도 바뀌지 않아야 한다');
   } finally { fs.rmSync(dir, {recursive: true, force: true}); }
 });

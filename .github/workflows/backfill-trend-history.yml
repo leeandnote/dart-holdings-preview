@@ -3,12 +3,16 @@ name: Backfill chart timeline (1 year)
 on:
   workflow_dispatch:
     inputs:
+      universe:
+        description: "Rebuild the timeline stock list (keep current stocks, fill by market cap to KOSPI 400 / KOSDAQ 600)"
+        type: boolean
+        default: false
       prices:
-        description: "Re-download 1 year of closes for the 350 timeline stocks (fills gaps)"
+        description: "Re-download 1 year of closes for the timeline stocks (fills gaps)"
         type: boolean
         default: true
       disclosures:
-        description: "Download 1 year of DART disclosure lists for the 350 timeline stocks"
+        description: "Download 1 year of DART disclosure lists for the timeline stocks"
         type: boolean
         default: true
       news_budget:
@@ -30,7 +34,7 @@ concurrency:
 jobs:
   backfill:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     env:
       DART_API_KEY: ${{ secrets.DART_API_KEY }}
       GH_TOKEN: ${{ github.token }}
@@ -45,6 +49,11 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
 
+      # 기존 종목은 유지하고 빈 자리만 시가총액 순으로 채운다 (매달 1일에도 다시 맞춰 상장폐지 등으로 빠진 자리를 채운다)
+      - name: Timeline stock list (market cap)
+        if: github.event_name == 'schedule' || inputs.universe
+        run: node build_trend_universe.mjs
+
       - name: Prices (1 year)
         if: github.event_name == 'schedule' || inputs.prices
         run: node backfill_trend_history.mjs --prices
@@ -58,7 +67,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/prices site/data/trend-history
+          git add site/data/prices site/data/trend-history site/data/trend-universe.json
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git commit -q -m "Backfill chart timeline: 1 year of prices and disclosures"
           for i in 1 2 3 4 5; do
