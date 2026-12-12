@@ -1,10 +1,10 @@
 window.__DART_DATA__ = {
-  "generatedAt": "2026-12-11 12:29:46",
-  "generatedAtUtc": "2026-12-11T03:29:46.0741715Z",
+  "generatedAt": "2026-12-12 12:18:18",
+  "generatedAtUtc": "2026-12-12T03:18:18.3502473Z",
   "scope": "KOSPI/KOSDAQ 최근 1년 전체",
   "query": [],
-  "bgnDe": "20251211",
-  "endDe": "20261211",
+  "bgnDe": "20251212",
+  "endDe": "20261212",
   "corps": [
     {
       "name": "3S",
