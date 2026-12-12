@@ -8,6 +8,10 @@ on:
         description: "Replace wrong rows with Naver daily candles and commit"
         type: boolean
         default: false
+      codes:
+        description: "Comma-separated codes to check (detail dump)"
+        type: string
+        default: ""
       universe_only:
         description: "Only the chart timeline stocks"
         type: boolean
@@ -29,7 +33,7 @@ jobs:
         with:
           node-version: 22
       - name: Audit
-        run: node price_audit.mjs ${{ inputs.fix && '--fix' || '' }} ${{ inputs.universe_only && '--universe' || '' }} --report price-audit.json
+        run: node price_audit.mjs ${{ inputs.fix && '--fix' || '' }} ${{ inputs.universe_only && '--universe' || '' }} ${{ inputs.codes != '' && format('--codes {0}', inputs.codes) || '' }} --report price-audit.json
       - uses: actions/upload-artifact@v4
         with:
           name: price-audit

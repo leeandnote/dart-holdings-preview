@@ -100,6 +100,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     diffs.forEach(x => report.diffs[x.type]++);
     const after = auditSeries(items);
     after.forEach(x => report.after[x.type]++);
+    if (arg('--codes')) (report.dump ||= {})[code] = {ours: ours.slice(-15), naver: naver.slice(-15), diffs: diffs.slice(-40)};
     if (diffs.length) {
       report.stocks.push({code, diffs: diffs.length, close: diffs.filter(x => x.type === 'close').length, sample: diffs.slice(-3), remaining: after.filter(x => x.type !== 'limit').length});
       if (fix) { writeChunk(file, code, items); report.fixed++; }
