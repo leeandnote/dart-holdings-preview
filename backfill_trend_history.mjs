@@ -9,6 +9,13 @@ import {completedCloseCutoff} from './price_refresh_policy.mjs';
 const ROOT = 'site';
 const args = new Set(process.argv.slice(2));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+// OpenDART는 분당 1,000회를 넘기면 접속을 막는다. 일시 오류는 잠시 쉬었다가 다시 시도한다.
+export async function dartJson(url, {request = fetch, tries = 4, wait = [3000, 10000, 30000]} = {}) {
+  for (let i = 0; ; i++) {
+    try { return await (await request(url, {signal: AbortSignal.timeout(20000)})).json(); }
+    catch (e) { if (i >= tries - 1) throw e; await sleep(wait[Math.min(i, wait.length - 1)]); }
+  }
+}
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8').replace(/^﻿/, '')); } catch { return fallback; } };
 const ymd = d => d.toISOString().slice(0, 10).replace(/-/g, '');
 
@@ -52,13 +59,17 @@ export async function backfillPrices(universe, {root = ROOT, request = fetch, cu
 }
 
 // ── DART 공시 목록 ──
-export async function backfillDisclosures(universe, {root = ROOT, key = process.env.DART_API_KEY, request = fetch, days = 366, now = new Date(), pause = 120} = {}) {
+export async function backfillDisclosures(universe, {root = ROOT, key = process.env.DART_API_KEY, request = fetch, days = 366, now = new Date(), pause = 250, freshDays = 7, wait} = {}) {
   if (!key) throw new Error('DART_API_KEY is missing');
   const out = path.join(root, 'data/trend-history');
   fs.mkdirSync(out, {recursive: true});
   const bgn = ymd(new Date(now.getTime() - days * 86400000)), end = ymd(now);
   let calls = 0, rowsKept = 0, done = 0; const errors = [];
-  await pool(universe, 4, async s => {
+  let skipped = 0;
+  await pool(universe, 2, async s => {
+    // 최근에 받은 종목은 건너뛴다 (새로 들어온 종목부터 채우고, 호출을 아낀다)
+    const prev = readJson(path.join(out, s.code + '.json'), null);
+    if (prev?.fetchedAt && now - Date.parse(prev.fetchedAt) < freshDays * 86400000) { skipped++; return; }
     const corp = readJson(path.join(root, 'data/corp', s.code + '.json'), {});
     const corpCode = corp.corpCode || corp.disclosures?.find(d => d.corpCode)?.corpCode;
     if (!corpCode) { errors.push(`${s.code}:no corp code`); return; }
@@ -66,7 +77,7 @@ export async function backfillDisclosures(universe, {root = ROOT, key = process.
     try {
       for (let page = 1, total = 1; page <= total && page <= 30; page++) {
         const url = `https://opendart.fss.or.kr/api/list.json?crtfc_key=${key}&corp_code=${corpCode}&bgn_de=${bgn}&end_de=${end}&page_no=${page}&page_count=100`;
-        const j = await (await request(url, {signal: AbortSignal.timeout(20000)})).json();
+        const j = await dartJson(url, {request, wait});
         calls++;
         await sleep(pause);
         if (j.status === '013') break; // 공시 없음
@@ -82,7 +93,7 @@ export async function backfillDisclosures(universe, {root = ROOT, key = process.
       rowsKept += rows.length; done++;
     } catch (e) { errors.push(`${s.code}:${e.message}`); }
   });
-  return {stocks: universe.length, done, calls, rows: rowsKept, errors: errors.length, sample: errors.slice(0, 5)};
+  return {stocks: universe.length, done, skipped, calls, rows: rowsKept, errors: errors.length, sample: errors.slice(0, 5)};
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

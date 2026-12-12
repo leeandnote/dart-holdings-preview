@@ -267,6 +267,25 @@ test('universe builder reads common shares from the DART share-count report', as
   assert.deepEqual(reportOrder(new Date('2026-12-12'))[0], [2026, '11014']);
   const seen = [];
   const request = async url => { seen.push(url.match(/reprt_code=(\d+)/)[1]); return {json: async () => seen.length < 2 ? {status: '013'} : {status: '000', list: [{se: '보통주', istc_totqy: '1,000'}]}}; };
-  const r = await fetchShares('00000001', {key: 'k', request, now: new Date('2026-12-12'), pause: 0});
+  const r = await fetchShares('00000001', {key: 'k', request, now: new Date('2026-12-12'), pause: 0, wait: [0]});
   assert.deepEqual([r.shares, r.basis, r.calls], [1000, '2026-11012', 2], '3분기 보고서가 없으면 반기 보고서로');
+});
+
+test('DART requests retry after a dropped connection, and fresh history files are skipped', async () => {
+  const {dartJson, backfillDisclosures} = await import('./backfill_trend_history.mjs');
+  let n = 0;
+  const flaky = async () => { if (++n < 3) throw new Error('fetch failed'); return {json: async () => ({status: '000'})}; };
+  assert.deepEqual(await dartJson('u', {request: flaky, wait: [0]}), {status: '000'});
+  assert.equal(n, 3);
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'bf-'));
+  try {
+    fs.mkdirSync(path.join(root, 'data/trend-history'), {recursive: true}); fs.mkdirSync(path.join(root, 'data/corp'), {recursive: true});
+    fs.writeFileSync(path.join(root, 'data/trend-history/000010.json'), JSON.stringify({fetchedAt: new Date().toISOString(), rows: []}));
+    fs.writeFileSync(path.join(root, 'data/corp/000020.json'), JSON.stringify({corpCode: '00000020'}));
+    let calls = 0;
+    const request = async () => { calls++; return {json: async () => ({status: '013'})}; };
+    const r = await backfillDisclosures([{code: '000010'}, {code: '000020', name: 'B'}], {root, key: 'k', request, pause: 0});
+    assert.deepEqual([r.skipped, r.done, calls], [1, 1, 1]);
+  } finally { fs.rmSync(root, {recursive: true, force: true}); }
 });
