@@ -1,6 +1,7 @@
 // 차트 타임라인 1년치 채우기 (GitHub Actions에서 한 번, 이후 한 달에 한 번)
 //  --prices       : 차트 타임라인 종목 최근 1년 종가를 Yahoo에서 다시 받아 site/data/prices/<code>.js 에 합친다 (빈 구간 메우기)
 //  --disclosures  : DART 공시 목록 1년치 → site/data/trend-history/<code>.json (차트에 쓰는 유형만)
+import {fetchNaver, reconcile} from './price_audit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {trendUniverse, trendType} from './stock_trend.mjs';
@@ -32,30 +33,23 @@ function readChunk(root, code) {
   try { return m ? JSON.parse(m[1]) : []; } catch { return []; }
 }
 const round = v => Math.round(Number(v) * 100) / 100;
+// 1년치 일봉: 네이버 일봉(한국거래소 정규장 종가, 액면분할·병합 반영)을 기준으로 맞춘다.
+// 야후는 종가에 장 마감 뒤 거래(넥스트레이드 애프터마켓) 가격이 섞이거나 하루치가 빠질 때가 있어 쓰지 않는다.
 export async function backfillPrices(universe, {root = ROOT, request = fetch, cutoff = completedCloseCutoff()} = {}) {
-  let filled = 0, added = 0; const errors = [];
-  await pool(universe, 8, async s => {
-    const symbol = `${s.code}.${s.market === 'KOSDAQ' ? 'KQ' : 'KS'}`;
+  let filled = 0, added = 0, changed = 0; const errors = [];
+  const from = new Date(Date.parse(cutoff + 'T00:00:00Z') - 370 * 86400000).toISOString().slice(0, 10);
+  await pool(universe, 6, async s => {
     try {
-      const res = await request(`https://query1.finance.yahoo.com/v8/finance/chart/${symbol}?range=1y&interval=1d&events=history`, {headers: {'user-agent': 'Mozilla/5.0'}, signal: AbortSignal.timeout(15000)});
-      if (!res.ok) throw new Error(String(res.status));
-      const r = (await res.json())?.chart?.result?.[0], q = r?.indicators?.quote?.[0];
-      if (!r?.timestamp?.length || !q) throw new Error('empty');
-      const map = new Map(readChunk(root, s.code).map(x => [x.date, x]));
-      const before = map.size;
-      r.timestamp.forEach((t, i) => {
-        const c = q.close?.[i];
-        if (c == null || q.open?.[i] == null) return;
-        const date = new Date((t + 9 * 3600) * 1000).toISOString().slice(0, 10);
-        if (date > cutoff) return;
-        if (!map.has(date)) map.set(date, {date, open: round(q.open[i]), high: round(q.high[i]), low: round(q.low[i]), close: round(c), volume: Number(q.volume?.[i] || 0)});
-      });
-      const items = [...map.values()].sort((a, b) => a.date.localeCompare(b.date));
+      const naver = (await fetchNaver(s.code, from, cutoff, {request})).filter(x => x.date <= cutoff);
+      if (!naver.length) throw new Error('empty');
+      const old = readChunk(root, s.code);
+      const {items, diffs} = reconcile(old, naver);
       fs.writeFileSync(path.join(root, 'data/prices', s.code + '.js'), `window.__PRICE_CHUNKS__ = window.__PRICE_CHUNKS__ || {}; window.__PRICE_CHUNKS__['${s.code}'] = ${JSON.stringify(items)};`);
-      added += items.length - before; if (items.length > before) filled++;
+      added += Math.max(0, items.length - old.length); if (items.length > old.length) filled++;
+      changed += diffs.filter(d => d.type === 'close').length;
     } catch (e) { errors.push(`${s.code}:${e.message}`); }
   });
-  return {stocks: universe.length, filled, added, errors: errors.length, sample: errors.slice(0, 5)};
+  return {stocks: universe.length, filled, added, changed, errors: errors.length, sample: errors.slice(0, 5)};
 }
 
 // ── DART 공시 목록 ──

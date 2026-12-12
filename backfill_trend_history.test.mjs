@@ -9,17 +9,19 @@ import {backfillQueries} from './stock_trend.mjs';
 
 const ok = body => ({ok: true, status: 200, json: async () => body});
 
-test('prices: fills missing days, keeps existing candles, stops at the cutoff', async () => {
+test('prices: Naver candles fill missing days and replace wrong closes, stopping at the cutoff', async () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'bf-'));
   try {
     fs.mkdirSync(path.join(root, 'data/prices'), {recursive: true});
-    fs.writeFileSync(path.join(root, 'data/prices/005930.js'), `window.__PRICE_CHUNKS__ = window.__PRICE_CHUNKS__ || {}; window.__PRICE_CHUNKS__['005930'] = ${JSON.stringify([{date: '2026-08-03', close: 1}])};`);
-    const t = d => Date.parse(d + 'T00:00:00Z') / 1000;
-    const body = {chart: {result: [{timestamp: [t('2026-08-03'), t('2026-08-04'), t('2026-12-07')], indicators: {quote: [{open: [9, 2, 3], high: [9, 2, 3], low: [9, 2, 3], close: [9, 2, 3], volume: [1, 1, 1]}]}}]}};
-    const r = await backfillPrices([{code: '005930', market: 'KOSPI'}], {root, cutoff: '2026-12-04', request: async () => ok(body)});
+    fs.writeFileSync(path.join(root, 'data/prices/005930.js'), `window.__PRICE_CHUNKS__ = window.__PRICE_CHUNKS__ || {}; window.__PRICE_CHUNKS__['005930'] = ${JSON.stringify([{date: '2025-01-02', close: 5}, {date: '2026-08-03', close: 1}])};`);
+    const text = `[['날짜','시가','고가','저가','종가','거래량','외국인소진율'],["20260803", 9, 9, 9, 9, 1, 0],["20260804", 2, 2, 2, 2, 1, 0],["20261207", 3, 3, 3, 3, 1, 0]]`;
+    let url = '';
+    const r = await backfillPrices([{code: '005930', market: 'KOSPI'}], {root, cutoff: '2026-12-04', request: async u => { url = u; return {ok: true, status: 200, text: async () => text}; }});
+    assert.match(url, /siseJson\.naver\?symbol=005930/);
     assert.equal(r.added, 1);
+    assert.equal(r.changed, 1);
     const saved = JSON.parse(fs.readFileSync(path.join(root, 'data/prices/005930.js'), 'utf8').match(/= (\[.*\]);?$/)[1]);
-    assert.deepEqual(saved.map(x => [x.date, x.close]), [['2026-08-03', 1], ['2026-08-04', 2]]);
+    assert.deepEqual(saved.map(x => [x.date, x.close]), [['2025-01-02', 5], ['2026-08-03', 9], ['2026-08-04', 2]], '네이버 범위 밖의 옛 값은 두고, 겹치는 날은 네이버 값으로');
   } finally { fs.rmSync(root, {recursive: true, force: true}); }
 });
 

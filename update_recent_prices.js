@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { completedCloseCutoff, allPriceTargets } from './price_refresh_policy.mjs';
+import { fetchNaver } from './price_audit.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.join(root, "site", "data");
@@ -64,7 +65,18 @@ function mergeCandles(oldItems, newItems) {
   return [...map.values()].sort((a, b) => String(a.date).localeCompare(String(b.date)));
 }
 
+// 네이버 일봉이 기준이다(한국거래소 정규장 종가). 네이버가 실패할 때만 야후로 받는다.
+// 야후는 종가에 넥스트레이드 애프터마켓 가격이 섞이거나, 받지 못한 날을 전날 종가·거래량 0으로 채워 두는 경우가 있다.
 async function fetchCandles(stock) {
+  try {
+    const from = new Date(Date.parse(`${cutoffKey}T00:00:00Z`) - 45 * 86400000).toISOString().slice(0, 10);
+    const items = (await fetchNaver(stock.code, from, cutoffKey, { timeout: timeoutMs })).filter((x) => x.date <= cutoffKey);
+    if (items.length) return items;
+  } catch {}
+  return fetchYahooCandles(stock);
+}
+
+async function fetchYahooCandles(stock) {
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${stock.symbol}?range=${range}&interval=1d&events=history&includeAdjustedClose=true`;
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
