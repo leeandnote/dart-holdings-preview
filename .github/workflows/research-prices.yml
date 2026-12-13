@@ -1,0 +1,24 @@
+name: research-prices
+
+# 시세 출처 비교 (수동 실행 전용, 진단용). 사이트·데이터와 무관하며 결과는 로그로만 남긴다.
+on:
+  workflow_dispatch:
+    inputs:
+      codes:
+        description: "Stock codes, comma-separated"
+        type: string
+        default: "448900,005930,192440"
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node research/price_sources.mjs "${{ inputs.codes }}"
