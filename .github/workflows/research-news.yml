@@ -1,0 +1,32 @@
+name: research-news
+
+# 리포트 시안용 뉴스 제목 수집 (수동 실행 전용). 사이트·배포와 무관하며 결과는 실행 로그로만 남긴다.
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "Queries separated by | (prefix sim: for relevance sort)"
+        type: string
+        default: ""
+      from:
+        description: "Keep items from YYYY-MM-DD"
+        type: string
+        default: "2026-06-01"
+
+permissions:
+  contents: read
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+      NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull news titles
+        run: node research/news_pull.mjs --queries "${{ inputs.queries }}" --from "${{ inputs.from }}"
