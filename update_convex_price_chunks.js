@@ -116,14 +116,22 @@ async function fetchNaverCandles(stock) {
   return items;
 }
 
-async function fetchCandles(stock) {
+// 네이버 일봉(한국거래소 정규장 종가)이 기준이다. 야후는 애프터마켓 가격이 섞이거나 빠진 날을 전날 종가로 채워 두는 경우가 있어,
+// 기존 파일이 아예 없는 종목에만 마지막 수단으로 쓴다. 네이버가 실패하면 기존 파일을 그대로 둔다.
+async function fetchCandles(stock, hasOld) {
+  const { fetchNaver } = await import("./price_audit.mjs");
+  const { completedCloseCutoff } = await import("./price_refresh_policy.mjs");
+  const days = { "6mo": 190, "2y": 740, "5y": 1850 }[range] || 370;
+  const to = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+  const from = new Date(Date.now() + 9 * 3600000 - days * 86400000).toISOString().slice(0, 10);
   try {
-    const yahooItems = await fetchYahooCandles(stock);
-    if (yahooItems.length >= 2) return yahooItems;
-  } catch (error) {
-    stock.yahooError = error.message;
-  }
-  return fetchNaverCandles(stock);
+    const cutoff = completedCloseCutoff();
+    const items = (await fetchNaver(stock.code, from, to)).filter((x) => x.date <= cutoff);
+    if (items.length >= 2) return items;
+  } catch (error) { stock.naverError = error.message; }
+  if (hasOld) return [];
+  try { return await fetchNaverCandles(stock); } catch {}
+  return fetchYahooCandles(stock);
 }
 function writeChunk(code, items) {
   const text = `window.__PRICE_CHUNKS__ = window.__PRICE_CHUNKS__ || {}; window.__PRICE_CHUNKS__['${code}'] = ${JSON.stringify(items)};`;
@@ -152,7 +160,7 @@ async function main() {
     if (i === 0 || (i + 1) % 20 === 0) console.log(`[${i + 1}/${targets.length}] ${stock.code} ${stock.name}`);
     try {
       const oldItems = parseChunk(stock.code);
-      const newItems = await fetchCandles(stock);
+      const newItems = await fetchCandles(stock, oldItems.length >= 2);
       const merged = mergeCandles(oldItems, newItems);
       if (merged.length < 2) throw new Error("not enough candles");
       writeChunk(stock.code, merged);
