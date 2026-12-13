@@ -110,6 +110,7 @@ export function reconcile(ours, naver, {tolerance = 0.01} = {}) {
     if (!n) { if (first && x.date >= first && x.date <= last) diffs.push({type: 'extra', date: x.date}); continue; }
     if (Math.abs(x.close / n.close - 1) > tolerance) diffs.push({type: 'close', date: x.date, ours: x.close, naver: n.close});
     else if (!x.volume && n.volume > 0) diffs.push({type: 'volume', date: x.date, naver: n.volume});
+    else if ((n.base || 0) !== (x.base || 0)) diffs.push({type: 'base', date: x.date, ours: x.base || null, naver: n.base || null});
   }
   for (const n of naver) if (!merged.has(n.date)) diffs.push({type: 'missing', date: n.date});
   // 네이버 범위 안에서는 네이버 값이 기준. 네이버에 없는 그 범위 안의 날(휴장일 잘못 들어간 값)은 뺀다.
@@ -128,7 +129,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (process.argv.includes('--universe')) { const u = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/trend-universe.json'), 'utf8')).list.map(x => x.code)); codes = codes.filter(c => u.has(c)); }
   if (arg('--codes')) codes = arg('--codes').split(',');
   const today = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
-  const report = {checked: 0, fixed: 0, failed: [], before: {flat: 0, limit: 0, ohlc: 0}, after: {flat: 0, limit: 0, ohlc: 0}, diffs: {close: 0, volume: 0, missing: 0, extra: 0}, stocks: []};
+  const report = {checked: 0, fixed: 0, failed: [], before: {flat: 0, limit: 0, ohlc: 0}, after: {flat: 0, limit: 0, ohlc: 0}, diffs: {close: 0, volume: 0, missing: 0, extra: 0, base: 0}, stocks: []};
   await pool(codes, concurrency, async (code, k) => {
     const file = path.join(dir, code + '.js'), ours = readChunk(file);
     if (!ours.length) return;
