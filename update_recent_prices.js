@@ -67,12 +67,20 @@ function mergeCandles(oldItems, newItems) {
 
 // 네이버 일봉이 기준이다(한국거래소 정규장 종가). 네이버가 실패할 때만 야후로 받는다.
 // 야후는 종가에 넥스트레이드 애프터마켓 가격이 섞이거나, 받지 못한 날을 전날 종가·거래량 0으로 채워 두는 경우가 있다.
-async function fetchCandles(stock) {
+// 네이버가 실패하면 야후로 덮어쓰지 않는다. 기존 파일이 아예 없는 종목만 야후로 처음 채운다.
+const sourceCount = { naver: 0, yahoo: 0, kept: 0 };
+const naverFailures = [];
+async function fetchCandles(stock, hasOld) {
   try {
     const from = new Date(Date.parse(`${cutoffKey}T00:00:00Z`) - 45 * 86400000).toISOString().slice(0, 10);
     const items = (await fetchNaver(stock.code, from, cutoffKey, { timeout: timeoutMs })).filter((x) => x.date <= cutoffKey);
-    if (items.length) return items;
-  } catch {}
+    if (items.length) { sourceCount.naver++; return items; }
+    throw new Error("empty");
+  } catch (error) {
+    if (naverFailures.length < 5) naverFailures.push(`${stock.code}:${error.message}`);
+    if (hasOld) { sourceCount.kept++; return []; }
+  }
+  sourceCount.yahoo++;
   return fetchYahooCandles(stock);
 }
 
@@ -194,7 +202,7 @@ async function main() {
     }
     try {
       const oldItems = parseChunk(stock.code);
-      const newItems = await fetchCandles(stock);
+      const newItems = await fetchCandles(stock, oldItems.length > 0);
       const merged = mergeCandles(oldItems, newItems).filter(item=>item.date<=cutoffKey);
       if (!merged.length) throw new Error("no candles");
       writeChunk(stock.code, merged);
@@ -242,6 +250,7 @@ async function main() {
     })}; window.__PRICE_CHUNKS__ = window.__PRICE_CHUNKS__ || {};`,
     "utf8"
   );
+  console.log(`PRICE_SOURCES naver=${sourceCount.naver} kept=${sourceCount.kept} yahoo=${sourceCount.yahoo} naverFailSample=${naverFailures.join(',')}`);
   console.log(`Recent price cache done: ${targets.length} attempted / ${Object.keys(currentPrices).length} cached stocks, ${errors.length} errors, cutoff ${cutoffKey}`);
   if(targets.length&&errors.length===targets.length)throw new Error('All price requests failed; cache remains stale.');
 }

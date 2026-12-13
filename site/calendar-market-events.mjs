@@ -17,7 +17,22 @@ export const marketSources = {
   customsRule: ['관세청 · 수출입 통계 공표 주기', 'https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=2280&mi=10600&nttSn=10141577&nttSnUrl=862449616390be79d16b6d008088964d'],
   nbs: ['중국 국가통계국 · 2026 발표 일정', 'https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html'],
   cboe: ['Cboe · 2026 옵션 만기 달력', 'https://cdn.cboe.com/resources/options/Cboe2026OPTIONSCalendar.pdf'],
+  ndx: ['Nasdaq · 나스닥100 연례 재구성 결과 (2026.12.11 보도자료)', 'https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html'],
+  ndxFast: ['Nasdaq · Anthropic 나스닥100 편입 예고 (2026.12.03)', 'https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution'],
 };
+// 나스닥100 연례 재구성(편입·편출): 발표 12/11 장 마감 후 → 지수 추종 자금 매매 12/18 종가 → 효력 12/21 개장 전 (모두 미국 현지 날짜)
+const NDX_IN = 'Anthropic(ANT)·제너럴모터스(GM)·힐튼(HLT)·킴벌리클라크(KMB)·메드라인(MDLN)';
+const NDX_OUT = '앨나일람(ALNY)·코어위브(CRWV)·덱스콤(DXCM)·마이크로칩(MCHP)·올드도미니언(ODFL)';
+const nasdaq100 = [
+  {date:'2026-12-03',title:'나스닥100 · Anthropic 조기 편입 예고',status:'공식 발표',time:'미국 현지 날짜',source:'ndxFast',
+    description:'나스닥이 Anthropic(ANT)을 신속 편입(Fast Entry) 규정에 따라 12월 연례 재구성 때 나스닥100에 넣겠다고 먼저 발표했다. 실제 편입 효력일은 12월 21일 개장 전이다.'},
+  {date:'2026-12-11',title:'나스닥100 연례 편입·편출 발표',status:'공식 발표',time:'미국 현지 장 마감 후',source:'ndx',
+    description:`편입 5종목: ${NDX_IN}. 편출 5종목: ${NDX_OUT}. 순위는 11월 30일 종가 기준 시가총액으로 매겼다. 한국시간으로는 12월 12일 오전에 공개됐다.`},
+  {date:'2026-12-18',title:'나스닥100 편입·편출 반영 매매일 (미국 네 마녀의 날)',status:'규칙 기준',time:'미국 현지 장 마감 종가',source:'ndx',relatedSources:['ndx','cboe'],
+    description:`효력일(12/21) 직전 거래일로, QQQ 등 나스닥100 추종 상품이 보통 이날 종가에 편입 종목(${NDX_IN})을 사고 편출 종목(${NDX_OUT})을 판다. 미국 분기 선물·옵션 동시만기와 겹쳐 거래량이 크게 늘 수 있다. 실제 매매 시점은 운용사마다 다를 수 있다.`},
+  {date:'2026-12-21',title:'나스닥100 편입·편출 효력 발생',status:'공식 발표',time:'미국 현지 개장 전',source:'ndx',
+    description:`이날 개장 전부터 새 구성이 적용된다. 편입: ${NDX_IN}. 편출: ${NDX_OUT}. 국내 상장 나스닥100 ETF도 기초지수 변경을 반영하며, 매매 일정은 운용사 공지를 따른다.`},
+].map(event => ({...event,type:'index',category:'index',region:'US',zone:'America/New_York',importance:'high',relatedSectors:['미국 기술주','나스닥100 ETF'],checkedAt:'2026-12-13'}));
 
 const earnings = [
   ['2026-10-29T10:00:00+09:00', '삼성전자 3분기 실적 컨퍼런스콜', 'KR', 'samsung', 'Asia/Seoul', '10:00 KST', '잠정실적과 구분되는 실적 설명회다. 사업부별 수익성과 메모리 사업 전망을 확인하는 일정이며, 특정 HBM 정보의 공개를 보장하지 않는다.'],
@@ -70,7 +85,7 @@ const november = [
   {day:19,title:'2027학년도 대학수학능력시험',source:'exam',region:'KR',zone:'Asia/Seoul',category:'industry',relatedSectors:['교육'],description:'교육부가 공표한 수능 시행일이다. 증시 10시 개장 여부와 상품별 거래시간은 해당 연도 한국거래소 공지 확인 전까지 확정 표기하지 않는다.'},
 ].map(({day,...event})=>({...event,date:`2026-11-${day}`,type:event.category,importance:'high',status:'공식 일정',checkedAt:'2026-11-07',time:event.region==='KR'?'한국 날짜 · 행사별 시각 상이':'현지 날짜 · 행사별 시각 상이'}));
 
-export const marketEvents = [...november, ...conferences, ...earnings, ...china, ...trade, ...expiries, {
+export const marketEvents = [...november, ...conferences, ...earnings, ...china, ...trade, ...expiries, ...nasdaq100, {
   date:'2026-10-28',title:'마이크로소프트 FY27 1분기 실적',region:'US',source:'microsoft',zone:'America/Los_Angeles',
   type:'earnings',status:'공식 일정',time:'미국 현지 날짜 · 시각 미확인',
   description:'기업 IR에 공표된 현지 날짜다. 시각을 확인하지 못해 한국시간 날짜로 변환하지 않았다. 회계연도 2027년 1분기는 달력 기준 2026년 3분기에 해당한다. 클라우드와 AI 투자계획을 확인한다.',
