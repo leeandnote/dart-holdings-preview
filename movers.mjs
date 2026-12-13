@@ -42,7 +42,7 @@ export function moversData(dir, {days = 5, top = 30, minMove = 0.005, universe =
   }
   const stocks = universe.map(u => {
     const prices = readPrices(dir, u.code);
-    return {...u, close: new Map(prices.map(r => [r.date, r.close])), dates: prices.map(r => r.date), news: readJson(path.join(dir, 'data/news', u.code + '.json'), {}).items || []};
+    return {...u, close: new Map(prices.map(r => [r.date, r.close])), base: new Map(prices.filter(r => r.base).map(r => [r.date, r.base])), dates: prices.map(r => r.date), news: readJson(path.join(dir, 'data/news', u.code + '.json'), {}).items || []};
   });
   const out = [];
   for (let i = 1; i < dates.length; i++) {
@@ -54,7 +54,7 @@ export function moversData(dir, {days = 5, top = 30, minMove = 0.005, universe =
       if (!Number.isFinite(now) || k < 1) continue;
       const prevDate = s.dates[k - 1];
       if (Date.parse(day) - Date.parse(prevDate) > 7 * 86400000) continue; // 가격이 비어 있던 구간은 건너뛴다
-      const chg = now / s.close.get(prevDate) - 1;
+      const chg = now / (s.base.get(day) || s.close.get(prevDate)) - 1; // 기준가가 있으면 기준가 대비(네이버·HTS 등락률과 같게)
       if (!Number.isFinite(chg) || Math.abs(chg) < minMove) continue;
       rows.push({code: s.code, name: s.name, market: s.market, close: now, chg});
     }

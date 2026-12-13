@@ -5,6 +5,7 @@
 //   5% 세부: data/latest.json (직전지분율·이번지분율·증감주식수·보고사유)
 //   뉴스: data/news/<code>.json (fetchTrendNews가 빌드 때 네이버 뉴스 검색 API로 모음. 네이버 API 약관(서버 보관 최대 21일)에 맞춰 최근 21일치만 둔다)
 //   메모: data/notes.json (리앤노트가 직접 쓴 한 줄 메모 + 원문 링크. 영구 보관) — {"<code>": [{date: 'YYYY-MM-DD', text, url, source}]}
+import {dayChange} from './price_audit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {escapeHtml as e} from './renewal_search.mjs';
@@ -107,7 +108,7 @@ export function moveContext(dir) {
   const series = new Map();
   for (const {code} of uni) {
     const px = readPrices(dir, code).slice(-260), m = new Map();
-    for (let i = 1; i < px.length; i++) m.set(px[i].date, px[i].close / px[i - 1].close - 1);
+    for (let i = 1; i < px.length; i++) m.set(px[i].date, dayChange(px[i - 1], px[i]));
     if (m.size >= 60) series.set(code, m);
   }
   const dates = [...new Set([...series.values()].flatMap(m => [...m.keys()]))].sort().slice(-250);
@@ -331,7 +332,7 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
   // 공시·메모·뉴스가 없는데 크게 움직인 날
   const marked = new Set(all.map(x => x.date));
   for (let i = 1; i < keep.length; i++) {
-    const d = keep[i].date, chg = keep[i].close / keep[i - 1].close - 1;
+    const d = keep[i].date, chg = dayChange(keep[i - 1], keep[i]);
     // 전날 공시(장 마감 후 공시 포함)·메모가 있는 날도 이미 설명된 날로 본다
     if (Math.abs(chg) < MOVE_THRESHOLD || marked.has(d) || all.some(x => x.date === keep[i - 1].date && x.kind !== 'news')) continue;
     const r = computeReaction(prices, d), why = explainMove(moves, model.code, d, chg);
@@ -340,7 +341,7 @@ export function trendSection(model, prices, {coverageFrom, details = new Map(), 
   }
   all.sort((a, b) => a.date.localeCompare(b.date) || (a.kind === 'news') - (b.kind === 'news'));
   const chart = timePath(keep.map(x => [x.date, x.close]), RANGES[DEFAULT_RANGE]);
-  const last = prices.at(-1), prev = prices.at(-2), chg = prev ? last.close / prev.close - 1 : null;
+  const last = prices.at(-1), prev = prices.at(-2), chg = prev ? dayChange(prev, last) : null;
   const ticks = chart.ticks.map(d => dot(d.slice(5)));
   const types = [...(all.some(x => x.kind === 'memo') ? ['메모'] : []), ...Object.keys(TREND_TYPES).filter(t => events.some(ev => ev.type === t)), ...(all.some(x => x.kind === 'news') ? ['뉴스'] : []), ...(all.some(x => x.kind === 'move') ? ['급등락'] : [])];
   const colorOf = t => ({'뉴스': NEWS_COLOR, '메모': MEMO_COLOR, '급등락': MOVE_COLOR}[t] || TREND_TYPES[t].color);
@@ -414,7 +415,7 @@ export function backfillQueries(dir, code, name, limit = 24) {
   if (fs.existsSync(hist)) { try { rows.push(...(JSON.parse(fs.readFileSync(hist, 'utf8')).rows || [])); } catch {} }
   // 1년 중 하루에 크게 움직인 날(±7% 이상, 큰 순서로 6일)
   const px = readPrices(dir, code);
-  px.slice(1).map((p, i) => ({date: p.date.replace(/-/g, ''), chg: p.close / px[i].close - 1, gap: Date.parse(p.date) - Date.parse(px[i].date)}))
+  px.slice(1).map((p, i) => ({date: p.date.replace(/-/g, ''), chg: dayChange(px[i], p), gap: Date.parse(p.date) - Date.parse(px[i].date)}))
     .filter(x => x.gap <= 7 * 86400000 && Math.abs(x.chg) >= 0.07).sort((a, b) => Math.abs(b.chg) - Math.abs(a.chg)).slice(0, 6)
     .forEach(x => add(x.chg > 0 ? '급등' : '급락', x.date));
   rows.filter(r => /대량보유|5%/.test(r.title || r.category || '')).forEach(r => add(person(r.reporter), r.date));

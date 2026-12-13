@@ -309,3 +309,21 @@ test('price audit: Naver candles parse, flat placeholder days are caught and rep
   assert.deepEqual(diffs.map(x => x.type), ['close']);
   assert.deepEqual(auditSeries(items), [], '고친 뒤에는 문제가 없다');
 });
+
+test('daily change uses the exchange base price (Naver/HTS figure), not the previous after-hours close', async () => {
+  const {parseNaverDaily, attachBases, dayChange} = await import('./price_audit.mjs');
+  // 실제 네이버 응답 형태 (한국피아이엠 12/10~12/11): 12/10 일봉 종가 69,800원, 12/11 기준가 70,800원
+  const bases = parseNaverDaily([
+    {localTradedAt: '2026-12-11', closePrice: '84,500', compareToPreviousClosePrice: '13,700', compareToPreviousPrice: {code: '2'}, fluctuationsRatio: '19.35'},
+    {localTradedAt: '2026-12-10', closePrice: '69,800', compareToPreviousClosePrice: '11,200', compareToPreviousPrice: {code: '2'}, fluctuationsRatio: '19.11'},
+    {localTradedAt: '2026-12-09', closePrice: '59,100', compareToPreviousClosePrice: '1,200', compareToPreviousPrice: {code: '2'}, fluctuationsRatio: '2.07'},
+    {localTradedAt: '2026-12-08', closePrice: '179,500', compareToPreviousClosePrice: '-7,400', compareToPreviousPrice: {code: '5'}, fluctuationsRatio: '-3.96'},
+  ]);
+  assert.equal(bases.get('2026-12-11').base, 70800);
+  assert.equal(bases.get('2026-12-08').base, 186900, '하락 부호 처리');
+  const items = attachBases([{date: '2026-12-09', close: 59100}, {date: '2026-12-10', close: 69800}, {date: '2026-12-11', close: 84500}], bases);
+  assert.equal(items[2].base, 70800);
+  assert.equal(items[1].base, 58600, '12/10 기준가 58,600원(전날 일봉 59,100원과 다름)');
+  assert.equal(+(dayChange(items[1], items[2]) * 100).toFixed(2), 19.35);
+  assert.equal(+(dayChange(items[0], items[1]) * 100).toFixed(2), 19.11);
+});

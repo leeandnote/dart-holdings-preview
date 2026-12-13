@@ -16,7 +16,7 @@ test('prices: Naver candles fill missing days and replace wrong closes, stopping
     fs.writeFileSync(path.join(root, 'data/prices/005930.js'), `window.__PRICE_CHUNKS__ = window.__PRICE_CHUNKS__ || {}; window.__PRICE_CHUNKS__['005930'] = ${JSON.stringify([{date: '2025-01-02', close: 5}, {date: '2026-08-03', close: 1}])};`);
     const text = `[['날짜','시가','고가','저가','종가','거래량','외국인소진율'],["20260803", 9, 9, 9, 9, 1, 0],["20260804", 2, 2, 2, 2, 1, 0],["20261207", 3, 3, 3, 3, 1, 0]]`;
     let url = '';
-    const r = await backfillPrices([{code: '005930', market: 'KOSPI'}], {root, cutoff: '2026-12-04', request: async u => { url = u; return {ok: true, status: 200, text: async () => text}; }});
+    const r = await backfillPrices([{code: '005930', market: 'KOSPI'}], {root, cutoff: '2026-12-04', request: async u => { if (/m\.stock\.naver\.com/.test(u)) return {ok: true, status: 200, json: async () => []}; url = u; return {ok: true, status: 200, text: async () => text}; }});
     assert.match(url, /siseJson\.naver\?symbol=005930/);
     assert.equal(r.added, 1);
     assert.equal(r.changed, 1);

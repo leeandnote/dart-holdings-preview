@@ -33,7 +33,49 @@ export function parseNaverSise(text) {
   return out.sort((a, b) => a.date.localeCompare(b.date));
 }
 
-export async function fetchNaver(code, from, to, {request = fetch, timeout = 20000} = {}) {
+// 네이버 일별 시세: 등락의 기준이 되는 전일 기준가(= 종가 − 전일 대비)를 함께 준다.
+// 일봉 종가는 넥스트레이드 포함 마지막 체결가라, 다음 날 등락률의 기준(한국거래소 정규장 종가)과 다를 수 있다.
+export function parseNaverDaily(list) {
+  const out = new Map();
+  for (const x of list || []) {
+    const date = String(x.localTradedAt || '').slice(0, 10), close = Number(String(x.closePrice).replace(/,/g, '')), diff = Number(String(x.compareToPreviousClosePrice).replace(/,/g, ''));
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !(close > 0) || !Number.isFinite(diff)) continue;
+    const sign = ['4', '5'].includes(String(x.compareToPreviousPrice?.code)) && diff > 0 ? -1 : 1; // 하락인데 부호 없이 온 경우
+    out.set(date, {close, base: close - sign * diff, ratio: Number(x.fluctuationsRatio)});
+  }
+  return out;
+}
+export async function fetchNaverBases(code, from, {request = fetch, timeout = 20000, pageSize = 60, maxPages = 6} = {}) {
+  const out = new Map();
+  for (let page = 1; page <= maxPages; page++) {
+    let list;
+    for (let i = 0; ; i++) {
+      try { const r = await request(`https://m.stock.naver.com/api/stock/${code}/price?pageSize=${pageSize}&page=${page}`, {headers: {'user-agent': 'Mozilla/5.0'}, signal: AbortSignal.timeout(timeout)}); if (!r.ok) throw new Error('HTTP ' + r.status); list = await r.json(); break; }
+      catch (e) { if (i >= 2) throw e; await sleep(2000 * (i + 1)); }
+    }
+    if (!Array.isArray(list) || !list.length) break;
+    for (const [d, v] of parseNaverDaily(list)) out.set(d, v);
+    if (String(list.at(-1).localTradedAt).slice(0, 10) < from || list.length < pageSize) break;
+  }
+  return out;
+}
+// 일봉에 전일 기준가(base)를 붙인다. 전날 종가와 같으면 붙이지 않는다(파일 크기 절약).
+export function attachBases(items, bases) {
+  for (let i = 0; i < items.length; i++) {
+    const b = bases.get(items[i].date); if (!b || Math.abs(b.close - items[i].close) > 0.001) continue;
+    if (i > 0 && Math.abs(b.base - items[i - 1].close) > 0.001) items[i].base = b.base; else delete items[i].base;
+  }
+  return items;
+}
+// 하루 등락률: 기준가가 있으면 기준가 대비, 없으면 전날 종가 대비
+export const dayChange = (prev, cur) => cur.close / (cur.base || prev.close) - 1;
+
+export async function fetchNaver(code, from, to, {request = fetch, timeout = 20000, withBase = true} = {}) {
+  const items = await fetchNaverCandles(code, from, to, {request, timeout});
+  if (withBase && items.length) { try { attachBases(items, await fetchNaverBases(code, from, {request, timeout})); } catch {} }
+  return items;
+}
+async function fetchNaverCandles(code, from, to, {request = fetch, timeout = 20000} = {}) {
   const url = `https://api.finance.naver.com/siseJson.naver?symbol=${code}&requestType=1&startTime=${from.replace(/-/g, '')}&endTime=${to.replace(/-/g, '')}&timeframe=day`;
   for (let i = 0; ; i++) {
     try {
@@ -52,7 +94,7 @@ export function auditSeries(p) {
     if (x.high < x.low || x.close > x.high * 1.0001 || x.close < x.low * 0.9999) issues.push({type: 'ohlc', date: x.date});
     if (!prev) continue;
     if (!x.volume && x.close === prev.close && p[i + 1]?.volume > 0) issues.push({type: 'flat', date: x.date});
-    const r = x.close / prev.close - 1;
+    const r = dayChange(prev, x);
     if (Math.abs(r) > 0.3001) issues.push({type: 'limit', date: x.date, change: +(r * 100).toFixed(1)});
   }
   return issues;
