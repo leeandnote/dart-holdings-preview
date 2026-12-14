@@ -2,10 +2,16 @@
   "date": "2026-12-14",
   "slot": "evening",
   "scheduledAt": "2026-12-14T21:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/daily-reset-leverage-path/",
   "contentSha256": "c6a3087d7c69f330a91cc05cc7fd5c0de35ce27f15b5aafba3b50a0de5424339",
   "topic": "daily-reset-leverage-path",
   "selectedAt": "2026-12-14T12:00:56.582Z",
-  "expiresAt": "2027-01-10T23:59:59+09:00"
+  "expiresAt": "2027-01-10T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-14T12:25:52.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-14T12:03:05.848Z",
+    "modifiedAt": "2026-12-14T12:03:05.848Z",
+    "noteHash": "c6a3087d7c69f330a91cc05cc7fd5c0de35ce27f15b5aafba3b50a0de5424339"
+  }
 }
