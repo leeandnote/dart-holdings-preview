@@ -2,10 +2,16 @@
   "date": "2026-12-15",
   "slot": "evening",
   "scheduledAt": "2026-12-15T21:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/sales-growth-operating-margin/",
   "contentSha256": "fdf4b77d2e18241ed76e550d8b0f3b6c51519eb87f5aa39672dee860b0f6b1e6",
   "topic": "sales-growth-operating-margin",
   "selectedAt": "2026-12-15T12:01:06.281Z",
-  "expiresAt": "2027-01-10T23:59:59+09:00"
+  "expiresAt": "2027-01-10T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-15T12:25:52.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-15T12:03:51.445Z",
+    "modifiedAt": "2026-12-15T12:03:51.445Z",
+    "noteHash": "fdf4b77d2e18241ed76e550d8b0f3b6c51519eb87f5aa39672dee860b0f6b1e6"
+  }
 }
