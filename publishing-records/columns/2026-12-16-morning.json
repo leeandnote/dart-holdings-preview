@@ -2,10 +2,16 @@
   "date": "2026-12-16",
   "slot": "morning",
   "scheduledAt": "2026-12-16T06:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/inventory-turnover-seasonality/",
   "contentSha256": "4bbf7059752c9dbcbdc9249fe4b046dd5b5995ad58737d1e7a584f5b4be173bb",
   "topic": "inventory-turnover-seasonality",
   "selectedAt": "2026-12-15T21:00:53.096Z",
-  "expiresAt": "2027-01-10T23:59:59+09:00"
+  "expiresAt": "2027-01-10T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-15T21:09:42.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-15T21:03:16.052Z",
+    "modifiedAt": "2026-12-15T21:03:16.052Z",
+    "noteHash": "4bbf7059752c9dbcbdc9249fe4b046dd5b5995ad58737d1e7a584f5b4be173bb"
+  }
 }
