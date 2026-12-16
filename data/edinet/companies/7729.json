@@ -434,5 +434,422 @@
    "type": "반기보고서",
    "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WYCB.pdf"
   }
+ ],
+ "reportsUpdated": "2026-12-16",
+ "reports": [
+  {
+   "docID": "S100ZBLK",
+   "docTypeCode": "160",
+   "type": "반기보고서",
+   "periodStart": "2026-04-01",
+   "periodEnd": "2027-03-31",
+   "submitted": "2026-11-05 13:24",
+   "financials": {
+    "revenue": {
+     "Prior1InterimDuration": {
+      "consolidated": 77070000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 92399000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 166839000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "ordinaryIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 14978000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 21146000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 34825000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "netIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 9612000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 15489000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 24739000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "operatingIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 14717000000,
+      "element": "OperatingIncome",
+      "label": "営業利益又は営業損失（△）",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 20341000000,
+      "element": "OperatingIncome",
+      "label": "営業利益又は営業損失（△）",
+      "rel": "当中間期",
+      "unit": "円"
+     }
+    },
+    "rnd": {
+     "Prior1InterimDuration": {
+      "consolidated": 5531000000,
+      "element": "ResearchAndDevelopmentExpensesSGA",
+      "label": "研究開発費、販売費及び一般管理費",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 6769000000,
+      "element": "ResearchAndDevelopmentExpensesSGA",
+      "label": "研究開発費、販売費及び一般管理費",
+      "rel": "当中間期",
+      "unit": "円"
+     }
+    }
+   }
+  },
+  {
+   "docID": "S100YEOP",
+   "docTypeCode": "120",
+   "type": "유가증권보고서",
+   "periodStart": "2025-04-01",
+   "periodEnd": "2026-03-31",
+   "submitted": "2026-06-19 12:02",
+   "financials": {
+    "revenue": {
+     "Prior4YearDuration": {
+      "consolidated": 130702000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "四期前",
+      "unit": "円"
+     },
+     "Prior3YearDuration": {
+      "consolidated": 146801000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "三期前",
+      "unit": "円"
+     },
+     "Prior2YearDuration": {
+      "consolidated": 134680000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "前々期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 150534000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     },
+     "CurrentYearDuration": {
+      "consolidated": 166839000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "ordinaryIncome": {
+     "Prior4YearDuration": {
+      "consolidated": 29160000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "四期前",
+      "unit": "円"
+     },
+     "Prior3YearDuration": {
+      "consolidated": 35297000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "三期前",
+      "unit": "円"
+     },
+     "Prior2YearDuration": {
+      "consolidated": 26453000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "前々期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 29939000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     },
+     "CurrentYearDuration": {
+      "consolidated": 34825000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "netIncome": {
+     "Prior4YearDuration": {
+      "consolidated": 21326000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "四期前",
+      "unit": "円"
+     },
+     "Prior3YearDuration": {
+      "consolidated": 23630000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "三期前",
+      "unit": "円"
+     },
+     "Prior2YearDuration": {
+      "consolidated": 19378000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "前々期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 25637000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     },
+     "CurrentYearDuration": {
+      "consolidated": 24739000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "employees": {
+     "Prior4YearInstant": {
+      "consolidated": 2354,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "四期前時点",
+      "unit": ""
+     },
+     "Prior3YearInstant": {
+      "consolidated": 2468,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "三期前時点",
+      "unit": ""
+     },
+     "Prior2YearInstant": {
+      "consolidated": 2658,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "前々期末",
+      "unit": ""
+     },
+     "Prior1YearInstant": {
+      "consolidated": 2767,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "前期末",
+      "unit": ""
+     },
+     "CurrentYearInstant": {
+      "consolidated": 2890,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "当期末",
+      "unit": ""
+     }
+    },
+    "rnd": {
+     "CurrentYearDuration": {
+      "consolidated": 12037000000,
+      "element": "ResearchAndDevelopmentExpensesResearchAndDevelopmentActivities",
+      "label": "研究開発費、研究開発活動",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "capex": {
+     "CurrentYearDuration": {
+      "consolidated": 11069000000,
+      "element": "CapitalExpendituresOverviewOfCapitalExpendituresEtc",
+      "label": "設備投資額、設備投資等の概要",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "operatingIncome": {
+     "Prior1YearDuration": {
+      "consolidated": 29703000000,
+      "element": "OperatingIncome",
+      "label": "営業利益又は営業損失（△）",
+      "rel": "前期",
+      "unit": "円"
+     },
+     "CurrentYearDuration": {
+      "consolidated": 33738000000,
+      "element": "OperatingIncome",
+      "label": "営業利益又は営業損失（△）",
+      "rel": "当期",
+      "unit": "円"
+     }
+    }
+   }
+  },
+  {
+   "docID": "S100WYCB",
+   "docTypeCode": "160",
+   "type": "반기보고서",
+   "periodStart": "2025-04-01",
+   "periodEnd": "2026-03-31",
+   "submitted": "2025-11-05 11:10",
+   "financials": {
+    "revenue": {
+     "Prior1InterimDuration": {
+      "consolidated": 71439000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 77070000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 150534000000,
+      "element": "NetSalesSummaryOfBusinessResults",
+      "label": "売上高、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "ordinaryIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 13158000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 14978000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 29939000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "netIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 13550000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 9612000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 25637000000,
+      "element": "ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults",
+      "label": "親会社株主に帰属する当期純利益又は親会社株主に帰属する当期純損失（△）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "operatingIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 13405000000,
+      "element": "OperatingIncome",
+      "label": "営業利益又は営業損失（△）",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 14717000000,
+      "element": "OperatingIncome",
+      "label": "営業利益又は営業損失（△）",
+      "rel": "当中間期",
+      "unit": "円"
+     }
+    },
+    "rnd": {
+     "Prior1InterimDuration": {
+      "consolidated": 5051000000,
+      "element": "ResearchAndDevelopmentExpensesSGA",
+      "label": "研究開発費、販売費及び一般管理費",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 5531000000,
+      "element": "ResearchAndDevelopmentExpensesSGA",
+      "label": "研究開発費、販売費及び一般管理費",
+      "rel": "当中間期",
+      "unit": "円"
+     }
+    }
+   }
+  }
  ]
 }
