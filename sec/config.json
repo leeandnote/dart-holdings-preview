@@ -1,13 +1,13 @@
 {
-  "_note": "SEC 수집 대상. kr: 한국 종목별 해외 경쟁사·고객사(SEC 공시 기업 티커). jp: 다음 단계 EDINET 대상(증권코드). mentions: 미국 공시 본문에서 찾을 한국 기업 영문명.",
+  "_note": "SEC·EDINET 수집 대상. kr: 한국 종목별 해외 경쟁사·고객사. peers/customers: SEC 티커. jp: EDINET 대상(4자리 증권코드, 비상장은 E로 시작하는 EDINET 코드). mentions: 미국 공시 본문에서 찾을 한국 기업 영문명.",
   "kr": {
-    "098460": { "name": "고영", "en": ["Koh Young"], "peers": ["NDSN"], "customers": ["AMKR"], "jp": ["6228", "6645"] },
-    "064290": { "name": "인텍플러스", "en": ["Intekplus"], "peers": ["CAMT", "ONTO", "KLAC"], "customers": ["AMKR", "ASX"], "jp": ["6920"] },
+    "098460": { "name": "고영", "en": ["Koh Young"], "peers": ["NDSN"], "customers": ["AMKR"], "jp": ["6645"] },
+    "064290": { "name": "인텍플러스", "en": ["Intekplus"], "peers": ["CAMT", "ONTO", "KLAC"], "customers": ["AMKR", "ASX"], "jp": ["6920", "7729"] },
     "140860": { "name": "파크시스템스", "en": ["Park Systems"], "peers": ["BRKR"], "customers": ["TSM"], "jp": [] },
     "089030": { "name": "테크윙", "en": ["Techwing"], "peers": ["COHU", "TER"], "customers": ["MU"], "jp": ["6857"] },
-    "329180": { "name": "HD현대중공업", "en": ["HD Hyundai Heavy"], "peers": ["HII"], "customers": ["LNG"], "jp": [] },
-    "042660": { "name": "한화오션", "en": ["Hanwha Ocean"], "peers": ["HII"], "customers": ["LNG"], "jp": [] },
-    "010140": { "name": "삼성중공업", "en": ["Samsung Heavy Industries"], "peers": [], "customers": ["LNG"], "jp": [] },
+    "329180": { "name": "HD현대중공업", "en": ["HD Hyundai Heavy"], "peers": ["HII"], "customers": ["LNG"], "jp": ["7011", "7012", "E37171"] },
+    "042660": { "name": "한화오션", "en": ["Hanwha Ocean"], "peers": ["HII"], "customers": ["LNG"], "jp": ["7011", "7012", "E37171"] },
+    "010140": { "name": "삼성중공업", "en": ["Samsung Heavy Industries"], "peers": [], "customers": ["LNG"], "jp": ["7011", "7012", "E37171"] },
     "017960": { "name": "한국카본", "en": ["Hankuk Carbon"], "peers": [], "customers": [], "jp": [] }
   },
   "financials": {

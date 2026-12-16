@@ -1,0 +1,54 @@
+name: EDINET pull
+
+# 일본 경쟁사·고객사 EDINET 공시 수집. 사이트·Convex·배포와 무관하며 data/edinet/ 정적 JSON만 커밋한다.
+# 주 1회: 공시 목록(scan) + 새 유가증권·반기보고서의 재무·본문(annual)
+on:
+  schedule:
+    - cron: '15 23 * * 0'   # 매주 월요일 08:15 KST
+  workflow_dispatch:
+    inputs:
+      modules:
+        description: "codes scan annual 중 선택"
+        type: string
+        default: "scan annual"
+      extra:
+        description: "추가 옵션 (예: --only 6857 --days 30 --max-docs 2 --force)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: edinet-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull
+        env:
+          MODULES: ${{ inputs.modules || 'scan annual' }}
+          EXTRA: ${{ inputs.extra }}
+        run: node edinet/edinet_pull.mjs $MODULES $EXTRA
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/edinet
+          if ! git diff --cached --quiet; then
+            git commit -m "EDINET data: ${{ inputs.modules || 'scan annual' }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
