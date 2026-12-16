@@ -1,0 +1,54 @@
+name: Trade pull
+
+# 품목별·국가별 무역 통계 수집(한국 관세청, 미국 Census). data/trade/ 정적 JSON만 커밋한다.
+on:
+  schedule:
+    - cron: '0 0 17 * *'   # 매월 17일 09:00 KST (관세청 월간 확정치 공개 후)
+  workflow_dispatch:
+    inputs:
+      modules:
+        description: "kr us 중 선택"
+        type: string
+        default: "kr us"
+      extra:
+        description: "추가 옵션 (예: --hs 8486 --probe)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trade-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+      CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull
+        env:
+          MODULES: ${{ inputs.modules || 'kr us' }}
+          EXTRA: ${{ inputs.extra }}
+        run: node trade/trade_pull.mjs $MODULES $EXTRA
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/trade
+          if ! git diff --cached --quiet; then
+            git commit -m "Trade data: ${{ inputs.modules || 'kr us' }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
