@@ -2,8 +2,14 @@
   "reportDate": "20261216",
   "channels": {
     "telegram": {
-      "status": "attempting",
-      "at": "2026-12-16T11:32:24.846Z"
+      "status": "published",
+      "at": "2026-12-16T11:32:30.017Z",
+      "result": [
+        5778,
+        5779,
+        5780,
+        5781
+      ]
     }
   }
 }
