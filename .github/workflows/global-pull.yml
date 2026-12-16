@@ -1,0 +1,53 @@
+name: Global pull
+
+# 아시아·글로벌 보조 데이터(UN Comtrade, 대만 MOPS 월매출). data/global/ 정적 JSON만 커밋한다.
+on:
+  schedule:
+    - cron: '0 1 12 * *'   # 매월 12일 10:00 KST (대만 월매출 신고 마감 10일 이후)
+  workflow_dispatch:
+    inputs:
+      modules:
+        description: "comtrade tw 중 선택"
+        type: string
+        default: "comtrade tw"
+      extra:
+        description: "추가 옵션 (예: --probe / --months 3)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: global-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      COMTRADE_API_KEY: ${{ secrets.COMTRADE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull
+        env:
+          MODULES: ${{ inputs.modules || 'comtrade tw' }}
+          EXTRA: ${{ inputs.extra }}
+        run: node global/global_pull.mjs $MODULES $EXTRA
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/global
+          if ! git diff --cached --quiet; then
+            git commit -m "Global data: ${{ inputs.modules || 'comtrade tw' }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
