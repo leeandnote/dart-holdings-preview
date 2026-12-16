@@ -72,7 +72,7 @@ async function eia() {
       const vKey = rows[0] && ('value' in rows[0] ? 'value' : Object.keys(rows[0]).find(k => `${k}-units` in rows[0])) || 'value';
       const values = rows.map(d => ({ date: String(d.period), value: d[vKey] === null || d[vKey] === '' || d[vKey] === undefined ? null : +d[vKey] }))
         .filter(v => v.date >= from).sort((a, b) => a.date.localeCompare(b.date));
-      writeJSON(path.join(OUT, 'eia', `${id}.json`), { id, label, units: rows[0]?.units || rows[0]?.[${vKey}-units`] || null, description: rows[0]?.['series-description'] || rows[0]?.seriesDescription || null,
+      writeJSON(path.join(OUT, 'eia', `${id}.json`), { id, label, units: rows[0]?.units || rows[0]?.[`${vKey}-units`] || null, description: rows[0]?.['series-description'] || rows[0]?.seriesDescription || null,
         source: 'EIA (U.S. Energy Information Administration)', updated: today(), values });
       console.log('eia', id, label, values.length, values.at(-1)?.date, values.at(-1)?.value);
     } catch (e) { console.error('eia', id, '실패', hide(e.message)); process.exitCode = 1; }
