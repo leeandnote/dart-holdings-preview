@@ -278,8 +278,10 @@ async function nport() {
 async function probe() { // 실행 환경에서 SEC 호스트별 접근 가능 여부 확인
   for (const u of ['https://www.sec.gov/files/company_tickers.json', 'https://data.sec.gov/submissions/CIK0000320193.json',
     'https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/index.json', 'https://efts.sec.gov/LATEST/search-index?q=%22Koh%20Young%22&forms=10-K']) {
-    const r = await fetch(u, { headers: { 'User-Agent': UA } }).catch(e => ({ status: e.message }));
-    console.log('probe', r.status, u);
+    for (const ua of [UA, process.env.SEC_PROBE_UA].filter(Boolean)) {
+      const r = await fetch(u, { headers: { 'User-Agent': ua } }).catch(e => ({ status: e.message }));
+      console.log('probe', ua === UA ? 'secret' : 'alt', r.status, u);
+    }
   }
 }
 const run = { probe, filings, financials, events, sections, mentions, nport };

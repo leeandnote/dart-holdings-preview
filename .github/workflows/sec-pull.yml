@@ -12,6 +12,10 @@ on:
         description: "filings financials events sections mentions nport 중 선택"
         type: string
         default: "filings financials events sections mentions"
+      probe_ua:
+        description: "probe 모듈에서 비교할 다른 User-Agent (선택)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -26,6 +30,7 @@ jobs:
     timeout-minutes: 40
     env:
       SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      SEC_PROBE_UA: ${{ inputs.probe_ua }}
     steps:
       - uses: actions/checkout@v4
         with:
