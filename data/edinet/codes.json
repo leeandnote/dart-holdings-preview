@@ -1,6 +1,14 @@
 {
  "updated": "2026-12-16",
  "map": {
+  "6645": {
+   "edinetCode": "E01755",
+   "secCode": "6645",
+   "name": "オムロン株式会社",
+   "nameEn": "OMRON CORPORATION",
+   "industry": "電気機器",
+   "fiscalYearEnd": "3月31日"
+  },
   "6857": {
    "edinetCode": "E01950",
    "secCode": "6857",
@@ -8,6 +16,46 @@
    "nameEn": "ADVANTEST CORPORATION",
    "industry": "電気機器",
    "fiscalYearEnd": "3月31日"
+  },
+  "6920": {
+   "edinetCode": "E01991",
+   "secCode": "6920",
+   "name": "レーザーテック株式会社",
+   "nameEn": "Lasertec corporation",
+   "industry": "電気機器",
+   "fiscalYearEnd": "6月30日"
+  },
+  "7011": {
+   "edinetCode": "E02126",
+   "secCode": "7011",
+   "name": "三菱重工業株式会社",
+   "nameEn": "Mitsubishi Heavy Industries,Ltd.",
+   "industry": "機械",
+   "fiscalYearEnd": "3月31日"
+  },
+  "7012": {
+   "edinetCode": "E02127",
+   "secCode": "7012",
+   "name": "川崎重工業株式会社",
+   "nameEn": "Kawasaki Heavy Industries,Ltd.",
+   "industry": "輸送用機器",
+   "fiscalYearEnd": "3月31日"
+  },
+  "7729": {
+   "edinetCode": "E02289",
+   "secCode": "7729",
+   "name": "株式会社東京精密",
+   "nameEn": "TOKYO SEIMITSU CO., LTD.",
+   "industry": "精密機器",
+   "fiscalYearEnd": "3月31日"
+  },
+  "E37171": {
+   "edinetCode": "E37171",
+   "secCode": null,
+   "name": "今治造船株式会社",
+   "nameEn": "",
+   "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+   "fiscalYearEnd": ""
   }
  }
 }

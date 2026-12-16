@@ -1,0 +1,66 @@
+{
+ "key": "E37171",
+ "edinetCode": "E37171",
+ "secCode": null,
+ "name": "今治造船株式会社",
+ "nameEn": "",
+ "industry": "内国法人・組合（有価証券報告書等の提出義務者以外）",
+ "fiscalYearEnd": "",
+ "links": [
+  {
+   "code": "329180",
+   "name": "HD현대중공업"
+  },
+  {
+   "code": "042660",
+   "name": "한화오션"
+  },
+  {
+   "code": "010140",
+   "name": "삼성중공업"
+  }
+ ],
+ "filingsUpdated": "2026-12-16",
+ "filings": [
+  {
+   "docID": "S100YYSM",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書",
+   "filerName": "今治造船株式会社",
+   "edinetCode": "E37171",
+   "secCode": null,
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-09-02 17:04",
+   "issuerEdinetCode": "E40934",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YYSM.pdf"
+  },
+  {
+   "docID": "S100X8X1",
+   "docTypeCode": "350",
+   "docDescription": "大量保有報告書",
+   "filerName": "今治造船株式会社",
+   "edinetCode": "E37171",
+   "secCode": null,
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2025-12-24 14:37",
+   "issuerEdinetCode": "E40934",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100X8X1.pdf"
+  }
+ ]
+}
