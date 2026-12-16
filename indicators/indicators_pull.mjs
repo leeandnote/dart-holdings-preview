@@ -2,6 +2,7 @@
 // Convex를 쓰지 않고 data/indicators/ 아래 정적 JSON으로만 저장한다.
 //
 // 사용: node indicators/indicators_pull.mjs <모듈...> [--word 검색어] [--tbl orgId/tblId,...]
+//   eia           config.eia 미국 에너지(LNG 수출·가스·전력) → data/indicators/eia/{id}.json
 //   fred          config.fred 시리즈 → data/indicators/fred/{id}.json (일별 시리즈는 월평균으로 저장)
 //   kosis-search  config.kosisSearch 검색어로 통계표 후보 → data/indicators/kosis/catalog.json
 //   kosis-meta    --tbl 통계표의 항목·분류 코드 → data/indicators/kosis/meta/{orgId}_{tblId}.json
@@ -17,7 +18,7 @@ const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'indicators', 'config.jso
 const args = process.argv.slice(2);
 const flag = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
 const modules = args.filter((a, i) => !a.startsWith('--') && !(i > 0 && args[i - 1].startsWith('--')));
-const KEYS = [process.env.FRED_API_KEY, process.env.KOSIS_API_KEY].filter(Boolean);
+const KEYS = [process.env.FRED_API_KEY, process.env.KOSIS_API_KEY, process.env.EIA_API_KEY].filter(Boolean);
 const hide = s => KEYS.reduce((t, k) => t.split(k).join('***').split(encodeURIComponent(k)).join('***'), String(s));
 const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const writeJSON = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o, null, 1) + '\n'); };
@@ -56,6 +57,23 @@ async function fred() {
         seasonal: info.seasonal_adjustment_short, lastUpdated: info.last_updated, source: `https://fred.stlouisfed.org/series/${id}`, updated: today(), values });
       console.log('fred', id, label, values.length, values.at(-1)?.date, values.at(-1)?.value);
     } catch (e) { console.error('fred', id, '실패', hide(e.message)); process.exitCode = 1; }
+  }
+}
+
+// ---------- EIA (미국 에너지정보청) ----------
+async function eia() {
+  const key = need('EIA_API_KEY'), { _note, ...series } = cfg.eia;
+  for (const [id, label] of Object.entries(series)) {
+    try {
+      const j = await getJSON(`https://api.eia.gov/v2/seriesid/${id}?api_key=${key}`);
+      if (j.error) throw new Error(JSON.stringify(j.error).slice(0, 200));
+      const r = j.response || {}, rows = r.data || [], from = cfg.from;
+      const values = rows.map(d => ({ date: String(d.period), value: d.value === null || d.value === '' ? null : +d.value }))
+        .filter(v => v.date >= from).sort((a, b) => a.date.localeCompare(b.date));
+      writeJSON(path.join(OUT, 'eia', `${id}.json`), { id, label, units: rows[0]?.units || rows[0]?.['value-units'] || null, description: rows[0]?.['series-description'] || rows[0]?.seriesDescription || null,
+        source: 'EIA (U.S. Energy Information Administration)', updated: today(), values });
+      console.log('eia', id, label, values.length, values.at(-1)?.date, values.at(-1)?.value);
+    } catch (e) { console.error('eia', id, '실패', hide(e.message)); process.exitCode = 1; }
   }
 }
 
@@ -104,7 +122,7 @@ async function kosis() {
   }
 }
 
-const run = { fred, 'kosis-search': kosisSearch, 'kosis-meta': kosisMeta, kosis };
+const run = { fred, eia, 'kosis-search': kosisSearch, 'kosis-meta': kosisMeta, kosis };
 if (!modules.length) { console.error('모듈을 지정하세요:', Object.keys(run).join(' ')); process.exit(1); }
 for (const m of modules) {
   try { if (!run[m]) throw new Error(`알 수 없는 모듈 ${m}`); await run[m](); }

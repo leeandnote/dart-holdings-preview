@@ -16,6 +16,16 @@
     "FEDFUNDS": "미국 기준금리",
     "DGS10": "미국 10년물 국채금리"
   },
+  "eia": {
+    "_note": "미국 에너지정보청(EIA) 시리즈 ID. 리포트 표기 시 출처는 'EIA'로, 로고 사용 금지",
+    "NG.N9133US2.M": "미국 LNG 수출량(MMcf)",
+    "NG.N9133US3.M": "미국 LNG 수출 단가($/Mcf)",
+    "NG.N9070US2.M": "미국 천연가스 생산량(MMcf)",
+    "NG.RNGWHHD.M": "헨리허브 가스 가격(월)",
+    "ELEC.SALES.US-ALL.M": "미국 전력 판매량",
+    "ELEC.GEN.ALL-US-99.M": "미국 총 발전량",
+    "PET.RWTC.M": "WTI 유가(월)"
+  },
   "kosisSearch": ["반도체 생산지수", "광업제조업동향 생산지수", "선박 수주", "설비투자지수", "반도체 출하"],
   "kosis": [
     { "id": "kr_ip_semis", "label": "한국 광공업생산·수출출하지수(계절조정): 전체·반도체", "orgId": "101", "tblId": "DT_1F02011", "prdSe": "M",

@@ -1,15 +1,15 @@
 name: Indicators pull
 
-# 거시·산업 지표(미국 FRED, 한국 KOSIS) 수집. data/indicators/ 정적 JSON만 커밋한다.
+# 거시·산업 지표(미국 FRED·EIA, 한국 KOSIS) 수집. data/indicators/ 정적 JSON만 커밋한다.
 on:
   schedule:
     - cron: '30 0 * * 1'   # 매주 월요일 09:30 KST
   workflow_dispatch:
     inputs:
       modules:
-        description: "fred kosis kosis-search kosis-meta 중 선택"
+        description: "fred eia kosis kosis-search kosis-meta 중 선택"
         type: string
-        default: "fred kosis"
+        default: "fred eia kosis"
       extra:
         description: "추가 옵션 (예: --word 반도체 / --tbl 101/DT_1F31501)"
         type: string
@@ -29,6 +29,7 @@ jobs:
     env:
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       KOSIS_API_KEY: ${{ secrets.KOSIS_API_KEY }}
+      EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -38,7 +39,7 @@ jobs:
           node-version: 22
       - name: Pull
         env:
-          MODULES: ${{ inputs.modules || 'fred kosis' }}
+          MODULES: ${{ inputs.modules || 'fred eia kosis' }}
           EXTRA: ${{ inputs.extra }}
         run: node indicators/indicators_pull.mjs $MODULES $EXTRA
       - name: Commit data
@@ -48,7 +49,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/indicators
           if ! git diff --cached --quiet; then
-            git commit -m "Indicators data: ${{ inputs.modules || 'fred kosis' }}"
+            git commit -m "Indicators data: ${{ inputs.modules || 'fred eia kosis' }}"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
