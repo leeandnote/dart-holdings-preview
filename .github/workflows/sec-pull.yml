@@ -1,0 +1,53 @@
+name: SEC pull
+
+# 해외 경쟁사·고객사 SEC 공시 수집. 사이트·Convex·배포와 무관하며 data/sec/ 정적 JSON만 커밋한다.
+# 주 1회: 공시 목록·재무·주요 이벤트·연간보고서·한국 기업 언급 / 월 1회: 미국 펀드 보유(N-PORT)
+on:
+  schedule:
+    - cron: '0 23 * * 0'   # 매주 월요일 08:00 KST
+    - cron: '30 23 20 * *' # 매월 21일 08:30 KST
+  workflow_dispatch:
+    inputs:
+      modules:
+        description: "filings financials events sections mentions nport 중 선택"
+        type: string
+        default: "filings financials events sections mentions"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sec-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pick modules
+        id: m
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "list=${{ inputs.modules }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "30 23 20 * *" ]; then echo "list=nport" >> "$GITHUB_OUTPUT"
+          else echo "list=filings financials events sections mentions" >> "$GITHUB_OUTPUT"; fi
+      - name: Pull
+        run: node sec/sec_pull.mjs ${{ steps.m.outputs.list }}
+      - name: Commit data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/sec
+          if ! git diff --cached --quiet; then
+            git commit -m "SEC data: ${{ steps.m.outputs.list }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

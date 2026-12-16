@@ -1,0 +1,34 @@
+{
+  "_note": "SEC 수집 대상. kr: 한국 종목별 해외 경쟁사·고객사(SEC 공시 기업 티커). jp: 다음 단계 EDINET 대상(증권코드). mentions: 미국 공시 본문에서 찾을 한국 기업 영문명.",
+  "kr": {
+    "098460": { "name": "고영", "en": ["Koh Young"], "peers": ["NDSN"], "customers": ["AMKR"], "jp": ["6228", "6645"] },
+    "064290": { "name": "인텍플러스", "en": ["Intekplus"], "peers": ["CAMT", "ONTO", "KLAC"], "customers": ["AMKR", "ASX"], "jp": ["6920"] },
+    "140860": { "name": "파크시스템스", "en": ["Park Systems"], "peers": ["BRKR"], "customers": ["TSM"], "jp": [] },
+    "089030": { "name": "테크윙", "en": ["Techwing"], "peers": ["COHU", "TER"], "customers": ["MU"], "jp": ["6857"] },
+    "329180": { "name": "HD현대중공업", "en": ["HD Hyundai Heavy"], "peers": ["HII"], "customers": ["LNG"], "jp": [] },
+    "042660": { "name": "한화오션", "en": ["Hanwha Ocean"], "peers": ["HII"], "customers": ["LNG"], "jp": [] },
+    "010140": { "name": "삼성중공업", "en": ["Samsung Heavy Industries"], "peers": [], "customers": ["LNG"], "jp": [] },
+    "017960": { "name": "한국카본", "en": ["Hankuk Carbon"], "peers": [], "customers": [], "jp": [] }
+  },
+  "financials": {
+    "_note": "항목별로 미국 기준(us-gaap)·국제 기준(ifrs-full) 계정을 순서대로 합친다",
+    "revenue": ["us-gaap:Revenues", "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax", "ifrs-full:Revenue"],
+    "operatingIncome": ["us-gaap:OperatingIncomeLoss", "ifrs-full:ProfitLossFromOperatingActivities"],
+    "netIncome": ["us-gaap:NetIncomeLoss", "ifrs-full:ProfitLoss"],
+    "capex": ["us-gaap:PaymentsToAcquirePropertyPlantAndEquipment", "ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"],
+    "acquisitions": ["us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired", "ifrs-full:CashFlowsUsedInObtainingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities"],
+    "rnd": ["us-gaap:ResearchAndDevelopmentExpense", "ifrs-full:ResearchAndDevelopmentExpense"],
+    "backlog": ["us-gaap:RevenueRemainingPerformanceObligation"]
+  },
+  "filings": { "forms": ["10-K", "10-Q", "8-K", "20-F", "6-K", "40-F", "4"], "keep": 200 },
+  "events": {
+    "_items": "1.01 중요 계약 · 2.01 인수·매각 완료 · 2.02 실적 발표 · 7.01/8.01 기타 발표",
+    "items": ["1.01", "2.01", "2.02", "7.01", "8.01"],
+    "forms": ["8-K", "6-K"],
+    "lookbackDays": 400,
+    "textChars": 6000
+  },
+  "sections": { "forms": ["10-K", "20-F"], "maxChars": 60000 },
+  "mentions": { "forms": "10-K,10-Q,8-K,20-F,6-K,S-1,F-1" },
+  "nport": { "seeds": ["Samsung Electronics", "SK Hynix"], "lookbackDays": 40 }
+}
