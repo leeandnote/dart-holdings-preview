@@ -2,10 +2,10 @@
  "id": "IPG3344S",
  "label": "미국 산업생산: 반도체·전자부품",
  "title": "Industrial Production: Manufacturing: Durable Goods: Semiconductor and Other Electronic Component (NAICS = 3344)",
- "units": "Index 2017=100",
+ "units": "Index 2022=100",
  "frequency": "Monthly",
  "seasonal": "SA",
- "lastUpdated": "2026-11-24 11:06:03-06",
+ "lastUpdated": "2026-12-16 08:20:32-06",
  "source": "https://fred.stlouisfed.org/series/IPG3344S",
  "updated": "2026-12-16",
  "values": [
@@ -415,23 +415,27 @@
   },
   {
    "date": "2026-06-01",
-   "value": 127.4866
+   "value": 127.4482
   },
   {
    "date": "2026-07-01",
-   "value": 131.1112
+   "value": 131.0331
   },
   {
    "date": "2026-08-01",
-   "value": 132.3969
+   "value": 132.2786
   },
   {
    "date": "2026-09-01",
-   "value": 131.6223
+   "value": 133.1016
   },
   {
    "date": "2026-10-01",
-   "value": 136.2966
+   "value": 136.0575
+  },
+  {
+   "date": "2026-11-01",
+   "value": 137.2035
   }
  ]
 }

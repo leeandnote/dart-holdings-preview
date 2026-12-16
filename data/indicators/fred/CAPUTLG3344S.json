@@ -5,7 +5,7 @@
  "units": "Percent",
  "frequency": "Monthly",
  "seasonal": "SA",
- "lastUpdated": "2026-11-24 11:07:36-06",
+ "lastUpdated": "2026-12-16 08:21:23-06",
  "source": "https://fred.stlouisfed.org/series/CAPUTLG3344S",
  "updated": "2026-12-16",
  "values": [
@@ -415,23 +415,27 @@
   },
   {
    "date": "2026-06-01",
-   "value": 78.4596
+   "value": 78.436
   },
   {
    "date": "2026-07-01",
-   "value": 79.8286
+   "value": 79.7811
   },
   {
    "date": "2026-08-01",
-   "value": 79.7467
+   "value": 79.6755
   },
   {
    "date": "2026-09-01",
-   "value": 78.4306
+   "value": 79.3121
   },
   {
    "date": "2026-10-01",
-   "value": 80.3482
+   "value": 80.2073
+  },
+  {
+   "date": "2026-11-01",
+   "value": 80.0252
   }
  ]
 }

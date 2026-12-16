@@ -5,7 +5,7 @@
  "units": "Index 2022=100",
  "frequency": "Monthly",
  "seasonal": "SA",
- "lastUpdated": "2026-11-24 11:07:43-06",
+ "lastUpdated": "2026-12-16 08:21:44-06",
  "source": "https://fred.stlouisfed.org/series/IPG3366S",
  "updated": "2026-12-16",
  "values": [
@@ -415,23 +415,27 @@
   },
   {
    "date": "2026-06-01",
-   "value": 92.003
+   "value": 91.9842
   },
   {
    "date": "2026-07-01",
-   "value": 95.2826
+   "value": 95.2712
   },
   {
    "date": "2026-08-01",
-   "value": 94.5165
+   "value": 94.4843
   },
   {
    "date": "2026-09-01",
-   "value": 95.1965
+   "value": 95.5047
   },
   {
    "date": "2026-10-01",
-   "value": 97.3782
+   "value": 97.2495
+  },
+  {
+   "date": "2026-11-01",
+   "value": 100.6242
   }
  ]
 }
