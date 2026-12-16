@@ -275,7 +275,11 @@ async function nport() {
 }
 
 // ---------- 실행 ----------
-async function probe() { // 실행 환경에서 SEC 호스트별 접근 가능 여부 확인
+async function probe() { // 실행 환경에서 SEC 호스트별 접근 가능 여부 확인 (값 자체는 출력하지 않음)
+  const at = UA.lastIndexOf('@'), local = UA.slice(0, at).split(/\s+/).pop(), domain = UA.slice(at + 1);
+  console.log('ua-check', JSON.stringify({ len: UA.length, nonAscii: [...UA].filter(c => c.charCodeAt(0) > 126).length,
+    quotes: /["'<>]/.test(UA), edgeSpace: UA !== UA.trim(), newline: /[\r\n]/.test(UA), words: UA.trim().split(/\s+/).length,
+    nameLen: UA.slice(0, UA.lastIndexOf(' ', at)).trim().length, localLen: local.length, domainHasDot: domain.includes('.'), domainLen: domain.length }));
   for (const u of ['https://www.sec.gov/files/company_tickers.json', 'https://data.sec.gov/submissions/CIK0000320193.json',
     'https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/index.json', 'https://efts.sec.gov/LATEST/search-index?q=%22Koh%20Young%22&forms=10-K']) {
     for (const ua of [UA, process.env.SEC_PROBE_UA].filter(Boolean)) {
