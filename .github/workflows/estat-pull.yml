@@ -1,0 +1,54 @@
+name: e-Stat pull
+
+# 일본 정부 통계(e-Stat) 수집. 사이트·Convex·배포와 무관하며 data/estat/ 정적 JSON만 커밋한다.
+# 매월 1회 시계열 갱신(pull). search/meta는 대상 통계표를 고를 때 수동 실행.
+on:
+  schedule:
+    - cron: '45 23 25 * *'   # 매월 26일 08:45 KST
+  workflow_dispatch:
+    inputs:
+      modules:
+        description: "search meta pull 중 선택"
+        type: string
+        default: "pull"
+      extra:
+        description: "추가 옵션 (예: --word 半導体 / --stats 0003xxxx / --id semi_equip)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estat-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ESTAT_APP_ID: ${{ secrets.ESTAT_APP_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull
+        env:
+          MODULES: ${{ inputs.modules || 'pull' }}
+          EXTRA: ${{ inputs.extra }}
+        run: node estat/estat_pull.mjs $MODULES $EXTRA
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/estat
+          if ! git diff --cached --quiet; then
+            git commit -m "e-Stat data: ${{ inputs.modules || 'pull' }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
