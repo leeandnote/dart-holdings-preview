@@ -2,10 +2,16 @@
   "date": "2026-12-17",
   "slot": "morning",
   "scheduledAt": "2026-12-17T06:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/us-unemployment-participation/",
   "contentSha256": "0b0bf6840ba7058e46671e51cb8b59ceca517c2450dfc128859abcd634950840",
   "topic": "us-unemployment-participation",
   "selectedAt": "2026-12-16T21:00:51.190Z",
-  "expiresAt": "2027-01-10T23:59:59+09:00"
+  "expiresAt": "2027-01-10T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-16T21:07:56.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-16T21:03:44.691Z",
+    "modifiedAt": "2026-12-16T21:03:44.691Z",
+    "noteHash": "0b0bf6840ba7058e46671e51cb8b59ceca517c2450dfc128859abcd634950840"
+  }
 }
