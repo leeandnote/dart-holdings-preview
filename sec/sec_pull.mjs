@@ -222,9 +222,9 @@ async function efts(q, forms, from, to, cb) {
   }
 }
 async function mentions() {
-  const from = state.lastRun.mentions ? daysAgo(num('--days', 45)) : daysAgo(num('--days', 730));
   for (const [code, k] of Object.entries(cfg.kr)) {
-    const f = path.join(OUT, 'mentions', `${code}.json`), doc = readJSON(f, { code, name: k.name, en: k.en, hits: [] });
+    const f = path.join(OUT, 'mentions', `${code}.json`), isNew = !fs.existsSync(f), doc = readJSON(f, { code, name: k.name, en: k.en, hits: [] });
+    const from = daysAgo(num('--days', isNew ? 730 : 45)); // 새로 추가된 종목은 2년치부터
     const ids = new Set(doc.hits.map(h => h.id));
     for (const n of k.en) await efts(n, cfg.mentions.forms, from, today(), h => {
       if (ids.has(h._id)) return; ids.add(h._id);

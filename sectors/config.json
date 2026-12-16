@@ -1,0 +1,49 @@
+{
+  "_note": "업종 전용 공개 소스(키 불필요). usaspending: 미국 연방 계약 수주자. ted: 유럽 공공입찰 낙찰. ctgov: 임상시험. openfda: 미국 의약품 허가.",
+  "usaspending": {
+    "lookbackDays": 730,
+    "perRecipient": 60,
+    "recipients": {
+      "Hanwha": { "sector": "방산·조선", "kr": "한화그룹(한화오션·한화에어로스페이스·한화필리조선소)" },
+      "Hyundai Rotem": { "sector": "방산", "kr": "현대로템" },
+      "Korea Aerospace": { "sector": "방산", "kr": "한국항공우주" },
+      "LIG Nex1": { "sector": "방산", "kr": "LIG넥스원" },
+      "HD Hyundai": { "sector": "조선·전력기기", "kr": "HD현대그룹" },
+      "Samsung Heavy": { "sector": "조선", "kr": "삼성중공업" },
+      "Hyosung": { "sector": "전력기기", "kr": "효성" },
+      "LS Electric America": { "sector": "전력기기", "kr": "LS ELECTRIC" },
+      "Lockheed Martin": { "sector": "방산", "peer": true },
+      "General Dynamics": { "sector": "방산", "peer": true },
+      "Raytheon": { "sector": "방산", "peer": true },
+      "Northrop Grumman": { "sector": "방산", "peer": true },
+      "L3Harris": { "sector": "방산", "peer": true },
+      "Huntington Ingalls": { "sector": "조선", "peer": true },
+      "BAE Systems": { "sector": "방산", "peer": true },
+      "Rheinmetall": { "sector": "방산", "peer": true }
+    }
+  },
+  "ted": {
+    "lookbackDays": 365,
+    "minValueEur": 5000000,
+    "watchWinners": "\\b(Hanwha|Hyundai|Korea Aerospace|LIG Nex ?1|Samsung|Hyosung|LS Electric|Doosan|Poongsan|LS Cable|Ecopro|LG Energy|SK On)\\b",
+    "queries": {
+      "defense": { "label": "방산·보안 장비 낙찰", "cpv": "35000000" },
+      "transformers": { "label": "변압기·전력설비 낙찰", "cpv": "31170000 31200000 31600000" },
+      "ships": { "label": "선박 낙찰", "cpv": "34500000" }
+    }
+  },
+  "ctgov": {
+    "sponsors": {
+      "Celltrion": "셀트리온", "Samsung Bioepis": "삼성바이오에피스", "Alteogen": "알테오젠", "Yuhan": "유한양행",
+      "Hanmi": "한미약품", "SK Life Science": "SK바이오팜", "Hanall": "한올바이오파마", "ABL Bio": "에이비엘바이오",
+      "LigaChem": "리가켐바이오", "Daewoong": "대웅제약", "Halozyme": "할로자임(알테오젠 경쟁)"
+    }
+  },
+  "openfda": {
+    "_note": "미국 허가 신청 주체(sponsor) 또는 제조사명으로 검색. 한국 기업이 파트너사 이름으로 허가받은 경우는 파트너명으로 추가",
+    "sponsors": {
+      "Celltrion": "셀트리온", "SK Life": "SK바이오팜(XCOPRI)", "Hugel": "휴젤(LETYBO)", "Evolus": "대웅제약 파트너(JEUVEAU)",
+      "Samsung Bioepis": "삼성바이오에피스", "Hanmi": "한미약품", "Yuhan": "유한양행"
+    }
+  }
+}
