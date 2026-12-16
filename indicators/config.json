@@ -17,5 +17,14 @@
     "DGS10": "미국 10년물 국채금리"
   },
   "kosisSearch": ["반도체 생산지수", "광업제조업동향 생산지수", "선박 수주", "설비투자지수", "반도체 출하"],
-  "kosis": []
+  "kosis": [
+    { "id": "kr_ip_semis", "label": "한국 광공업생산·수출출하지수(계절조정): 전체·반도체", "orgId": "101", "tblId": "DT_1F02011", "prdSe": "M",
+      "itmId": "T20 T24", "objL1": "0 E 3" },
+    { "id": "kr_capacity_util", "label": "한국 생산능력·가동률지수: 제조업·반도체·선박", "orgId": "101", "tblId": "DT_1F32001", "prdSe": "M",
+      "itmId": "T10 T30", "objL1": "C C261 C311" },
+    { "id": "kr_machine_orders", "label": "한국 기계수주(경상): 수요자 × 기종(반도체장비 포함 특수산업기계·선박·정밀기기)", "orgId": "101", "tblId": "DT_1F48", "prdSe": "M",
+      "itmId": "T1", "objL1": "0 4 427", "objL2": "0 2 29 92 A" },
+    { "id": "kr_capex_index", "label": "한국 설비투자지수(계절조정): 전체·반도체 제조용 기계·전기전자·운송장비", "orgId": "101", "tblId": "DT_1F70011", "prdSe": "M",
+      "itmId": "T5", "objL1": "C C1122 C12 C2" }
+  ]
 }
