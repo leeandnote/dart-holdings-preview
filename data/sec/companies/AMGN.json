@@ -1,0 +1,3140 @@
+{
+ "ticker": "AMGN",
+ "cik": 318154,
+ "name": "AMGEN INC",
+ "sic": "Biological Products, (No Diagnostic Substances)",
+ "country": "CA",
+ "links": [
+  {
+   "code": "068270",
+   "name": "셀트리온",
+   "role": "peer"
+  }
+ ],
+ "filingsUpdated": "2026-12-16",
+ "filings": [
+  {
+   "form": "4",
+   "filed": "2026-11-25",
+   "period": "2026-11-24",
+   "adsh": "0000318154-26-000168",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000168/xslF345X06/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-24",
+   "period": "2026-11-24",
+   "adsh": "0001193125-26-475833",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526475833/amgn-20261124.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-09",
+   "period": "2026-11-06",
+   "adsh": "0000318154-26-000163",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000163/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-09",
+   "period": "2026-11-06",
+   "adsh": "0000318154-26-000162",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000162/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-09",
+   "period": "2026-11-06",
+   "adsh": "0000318154-26-000161",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000161/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-09",
+   "period": "2026-11-06",
+   "adsh": "0000318154-26-000160",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000160/xslF345X06/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-11-04",
+   "period": "2026-09-30",
+   "adsh": "0000318154-26-000155",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-03",
+   "period": "2026-11-03",
+   "adsh": "0000318154-26-000153",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20261103.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-27",
+   "period": "2026-10-26",
+   "adsh": "0000318154-26-000144",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000144/amgn-20261026.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-13",
+   "period": "2026-08-11",
+   "adsh": "0000318154-26-000137",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000137/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-12",
+   "period": "2026-08-07",
+   "adsh": "0000318154-26-000135",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000135/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-10",
+   "period": "2026-08-07",
+   "adsh": "0000318154-26-000133",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000133/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-10",
+   "period": "2026-08-07",
+   "adsh": "0000318154-26-000132",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000132/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-10",
+   "period": "2026-08-07",
+   "adsh": "0000318154-26-000131",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000131/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-07",
+   "period": "2026-08-06",
+   "adsh": "0000318154-26-000130",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000130/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-07",
+   "period": "2026-08-06",
+   "adsh": "0000318154-26-000129",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000129/xslF345X06/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-05",
+   "period": "2026-06-30",
+   "adsh": "0000318154-26-000126",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000126/amgn-20260630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-04",
+   "period": "2026-08-04",
+   "adsh": "0000318154-26-000124",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000124/amgn-20260804.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-31",
+   "period": "2026-07-29",
+   "adsh": "0000318154-26-000119",
+   "items": "1.05",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000108",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000108/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000107",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000107/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000106",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000106/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000105",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000105/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000104",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000104/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000103",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000103/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000102",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000102/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000101",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000101/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000100",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000100/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000099",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000099/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-21",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000098",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000098/xslF345X06/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-20",
+   "period": "2026-05-19",
+   "adsh": "0001193125-26-232786",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526232786/amgn-20260519.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-19",
+   "period": "2026-05-19",
+   "adsh": "0000318154-26-000097",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000097/amgn-20260519.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000093",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000093/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000092",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000092/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000091",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000091/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000090",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000090/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000089",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000089/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000088",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000088/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000087",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000087/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000086",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000086/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000085",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000085/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000084",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000084/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-11",
+   "period": "2026-05-07",
+   "adsh": "0000318154-26-000083",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000083/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000082",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000082/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000081",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000081/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000080/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000079/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000078",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000078/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000077",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000077/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000076",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000076/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000075",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000075/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000074",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000074/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000073",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000073/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000072",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000072/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000071/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000070",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000070/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-07",
+   "period": "2026-05-05",
+   "adsh": "0000318154-26-000069",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000069/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000068",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000068/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000067/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000066",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000066/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000065",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000065/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000064",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000064/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000063",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000063/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000062",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000062/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000061",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000061/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000060",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000060/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-02",
+   "adsh": "0000318154-26-000058",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000058/xslF345X06/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-01",
+   "period": "2026-03-31",
+   "adsh": "0000318154-26-000057",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000057/amgn-20260331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-30",
+   "period": "2026-04-30",
+   "adsh": "0000318154-26-000054",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000054/amgn-20260430.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-22",
+   "period": "2026-04-22",
+   "adsh": "0000318154-26-000048",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000048/amgn-20260422.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000033",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000033/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000032/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000031",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000031/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000030",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000030/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000029",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000029/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000028/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000027",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000027/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000026",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000026/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000025/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-18",
+   "period": "2026-03-16",
+   "adsh": "0000318154-26-000024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000024/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-06",
+   "period": "2026-03-04",
+   "adsh": "0000318154-26-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000023/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000022",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000022/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000021/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000020/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000019/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000018/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000017/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000016/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000015/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000014/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-05",
+   "period": "2026-03-03",
+   "adsh": "0000318154-26-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000013/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0000318154-26-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000012/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-20",
+   "period": "2026-02-19",
+   "adsh": "0000318154-26-000011",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000011/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-19",
+   "period": "2026-02-17",
+   "adsh": "0001193125-26-059490",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526059490/d106293d8k.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-02-13",
+   "period": "2025-12-31",
+   "adsh": "0000318154-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-09",
+   "adsh": "0000318154-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000006/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-03",
+   "period": "2026-02-03",
+   "adsh": "0000318154-26-000003",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000003/amgn-20260203.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-30",
+   "period": "2026-01-30",
+   "adsh": "0001193125-26-030518",
+   "items": "1.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526030518/d72347d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-21",
+   "period": "2025-11-20",
+   "adsh": "0000318154-25-000083",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000083/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-13",
+   "period": "2025-11-12",
+   "adsh": "0000318154-25-000082",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000082/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-13",
+   "period": "2025-11-12",
+   "adsh": "0000318154-25-000081",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000081/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-12",
+   "period": "2025-11-11",
+   "adsh": "0000318154-25-000080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000080/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-12",
+   "period": "2025-11-07",
+   "adsh": "0000318154-25-000079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000079/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-12",
+   "period": "2025-11-07",
+   "adsh": "0000318154-25-000078",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000078/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-12",
+   "period": "2025-11-07",
+   "adsh": "0000318154-25-000077",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000077/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-07",
+   "period": "2025-11-05",
+   "adsh": "0000318154-25-000076",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000076/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-07",
+   "period": "2025-11-05",
+   "adsh": "0000318154-25-000075",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000075/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-11-05",
+   "period": "2025-09-30",
+   "adsh": "0000318154-25-000072",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000072/amgn-20250930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-04",
+   "period": "2025-11-04",
+   "adsh": "0000318154-25-000070",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000070/amgn-20251104.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-22",
+   "period": "2025-08-20",
+   "adsh": "0000318154-25-000062",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000062/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-12",
+   "period": "2025-08-08",
+   "adsh": "0000318154-25-000061",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000061/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-12",
+   "period": "2025-08-08",
+   "adsh": "0001127602-25-020372",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225020372/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-12",
+   "period": "2025-08-08",
+   "adsh": "0000318154-25-000060",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000060/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-08-06",
+   "period": "2025-06-30",
+   "adsh": "0000318154-25-000056",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000056/amgn-20250630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-05",
+   "period": "2025-08-05",
+   "adsh": "0000318154-25-000054",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000054/amgn-20250805.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-06-06",
+   "period": "2025-06-05",
+   "adsh": "0001127602-25-017018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225017018/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015860",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015860/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015859",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015859/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015858",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015858/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015857",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015857/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015856",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015856/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015855",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015855/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015854",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015854/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015852",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015852/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015850",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015850/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015849",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015849/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2025-05-23",
+   "adsh": "0001127602-25-015848",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225015848/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-27",
+   "period": "2025-05-23",
+   "adsh": "0000950170-25-077233",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000095017025077233/amgn-20250523.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013788",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013788/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013787",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013787/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013786",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013786/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013785",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013785/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013784",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013784/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013783",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013783/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013782",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013782/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013781",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013781/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013780",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013780/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013779",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013779/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013778",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013778/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013777",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013777/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013770",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013770/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-06",
+   "adsh": "0001127602-25-013768",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013768/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013534",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013534/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013533",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013533/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013532",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013532/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013531",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013531/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013530",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013530/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013529",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013529/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013528",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013528/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013527",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013527/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013526",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013526/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001127602-25-013525",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013525/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013287",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013287/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013286",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013286/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013285",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013285/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013284",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013284/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013283",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013283/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013282",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013282/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013281",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013281/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013280",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013280/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013279",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013279/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-04-30",
+   "adsh": "0001127602-25-013278",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225013278/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-05-02",
+   "period": "2025-03-31",
+   "adsh": "0000318154-25-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000020/amgn-20250331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-01",
+   "period": "2025-05-01",
+   "adsh": "0000318154-25-000018",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000018/amgn-20250501.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010061",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010061/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010060",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010060/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010059",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010059/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010058",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010058/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010057",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010057/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010056",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010056/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010055",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010055/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010054/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010053",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010053/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-19",
+   "period": "2025-03-17",
+   "adsh": "0001127602-25-010052",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225010052/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008429",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008429/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008428",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008428/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008427",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008427/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008426",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008426/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008425",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008425/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008424",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008424/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008423",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008423/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008422",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008422/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008421",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008421/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-05",
+   "period": "2025-03-03",
+   "adsh": "0001127602-25-008420",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225008420/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-21",
+   "period": "2025-02-19",
+   "adsh": "0001127602-25-006284",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225006284/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-21",
+   "period": "2025-02-19",
+   "adsh": "0001127602-25-006282",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225006282/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-20",
+   "period": "2025-02-18",
+   "adsh": "0001127602-25-006112",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225006112/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-02-14",
+   "period": "2024-12-31",
+   "adsh": "0000318154-25-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000010/amgn-20241231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-13",
+   "period": "2025-02-11",
+   "adsh": "0001127602-25-004776",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225004776/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-10",
+   "period": "2025-02-07",
+   "adsh": "0001127602-25-003984",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225003984/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-06",
+   "period": "2025-02-05",
+   "adsh": "0001127602-25-003500",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760225003500/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-04",
+   "period": "2025-02-04",
+   "adsh": "0000318154-25-000005",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000005/amgn-20250204.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-06",
+   "period": "2024-12-05",
+   "adsh": "0001127602-24-028802",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760224028802/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-03",
+   "period": "2024-12-02",
+   "adsh": "0001127602-24-028560",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760224028560/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-06",
+   "period": "2024-11-05",
+   "adsh": "0001127602-24-026628",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760224026628/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-06",
+   "period": "2024-11-05",
+   "adsh": "0001127602-24-026627",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760224026627/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-06",
+   "period": "2024-11-04",
+   "adsh": "0001127602-24-026625",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760224026625/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-06",
+   "period": "2024-11-04",
+   "adsh": "0001127602-24-026623",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760224026623/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-06",
+   "period": "2024-11-04",
+   "adsh": "0001127602-24-026622",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000112760224026622/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-10-31",
+   "period": "2024-09-30",
+   "adsh": "0000318154-24-000044",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000044/amgn-20240930.htm"
+  }
+ ],
+ "financialsUpdated": "2026-12-16",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 5901000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-28"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 12427000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 6526000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 19133000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 6706000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 25979000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-14"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 6238000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 12832000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-04"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 6594000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 19484000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 6652000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 26323000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 6105000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 13091000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-07"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 6986000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 19994000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 6903000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 28190000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 7447000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 15835000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 8388000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 24338000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 8503000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 33424000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 8149000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 17328000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 9179000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 26885000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 9557000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 36751000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 8618000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 18672000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 10054000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 29037000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 10365000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 2129000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-28"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 2957000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 828000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 5335000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 2378000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 7639000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-14"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 2500000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 4676000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-04"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 2176000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 7336000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 2660000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 9566000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 1921000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 4605000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-07"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 2684000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 6626000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 2021000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 7897000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 991000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 2900000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 1909000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 4947000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 2047000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 7258000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 1178000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 3834000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 2656000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 6360000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 2526000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 9080000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 2666000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 6180000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 3514000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 9890000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 3710000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    }
+   ]
+  },
+  "pretaxIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 1857000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-28"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 2415000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 558000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 4570000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 2155000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 6701000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-14"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 1675000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 3206000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-04"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 1531000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 5598000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 2392000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 7346000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 3442000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 5056000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-07"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 1614000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 7003000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 1947000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 7855000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": -68000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 726000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 794000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 3827000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 3101000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 4609000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 1973000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 3541000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 1568000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 7462000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 3921000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 8976000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 2084000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 4852000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 2768000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 9538000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 4686000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 1646000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 2110000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 464000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 3994000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 1884000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 5893000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-14"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 1476000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 2793000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-04"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 1317000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 4936000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 2143000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 6552000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 2841000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 4220000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-07"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 1379000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 5950000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 1730000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 6717000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": -113000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 633000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 746000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 3463000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 2830000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 4090000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 1730000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 3162000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 1432000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 6378000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 3216000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 7711000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 1819000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 4194000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 2375000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 8058000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 3864000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 166000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-28"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 351000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 593000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 880000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-14"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 190000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 436000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 596000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 936000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 344000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 615000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 863000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 1112000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 230000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 468000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 725000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 1096000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 411000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 780000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 1216000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 1858000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 712000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-01"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 1225000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 1812000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-04"
+    }
+   ]
+  },
+  "acquisitions": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 1626000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 1639000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 2529000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-14"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 0,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 0,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 3839000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 26989000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 53000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-13"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-16",
+ "events": [
+  {
+   "adsh": "0001193125-26-475833",
+   "form": "8-K",
+   "filed": "2026-11-24",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526475833/amgn-ex99_1.htm",
+   "title": "Thousand Oaks, CA 91320-1799",
+   "excerpt": "EX-99.1\n2\namgn-ex99_1.htm\nEX-99.1\nEX-99.1\nNews Release\nOne Amgen Center Drive\nThousand Oaks, CA 91320-1799\nTelephone 805-447-1000\nwww.Amgen.com\nAmgen SECURES Pathway for U.S. Launch of Biosimilar to Opdivo ® Following Settlement Agreement\nSubject to FDA Approval, Amgen Will Launch ABP 206 in the U.S. on October 1, 2028\nTHOUSAND OAKS, Calif. (November 24, 2026) – Amgen (NASDAQ: AMGN) today announced that it has reached a settlement agreement with Bristol-Myers Squibb Company, E. R. Squibb & Sons, L.L.C., and Ono Pharmaceutical Co., Ltd. (collectively, “BMS”) to resolve the existing U.S. patent litigation related to ABP 206, Amgen’s investigational biosimilar to OPDIVO ® (nivolumab). ABP 206 is a monoclonal antibody that binds to programmed death protein 1 (PD-1).\nThe settlement allows Amgen to launch its biosimilar to OPDIVO in the U.S. prior to the expiration of patents that could have otherwise been asserted against this medicine. The company will launch ABP 206 in the U.S. on October 1, 2028, subject to U.S. Food and Drug Administration (FDA) approval. The company’s Biologics License Application (BLA) for ABP 206 has been submitted to and accepted for review by the FDA. The agency is expected to take action on the application by the end of 2026.\n“Advancing innovative medicines and supporting a competitive biosimilars marketplace both play important roles in creating a more sustainable health care system,” said Murdo Gordon, executive vice president, Global Markets and Policy at Amgen. “This agreement creates a pathway for timely biosimilar competition, with the potential to generate savings for patients and the U.S. health care system. Our continued investment in biosimilars reflects our long-term commitment to bringing high-quality medicines to people living with the toughest diseases around the world.”\nThe terms of the settlement agreement are confidential.\nAbout ABP 206\nABP 206 is an investigational biosimilar to OPDIVO ® (nivolumab), a monoclonal antibody that binds to the receptor protein called programmed death protein 1 (PD-1). OPDIVO ® is a registered trademark of Bristol-Myers Squibb Company.\nAmgen SECURES Pathway for U.S. Launch of Biosimilar to Opdivo ® Following Settlement Agreement\nPage 2\nAbout Amgen\nAmgen discovers, develops, manufactures and delivers innovative medicines to fight some of the world’s toughest diseases. Harnessing the best of biology and technology, Amgen reaches millions of patients with its medicines.\nMore than 45 years ago, Amgen helped establish the biotechnology industry at its U.S. headquarters in Thousand Oaks, California, and it remains at the cutting edge of innovation, using technology and human genetic data to push beyond what is known today. Amgen is advancing a broad and deep pipeline and portfolio of medicines to treat cancer, inflammatory conditions, rare diseases, heart disease and obesity and obesity-related conditions.\nAmgen has been consistently recognized for innovation and workplace culture, including honors from Fast Company and Forbes. Amgen is one of the 30 companies that comprise the Dow Jones Industrial Average ® , and it is also part of the Nasdaq-100 Index ® , which includes the largest and most innovative non-financial companies listed on the Nasdaq Stock Market based on market capitalization.\nFor more information, visit Amgen.com and follow Amgen on X , LinkedIn , Instagram , YouTube , Facebook , TikTok and Threads .\nAmgen Forward-Looking Statements\nThis news release contains forward-looking statements that are based on the current expectations and beliefs of Amgen. All statements, other than statements of historical fact, are statements that could be deemed forward-looking statements, including any statements on the outcome, benefits and synergies of collaborations, or potential collaborations, with any other company (including BeOne Medicines Ltd.), the performance of Otezla® (apremilast), our acquisitions of ChemoCentryx, Inc., Dark Blue Therapeutics, Ltd. or Horizon Therapeutics plc (including the prospective performance and outlook of Horizon’s business, performance and opportunities, and any potential strategic benefits, synergies or opportunities expected as a result of such acquisition), as well as estimates of revenues, operating margins, capital expenditures, cash, other financial metrics, expected legal, arbitration, political, regulatory or clinical results or practices, customer and prescriber patterns or practices, reimbursement activities and outcomes, effects of pandemics or other widespread health problems on our business, outcomes, progress, and other such estimates and results. Forward-looking statements involve significant risks and uncertainties, including those discussed below and more fully described in the Securities and Exchange Commission reports filed by Amgen, including our most recent annual report on Form 10-K and any subsequent periodic reports on Form 10-Q and current reports on Form 8-K. Unless otherwise noted, Amgen is providing this information as of the date of this news release and does not undertake any obligation to update any forward-looking statements contained in this document as a result of new information, future events or otherwise.\nAmgen SECURES Pathway for U.S. Launch of Biosimilar to Opdivo ® Following Settlement Agreement\nPage 3\nNo forward-looking statement can be guaranteed and actual results may differ materially from those we project. Our results may be affected by our ability to successfully market both new and existing products domestically and internationally, clinical and regulatory developments involving current and future products, sales growth of recently launched products, competition from other products including biosimilars, difficulties or delays in manufacturing our products and global economic conditions, including those resulting from geopolitical relations and government actions. In addition, sales of our products are affected by pricing pressure, political and",
+   "signals": {
+    "invest": [
+     "Our continued investment in biosimilars reflects our long-term commitment to bringing high-quality medicines to people living with the toughest diseases around the world.” The terms of the settlement agreement are confidential."
+    ],
+    "deal": [
+     "Launch of Biosimilar to Opdivo ® Following Settlement Agreement Page 4 acquire other companies, products or technology, and to integrate the operations of companies or to support the products or technology we have acquired, may not be successful, and may result in unanticipated costs, delays or failures to realize the benefits of the transactions."
+    ]
+   }
+  },
+  {
+   "adsh": "0000318154-26-000153",
+   "form": "8-K",
+   "filed": "2026-11-03",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20261103.htm",
+   "title": "Pursuant to Section 13 OR 15(d) of",
+   "excerpt": "amgn-20261103\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 OR 15(d) of\nThe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported)\nNovember 3, 2026\nAmgen Inc.\n(Exact name of registrant as specified in its charter)\nDelaware 001-37702 95-3540776\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (IRS Employer\nIdentification No.)\nOne Amgen Center Drive\nThousand Oaks\nCalifornia 91320-1799\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code\n( 805 ) 447-1000\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communication pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communication pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon stock, $0.0001 par value AMGN The Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02 Results of Operations and Financial Condition.\nThird Quarter 2026 Earnings Press Release and Reconciliation of Non-GAAP Financial Measures\nOn November 3, 2026 , the Company issued a press release announcing its unaudited results of operations for the three and nine months ended September 30, 2026, and its unaudited financial position as of September 30, 2026. The full text of the press release is furnished as Exhibit 99.1 hereto.\nIn its press release the Company included certain non-U.S. Generally Accepted Accounting Principles (GAAP) financial measures as defined in Regulation G promulgated by the Securities and Exchange Commission. The non-GAAP financial measures included in the press release are non-GAAP earnings per share, non-GAAP operating income, non-GAAP operating margin, non-GAAP tax rate, non-GAAP operating expenses and sub-components of non-GAAP operating expenses such as non-GAAP cost of sales, non-GAAP research and development (R&D) expenses and non-GAAP selling, general and administrative expenses. Reconciliations for such non-GAAP financial measures to the most directly comparable GAAP financial measures are included in the press release. The Company included Free Cash Flow (FCF), which is computed by subtracting capital expenditures from operating cash flow, each as determined in accordance with GAAP.\nThe Company believes that this presentation of non-GAAP financial measures provides useful supplementary information to, and facilitates additional analysis by, investors. The Company uses certain non-GAAP financial measures to enhance an investor’s overall understanding of the financial performance and prospects for the future of the Company’s ongoing business activities by facilitating comparisons of results of ongoing business operations among current, past and future periods. The Company believes that FCF provides a further measure of the Company’s liquidity. The Company uses non-GAAP financial measures in connection with its own budgeting and financial planning internally to evaluate the performance of the business, including to allocate resources and to evaluate results relative to incentive compensation targets. The non-GAAP financial measures are in addition to, not a substitute for, or superior to, measures of financial performance prepared in accordance with GAAP.\nThe following is a summary of the costs and other items excluded from the most directly comparable GAAP financial measures to calculate non-GAAP financial measures:\n• Acquisition-related expenses: Acquisition-related charges are primarily associated with assets acquired in connection with business acquisitions, including intangible assets and acquired inventory. Such charges include amortization and impairment of developed-product-technology rights, licensing rights, R&D technology rights, marketing-related rights and step-up to fair value of acquired inventory, as well as net impairment charges of in-process R&D assets. Net charges for intangible assets are significantly impacted by the timing and magnitude of the Company’s acquisitions, potential product approvals and estimated future cash flows. Accordingly, these net charges may vary in amount from period to period. The Company excludes these net charges for purposes of calculating the non-GAAP financial measures presented to facilitate a more meaningful evaluation of the Company’s current operating performance and comparisons to past operating performance. The Company believes that excluding noncash net charges related to those intangible assets and inventory acquired in business acquisitions treats those assets as if the Company had developed them internally in the past and, thus, provides a supplemental measure of profitability in which these acquired assets are treated in a comparable manner to the Company's internally developed or produced assets.\n• Net charges pursuant to the Company’s restructuring and cost savings initiatives: Costs from restructuring and cost savings initiatives are primarily related to facilities charges, including asset impairments and accelerated depreciati",
+   "signals": {
+    "invest": [
+     "The Company included Free Cash Flow (FCF), which is computed by subtracting capital expenditures from operating cash flow, each as determined in accordance with GAAP.",
+     "These adjustments include: (1) gains and losses on our investments in equity securities; (2) certain items associated with legal proceedings; and (3) changes in the fair value of contingent consideration liabilities recognized in connection with acquisitions.",
+     "Generally, the tax impact of adjustments, including the amortization and impairment of intangible assets and acquired inventory, gains and losses on our investments in equity securities and expenses related to restructuring and cost savings initiatives, depends on whether the amounts are deductible in the respective tax jurisdictions and the applicable tax rate(s) in those jurisdictions."
+    ],
+    "deal": [
+     "The following is a summary of the costs and other items excluded from the most directly comparable GAAP financial measures to calculate non-GAAP financial measures: • Acquisition-related expenses: Acquisition-related charges are primarily associated with assets acquired in connection with business acquisitions, including intangible assets and acquired inventory.",
+     "Such charges include amortization and impairment of developed-product-technology rights, licensing rights, R&D technology rights, marketing-related rights and step-up to fair value of acquired inventory, as well as net impairment charges of in-process R&D assets.",
+     "Net charges for intangible assets are significantly impacted by the timing and magnitude of the Company’s acquisitions, potential product approvals and estimated future cash flows."
+    ]
+   }
+  },
+  {
+   "adsh": "0000318154-26-000124",
+   "form": "8-K",
+   "filed": "2026-08-04",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000124/amgn-20260804.htm",
+   "title": "Pursuant to Section 13 OR 15(d) of",
+   "excerpt": "amgn-20260804\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 OR 15(d) of\nThe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported)\nAugust 4, 2026\n-\nAmgen Inc.\n(Exact name of registrant as specified in its charter)\nDelaware 001-37702 95-3540776\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (IRS Employer\nIdentification No.)\nOne Amgen Center Drive\nThousand Oaks\nCalifornia 91320-1799\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code\n( 805 ) 447-1000\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communication pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communication pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon stock, $0.0001 par value AMGN The Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02 Results of Operations and Financial Condition.\nSecond Quarter 2026 Earnings Press Release and Reconciliation of Non-GAAP Financial Measures\nOn August 4, 2026 , the Company issued a press release announcing its unaudited results of operations for the three and six months ended June 30, 2026, and its unaudited financial position as of June 30, 2026. The full text of the press release is furnished as Exhibit 99.1 hereto.\nIn its press release the Company included certain non-U.S. Generally Accepted Accounting Principles (GAAP) financial measures as defined in Regulation G promulgated by the Securities and Exchange Commission. The non-GAAP financial measures included in the press release are non-GAAP earnings per share, non-GAAP operating income, non-GAAP operating margin, non-GAAP tax rate, non-GAAP operating expenses and sub-components of non-GAAP operating expenses such as non-GAAP cost of sales, non-GAAP research and development (R&D) expenses and non-GAAP selling, general and administrative expenses. Reconciliations for such non-GAAP financial measures to the most directly comparable GAAP financial measures are included in the press release. The Company included Free Cash Flow (FCF), which is computed by subtracting capital expenditures from operating cash flow, each as determined in accordance with GAAP.\nThe Company believes that this presentation of non-GAAP financial measures provides useful supplementary information to and facilitates additional analysis by investors. The Company uses certain non-GAAP financial measures to enhance an investor’s overall understanding of the financial performance and prospects for the future of the Company’s ongoing business activities by facilitating comparisons of results of ongoing business operations among current, past and future periods. The Company believes that FCF provides a further measure of the Company’s liquidity. The Company uses non-GAAP financial measures in connection with its own budgeting and financial planning internally to evaluate the performance of the business, including to allocate resources and to evaluate results relative to incentive compensation targets. The non-GAAP financial measures are in addition to, not a substitute for, or superior to, measures of financial performance prepared in accordance with GAAP.\nThe following is a summary of the costs and other items excluded from the most directly comparable GAAP financial measures to calculate non-GAAP financial measures:\n• Acquisition-related expenses: Acquisition-related charges are primarily associated with assets acquired in connection with business acquisitions, including intangible assets and acquired inventory. Such charges include amortization and impairment of developed-product-technology rights, licensing rights, R&D technology rights, marketing-related rights and step-up to fair value of acquired inventory, as well as net impairment charges of in-process R&D assets. Net charges for intangible assets are significantly impacted by the timing and magnitude of the Company’s acquisitions, potential product approvals and estimated future cash flows. Accordingly, these net charges may vary in amount from period to period. The Company excludes these net charges for purposes of calculating the non-GAAP financial measures presented to facilitate a more meaningful evaluation of the Company’s current operating performance and comparisons to past operating performance. The Company believes that excluding noncash net charges related to those intangible assets and inventory acquired in business acquisitions treats those assets as if the Company had developed them internally in the past and, thus, provides a supplemental measure of profitability in which these acquired assets are treated in a comparable manner to the Company's internally developed or produced assets.\n• Net charges pursuant to the Company’s restructuring and cost savings initiatives: Costs from restructuring and cost savings initiatives are primarily related to facilities charges, including asset impairments and accelerated depreciation, and severa",
+   "signals": {
+    "invest": [
+     "The Company included Free Cash Flow (FCF), which is computed by subtracting capital expenditures from operating cash flow, each as determined in accordance with GAAP.",
+     "These adjustments include: (1) gains and losses on our investments in equity securities; and (2) certain items associated with legal proceedings.",
+     "Generally, the tax impact of adjustments, including the amortization and impairment of intangible assets and acquired inventory, gains and losses on our investments in equity securities and expenses related to restructuring and cost savings initiatives, depends on whether the amounts are deductible in the respective tax jurisdictions and the applicable tax rate(s) in those jurisdictions."
+    ],
+    "deal": [
+     "The following is a summary of the costs and other items excluded from the most directly comparable GAAP financial measures to calculate non-GAAP financial measures: • Acquisition-related expenses: Acquisition-related charges are primarily associated with assets acquired in connection with business acquisitions, including intangible assets and acquired inventory.",
+     "Such charges include amortization and impairment of developed-product-technology rights, licensing rights, R&D technology rights, marketing-related rights and step-up to fair value of acquired inventory, as well as net impairment charges of in-process R&D assets.",
+     "Net charges for intangible assets are significantly impacted by the timing and magnitude of the Company’s acquisitions, potential product approvals and estimated future cash flows."
+    ]
+   }
+  },
+  {
+   "adsh": "0000318154-26-000054",
+   "form": "8-K",
+   "filed": "2026-04-30",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000054/amgn-20260430.htm",
+   "title": "Pursuant to Section 13 OR 15(d) of",
+   "excerpt": "amgn-20260430\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 OR 15(d) of\nThe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported)\nApril 30, 2026\n-\nAmgen Inc.\n(Exact name of registrant as specified in its charter)\nDelaware 001-37702 95-3540776\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (IRS Employer\nIdentification No.)\nOne Amgen Center Drive\nThousand Oaks\nCalifornia 91320-1799\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code\n( 805 ) 447-1000\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communication pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communication pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon stock, $0.0001 par value AMGN The Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02 Results of Operations and Financial Condition.\nFirst Quarter 2026 Earnings Press Release and Reconciliation of Non-GAAP Financial Measures\nOn April 30, 2026 , the Company issued a press release announcing its unaudited results of operations for the three months ended March 31, 2026, and its unaudited financial position as of March 31, 2026. The full text of the press release is furnished as Exhibit 99.1 hereto.\nIn its press release the Company included certain non-U.S. Generally Accepted Accounting Principles (GAAP) financial measures as defined in Regulation G promulgated by the Securities and Exchange Commission. The non-GAAP financial measures included in the press release are non-GAAP earnings per share, non-GAAP operating income, non-GAAP operating margin, non-GAAP tax rate, non-GAAP operating expenses and sub-components of non-GAAP operating expenses such as non-GAAP cost of sales, non-GAAP research and development (R&D) expenses and non-GAAP selling, general and administrative expenses. Reconciliations for such non-GAAP financial measures to the most directly comparable GAAP financial measures are included in the press release. The Company included Free Cash Flow (FCF), which is computed by subtracting capital expenditures from operating cash flow, each as determined in accordance with GAAP.\nThe Company believes that this presentation of non-GAAP financial measures provides useful supplementary information to and facilitates additional analysis by investors. The Company uses certain non-GAAP financial measures to enhance an investor’s overall understanding of the financial performance and prospects for the future of the Company’s ongoing business activities by facilitating comparisons of results of ongoing business operations among current, past and future periods. The Company believes that FCF provides a further measure of the Company’s liquidity. The Company uses non-GAAP financial measures in connection with its own budgeting and financial planning internally to evaluate the performance of the business, including to allocate resources and to evaluate results relative to incentive compensation targets. The non-GAAP financial measures are in addition to, not a substitute for, or superior to, measures of financial performance prepared in accordance with GAAP.\nThe following is a summary of the costs and other items excluded from the most directly comparable GAAP financial measures to calculate non-GAAP financial measures:\n• Acquisition-related expenses: Acquisition-related charges are primarily associated with assets acquired in connection with business acquisitions, including intangible assets and acquired inventory. Such charges include amortization and impairment of developed-product-technology rights, licensing rights, R&D technology rights, marketing-related rights and step-up to fair value of acquired inventory, as well as net impairment charges of in-process R&D assets. Net charges for intangible assets are significantly impacted by the timing and magnitude of the Company’s acquisitions, potential product approvals and estimated future cash flows. Accordingly, these net charges may vary in amount from period to period. The Company excludes these net charges for purposes of calculating the non-GAAP financial measures presented to facilitate a more meaningful evaluation of the Company’s current operating performance and comparisons to past operating performance. The Company believes that excluding noncash net charges related to those intangible assets and inventory acquired in business acquisitions treats those assets as if the Company had developed them internally in the past and, thus, provides a supplemental measure of profitability in which these acquired assets are treated in a comparable manner to the Company's internally developed or produced assets.\n• Net charges pursuant to the Company’s restructuring and cost savings initiatives: Costs from restructuring and cost savings initiatives are primarily related to facilities charges, including asset impairments and accelerated depreciation, and severance and",
+   "signals": {
+    "invest": [
+     "The Company included Free Cash Flow (FCF), which is computed by subtracting capital expenditures from operating cash flow, each as determined in accordance with GAAP.",
+     "These adjustments include: (1) gains and losses on our investments in equity securities; and (2) certain items associated with legal proceedings.",
+     "Generally, the tax impact of adjustments, including the amortization and impairment of intangible assets and acquired inventory, gains and losses on our investments in equity securities and expenses related to restructuring and cost savings initiatives, depends on whether the amounts are deductible in the respective tax jurisdictions and the applicable tax rate(s) in those jurisdictions."
+    ],
+    "deal": [
+     "The following is a summary of the costs and other items excluded from the most directly comparable GAAP financial measures to calculate non-GAAP financial measures: • Acquisition-related expenses: Acquisition-related charges are primarily associated with assets acquired in connection with business acquisitions, including intangible assets and acquired inventory.",
+     "Such charges include amortization and impairment of developed-product-technology rights, licensing rights, R&D technology rights, marketing-related rights and step-up to fair value of acquired inventory, as well as net impairment charges of in-process R&D assets.",
+     "Net charges for intangible assets are significantly impacted by the timing and magnitude of the Company’s acquisitions, potential product approvals and estimated future cash flows."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-059490",
+   "form": "8-K",
+   "filed": "2026-02-19",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526059490/d106293d8k.htm",
+   "title": "Pursuant to Section 13 OR 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nForm 8-K\nCURRENT REPORT\nPursuant to Section 13 OR 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): February 17, 2026\nAmgen Inc.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-37702\n95-3540776\n(State or other jurisdiction\nof incorporation)\n(Commission\nFile Number)\n(IRS Employer\nIdentification No.)\nOne Amgen Center Drive\nThousand Oaks\nCalifornia\n91320-1799\n(Address of principal executive offices)\n(Zip Code)\nRegistrant’s telephone number, including area code\n(805) 447-1000\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading\nSymbol(s)\nName of each exchange\non which registered\nCommon stock, $0.0001 par value\nAMGN\nThe Nasdaq Stock Market LLC\n2.000% Senior Notes due 2026\nAMGN26\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2).\nEmerging growth company  ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01.\nEntry into a Material Definitive Agreement.\nOn February 17, 2026, Amgen Inc. (the “Company”) issued and sold $1,000,000,000 aggregate principal amount of the Company’s 4.200% Senior Notes due 2031 (the “2031 Notes”), $1,750,000,000 aggregate principal amount of the Company’s 4.850% Senior Notes due 2036 (the “2036 Notes”), $500,000,000 aggregate principal amount of the Company’s 5.500% Senior Notes due 2046 (the “2046 Notes”) and $750,000,000 aggregate principal amount of the Company’s 5.650% Senior Notes due 2056 (the “2056 Notes” and, together with the 2031 Notes, the 2036 Notes and the 2046 Notes, the “Notes”). The Notes are registered under an effective Registration Statement on Form S-3 (Registration No. 333-293477) (the “Registration Statement”), filed on February 13, 2026, and were issued pursuant to an indenture, dated as of May 22, 2014 (the “Indenture”), between the Company and The Bank of New York Mellon Trust Company, N.A., as trustee, and an officer’s certificate, dated as of February 19, 2026 (the “Officer’s Certificate”), setting forth the terms of the Notes. Net proceeds to the Company from the offering were approximately $3,961,495,000, after deducting underwriters’ discounts and estimated offering expenses payable by the Company.\nThe relevant terms of the Notes are set forth in the Indenture, included as Exhibit 4.1 of the Company’s Current Report on Form 8-K, filed on May 22, 2014, and incorporated herein by reference, and the Officer’s Certificate (including the forms of the Notes) attached hereto as Exhibit 4.2 and incorporated herein by reference.\nThe 2031 Notes will pay interest at the rate of 4.200% per annum, the 2036 Notes will pay interest at the rate of 4.850% per annum, the 2046 Notes will pay interest at the rate of 5.500% per annum and the 2056 Notes will pay interest at the rate of 5.650% per annum, which shall be payable in cash semi-annually in arrears on February 19 and August 19 of each year, beginning on August 19, 2026. The 2031 Notes will mature on February 19, 2031, the 2036 Notes will mature on February 19, 2036, the 2046 Notes will mature on February 19, 2046 and the 2056 Notes will mature on February 19, 2056.\nIn the event of a change in control triggering event, as defined in the Officer’s Certificate, the holders of the Notes may require the Company to purchase for cash all or a portion of their Notes at a purchase price equal to 101% of the principal amount of Notes, plus accrued and unpaid interest, if any. The descriptions of the Indenture, the Officer’s Certificate and the Notes in this report are summaries and are qualified in their entirety by the terms of the Indenture, the Officer’s Certificate and the Notes, respectively.\nThe Notes will rank equal in right of payment to all of the Company’s other existing and future senior unsecured indebtedness, senior in right of payment to all of the Company’s existing and future subordinated indebtedness, effectively subordinated in right of payment to all of the Company’s subsidiaries’ obligations (including secured and unsecured obligations) and subordinated in right of payment to the Company’s secured obligations, to the extent of the assets securing such obligations.\nItem 9.01.\nFinancial Statements and Exhibits.\nExhibit\nNo.\nDocument Description\n1.1\nUnderwriting Agreement, dated February 17, 2026, by and among the Company and BofA Securities, Inc., Citigroup Global Markets Inc., J.P. Morgan Securities LLC and Morgan Stanley & Co. LLC, as representatives of the several underwriters named therein.\n4.1\nIndenture, dated as of May 22, 2014, between the Company and The Bank of New York Mellon Trust Company, N.A., as trustee (incorporated by reference to Exhibit 4.1 to the Company’s Current Report on Form 8-K filed on May 22, 2014).\n4.2\nOfficer’s Certificate of the Company, dated as of February 19, 2026, including forms of the Company’s 4.200% Senior Notes due 2031, 4.850% Senior Notes due 2036, 5.500% Senior Notes due 2046 and 5.650% Senior Notes due 2056.\n5.1\nOpinion of Latham & ",
+   "signals": {}
+  },
+  {
+   "adsh": "0000318154-26-000003",
+   "form": "8-K",
+   "filed": "2026-02-03",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000003/amgn-20260203.htm",
+   "title": "Pursuant to Section 13 OR 15(d) of",
+   "excerpt": "amgn-20260203\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 OR 15(d) of\nThe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported)\nFebruary 3, 2026\n-\nAmgen Inc.\n(Exact name of registrant as specified in its charter)\nDelaware 001-37702 95-3540776\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (IRS Employer\nIdentification No.)\nOne Amgen Center Drive\nThousand Oaks\nCalifornia 91320-1799\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code\n( 805 ) 447-1000\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communication pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communication pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon stock, $0.0001 par value AMGN The Nasdaq Global Select Market\n2.000% Senior Notes due 2026 AMGN26 The Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02 Results of Operations and Financial Condition.\nFourth Quarter and Full Year 2025 Earnings Press Release and Reconciliation of Non-GAAP Financial Measures\nOn February 3, 2026 , the Company issued a press release announcing its unaudited results of operations for the three months and year ended December 31, 2025, and its unaudited financial position as of December 31, 2025. The full text of the press release is furnished as Exhibit 99.1 hereto.\nIn its press release the Company included certain non-U.S. Generally Accepted Accounting Principles (GAAP) financial measures as defined in Regulation G promulgated by the Securities and Exchange Commission. The non-GAAP financial measures included in the press release are non-GAAP earnings per share, non-GAAP operating income, non-GAAP operating margin, non-GAAP tax rate, non-GAAP operating expenses and sub-components of non-GAAP operating expenses such as non-GAAP cost of sales, non-GAAP research and development (R&D) expenses and non-GAAP selling, general and administrative expenses. Reconciliations for such non-GAAP financial measures to the most directly comparable GAAP financial measures are included in the press release. The Company included Free Cash Flow (FCF), which is computed by subtracting capital expenditures from operating cash flow, each as determined in accordance with GAAP. The Company also included Earnings Before Interest, Taxes, Depreciation and Amortization (EBITDA) for the year ended December 31, 2025, calculated by adding interest expense, provision for income taxes, and depreciation and amortization expense to GAAP net income, and debt leverage ratio, calculated as the ratio of GAAP total debt to EBITDA.\nThe Company believes that this presentation of non-GAAP financial measures provides useful supplementary information to and facilitates additional analysis by investors. The Company uses certain non-GAAP financial measures to enhance an investor’s overall understanding of the financial performance and prospects for the future of the Company’s ongoing business activities by facilitating comparisons of results of ongoing business operations among current, past and future periods. The Company believes that FCF provides a further measure of the Company’s liquidity. Further, the Company believes its debt leverage ratio provides a supplemental operating metric for the full year period as it compares the amount of cash generated by our operations during the year ended December 31, 2025. The Company uses non-GAAP financial measures in connection with its own budgeting and financial planning internally to evaluate the performance of the business, including to allocate resources and to evaluate results relative to incentive compensation targets. The non-GAAP financial measures are in addition to, not a substitute for, or superior to, measures of financial performance prepared in accordance with GAAP.\nThe following is a summary of the costs and other items excluded from the most directly comparable GAAP financial measures to calculate non-GAAP financial measures:\n• Acquisition-related expenses: Acquisition-related charges are primarily associated with assets acquired in connection with business acquisitions, including intangible assets and acquired inventory. Such charges include amortization and impairment of developed-product-technology rights, licensing rights, R&D technology rights, marketing-related rights and step-up to fair value of acquired inventory, as well as net impairment charges of in-process R&D assets. Net charges for intangible assets are significantly impacted by the timing and magnitude of the Company’s acquisitions, potential product approvals and estimated future cash flows. Accordingly, these net charges may vary in amount from period to period. The Company excludes these net charges for purposes of calculating the non-GAAP financial measures presented to facilitate a more meaningful evaluation of the Company’s current operating performance and comparisons to past operating perfo",
+   "signals": {
+    "invest": [
+     "The Company included Free Cash Flow (FCF), which is computed by subtracting capital expenditures from operating cash flow, each as determined in accordance with GAAP.",
+     "These adjustments include: (1) gains and losses on our investments in equity securities; and (2) certain items associated with legal proceedings.",
+     "Generally, the tax impact of adjustments, including the amortization of intangible assets and acquired inventory, gains and losses on our investments in equity securities and expenses related to restructuring and cost savings initiatives, depends on whether the amounts are deductible in the respective tax jurisdictions and the applicable tax rate(s) in those jurisdictions."
+    ],
+    "deal": [
+     "The following is a summary of the costs and other items excluded from the most directly comparable GAAP financial measures to calculate non-GAAP financial measures: • Acquisition-related expenses: Acquisition-related charges are primarily associated with assets acquired in connection with business acquisitions, including intangible assets and acquired inventory.",
+     "Such charges include amortization and impairment of developed-product-technology rights, licensing rights, R&D technology rights, marketing-related rights and step-up to fair value of acquired inventory, as well as net impairment charges of in-process R&D assets.",
+     "Net charges for intangible assets are significantly impacted by the timing and magnitude of the Company’s acquisitions, potential product approvals and estimated future cash flows."
+    ]
+   }
+  }
+ ]
+}

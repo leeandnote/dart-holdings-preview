@@ -1,0 +1,3080 @@
+{
+ "ticker": "GM",
+ "cik": 1467858,
+ "name": "General Motors Co",
+ "sic": "Motor Vehicles & Passenger Car Bodies",
+ "country": "MI",
+ "links": [
+  {
+   "code": "373220",
+   "name": "LG에너지솔루션",
+   "role": "customer"
+  },
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "role": "customer"
+  },
+  {
+   "code": "003670",
+   "name": "포스코퓨처엠",
+   "role": "customer"
+  }
+ ],
+ "filingsUpdated": "2026-12-16",
+ "filings": [
+  {
+   "form": "8-K",
+   "filed": "2026-12-15",
+   "period": "2026-12-10",
+   "adsh": "0001193125-26-496757",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/d172624d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-30",
+   "period": "2026-11-25",
+   "adsh": "0001543655-26-000011",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000154365526000011/xslF345X06/wk-form4_1796074026.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-20",
+   "period": "2026-11-18",
+   "adsh": "0001543655-26-000009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000154365526000009/xslF345X06/wk-form4_1795210239.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-06",
+   "period": "2026-11-04",
+   "adsh": "0001976795-26-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000197679526000014/xslF345X06/wk-form4_1794000729.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-29",
+   "period": "2026-10-23",
+   "adsh": "0001193125-26-437768",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526437768/d128847d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-27",
+   "period": "2026-10-26",
+   "adsh": "0001193125-26-432602",
+   "items": "3.01,5.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526432602/d53522d8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-10-20",
+   "period": "2026-09-30",
+   "adsh": "0001467858-26-000059",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-20",
+   "period": "2026-10-20",
+   "adsh": "0001467858-26-000056",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000056/gm-20261020.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-11",
+   "period": "2026-08-07",
+   "adsh": "0001193125-26-344698",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526344698/d145571d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-03",
+   "period": "2026-07-30",
+   "adsh": "0001866710-26-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000186671026000007/xslF345X06/wk-form4_1785794122.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-31",
+   "period": "2026-07-29",
+   "adsh": "0001878943-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000187894326000006/xslF345X06/wk-form4_1785530104.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-29",
+   "period": "2026-07-27",
+   "adsh": "0001976795-26-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000197679526000012/xslF345X06/wk-form4_1785357395.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-29",
+   "period": "2026-07-27",
+   "adsh": "0001492154-26-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149215426000016/xslF345X06/wk-form4_1785357281.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-29",
+   "period": "2026-07-28",
+   "adsh": "0001292153-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000129215326000010/xslF345X06/wk-form4_1785357143.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-29",
+   "period": "2026-07-28",
+   "adsh": "0001492362-26-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149236226000012/xslF345X06/wk-form4_1785357033.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-07-21",
+   "period": "2026-06-30",
+   "adsh": "0001467858-26-000051",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000051/gm-20260630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-21",
+   "period": "2026-07-21",
+   "adsh": "0001467858-26-000049",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000049/gm-20260721.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-18",
+   "period": "2026-06-16",
+   "adsh": "0001492154-26-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149215426000014/xslF345X06/wk-form4_1781815059.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-11",
+   "period": "2026-06-09",
+   "adsh": "0001492154-26-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149215426000013/xslF345X06/wk-form4_1781209870.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-06-04",
+   "period": "2026-06-02",
+   "adsh": "0001467858-26-000044",
+   "items": "5.02,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000044/gm-20260602.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001492154-26-000011",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149215426000011/xslF345X06/wk-form4_1780432199.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-01",
+   "period": "2026-05-28",
+   "adsh": "0001976795-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000197679526000010/xslF345X06/wk-form4_1780346248.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-01",
+   "period": "2026-05-28",
+   "adsh": "0001292153-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000129215326000008/xslF345X06/wk-form4_1780346129.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-28",
+   "period": "2026-05-26",
+   "adsh": "0001492154-26-000009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149215426000009/xslF345X06/wk-form4_1780006114.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-28",
+   "period": "2026-05-26",
+   "adsh": "0001543655-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000154365526000008/xslF345X06/wk-form4_1780006026.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-27",
+   "period": "2026-05-22",
+   "adsh": "0001976795-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000197679526000008/xslF345X06/wk-form4_1779920722.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-26",
+   "period": "2026-05-26",
+   "adsh": "0001193125-26-239340",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526239340/d110158d8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-04-28",
+   "period": "2026-03-31",
+   "adsh": "0001467858-26-000035",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000035/gm-20260331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-28",
+   "period": "2026-04-28",
+   "adsh": "0001467858-26-000033",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000033/gm-20260428.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-23",
+   "period": "2026-03-23",
+   "adsh": "0001193125-26-119684",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526119684/d114837d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-17",
+   "adsh": "0001492362-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149236226000008/xslF345X05/wk-form4_1771450548.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-06",
+   "adsh": "0001492154-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149215426000006/xslF345X05/wk-form4_1770757827.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-06",
+   "adsh": "0001492362-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149236226000005/xslF345X05/wk-form4_1770757748.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-06",
+   "adsh": "0001543655-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000154365526000005/xslF345X05/wk-form4_1770757660.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-06",
+   "adsh": "0001976795-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000197679526000005/xslF345X05/wk-form4_1770757604.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-06",
+   "adsh": "0001292153-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000129215326000005/xslF345X05/wk-form4_1770757505.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-05",
+   "period": "2026-02-03",
+   "adsh": "0001492154-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149215426000003/xslF345X05/wk-form4_1770328180.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-05",
+   "period": "2026-02-03",
+   "adsh": "0001492362-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149236226000003/xslF345X05/wk-form4_1770328081.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-05",
+   "period": "2026-02-03",
+   "adsh": "0001878943-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000187894326000003/xslF345X05/wk-form4_1770327947.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-05",
+   "period": "2026-02-03",
+   "adsh": "0001866710-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000186671026000003/xslF345X05/wk-form4_1770327833.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-05",
+   "period": "2026-02-03",
+   "adsh": "0001976795-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000197679526000003/xslF345X05/wk-form4_1770327712.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-05",
+   "period": "2026-02-03",
+   "adsh": "0001543655-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000154365526000003/xslF345X05/wk-form4_1770327573.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-05",
+   "period": "2026-02-03",
+   "adsh": "0001292153-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000129215326000003/xslF345X05/wk-form4_1770327453.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-01-27",
+   "period": "2025-12-31",
+   "adsh": "0001467858-26-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-27",
+   "period": "2026-01-27",
+   "adsh": "0001467858-26-000011",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000011/gm-20260127.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-08",
+   "period": "2026-01-08",
+   "adsh": "0001467858-26-000005",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000005/gm-20260108.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001607592-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000160759226000002/xslF345X05/wk-form4_1767649094.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001216503-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000121650326000002/xslF345X05/wk-form4_1767649026.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001199095-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119909526000002/xslF345X05/wk-form4_1767648962.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001209454-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000120945426000002/xslF345X05/wk-form4_1767648905.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001670512-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000167051226000002/xslF345X05/wk-form4_1767648860.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001555318-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000155531826000002/xslF345X05/wk-form4_1767648819.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001023219-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000102321926000002/xslF345X05/wk-form4_1767648773.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001853185-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000185318526000002/xslF345X05/wk-form4_1767648719.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001762375-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000176237526000002/xslF345X05/wk-form4_1767648678.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001195983-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119598326000002/xslF345X05/wk-form4_1767648641.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-13",
+   "period": "2025-11-12",
+   "adsh": "0001292153-25-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000129215325000007/xslF345X05/wk-form4_1763069243.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-30",
+   "period": "2025-10-28",
+   "adsh": "0001292153-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000129215325000005/xslF345X05/wk-form4_1761855861.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-24",
+   "period": "2025-10-22",
+   "adsh": "0001492362-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149236225000005/xslF345X05/wk-form4_1761337840.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-10-21",
+   "period": "2025-09-30",
+   "adsh": "0001467858-25-000143",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000143/gm-20250930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-21",
+   "period": "2025-10-21",
+   "adsh": "0001467858-25-000141",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000141/gm-20251021.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-14",
+   "period": "2025-10-07",
+   "adsh": "0001467858-25-000136",
+   "items": "2.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000136/gm-20251007.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-30",
+   "period": "2025-09-26",
+   "adsh": "0001976795-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000197679525000005/xslF345X05/wk-form4_1759264362.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-30",
+   "period": "2025-09-26",
+   "adsh": "0001292153-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000129215325000003/xslF345X05/wk-form4_1759264172.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-26",
+   "period": "2025-09-24",
+   "adsh": "0001492362-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149236225000003/xslF345X05/wk-form4_1758918471.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-25",
+   "period": "2025-09-23",
+   "adsh": "0001492154-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149215425000005/xslF345X05/wk-form4_1758832267.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-16",
+   "period": "2025-09-12",
+   "adsh": "0001976795-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000197679525000003/xslF345X05/wk-form4_1758054516.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-16",
+   "period": "2025-09-12",
+   "adsh": "0001492154-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000149215425000003/xslF345X05/wk-form4_1758054454.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-29",
+   "period": "2025-08-28",
+   "adsh": "0001467858-25-000133",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000133/xslF345X05/wk-form4_1756503048.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-29",
+   "period": "2025-08-27",
+   "adsh": "0001467858-25-000131",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000131/xslF345X05/wk-form4_1756502944.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-15",
+   "period": "2025-08-13",
+   "adsh": "0001467858-25-000128",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000128/xslF345X05/wk-form4_1755289902.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-07",
+   "period": "2025-08-05",
+   "adsh": "0001467858-25-000126",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000126/xslF345X05/wk-form4_1754599983.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-31",
+   "period": "2025-07-30",
+   "adsh": "0001467858-25-000125",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000125/xslF345X05/wk-form4_1753995932.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-31",
+   "period": "2025-07-29",
+   "adsh": "0001467858-25-000124",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000124/xslF345X05/wk-form4_1753995798.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-07-22",
+   "period": "2025-06-30",
+   "adsh": "0001467858-25-000121",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000121/gm-20250630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-22",
+   "period": "2025-07-22",
+   "adsh": "0001467858-25-000119",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000119/gm-20250722.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-06-05",
+   "period": "2025-06-03",
+   "adsh": "0001467858-25-000112",
+   "items": "5.03,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000112/gm-20250603.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-07",
+   "period": "2025-05-05",
+   "adsh": "0001193125-25-114935",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312525114935/d932240d8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-05-01",
+   "period": "2025-03-31",
+   "adsh": "0001467858-25-000096",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000096/gm-20250331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-01",
+   "period": "2025-05-01",
+   "adsh": "0001467858-25-000093",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000093/gm-20250501.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-29",
+   "period": "2025-04-29",
+   "adsh": "0001467858-25-000089",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000089/gm-20250429.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-03-26",
+   "period": "2025-03-25",
+   "adsh": "0001193125-25-062882",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312525062882/d943807d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-26",
+   "period": "2025-02-26",
+   "adsh": "0001467858-25-000063",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000063/gm-20250226.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-10",
+   "period": "2025-02-06",
+   "adsh": "0001467858-25-000057",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000057/xslF345X05/wk-form4_1739227112.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-10",
+   "period": "2025-02-06",
+   "adsh": "0001467858-25-000055",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000055/xslF345X05/wk-form4_1739226661.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-10",
+   "period": "2025-02-06",
+   "adsh": "0001467858-25-000052",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000052/xslF345X05/wk-form4_1739226173.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-10",
+   "period": "2025-02-06",
+   "adsh": "0001467858-25-000050",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000050/xslF345X05/wk-form4_1739225932.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-10",
+   "period": "2025-02-06",
+   "adsh": "0001467858-25-000048",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000048/xslF345X05/wk-form4_1739225534.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-06",
+   "period": "2025-02-04",
+   "adsh": "0001467858-25-000046",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000046/xslF345X05/wk-form4_1738879716.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-06",
+   "period": "2025-02-04",
+   "adsh": "0001467858-25-000045",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000045/xslF345X05/wk-form4_1738879662.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-06",
+   "period": "2025-02-04",
+   "adsh": "0001467858-25-000044",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000044/xslF345X05/wk-form4_1738879604.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-06",
+   "period": "2025-02-04",
+   "adsh": "0001467858-25-000043",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000043/xslF345X05/wk-form4_1738879546.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-06",
+   "period": "2025-02-04",
+   "adsh": "0001467858-25-000042",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000042/xslF345X05/wk-form4_1738879487.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-06",
+   "period": "2025-02-04",
+   "adsh": "0001467858-25-000041",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000041/xslF345X05/wk-form4_1738879393.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-30",
+   "period": "2025-01-30",
+   "adsh": "0001467858-25-000034",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000034/xslF345X05/wk-form4_1738275647.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-01-28",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000032/gm-20241231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-28",
+   "period": "2025-01-28",
+   "adsh": "0001467858-25-000030",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000030/gm-20250128.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000026",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000026/xslF345X05/wk-form4_1735943137.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000025/xslF345X05/wk-form4_1735943074.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000024/xslF345X05/wk-form4_1735943000.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000023/xslF345X05/wk-form4_1735942922.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000022",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000022/xslF345X05/wk-form4_1735942829.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000021/xslF345X05/wk-form4_1735942736.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000020/xslF345X05/wk-form4_1735942616.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000019/xslF345X05/wk-form4_1735942525.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000018/xslF345X05/wk-form4_1735942415.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000017/xslF345X05/wk-form4_1735942351.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000016/xslF345X05/wk-form4_1735942283.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001467858-25-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785825000015/xslF345X05/wk-form4_1735942200.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-10",
+   "period": "2024-12-10",
+   "adsh": "0001193125-24-274336",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312524274336/d917047d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-04",
+   "period": "2024-12-02",
+   "adsh": "0001193125-24-270298",
+   "items": "2.06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312524270298/d902397d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-27",
+   "period": "2024-11-25",
+   "adsh": "0001467858-24-000128",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000128/xslF345X05/wk-form4_1732742289.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-20",
+   "period": "2024-11-18",
+   "adsh": "0001467858-24-000125",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000125/xslF345X05/wk-form4_1732141200.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-19",
+   "period": "2024-11-15",
+   "adsh": "0000950170-24-128612",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000095017024128612/xslF345X05/ownership.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-12",
+   "period": "2024-11-11",
+   "adsh": "0001467858-24-000123",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000123/xslF345X05/wk-form4_1731445874.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-08",
+   "period": "2024-11-06",
+   "adsh": "0001467858-24-000121",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000121/xslF345X05/wk-form4_1731100951.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-24",
+   "period": "2024-10-23",
+   "adsh": "0001467858-24-000119",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000119/xslF345X05/wk-form4_1729801231.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-24",
+   "period": "2024-10-23",
+   "adsh": "0001467858-24-000118",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000118/xslF345X05/wk-form4_1729801161.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-10-22",
+   "period": "2024-09-30",
+   "adsh": "0001467858-24-000117",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000117/gm-20240930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-22",
+   "period": "2024-10-22",
+   "adsh": "0001467858-24-000115",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000115/gm-20241022.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-09",
+   "period": "2024-10-04",
+   "adsh": "0001193125-24-235250",
+   "items": "5.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312524235250/d895658d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-09-05",
+   "period": "2024-09-03",
+   "adsh": "0001193125-24-213712",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312524213712/d844771d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-27",
+   "period": "2024-08-23",
+   "adsh": "0001467858-24-000110",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000110/xslF345X05/wk-form4_1724793205.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-20",
+   "period": "2024-08-16",
+   "adsh": "0001467858-24-000108",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000108/xslF345X05/wk-form4_1724187966.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-01",
+   "period": "2024-07-30",
+   "adsh": "0001467858-24-000106",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000106/xslF345X05/wk-form4_1722543827.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-29",
+   "period": "2024-07-26",
+   "adsh": "0001467858-24-000104",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000104/xslF345X05/wk-form4_1722260326.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-07-23",
+   "period": "2024-06-30",
+   "adsh": "0001467858-24-000102",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000102/gm-20240630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-23",
+   "period": "2024-07-23",
+   "adsh": "0001467858-24-000100",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000100/gm-20240723.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-06-25",
+   "period": "2024-06-24",
+   "adsh": "0001193125-24-167894",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312524167894/d822413d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-06-12",
+   "period": "2024-06-10",
+   "adsh": "0001467858-24-000091",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000091/xslF345X05/wk-form4_1718230043.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-06-11",
+   "period": "2024-06-07",
+   "adsh": "0001467858-24-000089",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000089/xslF345X05/wk-form4_1718143863.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-06-06",
+   "period": "2024-06-04",
+   "adsh": "0001193125-24-156174",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312524156174/d732672d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-06-04",
+   "period": "2024-05-31",
+   "adsh": "0001467858-24-000087",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000087/xslF345X05/wk-form4_1717535204.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-30",
+   "period": "2024-05-28",
+   "adsh": "0001467858-24-000081",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000081/xslF345X05/wk-form4_1717108556.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-30",
+   "period": "2024-05-28",
+   "adsh": "0001467858-24-000079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000079/xslF345X05/wk-form4_1717108412.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-04-23",
+   "period": "2024-03-31",
+   "adsh": "0001467858-24-000076",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000076/gm-20240331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-23",
+   "period": "2024-04-23",
+   "adsh": "0001467858-24-000074",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000074/gm-20240423.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-01",
+   "period": "2024-03-28",
+   "adsh": "0001467858-24-000070",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000070/xslF345X05/wk-form4_1712005723.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-01",
+   "period": "2024-03-28",
+   "adsh": "0001467858-24-000068",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000068/xslF345X05/wk-form4_1712005528.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-01",
+   "period": "2024-03-28",
+   "adsh": "0001467858-24-000066",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000066/xslF345X05/wk-form4_1712005371.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-03-28",
+   "period": "2024-03-28",
+   "adsh": "0001193125-24-080620",
+   "items": "1.01,1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312524080620/d810213d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-22",
+   "period": "2024-03-21",
+   "adsh": "0001467858-24-000064",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000064/xslF345X05/wk-form4_1711141947.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-22",
+   "period": "2024-03-20",
+   "adsh": "0001467858-24-000062",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000062/xslF345X05/wk-form4_1711141637.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-28",
+   "period": "2024-02-26",
+   "adsh": "0001467858-24-000060",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000060/xslF345X05/wk-form4_1709158030.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-28",
+   "period": "2024-02-26",
+   "adsh": "0001467858-24-000059",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000059/xslF345X05/wk-form4_1709157913.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-28",
+   "period": "2024-02-26",
+   "adsh": "0001467858-24-000058",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000058/xslF345X05/wk-form4_1709157797.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-21",
+   "period": "2024-02-18",
+   "adsh": "0001467858-24-000057",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000057/xslF345X05/wk-form4_1708554169.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-21",
+   "period": "2024-02-18",
+   "adsh": "0001467858-24-000056",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000056/xslF345X05/wk-form4_1708554030.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-21",
+   "period": "2024-02-18",
+   "adsh": "0001467858-24-000055",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000055/xslF345X05/wk-form4_1708553922.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-21",
+   "period": "2024-02-18",
+   "adsh": "0001467858-24-000054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000054/xslF345X05/wk-form4_1708553747.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-21",
+   "period": "2024-02-18",
+   "adsh": "0001467858-24-000053",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000053/xslF345X05/wk-form4_1708553604.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-21",
+   "period": "2024-02-18",
+   "adsh": "0001467858-24-000052",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000052/xslF345X05/wk-form4_1708553479.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-21",
+   "period": "2024-02-18",
+   "adsh": "0001467858-24-000051",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000051/xslF345X05/wk-form4_1708553349.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-21",
+   "period": "2024-02-18",
+   "adsh": "0001467858-24-000050",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000050/xslF345X05/wk-form4_1708553250.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-08",
+   "period": "2024-02-06",
+   "adsh": "0001467858-24-000049",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000049/xslF345X05/wk-form4_1707431147.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-08",
+   "period": "2024-02-06",
+   "adsh": "0001467858-24-000048",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000048/xslF345X05/wk-form4_1707431039.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-08",
+   "period": "2024-02-06",
+   "adsh": "0001467858-24-000047",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000047/xslF345X05/wk-form4_1707430947.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-08",
+   "period": "2024-02-06",
+   "adsh": "0001467858-24-000046",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000046/xslF345X05/wk-form4_1707430686.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-08",
+   "period": "2024-02-06",
+   "adsh": "0001467858-24-000045",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000045/xslF345X05/wk-form4_1707430579.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-08",
+   "period": "2024-02-06",
+   "adsh": "0001467858-24-000044",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000044/xslF345X05/wk-form4_1707430304.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-08",
+   "period": "2024-02-06",
+   "adsh": "0001467858-24-000043",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000043/xslF345X05/wk-form4_1707430200.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-08",
+   "period": "2024-02-06",
+   "adsh": "0001467858-24-000042",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000042/xslF345X05/wk-form4_1707430060.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-08",
+   "period": "2024-02-06",
+   "adsh": "0001467858-24-000041",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000041/xslF345X05/wk-form4_1707429951.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2024-01-30",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000031",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000031/gm-20231231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-01-30",
+   "period": "2024-01-30",
+   "adsh": "0001467858-24-000029",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000029/gm-20240130.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000024/xslF345X05/wk-form4_1704320857.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000023/xslF345X05/wk-form4_1704320769.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000022",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000022/xslF345X05/wk-form4_1704320689.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000021/xslF345X05/wk-form4_1704320615.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000020/xslF345X05/wk-form4_1704320529.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000019/xslF345X05/wk-form4_1704320432.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000018/xslF345X05/wk-form4_1704320325.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000017/xslF345X05/wk-form4_1704320212.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000016/xslF345X05/wk-form4_1704320113.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000015/xslF345X05/wk-form4_1704320041.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000014/xslF345X05/wk-form4_1704319938.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0001467858-24-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000013/xslF345X05/wk-form4_1704319791.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-15",
+   "period": "2023-12-13",
+   "adsh": "0001467858-23-000111",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000111/xslF345X05/wk-form4_1702678194.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-12-13",
+   "period": "2023-12-07",
+   "adsh": "0001193125-23-293982",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312523293982/d662866d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-05",
+   "period": "2023-12-01",
+   "adsh": "0001467858-23-000109",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000109/xslF345X05/wk-form4_1701814409.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-11-29",
+   "period": "2023-11-24",
+   "adsh": "0001193125-23-284798",
+   "items": "1.01,1.02,2.03,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312523284798/d613794d8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-10-24",
+   "period": "2023-09-30",
+   "adsh": "0001467858-23-000107",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000107/gm-20230930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-10-24",
+   "period": "2023-10-24",
+   "adsh": "0001467858-23-000104",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000104/gm-20231024.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-10-04",
+   "period": "2023-10-03",
+   "adsh": "0001193125-23-250325",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312523250325/d468612d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-11",
+   "period": "2023-08-10",
+   "adsh": "0001467858-23-000100",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000100/xslF345X05/wf-form4_169178602221146.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-07-25",
+   "period": "2023-06-30",
+   "adsh": "0001467858-23-000098",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000098/gm-20230630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-07-25",
+   "period": "2023-07-25",
+   "adsh": "0001467858-23-000095",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000095/gm-20230725.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-14",
+   "period": "2023-07-13",
+   "adsh": "0001467858-23-000090",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000090/xslF345X04/wf-form4_168936942254940.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-05",
+   "period": "2023-07-03",
+   "adsh": "0001467858-23-000088",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000088/xslF345X04/wf-form4_168859320881438.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-06-22",
+   "period": "2023-06-20",
+   "adsh": "0001193125-23-172567",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312523172567/d521009d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-22",
+   "period": "2023-05-19",
+   "adsh": "0001467858-23-000077",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000077/xslF345X04/wf-form4_168478775470934.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-05-03",
+   "period": "2023-05-02",
+   "adsh": "0001193125-23-134493",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312523134493/d273876d8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-04-25",
+   "period": "2023-03-31",
+   "adsh": "0001467858-23-000075",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000075/gm-20230331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-04-25",
+   "period": "2023-04-25",
+   "adsh": "0001467858-23-000074",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000074/gm-20230425.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-04-21",
+   "period": "2023-04-20",
+   "adsh": "0001193125-23-110552",
+   "items": "5.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312523110552/d415489d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-03-31",
+   "period": "2023-03-31",
+   "adsh": "0001193125-23-086956",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312523086956/d826843d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-03-09",
+   "period": "2023-03-09",
+   "adsh": "0001193125-23-065457",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312523065457/d366924d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-14",
+   "period": "2023-02-12",
+   "adsh": "0001467858-23-000069",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000069/xslF345X03/wf-form4_167641414774635.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-14",
+   "period": "2023-02-12",
+   "adsh": "0001467858-23-000068",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000068/xslF345X03/wf-form4_167641411941667.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-14",
+   "period": "2023-02-12",
+   "adsh": "0001467858-23-000067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785823000067/xslF345X03/wf-form4_167641406295034.xml"
+  }
+ ],
+ "financialsUpdated": "2026-12-16",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 32474000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-27"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 66641000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-26"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 34167000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-26"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 93420000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-25"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 26779000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-25"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 127004000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-30"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 35979000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 71738000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-25"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 35759000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 113627000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-24"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 41889000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-24"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 156735000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 39985000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 84732000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 44746000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 128863000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 44131000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 171842000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 43014000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-01"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 90983000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 47969000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 139740000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 48757000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 187442000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 44020000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 91141000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 47122000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 139732000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 48591000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 185019000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 43624000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 91650000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 48026000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 141665000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 50015000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 3277000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-27"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 6159000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-26"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 2882000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-26"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 7804000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-25"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 1645000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-25"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 9324000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-30"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 2196000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 4313000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-25"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 2116000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 7704000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-24"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 3392000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-24"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 10315000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 2578000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 5367000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 2789000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 8380000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 3013000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 9298000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 3738000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-01"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 7611000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 3873000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 11262000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 3651000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 12784000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 3352000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 5479000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 2127000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 6555000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1076000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 2909000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 2926000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 4385000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 1459000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 7984000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 3598000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    }
+   ]
+  },
+  "pretaxIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 4191000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-27"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 7941000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-26"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 3750000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-26"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 10479000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-25"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 2538000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-25"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 12716000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-30"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 2779000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 4912000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-25"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 2132000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 9009000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-24"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 4097000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-24"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 11597000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 2775000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 5803000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 3029000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 9267000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 3464000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 10403000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 3715000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-01"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 7359000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 3643000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 11076000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 3717000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 8519000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 3572000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 5946000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 2375000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 7366000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1419000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 3117000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 3347000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 4915000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 1568000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 8858000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 3943000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 3022000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-27"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 5858000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-26"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 2836000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-26"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 8278000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-25"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 2420000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-25"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 10019000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-30"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 2939000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 4631000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-25"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 1692000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 7935000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-24"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 3305000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-24"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 9934000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 2395000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 4962000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 2566000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 8026000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 3064000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 10127000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 2980000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-01"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 5913000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 2933000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 8969000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 3056000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 6008000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 2784000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 4680000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 1895000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 6007000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1327000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 2697000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 2627000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 3932000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 1305000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 7267000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 3335000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 878000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-27"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 2451000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-26"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 4310000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-25"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 7509000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-30"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 1661000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 3829000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 5933000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-24"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 9238000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 2431000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 4683000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 7264000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 10970000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 2783000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-01"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 5352000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 7597000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 10830000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 1816000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 3953000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 6083000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 9303000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 1512000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-28"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 3454000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-21"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 5800000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-20"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-16",
+ "events": [
+  {
+   "adsh": "0001193125-26-496757",
+   "form": "8-K",
+   "filed": "2026-12-15",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/d172624dex991.htm",
+   "title": "GM evolves leadership structure to",
+   "excerpt": "EX-99.1\n2\nd172624dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nGM News post\nGM evolves leadership structure to\naccelerate its next era of innovation\nMark Reuss named Vice Chair; Sterling Anderson named President\nGeneral Motors is evolving its leadership structure to match our ambitions for our vehicles, technology, and business. Mark Reuss will become Vice Chair and\nSterling Anderson will become President, both effective January 11, 2027. Both Reuss and Anderson will report to Chair and CEO Mary Barra.\n“We’re evolving our leadership team to stay at the forefront of an industry being reshaped by software, autonomy, AI, and battery\ntechnology,” Barra said. “We’ve invested $100 billion since 2020 in our people, products, and technology, and now we’re aligning our leadership to seize what’s next.”\nGM’s investments fund battery cell development, the broadest EV lineup in America, and our next-generation electrical and compute architecture that will\npower intelligent in-cabin experiences and autonomous driving technology.\nSterling will oversee the end-to-end product development process. He will continue to lead vehicle and software product and engineering and will add planning, design, quality, and purchasing and supply\nchain to his remit.\n“Sterling brings a rare combination of experience in automotive software, autonomy, and robotics—fields where hardware and\nsoftware must work seamlessly together,” Barra said. “He will accelerate our pace of progress and put new technology to work as we redefine what’s possible for our customers.”\nReuss will continue to lead manufacturing, global markets, sales, marketing, motorsports, defense, vehicle integration, and safety, with greater focus on\nGM’s growth opportunities.\n“Mark is a visionary leader who has been central to GM’s transformation,” Barra said. “His\nknowledge of our business, our products, and our customers is unmatched. As Vice Chair, he will bring that experience to areas that will only become more important to GM’s future.”\nCautionary Note on Forward-Looking Statements: This news post and related comments by management may include “forward-looking\nstatements” within the meaning of the U.S. federal securities laws. Forward-looking statements are any statements other than statements of historical fact and represent our current expectations regarding future events. We believe these\nexpectations are reasonable, but these statements are not guarantees of any future events or financial results, and our actual results may differ\nmaterially due to a variety of factors, many of which are described in our most recent Annual Report on Form 10-K and our other filings with the U.S.\nSecurities and Exchange Commission. We caution readers not to place undue reliance on forward-looking statements. Forward-looking statements speak only as of the date they are made, and we undertake no obligation to update publicly or otherwise\nrevise any forward-looking statements, whether as a result of new information, future events, or other factors that affect the subject of these statements, except where we are expressly required to do so by law.",
+   "signals": {
+    "direction": [
+     "“We’re evolving our leadership team to stay at the forefront of an industry being reshaped by software, autonomy, AI, and battery technology,” Barra said.",
+     "“We’ve invested $100 billion since 2020 in our people, products, and technology, and now we’re aligning our leadership to seize what’s next.” GM’s investments fund battery cell development, the broadest EV lineup in America, and our next-generation electrical and compute architecture that will power intelligent in-cabin experiences and autonomous driving technology."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-432602",
+   "form": "8-K",
+   "filed": "2026-10-27",
+   "items": "3.01,5.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526432602/d53522dex991.htm",
+   "title": "Release: Tuesday, October 27, 2026, at 6:30 a.m. ET",
+   "excerpt": "EX-99.1\n3\nd53522dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNews\nFor\nRelease: Tuesday, October 27, 2026, at 6:30 a.m. ET\nGM Announces transfer of stock exchange listing to Nasdaq\nDETROIT, October 27, 2026 – General Motors (NYSE: GM) today announced that it will transfer the listing of its common stock, par value $0.01 per\nshare (the “Common Stock”), to the Nasdaq Global Select Market (“Nasdaq”) from the New York Stock Exchange (“NYSE”). The Common Stock is expected to continue to be listed under the NYSE ticker symbol\n“GM” through market close on November 16, 2026. The company expects to begin trading as a Nasdaq-listed company on November 17, 2026. Following the transfer to Nasdaq, the Common Stock will continue to trade under the symbol\n“GM.”\n“GM’s customer-focused, technology-driven strategy is creating value for our stockholders, making Nasdaq a natural home for\nour listing as we grow,” said Paul Jacobson, GM Executive Vice President and Chief Financial Officer. “We’re grateful for our long-standing partnership with the New York Stock Exchange and its remarkable legacy.”\nA Nasdaq listing provides eligibility for potential inclusion in the Nasdaq-100 Index &reg; . No action is\nrequired by existing stockholders with respect to the transfer of the company’s listing.\nGeneral Motors (NYSE: GM) is driving the future of\ntransportation, leveraging advanced technology to build safer, smarter, and lower emission cars, trucks, and SUVs. GM’s Buick, Cadillac, Chevrolet, and GMC brands offer a broad portfolio of innovative gasoline-powered vehicles and the\nindustry’s widest range of EVs, as we move to an all-electric future. Learn more at GM.com.\n###\nCONTACTS:\nJim Cain\nGM Communications\n313-407-2843\njames.cain@chevrolet.com\nAshish Kohli, CFA\nGM Investor Relations\n847-964-3459\nashish.kohli@gm.com\nCautionary Note on Forward-Looking Statements : This press release and related comments by management may\ninclude “forward-looking statements” within the meaning of the U.S. federal securities laws. Forward-looking statements are any statements other than statements of historical fact and represent our current judgment about possible future\nevents. In making these statements, we rely upon assumptions and analysis based on our experience and perception of historical trends, current conditions, and expected future developments, as well as other factors we consider appropriate under the\ncircumstances. We believe these judgments are reasonable, but these statements are not guarantees of any future events or financial results, and our\n1\nactual results may differ materially due to a variety of factors, many of which are described in our most recent Annual Report on Form 10-K and our other\nfilings with the U.S. Securities and Exchange Commission. We caution readers not to place undue reliance on forward-looking statements. Forward-looking statements speak only as of the date they are made, and we undertake no obligation to update\npublicly or otherwise revise any forward-looking statements, whether as a result of new information, future events, or other factors that affect the subject of these statements, except where we are expressly required to do so by law.\n2",
+   "signals": {
+    "deal": [
+     "“We’re grateful for our long-standing partnership with the New York Stock Exchange and its remarkable legacy.” A Nasdaq listing provides eligibility for potential inclusion in the Nasdaq-100 Index &reg; ."
+    ]
+   }
+  },
+  {
+   "adsh": "0001467858-26-000056",
+   "form": "8-K",
+   "filed": "2026-10-20",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000056/gm-20261020.htm",
+   "title": "Pursuant to Section 13 or 15(d) of",
+   "excerpt": "gm-20261020\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n___________________\nFORM 8-K\n___________________\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of\nthe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): October 20, 2026\n___________________\nGENERAL MOTORS COMPANY\n(Exact name of registrant as specified in its charter)\n__________________\nDelaware\n001-34960\n27-0756180\n(State or other jurisdiction of incorporation)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n1240 Woodward Avenue Detroit, Michigan 48265\n(Address of principal executive offices) (Zip Code)\n( 313 ) 667-1500\n(Registrant's telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report)\n__________________\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, $0.01 par value GM New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nITEM 2.02 Results of Operations and Financial Condition\nOn October 20, 2026, General Motors Company (GM) issued a news release and supplemental materials on the subject of its 2026 third quarter consolidated earnings. The news release and supplemental materials are attached as Exhibit 99.1.\nCharts furnished to securities analysts in connection with GM's 2026 third quarter consolidated earnings release are available on GM's website at www.gm.com/investors/earnings-releases.html.\nThe information in this Item 2.02 and Exhibit 99.1 shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liability of that section, and shall not be incorporated by reference into any registration statement or other document filed under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in that filing.\nITEM 9.01 Financial Statements and Exhibits\nEXHIBIT\nExhibit Description\nExhibit 99.1 News Release and Financial Highlights Dated October 20, 2026\nExhibit 104 Cover Page Interactive Data File (embedded within the Inline XBRL document)\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nGENERAL MOTORS COMPANY (Registrant)\nBy: /s/ CHRISTOPHER T. HATTO\nDate: October 20, 2026 Christopher T. Hatto, Vice President, Global Business Solutions and Chief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-344698",
+   "form": "8-K",
+   "filed": "2026-08-11",
+   "items": "1.01,2.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526344698/d145571d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): August 7, 2026\nGENERAL MOTORS COMPANY\n(Exact name of registrant as specified in its charter)\nDelaware\n001-34960\n27-0756180\n(State or other jurisdiction\nof incorporation)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n1240 Woodward Avenue\nDetroit , Michigan\n48265\n(Address of principal executive offices)\n(Zip Code)\n(313) 667-1500\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading\nSymbol(s)\nName of each exchange\non which registered\nCommon Stock, $0.01 par value\nGM\nNew York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01.\nEntry into a Material Definitive Agreement.\nOn August 7, 2026, General Motors Company (the “Company”) and General Motors LLC (the “Coordinator”), a wholly owned subsidiary of the Company, entered into a Master IPU Agreement (the “IPU Agreement”) with Procura Auto Parts LLC (the “Paying Agent”), pursuant to which the Company will issue irrevocable payment undertakings (“IPUs”) to the Paying Agent in exchange for the Paying Agent advancing funds to certain suppliers (“Suppliers”) of the Company in exchange for the Suppliers acquiring and holding inventory on behalf of the Company (the “Program”). The purpose of the Program is to secure supply of certain critical inventory for the production of retail and fleet vehicles in the event of supply chain disruptions that may arise for various reasons, including extreme weather, natural disasters, cyberattacks in our supply chain, excessive demand, and other similar events. Under the Program, the Suppliers that receive such funds will acquire and hold the inventory until it is needed by the Company to produce vehicles (the “Inventory”). The Paying Agent will obtain funding for the Program from a syndicate of banks, including JPMorgan Chase Bank, N.A. and Banco Santander, S.A., which will be supported by the Company’s IPUs. The Coordinator will facilitate the administration of the Program on behalf of the Company. The Paying Agent will also perform various tracking and reporting activities related to the acquired Inventory.\nThe Company, or the Coordinator acting on its behalf, will make payments on the IPUs following consumption of the applicable Inventory by the Company or its affiliates and, in any event, no later than August 6, 2029. The Program provides for a maximum aggregate outstanding face amount of IPUs of $4.5 billion at any time (the “Facility Limit”). The Program provides for a twelve-month funding period (the “Availability Period”) commencing on August 7, 2026, during which IPUs may be issued by the Company.\nInterest will accrue on outstanding IPUs at a rate equal to the Secured Overnight Financing Rate plus 1.55% per annum, payable monthly in arrears. Additionally, the Company will pay a ticking fee of 0.25% per annum on the daily average unutilized portion of the Facility Limit during the Availability Period.\nThe IPU Agreement contains customary representations and warranties, covenants, and events of default for a program of this type. Events of default include, among others, payment defaults, breaches of representations and warranties or covenants, insolvency events, and cross-defaults to the Company’s other material indebtedness. Upon an event of default, all outstanding IPUs may be accelerated and become immediately due and payable.\nThe foregoing description does not constitute a complete summary of the Program and the IPU Agreement and is qualified in its entirety by reference to the full text of the IPU Agreement, a copy of which is filed herewith as Exhibit 10.1 and incorporated herein by reference.\nItem 2.03.\nCreation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.\nThe information set forth under Item 1.01 of this Current Report on Form 8-K is incorporated by reference into this Item 2.03.\nItem 8.01.\nOther Events.\nThe Company will account for the Program as a product financing arrangement whereby the prepayments made to Suppliers will be reflected as an asset of the Company and each IPU will be reflected as unsecured debt. The payments made by the Paying Agent on behalf of the Company will be reflected as an operating cash outflow, offset by a corresponding financing cash inflow in the Company’s Consolidated Statements of Cash Flows as if the Company had made the payment to the Suppliers itself. The payment made by the Paying Agent will be excluded from Adjusted Automotive Free Cash Flow until the Inventory is purchased by the Company.\nItem 9.01.\nFinancial Statements and Exhibits.\nEXHIBIT\nExhibit\nDescription\nExhibit 10.1*\nMast",
+   "signals": {
+    "deal": [
+     "Under the Program, the Suppliers that receive such funds will acquire and hold the inventory until it is needed by the Company to produce vehicles (the “Inventory”).",
+     "The Paying Agent will also perform various tracking and reporting activities related to the acquired Inventory."
+    ]
+   }
+  },
+  {
+   "adsh": "0001467858-26-000049",
+   "form": "8-K",
+   "filed": "2026-07-21",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000049/gm-20260721.htm",
+   "title": "Pursuant to Section 13 or 15(d) of",
+   "excerpt": "gm-20260721\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n___________________\nFORM 8-K\n___________________\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of\nthe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): July 21, 2026\n___________________\nGENERAL MOTORS COMPANY\n(Exact name of registrant as specified in its charter)\n__________________\nDelaware\n001-34960\n27-0756180\n(State or other jurisdiction of incorporation)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n1240 Woodward Avenue Detroit, Michigan 48265\n(Address of principal executive offices) (Zip Code)\n( 313 ) 667-1500\n(Registrant's telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report)\n__________________\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, $0.01 par value GM New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nITEM 2.02 Results of Operations and Financial Condition\nOn July 21, 2026, General Motors Company (GM) issued a news release and supplemental materials on the subject of its 2026 second quarter consolidated earnings. The news release and supplemental materials are attached as Exhibit 99.1.\nCharts furnished to securities analysts in connection with GM's 2026 second quarter consolidated earnings release are available on GM's website at www.gm.com/investors/earnings-releases.html.\nThe information in this Item 2.02 and Exhibit 99.1 shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liability of that section, and shall not be incorporated by reference into any registration statement or other document filed under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in that filing.\nITEM 9.01 Financial Statements and Exhibits\nEXHIBIT\nExhibit Description\nExhibit 99.1 News Release and Financial Highlights Dated July 21, 2026\nExhibit 104 Cover Page Interactive Data File (embedded within the Inline XBRL document)\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nGENERAL MOTORS COMPANY (Registrant)\nBy: /s/ CHRISTOPHER T. HATTO\nDate: July 21, 2026 Christopher T. Hatto, Vice President, Global Business Solutions and Chief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001467858-26-000033",
+   "form": "8-K",
+   "filed": "2026-04-28",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000033/gm-20260428.htm",
+   "title": "Pursuant to Section 13 or 15(d) of",
+   "excerpt": "gm-20260428\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n___________________\nFORM 8-K\n___________________\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of\nthe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): April 28, 2026\n___________________\nGENERAL MOTORS COMPANY\n(Exact name of registrant as specified in its charter)\n__________________\nDelaware\n001-34960\n27-0756180\n(State or other jurisdiction of incorporation)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n1240 Woodward Avenue Detroit, Michigan 48265\n(Address of principal executive offices) (Zip Code)\n( 313 ) 667-1500\n(Registrant's telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report)\n__________________\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, $0.01 par value GM New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nITEM 2.02 Results of Operations and Financial Condition\nOn April 28, 2026, General Motors Company (GM) issued a news release and supplemental materials on the subject of its 2026 first quarter consolidated earnings. The news release and supplemental materials are attached as Exhibit 99.1.\nCharts furnished to securities analysts in connection with GM's 2026 first quarter consolidated earnings release are available on GM's website at www.gm.com/investors/earnings-releases.html.\nThe information in this Item 2.02 and Exhibit 99.1 shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liability of that section, and shall not be incorporated by reference into any registration statement or other document filed under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in that filing.\nITEM 9.01 Financial Statements and Exhibits\nEXHIBIT\nExhibit Description\nExhibit 99.1 News Release and Financial Highlights Dated April 28, 2026\nExhibit 104 Cover Page Interactive Data File (embedded within the Inline XBRL document)\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nGENERAL MOTORS COMPANY (Registrant)\nBy: /s/ CHRISTOPHER T. HATTO\nDate: April 28, 2026 Christopher T. Hatto, Vice President, Global Business Solutions and Chief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-119684",
+   "form": "8-K",
+   "filed": "2026-03-23",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526119684/d114837d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d) of",
+   "excerpt": "8-K\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of\nthe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): March 23, 2026\nGENERAL MOTORS COMPANY\n(Exact name of registrant as specified in its charter)\nDelaware\n001-34960\n27-0756180\n(State or other jurisdiction of incorporation)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n1240 Woodward Avenue , Detroit , Michigan\n48265\n(Address of principal executive offices)\n(Zip Code)\n(313) 667-1500\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading Symbol(s)\nName of each exchange on which registered\nCommon Stock, $0.01 par value\nGM\nNew York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nITEM 1.01 Entry Into a Material Definitive Agreement\nSee Item 2.03 below.\nITEM 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant\nOn March 23, 2026, General Motors Company (“GM”) entered into an Eighth Amended and Restated 364-Day Revolving Credit Agreement with JPMorgan Chase Bank, N.A., as administrative agent, Citibank, N.A., as syndication agent, the other lenders named therein, and General Motors Financial Company, Inc. (the “364-Day Facility”). The 364-Day Facility is unsecured, consists of a 364-day, $2.0 billion facility and matures on March 22, 2027.\nThe 364-Day Facility is available to GM as well as certain of its wholly owned subsidiaries. However, GM has allocated the 364-Day Facility for exclusive use by General Motors Financial Company, Inc. The 364-Day Facility allows for borrowing in U.S. Dollars only. GM has guaranteed the obligations of subsidiary borrowers under the 364-Day Facility.\nInterest rates on obligations under the 364-Day Facility are based on prevailing annual interest rates for Term SOFR loans, Daily Simple SOFR loans or an alternative base rate, each subject to an applicable margin. This applicable margin will be based upon the credit rating assigned to the 364-Day Facility or to senior, unsecured long-term indebtedness of GM.\nThe 364-Day Facility contains representations, warranties and covenants that are typical for this type of facility. These covenants include restrictions on mergers or sales of assets, limitations on the incurrence of indebtedness and requirements for subsidiaries to guarantee the obligations, in each case subject to conditions, exceptions and limitations. The 364-Day Facility also requires that GM maintain at least $4.0 billion in global liquidity and at least $2.0 billion in U.S. liquidity.\nSome of the lenders under the 364-Day Facility, and their affiliates, have various relationships with GM and its subsidiaries involving the provision of financial services, including cash management, investment banking, trust and leasing services, and foreign exchange and other derivative arrangements.\nThe foregoing description does not constitute a complete summary of the 364-Day Facility and is qualified by reference in its entirety to the full text of the 364-Day Facility filed herewith.\nITEM 9.01 Financial Statements and Exhibits\nEXHIBIT\nExhibit\nDescription\nExhibit 10.1†\nEighth Amended and Restated 364-Day Revolving Credit Agreement, dated as of March 23, 2026, among General Motors Company, General Motors Financial Company, Inc., the subsidiary borrowers from time to time parties thereto, the several lenders from time to time parties thereto, JPMorgan Chase Bank, N.A., as administrative agent, and Citibank, N.A., as syndication agent\nExhibit 104\nCover Page Interactive Data File (embedded within the Inline XBRL document)\n†\nPortions of this exhibit have been omitted pursuant to Rule 601(b)(10) of Regulation S-K. The omitted information is not material and would likely cause competitive harm to the registrant if publicly disclosed.\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nGENERAL MOTORS COMPANY (Registrant)\nBy:\n/s/ JOHN S. KIM\nDate: March 23, 2026\nJohn S. Kim\nAssistant Corporate Secretary",
+   "signals": {
+    "deal": [
+     "Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ ITEM 1.01 Entry Into a Material Definitive Agreement See Item 2.03 below.",
+     "These covenants include restrictions on mergers or sales of assets, limitations on the incurrence of indebtedness and requirements for subsidiaries to guarantee the obligations, in each case subject to conditions, exceptions and limitations."
+    ]
+   }
+  },
+  {
+   "adsh": "0001467858-26-000011",
+   "form": "8-K",
+   "filed": "2026-01-27",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000011/gm-20260127.htm",
+   "title": "Pursuant to Section 13 or 15(d) of",
+   "excerpt": "gm-20260127\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n___________________\nFORM 8-K\n___________________\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of\nthe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): January 27, 2026\n___________________\nGENERAL MOTORS COMPANY\n(Exact name of registrant as specified in its charter)\n__________________\nDelaware\n001-34960\n27-0756180\n(State or other jurisdiction of incorporation)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n1240 Woodward Avenue Detroit, Michigan 48265\n(Address of principal executive offices) (Zip Code)\n( 313 ) 667-1500\n(Registrant's telephone number, including area code)\n300 Renaissance Center , Detroit , Michigan 48265\n(Former name or former address, if changed since last report)\n__________________\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, $0.01 par value GM New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nITEM 2.02 Results of Operations and Financial Condition\nOn January 27, 2026, General Motors Company (GM) issued a news release and supplemental materials on the subject of its 2025 fourth quarter and full year consolidated earnings. The news release and supplemental materials are attached as Exhibit 99.1.\nCharts furnished to securities analysts in connection with GM's 2025 fourth quarter and full year consolidated earnings release are available on GM's website at www.gm.com/investors/earnings-releases.html.\nThe information in this Item 2.02 and Exhibit 99.1 shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liability of that section, and shall not be incorporated by reference into any registration statement or other document filed under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in that filing.\nITEM 9.01 Financial Statements and Exhibits\nEXHIBIT\nExhibit Description\nExhibit 99.1 News Release and Financial Highlights Dated January 27, 2026\nExhibit 104 Cover Page Interactive Data File (embedded within the Inline XBRL document)\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nGENERAL MOTORS COMPANY (Registrant)\nBy: /s/ CHRISTOPHER T. HATTO\nDate: January 27, 2026 Christopher T. Hatto, Vice President, Global Business Solutions and Chief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001467858-26-000005",
+   "form": "8-K",
+   "filed": "2026-01-08",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000005/gm-20260108.htm",
+   "title": "Pursuant to Section 13 or 15(d) of",
+   "excerpt": "gm-20260108\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n___________________\nFORM 8-K\n___________________\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of\nthe Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): January 8, 2026 ( January 8, 2026 )\n___________________\nGENERAL MOTORS COMPANY\n(Exact name of registrant as specified in its charter)\n___________________\nDelaware\n001-34960\n27-0756180\n(State or other jurisdiction of incorporation)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n300 Renaissance Center,\nDetroit,\nMichigan\n48265\n-3000\n(Address of principal executive offices)\n(Zip Code)\n( 313 ) 667-1500\n(Registrant's telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report)\n___________________\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant\nunder any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading Symbol(s)\nName of each exchange on which registered\nCommon Stock, $0.01 par value\nGM\nNew York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of\n1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging\ngrowth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for\ncomplying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 8.01. Other Events.\nFor the past several years, the global automotive industry and General Motors Company (the Company, we, our or\nGM) have been investing significant capital to develop electric vehicles (EVs) to meet increasingly stringent fuel\neconomy and emissions regulations in the United States and growing customer demand. Our strategy in North\nAmerica has been focused on delivering exceptional vehicles quickly and cost effectively. To realize economies of\nscale, GM added EV production to existing assembly plants and developed a dedicated EV architecture and\npropulsion strategy. These initiatives helped the Company become the #2 seller of EVs in North America beginning\nin the second half of 2024 on the strength of our broad portfolio of award-winning electric SUVs, trucks and luxury\nvehicles.\nWith the termination of certain consumer tax incentives and the reduction in the stringency of emissions regulations,\nindustry-wide consumer demand for EVs in North America began to slow in 2025. As a result, GM proactively\nreduced EV capacity, including by pivoting the Company’s assembly plant in Orion, MI from EV production to the\nproduction of full-size SUVs and full-size pickups powered by internal combustion engines, where we believe we\nhave unmet demand, and we proactively reduced battery cell capacity, including by selling our interest in Ultium\nCells LLC’s Lansing, MI facility to LG Energy Solution.\nIn October 2025, GM announced a broader reassessment of its EV capacity and manufacturing footprint to align\nwith expected consumer demand and U.S. Government policy changes and recorded charges of $1.6 billion in GM\nNorth America (GMNA) in the three months ended September 30, 2025. Our review of EV capacity and\ninvestments continued throughout the fourth quarter and, as a result, we expect to record charges of approximately\n$6.0 billion in the three months ended December 31, 2025, primarily in GMNA. These charges include non-cash\nimpairments and other non-cash charges of approximately $1.8 billion as well as supplier commercial settlements,\ncontract cancellation fees, and other charges of approximately $4.2 billion, which will have a cash impact when\npaid. We expect to recognize additional material cash and non-cash charges in 2026 related to continued commercial\nnegotiations with our supply base, which we believe will be significantly less than the EV-related charges incurred\nin 2025. In addition, proposed regulatory changes to the greenhouse gas emission standards could result in an\nimpairment of our emissions credits, similar to the previous impairment we recognized related to our CAFE credits.\nSuch charges may adversely affect our results of operations and cash flows in the period in which they are\nrecognized. As previously disclosed, our strategic realignment of EV capacity does not impact today’s retail\nportfolio of Chevrolet, GMC, and Cadillac EVs in production, and we plan to continue to make these models\navailable to consumers.\nWe also expect to record additional non-EV related charges of approximately $1.1 billion for the three months ended\nDecember 31, 2025 that will have an approximately $0.5 billion cash impact when paid. These charges mainly relate\nto (i) the previously announced restructuring of our China joint venture, SAIC General Motors Corporate Limited\n(SGM), primarily related to our proportionate share of supplier claims, and (ii) an additional legal accrual. The EV-\nrelated charges, the China restructuring charges, the legal accrual and certain other insignificant charges expected to\nbe recognized in the three months ended December 31, 2025 will be reflected as adjustments in our non-GAAP\nfinancial measures. Refer to the “Non-GAAP Measures” section in our 2025 Form 10-K for additional information.\nCautionary Note on Forward Looking Statements\nThis Current Report on Form 8-K and the other reports ",
+   "signals": {
+    "direction": [
+     "Our review of EV capacity and investments continued throughout the fourth quarter and, as a result, we expect to record charges of approximately $6.0 billion in the three months ended December 31, 2025, primarily in GMNA.",
+     "We expect to recognize additional material cash and non-cash charges in 2026 related to continued commercial negotiations with our supply base, which we believe will be significantly less than the EV-related charges incurred in 2025.",
+     "As previously disclosed, our strategic realignment of EV capacity does not impact today’s retail portfolio of Chevrolet, GMC, and Cadillac EVs in production, and we plan to continue to make these models available to consumers."
+    ],
+    "deal": [
+     "These charges mainly relate to (i) the previously announced restructuring of our China joint venture, SAIC General Motors Corporate Limited (SGM), primarily related to our proportionate share of supplier claims, and (ii) an additional legal accrual."
+    ]
+   }
+  }
+ ]
+}

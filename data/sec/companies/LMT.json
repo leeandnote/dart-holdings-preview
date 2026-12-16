@@ -1,0 +1,3152 @@
+{
+ "ticker": "LMT",
+ "cik": 936468,
+ "name": "LOCKHEED MARTIN CORP",
+ "sic": "Guided Missiles & Space Vehicles & Parts",
+ "country": "MD",
+ "links": [
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "role": "peer"
+  },
+  {
+   "code": "047810",
+   "name": "한국항공우주",
+   "role": "peer"
+  }
+ ],
+ "filingsUpdated": "2026-12-16",
+ "filings": [
+  {
+   "form": "4",
+   "filed": "2026-12-08",
+   "period": "2026-12-04",
+   "adsh": "0001225208-26-009522",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826009522/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-12-08",
+   "period": "2026-12-04",
+   "adsh": "0001225208-26-009521",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826009521/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-12-08",
+   "period": "2026-12-04",
+   "adsh": "0001225208-26-009520",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826009520/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-12-08",
+   "period": "2026-12-04",
+   "adsh": "0001225208-26-009519",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826009519/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-12-08",
+   "period": "2026-12-04",
+   "adsh": "0001225208-26-009518",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826009518/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-27",
+   "period": "2026-10-23",
+   "adsh": "0001225208-26-008538",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826008538/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-27",
+   "period": "2026-10-23",
+   "adsh": "0001225208-26-008537",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826008537/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-10-22",
+   "period": "2026-09-27",
+   "adsh": "0001628280-26-066928",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-22",
+   "period": "2026-10-22",
+   "adsh": "0001628280-26-066780",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066780/lmt-20261022.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-01",
+   "period": "2026-09-30",
+   "adsh": "0001225208-26-008067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826008067/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-01",
+   "period": "2026-09-30",
+   "adsh": "0001225208-26-008066",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826008066/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-28",
+   "period": "2026-08-24",
+   "adsh": "0001193125-26-371750",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000119312526371750/d177255d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-17",
+   "period": "2026-08-13",
+   "adsh": "0001225208-26-007142",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826007142/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-13",
+   "period": "2026-08-11",
+   "adsh": "0001225208-26-007101",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826007101/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-04",
+   "period": "2026-07-31",
+   "adsh": "0001225208-26-006930",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826006930/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-07-23",
+   "period": "2026-06-28",
+   "adsh": "0001628280-26-049411",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026049411/lmt-20260628.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-23",
+   "period": "2026-07-23",
+   "adsh": "0001628280-26-049277",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026049277/lmt-20260723.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-02",
+   "period": "2026-06-30",
+   "adsh": "0001225208-26-006399",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826006399/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-02",
+   "period": "2026-06-30",
+   "adsh": "0001225208-26-006398",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826006398/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-15",
+   "period": "2026-06-11",
+   "adsh": "0001225208-26-006049",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826006049/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-13",
+   "period": "2026-05-12",
+   "adsh": "0000936468-26-000011",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000011/lmt-20260512.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-04-23",
+   "period": "2026-03-29",
+   "adsh": "0001628280-26-026836",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026026836/lmt-20260329.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-23",
+   "period": "2026-04-23",
+   "adsh": "0001628280-26-026683",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026026683/lmt-20260423.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-06",
+   "period": "2026-04-01",
+   "adsh": "0001225208-26-004406",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826004406/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-02",
+   "period": "2026-03-31",
+   "adsh": "0001225208-26-004198",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826004198/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-02",
+   "period": "2026-03-31",
+   "adsh": "0001225208-26-004197",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826004197/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-02",
+   "period": "2026-03-31",
+   "adsh": "0001225208-26-004196",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826004196/xslF345X06/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-13",
+   "period": "2026-03-11",
+   "adsh": "0001225208-26-003644",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826003644/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001225208-26-002774",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002774/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001225208-26-002773",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002773/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001225208-26-002772",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002772/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001225208-26-002771",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002771/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001225208-26-002770",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002770/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001225208-26-002769",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002769/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001225208-26-002768",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002768/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001225208-26-002767",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002767/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-27",
+   "adsh": "0001225208-26-002766",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002766/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-22",
+   "adsh": "0001225208-26-002584",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002584/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-22",
+   "adsh": "0001225208-26-002583",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002583/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-22",
+   "adsh": "0001225208-26-002582",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002582/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-22",
+   "adsh": "0001225208-26-002581",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002581/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-22",
+   "adsh": "0001225208-26-002580",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002580/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-22",
+   "adsh": "0001225208-26-002579",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002579/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-22",
+   "adsh": "0001225208-26-002578",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002578/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-22",
+   "adsh": "0001225208-26-002577",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002577/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-22",
+   "adsh": "0001225208-26-002576",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002576/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001225208-26-002084",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002084/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001225208-26-002083",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002083/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001225208-26-002082",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002082/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001225208-26-002085",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002085/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001225208-26-002081",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002081/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001225208-26-002080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002080/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001225208-26-002079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002079/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001225208-26-002078",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002078/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001225208-26-002077",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826002077/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-01-29",
+   "period": "2025-12-31",
+   "adsh": "0001628280-26-004195",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-29",
+   "period": "2026-01-29",
+   "adsh": "0001628280-26-003970",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026003970/lmt-20260129.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001225208-26-000145",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826000145/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001225208-26-000144",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826000144/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-12-18",
+   "period": "2025-12-18",
+   "adsh": "0000936468-25-000057",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000057/lmt-20251218.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-09",
+   "period": "2025-12-05",
+   "adsh": "0001225208-25-009812",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825009812/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-09",
+   "period": "2025-12-05",
+   "adsh": "0001225208-25-009811",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825009811/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-09",
+   "period": "2025-12-05",
+   "adsh": "0001225208-25-009810",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825009810/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-09",
+   "period": "2025-12-05",
+   "adsh": "0001225208-25-009809",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825009809/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-09",
+   "period": "2025-12-05",
+   "adsh": "0001225208-25-009808",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825009808/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-12-09",
+   "period": "2025-12-05",
+   "adsh": "0001193125-25-312904",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000119312525312904/d28654d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-28",
+   "period": "2025-10-24",
+   "adsh": "0001225208-25-008753",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825008753/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-27",
+   "period": "2025-10-23",
+   "adsh": "0001225208-25-008746",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825008746/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-10-21",
+   "period": "2025-09-28",
+   "adsh": "0001628280-25-045693",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828025045693/lmt-20250928.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-21",
+   "period": "2025-10-21",
+   "adsh": "0001628280-25-045582",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828025045582/lmt-20251021.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-09-30",
+   "adsh": "0001225208-25-008226",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825008226/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-09-30",
+   "adsh": "0001225208-25-008225",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825008225/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-29",
+   "period": "2025-08-28",
+   "adsh": "0001193125-25-192837",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000119312525192837/d14459d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-28",
+   "period": "2025-07-28",
+   "adsh": "0000936468-25-000050",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000050/lmt-20250728.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-07-22",
+   "period": "2025-06-29",
+   "adsh": "0001628280-25-035565",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828025035565/lmt-20250629.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-22",
+   "period": "2025-07-22",
+   "adsh": "0001628280-25-035502",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828025035502/lmt-20250722.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-02",
+   "period": "2025-06-30",
+   "adsh": "0001225208-25-006423",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825006423/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-02",
+   "period": "2025-06-30",
+   "adsh": "0001225208-25-006422",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825006422/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-09",
+   "period": "2025-05-09",
+   "adsh": "0000936468-25-000038",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000038/lmt-20250509.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-04-22",
+   "period": "2025-03-30",
+   "adsh": "0000936468-25-000035",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000035/lmt-20250330.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-22",
+   "period": "2025-04-22",
+   "adsh": "0000936468-25-000031",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000031/lmt-20250422.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-17",
+   "period": "2025-04-16",
+   "adsh": "0000936468-25-000026",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000026/lmt-20250416.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-02",
+   "period": "2025-03-31",
+   "adsh": "0001225208-25-003941",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825003941/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-02",
+   "period": "2025-03-31",
+   "adsh": "0001225208-25-003940",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825003940/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002638",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002638/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002637",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002637/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002636",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002636/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002635",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002635/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002634",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002634/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002633",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002633/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002632",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002632/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002631",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002631/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002630",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002630/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001225208-25-002629",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002629/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-23",
+   "adsh": "0001225208-25-002429",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002429/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-23",
+   "adsh": "0001225208-25-002428",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002428/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-23",
+   "adsh": "0001225208-25-002427",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002427/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-23",
+   "adsh": "0001225208-25-002426",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002426/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-23",
+   "adsh": "0001225208-25-002425",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002425/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-23",
+   "adsh": "0001225208-25-002424",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002424/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-23",
+   "adsh": "0001225208-25-002423",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002423/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-23",
+   "adsh": "0001225208-25-002422",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002422/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002026",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002026/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002025/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002024/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002023/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002022",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002022/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002021/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002020/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002019/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002018/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-14",
+   "adsh": "0001225208-25-002017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825002017/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-01-28",
+   "period": "2024-12-31",
+   "adsh": "0000936468-25-000009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000009/lmt-20241231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-28",
+   "period": "2025-01-28",
+   "adsh": "0000936468-25-000006",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000006/lmt-20250128.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001225208-25-000159",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825000159/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0001225208-25-000158",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520825000158/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-11",
+   "period": "2024-12-11",
+   "adsh": "0000936468-24-000120",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000120/lmt-20241211.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-11",
+   "period": "2024-12-11",
+   "adsh": "0000936468-24-000118",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000118/lmt-20241211.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-10",
+   "period": "2024-12-06",
+   "adsh": "0001225208-24-010693",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824010693/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-10",
+   "period": "2024-12-06",
+   "adsh": "0001225208-24-010692",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824010692/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-10",
+   "period": "2024-12-06",
+   "adsh": "0001225208-24-010691",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824010691/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-10",
+   "period": "2024-12-06",
+   "adsh": "0001225208-24-010690",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824010690/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-10",
+   "period": "2024-12-06",
+   "adsh": "0001225208-24-010689",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824010689/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-13",
+   "period": "2024-11-13",
+   "adsh": "0000936468-24-000112",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000112/lmt-20241113.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-01",
+   "period": "2024-10-30",
+   "adsh": "0001062993-24-018212",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000106299324018212/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-28",
+   "period": "2024-10-24",
+   "adsh": "0001225208-24-009531",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824009531/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-10-22",
+   "period": "2024-09-29",
+   "adsh": "0000936468-24-000110",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000110/lmt-20240929.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-22",
+   "period": "2024-10-22",
+   "adsh": "0000936468-24-000107",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000107/lmt-20241022.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0001225208-24-009037",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824009037/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0001225208-24-009036",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824009036/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-27",
+   "period": "2024-08-23",
+   "adsh": "0000936468-24-000101",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000101/lmt-20240823.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-05",
+   "period": "2024-08-01",
+   "adsh": "0001225208-24-007828",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824007828/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-25",
+   "period": "2024-07-24",
+   "adsh": "0001225208-24-007579",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824007579/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-07-23",
+   "period": "2024-06-30",
+   "adsh": "0000936468-24-000095",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000095/lmt-20240630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-23",
+   "period": "2024-07-23",
+   "adsh": "0000936468-24-000093",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000093/lmt-20240723.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-19",
+   "period": "2024-07-19",
+   "adsh": "0000936468-24-000088",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000088/lmt-20240719.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-28",
+   "adsh": "0001225208-24-007243",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824007243/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-28",
+   "adsh": "0001225208-24-007242",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824007242/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-06-05",
+   "period": "2024-06-03",
+   "adsh": "0001225208-24-006639",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824006639/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-24",
+   "period": "2024-05-21",
+   "adsh": "0000936468-24-000066",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000066/lmt-20240521.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-22",
+   "period": "2024-05-21",
+   "adsh": "0000936468-24-000064",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000064/lmt-20240521.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-03",
+   "period": "2024-05-02",
+   "adsh": "0000936468-24-000058",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000058/lmt-20240502.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-29",
+   "period": "2024-04-25",
+   "adsh": "0001225208-24-005373",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824005373/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-04-23",
+   "period": "2024-03-31",
+   "adsh": "0000936468-24-000052",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000052/lmt-20240331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-23",
+   "period": "2024-04-23",
+   "adsh": "0000936468-24-000050",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000050/lmt-20240423.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-03",
+   "period": "2024-04-01",
+   "adsh": "0001225208-24-004933",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824004933/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-03",
+   "period": "2024-04-01",
+   "adsh": "0001225208-24-004932",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824004932/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-28",
+   "adsh": "0001225208-24-004846",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824004846/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-28",
+   "adsh": "0001225208-24-004845",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824004845/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001225208-24-003892",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003892/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001225208-24-003891",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003891/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001225208-24-003890",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003890/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-06",
+   "adsh": "0001225208-24-003889",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003889/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-05",
+   "period": "2024-03-01",
+   "adsh": "0001225208-24-003718",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003718/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-27",
+   "period": "2024-02-25",
+   "adsh": "0001225208-24-003167",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003167/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-27",
+   "period": "2024-02-25",
+   "adsh": "0001225208-24-003166",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003166/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-27",
+   "period": "2024-02-25",
+   "adsh": "0001225208-24-003164",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003164/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-27",
+   "period": "2024-02-25",
+   "adsh": "0001225208-24-003163",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003163/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-27",
+   "period": "2024-02-25",
+   "adsh": "0001225208-24-003165",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003165/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-27",
+   "period": "2024-02-25",
+   "adsh": "0001225208-24-003162",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003162/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-27",
+   "period": "2024-02-25",
+   "adsh": "0001225208-24-003161",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003161/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-27",
+   "period": "2024-02-25",
+   "adsh": "0001225208-24-003160",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824003160/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002993",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002993/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002991",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002991/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002992",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002992/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002989",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002989/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002990",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002990/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002988",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002988/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002987",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002987/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002985",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002985/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002986",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002986/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001225208-24-002984",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002984/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002554",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002554/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002553",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002553/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002552",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002552/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002556",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002556/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002555",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002555/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002551",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002551/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002550",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002550/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002549",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002549/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002548",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002548/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002547",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002547/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002546",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002546/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0001225208-24-002545",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824002545/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-01-29",
+   "period": "2024-01-29",
+   "adsh": "0000936468-24-000015",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000015/lmt-20240129.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2024-01-23",
+   "period": "2023-12-31",
+   "adsh": "0000936468-24-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000010/lmt-20231231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-01-23",
+   "period": "2024-01-23",
+   "adsh": "0000936468-24-000006",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646824000006/lmt-20240123.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-29",
+   "adsh": "0001225208-24-000182",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824000182/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-29",
+   "adsh": "0001225208-24-000181",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824000181/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-29",
+   "adsh": "0001225208-24-000180",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520824000180/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-12",
+   "period": "2023-12-08",
+   "adsh": "0001225208-23-011032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520823011032/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-12",
+   "period": "2023-12-08",
+   "adsh": "0001225208-23-011031",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520823011031/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-12",
+   "period": "2023-12-08",
+   "adsh": "0001225208-23-011030",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520823011030/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-12",
+   "period": "2023-12-08",
+   "adsh": "0001225208-23-011029",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520823011029/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-12",
+   "period": "2023-12-08",
+   "adsh": "0001225208-23-011028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520823011028/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-10-17",
+   "period": "2023-09-24",
+   "adsh": "0000936468-23-000123",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646823000123/lmt-20230924.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-10-17",
+   "period": "2023-10-17",
+   "adsh": "0000936468-23-000121",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646823000121/lmt-20231017.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-29",
+   "adsh": "0001225208-23-009180",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520823009180/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-29",
+   "adsh": "0001225208-23-009179",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520823009179/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-29",
+   "adsh": "0001225208-23-009178",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520823009178/xslF345X05/doc4.xml"
+  }
+ ],
+ "financialsUpdated": "2026-12-16",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-28",
+     "val": 16258000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-20"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-27",
+     "val": 33287000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-19"
+    },
+    {
+     "start": "2021-03-29",
+     "end": "2021-06-27",
+     "val": 17029000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-19"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-26",
+     "val": 49315000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-18"
+    },
+    {
+     "start": "2021-06-28",
+     "end": "2021-09-26",
+     "val": 16028000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-18"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 67044000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-23"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-27",
+     "val": 14964000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-18"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-26",
+     "val": 30410000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-19"
+    },
+    {
+     "start": "2022-03-28",
+     "end": "2022-06-26",
+     "val": 15446000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-19"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-25",
+     "val": 46993000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-17"
+    },
+    {
+     "start": "2022-06-27",
+     "end": "2022-09-25",
+     "val": 16583000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-17"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 65984000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-26",
+     "val": 15126000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-25",
+     "val": 31819000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-03-27",
+     "end": "2023-06-25",
+     "val": 16693000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-24",
+     "val": 48697000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-06-26",
+     "end": "2023-09-24",
+     "val": 16878000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 67571000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 17195000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 35317000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 18122000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-29",
+     "val": 52421000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-29",
+     "val": 17104000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 71043000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-30",
+     "val": 17963000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-23"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-29",
+     "val": 36118000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2025-03-31",
+     "end": "2025-06-29",
+     "val": 18155000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-28",
+     "val": 54727000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2025-06-30",
+     "end": "2025-09-28",
+     "val": 18609000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 75048000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-29",
+     "val": 18021000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-23"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-28",
+     "val": 38084000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2026-03-30",
+     "end": "2026-06-28",
+     "val": 20063000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-27",
+     "val": 58795000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2026-06-29",
+     "end": "2026-09-27",
+     "val": 20711000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-28",
+     "val": 2182000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-20"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-27",
+     "val": 4374000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-19"
+    },
+    {
+     "start": "2021-03-29",
+     "end": "2021-06-27",
+     "val": 2192000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-19"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-26",
+     "val": 6668000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-18"
+    },
+    {
+     "start": "2021-06-28",
+     "end": "2021-09-26",
+     "val": 2294000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-18"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 9123000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-23"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-27",
+     "val": 1933000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-18"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-26",
+     "val": 3896000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-19"
+    },
+    {
+     "start": "2022-03-28",
+     "end": "2022-06-26",
+     "val": 1963000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-19"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-25",
+     "val": 6055000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-17"
+    },
+    {
+     "start": "2022-06-27",
+     "end": "2022-09-25",
+     "val": 2159000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-17"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 8348000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-26",
+     "val": 2037000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-25",
+     "val": 4172000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-03-27",
+     "end": "2023-06-25",
+     "val": 2135000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-24",
+     "val": 6214000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-06-26",
+     "end": "2023-09-24",
+     "val": 2042000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 8507000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 2029000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 4177000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 2148000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-29",
+     "val": 6317000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-29",
+     "val": 2140000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 7013000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-30",
+     "val": 2372000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-23"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-29",
+     "val": 3120000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2025-03-31",
+     "end": "2025-06-29",
+     "val": 748000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-28",
+     "val": 5400000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2025-06-30",
+     "end": "2025-09-28",
+     "val": 2280000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 7731000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-29",
+     "val": 2063000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-23"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-28",
+     "val": 4542000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2026-03-30",
+     "end": "2026-06-28",
+     "val": 2479000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-27",
+     "val": 6985000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2026-06-29",
+     "end": "2026-09-27",
+     "val": 2443000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    }
+   ]
+  },
+  "pretaxIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-28",
+     "val": 2211000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-20"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-27",
+     "val": 4381000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-19"
+    },
+    {
+     "start": "2021-03-29",
+     "end": "2021-06-27",
+     "val": 2170000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-19"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-26",
+     "val": 5060000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-18"
+    },
+    {
+     "start": "2021-06-28",
+     "end": "2021-09-26",
+     "val": 679000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-18"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 7550000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-23"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-27",
+     "val": 2061000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-18"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-26",
+     "val": 2391000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-19"
+    },
+    {
+     "start": "2022-03-28",
+     "end": "2022-06-26",
+     "val": 330000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-19"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-25",
+     "val": 4490000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-17"
+    },
+    {
+     "start": "2022-06-27",
+     "end": "2022-09-25",
+     "val": 2099000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-17"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 6680000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-26",
+     "val": 1994000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-25",
+     "val": 4000000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-03-27",
+     "end": "2023-06-25",
+     "val": 2006000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-24",
+     "val": 5953000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-06-26",
+     "end": "2023-09-24",
+     "val": 1953000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 8098000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 1835000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 3783000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 1948000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-29",
+     "val": 5701000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-29",
+     "val": 1918000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 6220000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-30",
+     "val": 2036000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-23"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-29",
+     "val": 2453000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2025-03-31",
+     "end": "2025-06-29",
+     "val": 417000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-28",
+     "val": 4391000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2025-06-30",
+     "end": "2025-09-28",
+     "val": 1938000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 5922000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-29",
+     "val": 1774000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-23"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-28",
+     "val": 3952000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2026-03-30",
+     "end": "2026-06-28",
+     "val": 2178000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-27",
+     "val": 6124000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2026-06-29",
+     "end": "2026-09-27",
+     "val": 2172000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-28",
+     "val": 1837000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-20"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-27",
+     "val": 3652000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-19"
+    },
+    {
+     "start": "2021-03-29",
+     "end": "2021-06-27",
+     "val": 1815000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-19"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-26",
+     "val": 4266000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-18"
+    },
+    {
+     "start": "2021-06-28",
+     "end": "2021-09-26",
+     "val": 614000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-18"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 6315000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-23"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-27",
+     "val": 1733000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-18"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-26",
+     "val": 2042000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-19"
+    },
+    {
+     "start": "2022-03-28",
+     "end": "2022-06-26",
+     "val": 309000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-19"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-25",
+     "val": 3820000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-17"
+    },
+    {
+     "start": "2022-06-27",
+     "end": "2022-09-25",
+     "val": 1778000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-17"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 5732000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-26",
+     "val": 1689000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-25",
+     "val": 3370000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-03-27",
+     "end": "2023-06-25",
+     "val": 1681000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-24",
+     "val": 5054000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-06-26",
+     "end": "2023-09-24",
+     "val": 1684000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 6920000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 1545000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 3186000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 1641000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-29",
+     "val": 4809000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-29",
+     "val": 1623000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 5336000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-30",
+     "val": 1712000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-23"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-29",
+     "val": 2054000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2025-03-31",
+     "end": "2025-06-29",
+     "val": 342000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-28",
+     "val": 3673000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2025-06-30",
+     "end": "2025-09-28",
+     "val": 1619000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 5017000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-29",
+     "val": 1488000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-23"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-28",
+     "val": 3324000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2026-03-30",
+     "end": "2026-06-28",
+     "val": 1836000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-27",
+     "val": 5169000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    },
+    {
+     "start": "2026-06-29",
+     "end": "2026-09-27",
+     "val": 1845000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    }
+   ]
+  },
+  "acquisitions": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2022-01-25"
+    }
+   ]
+  },
+  "rnd": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 1500000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-23"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 1700000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 1500000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 1600000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 2000000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    }
+   ]
+  },
+  "backlog": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": null,
+     "end": "2021-03-28",
+     "val": 147400000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2021-04-21"
+    },
+    {
+     "start": null,
+     "end": "2021-06-27",
+     "val": 141700000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2021-07-26"
+    },
+    {
+     "start": null,
+     "end": "2021-09-26",
+     "val": 134800000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2021-10-26"
+    },
+    {
+     "start": null,
+     "end": "2021-12-31",
+     "val": 135400000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2022-01-25"
+    },
+    {
+     "start": null,
+     "end": "2022-03-27",
+     "val": 134200000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-20"
+    },
+    {
+     "start": null,
+     "end": "2022-06-26",
+     "val": 134600000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-19"
+    },
+    {
+     "start": null,
+     "end": "2022-09-25",
+     "val": 139700000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-18"
+    },
+    {
+     "start": null,
+     "end": "2022-12-31",
+     "val": 150000000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-01-26"
+    },
+    {
+     "start": null,
+     "end": "2023-03-26",
+     "val": 145100000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-18"
+    },
+    {
+     "start": null,
+     "end": "2023-06-25",
+     "val": 158000000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-19"
+    },
+    {
+     "start": null,
+     "end": "2023-09-24",
+     "val": 156000000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-17"
+    },
+    {
+     "start": null,
+     "end": "2023-12-31",
+     "val": 160600000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-01-23"
+    },
+    {
+     "start": null,
+     "end": "2024-03-31",
+     "val": 159400000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-23"
+    },
+    {
+     "start": null,
+     "end": "2024-06-30",
+     "val": 158300000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-23"
+    },
+    {
+     "start": null,
+     "end": "2024-09-29",
+     "val": 165700000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-22"
+    },
+    {
+     "start": null,
+     "end": "2024-12-31",
+     "val": 176000000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-01-28"
+    },
+    {
+     "start": null,
+     "end": "2025-03-30",
+     "val": 173000000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-22"
+    },
+    {
+     "start": null,
+     "end": "2025-06-29",
+     "val": 166500000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-22"
+    },
+    {
+     "start": null,
+     "end": "2025-09-28",
+     "val": 179100000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-21"
+    },
+    {
+     "start": null,
+     "end": "2025-12-31",
+     "val": 193600000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-01-29"
+    },
+    {
+     "start": null,
+     "end": "2026-03-29",
+     "val": 186400000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-23"
+    },
+    {
+     "start": null,
+     "end": "2026-06-28",
+     "val": 230400000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-23"
+    },
+    {
+     "start": null,
+     "end": "2026-09-27",
+     "val": 292000000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-22"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-16",
+ "events": [
+  {
+   "adsh": "0001628280-26-066780",
+   "form": "8-K",
+   "filed": "2026-10-22",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066780/ex991q32026.htm",
+   "title": "Lockheed Martin Reports Third Quarter 2026 Financial Results",
+   "excerpt": "EX-99.1\n2\nex991q32026.htm\nEX-99.1\nDocument\nExhibit 99.1\nNews Release\nLockheed Martin Reports Third Quarter 2026 Financial Results\n• Sales increased 11% to $20.7 billion\n• Net earnings increased 14% to $1.8 billion, or $7.97 per share\n• Cash from operations of $3.4 billion and free cash flow of $3.0 billion\n• Record backlog of $292.0 billion, including $52.5 billion associated with the multi-year award to produce PAC-3 Missile Segment Enhancement (MSE) interceptors\n• Updates 2026 financial outlook\nBETHESDA, Md., Oct. 22, 2026 – Lockheed Martin Corporation [NYSE: LMT] today reported third quarter 2026 sales of $20.7 billion, compared to $18.6 billion in the third quarter of 2025. Net earnings in the third quarter of 2026 were $1.8 billion, or $7.97 per share, compared to $1.6 billion, or $6.95 per share. Cash from operations was $3.4 billion in the third quarter of 2026, compared to $3.7 billion in the third quarter of 2025. Free cash flow was $3.0 billion in the third quarter of 2026, compared to $3.3 billion in the third quarter of 2025. Backlog grew 27% since the second quarter of 2026, setting another new record at $292.0 billion.\n“Our strong third quarter performance underscores Lockheed Martin’s continuing leadership in the development and delivery of advanced and reliable defense technology solutions. Every day, our research, engineering and production teams are putting highly effective and scalable capabilities in the field. We strive to improve mission performance on a continuous basis by combining proven systems like Aegis, F-35, and Hellfire with the latest digital technologies including AI and Autonomy. We are doing this by integrating our internal innovative solutions with those of start-ups, new entrants into our industry, and commercial technology leaders.” said Lockheed Martin Chairman, President and CEO Jim Taiclet.\n“By pulling through our existing platforms and systems using innovations from multiple sources and with newly available digital technology, we can drive elevated growth in our financial performance as well. In the third quarter each of our four segments posted growth year-over-year, sales topped $20.7 billion and net earnings exceeded $1.8 billion, increases of 11% and 14% respectively. We delivered $3 billion of free cash flow in the quarter, and increased our backlog to a record $292 billion, allowing us to raise our dividend for the 24 th year in a row. The sustained financial momentum across our portfolio gives us confidence to increase our outlook for sales, earnings per share and free cash flow, the second consecutive quarter we have raised our financial guidance.”\n1\nSummary Financial Results\n(in millions, except per share data) Quarters Ended Nine Months Ended\nSept. 27,\n2026 Sept. 28,\n2025 Sept. 27,\n2026 Sept. 28,\n2025\nSales $ 20,711 $ 18,609 $ 58,795 $ 54,727\nBusiness segment operating profit 1\n$ 2,229 $ 2,029 $ 6,214 $ 4,685\nUnallocated items\nFAS/CAS pension operating adjustment 421 380 1,264 1,138\nImpairment and other charges — — — (66)\nIntangible asset amortization expense (49) (70) (149) (197)\nOther, net (158) (59) (344) (160)\nTotal unallocated items 214 251 771 715\nConsolidated operating profit $ 2,443 $ 2,280 $ 6,985 $ 5,400\nNet earnings $ 1,845 $ 1,619 $ 5,169 $ 3,673\nDiluted earnings per share $ 7.97 $ 6.95 $ 22.36 $ 15.69\nCash from operations $ 3,438 $ 3,728 $ 6,893 $ 5,338\nCapital expenditures (439) (381) (1,268) (1,186)\nFree cash flow 1\n$ 2,999 $ 3,347 $ 5,625 $ 4,152\n1 Business segment operating profit and free cash flow are non-GAAP measures. See the \"Use of Non-GAAP Financial Measures\" section of this news release for more information.\nSales: Third quarter 2026 sales increased $2.1 billion, or 11%, driven by growth in each of the company's four business segments.\nBusiness Segment Operating Profit 1 : Third quarter 2026 business segment operating profit increased $200 million due to munition ramps at Missiles and Fire Control and higher volume at Aeronautics.\nNet Earnings and Diluted EPS: Third quarter 2026 net earnings increased $226 million and diluted earnings per share increased $1.02 primarily due to higher consolidated operating profit of $163 million described above.\nCash Flows: Third quarter 2026 cash from operations decreased $290 million and free cash flows decreased $348 million primarily due to the higher customer receipts in the third quarter of 2025. The company's cash activities during the third quarter of 2026 included capital expenditures of $439 million and independent research and development of $599 million.\n2\n2026 Financial Outlook\nThe following guidance table contains forward-looking statements, which are based on the company's expectations at the time of this news release. Actual results may differ materially from those projected. It is the company's practice not to incorporate adjustments in its financial outlook for proposed acquisitions, divestitures, joint ventures, changes in tax laws, or special items until such items have been consummated or enacted. Refer to the “Forward-Looking Statements” section contained in this press release and Form 10-Q for factors that may impact the company’s ability to achieve guidance or meet expectations.\n(in millions, except per share data) Current Update July 2026\nSales ~$80,000 - $82,000 $79,750 - $81,750\nBusiness segment operating profit 1\n~$8,575 - $8,675 $8,500 - $8,700\nTotal FAS/CAS pension adjustment ~$1,365 ~$1,365\nDiluted earnings per share ~$30.35 - $30.75 $29.95 - $30.65\nCash from operations ~$10,000 - $10,200 $9,200 - $9,400\nCapital expenditures ~$2,100 - $2,300 $2,000 - $2,400\nFree cash flow 1\n~$7,800 - $8,000 $7,000 - $7,200\n1 Business segment operating profit and free cash flow are non-GAAP measures. See the \"Use of Non-GAAP Financial Measures\" section of this news release for more information.\nF-35 Lots 20-22 Contract Update\nThe company remains in negotiations with the U.S. Government on the production contracts for F-35 lots 20 and higher. The company's costs incu",
+   "signals": {
+    "direction": [
+     "We strive to improve mission performance on a continuous basis by combining proven systems like Aegis, F-35, and Hellfire with the latest digital technologies including AI and Autonomy.",
+     "The increase was primarily attributable to higher sales of $185 million on strategic and missile defense programs due to higher volume on the Fleet Ballistic Missile (FBM) and Next Generation Interceptor (NGI) programs, partially offset by lower sales of $115 million for national security space programs due to the program lifecycle on the OPIR mission."
+    ],
+    "deal": [
+     "It is the company's practice not to incorporate adjustments in its financial outlook for proposed acquisitions, divestitures, joint ventures, changes in tax laws, or special items until such items have been consummated or enacted.",
+     "The company's costs incurred began to exceed the current contractual authorization and funding on the Lot 20 advance acquisition contract during the third quarter of 2026."
+    ],
+    "invest": [
+     "(in millions, except per share data) Current Update July 2026 Sales ~$80,000 - $82,000 $79,750 - $81,750 Business segment operating profit 1 ~$8,575 - $8,675 $8,500 - $8,700 Total FAS/CAS pension adjustment ~$1,365 ~$1,365 Diluted earnings per share ~$30.35 - $30.75 $29.95 - $30.65 Cash from operations ~$10,000 - $10,200 $9,200 - $9,400 Capital expenditures ~$2,100 - $2,300 $2,000 - $2,400 Free cash flow 1 ~$7,800 - $8,000 $7,000 - $7,200 1 Business segment operating profit and free cash flow are non-GAAP measures.",
+     "Free cash flow Free cash flow is a non-GAAP financial measure that the company defines as cash from operations less capital expenditures.",
+     "The company's capital expenditures are comprised of equipment and facilities infrastructure and information technology (inclusive of costs for the development or purchase of internal-use software that are capitalized)."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-371750",
+   "form": "8-K",
+   "filed": "2026-08-28",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000119312526371750/d177255d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): August 24, 2026\nLOCKHEED MARTIN CORPORATION\n(Exact name of registrant as specified in its charter)\nMaryland\n1-11437\n52-1893632\n(State or other jurisdiction\nof incorporation)\n(Commission\nFile Number)\n(IRS Employer\nIdentification No.)\n6801 Rockledge Drive\nBethesda , Maryland\n20817\n(Address of principal executive offices)\n(Zip Code)\n(301) 897-6000\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading\nSymbol\nName of each exchange\non which registered\nCommon Stock, $1 par value\nLMT\nNew York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01 Entry Into a Material Definitive Agreement.\n364-Day Revolving Credit Agreement\nOn August 24, 2026, Lockheed Martin Corporation (the “Company”) entered into a new 364-Day Revolving Credit Agreement (the “364-Day Revolving Credit Agreement”), among the Company, as borrower, the lenders listed therein (the “Lenders”), JPMorgan Chase Bank, N.A., as syndication agent, Citibank, N.A., Crédit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd. and Wells Fargo Bank, National Association, as documentation agents, and Bank of America, N.A. (“BofA”), as administrative agent. In connection with entering into the 364-Day Revolving Credit Agreement, the Company terminated its 364-Day Revolving Credit Agreement dated as of December 5, 2025, which was scheduled to terminate on December 4, 2026. No early termination penalties were incurred. The 364-Day Revolving Credit Agreement consists of a $2.25 billion 364-day unsecured revolving credit facility. The 364-Day Revolving Credit Agreement is available for any lawful corporate purposes of the Company, including supporting commercial paper borrowings. No borrowings under the 364-Day Revolving Credit Agreement were made at closing.\nThe 364-Day Revolving Credit Agreement matures on August 23, 2027, however, the Company may elect, subject to payment of a fee equal to 0.50% of the principal amount converted, to have all or a portion of the principal balance of borrowings then outstanding continued as non-revolving term loans for a period of one additional year, payable on August 23, 2028.\nBorrowings under the 364-Day Revolving Credit Agreement are unsecured and bear interest at rates, based, at the Company’s option, on (w) the “Base Rate” of interest in effect, (x) “Term SOFR,” which is a periodic fixed rate based on the Secured Overnight Financing Rate as administered by the Federal Reserve Bank of New York (“SOFR”) with a term equivalent to the interest period for such borrowing, plus the “Term SOFR Margin,” (y) “Daily Simple SOFR,” which is a daily fluctuating rate based on SOFR, plus the “Term SOFR Margin,” or (z) a rate determined by a competitive bid process with a margin over or under the applicable Term SOFR or at an absolute rate. The “Base Rate” of interest is the highest of (i) the Federal Funds Rate plus 0.50%, (ii) BofA’s prime rate, and (iii) Term SOFR for a one month interest period plus 1.00%. The “Term SOFR Margin” ranges from 0.585% to 1.085% per annum based upon the Company’s senior unsecured long-term debt securities credit ratings (the “Credit Ratings”). A facility fee accrues on the aggregate commitments under the 364-Day Revolving Credit Agreement and is payable quarterly in arrears at a rate of 0.04%.\nThe 364-Day Revolving Credit Agreement contains customary representations, warranties and covenants, including covenants restricting the Company’s and certain of its subsidiaries’ ability to encumber assets and the Company’s ability to merge or consolidate with another entity. The 364-Day Revolving Credit Agreement does not contain a financial maintenance covenant.\nThe Company may terminate, in whole or in part, the unused portion of the total commitments under the 364-Day Revolving Credit Agreement at any time during the term of the 364-Day Revolving Credit Agreement. Once terminated, a commitment may not be reinstated.\nThe obligation of the Company to pay amounts outstanding under the 364-Day Revolving Credit Agreement may be accelerated upon the occurrence of an “Event of Default” as defined in the 364-Day Revolving Credit Agreement. Such Events of Default include (1) the Company’s failure to pay when due the principal of, or within 5 days when due, the facility fee or the interest on borrowings under the credit facility, (2) the Company’s failure to comply with certain covenants contained in the 364-Day Revolving Credit Agreement (subject, in the case of certain covenants, to applicable notice and cure periods), (3) any representation or warranty of the Company in the 364-Day Revolving Credit Agreement proving to be incorrect in any material respect when made, (4) th",
+   "signals": {}
+  },
+  {
+   "adsh": "0001628280-26-049277",
+   "form": "8-K",
+   "filed": "2026-07-23",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026049277/ex991q22026.htm",
+   "title": "Lockheed Martin Reports Second Quarter 2026 Financial Results",
+   "excerpt": "EX-99.1\n2\nex991q22026.htm\nEX-99.1\nDocument\nExhibit 99.1\nNews Release\nLockheed Martin Reports Second Quarter 2026 Financial Results\n• Sales increase of 11% to $20.1 billion\n• Net earnings of $1.8 billion, or $7.94 per share\n• Cash from operations of $3.2 billion and free cash flow of $2.9 billion\n• Record backlog of $230 billion, inclusive of the multi-year contract to produce THAAD interceptors\n• Updates 2026 financial outlook\nBETHESDA, Md., July 23, 2026 – Lockheed Martin Corporation [NYSE: LMT] today reported second quarter 2026 sales of $20.1 billion, compared to $18.2 billion in the second quarter of 2025. Net earnings in the second quarter of 2026 were $1.8 billion, or $7.94 per share, compared to $342 million, or $1.46 per share, including $1.6 billion of program losses and $169 million of other charges, in the second quarter of 2025. Cash from operations was $3.2 billion in the second quarter of 2026, compared to $201 million in the second quarter of 2025. Free cash flow was $2.9 billion in the second quarter of 2026, compared to $(150) million in the second quarter of 2025.\n“We delivered strong second‑quarter performance, with over $20 billion in sales – a year‑over‑year increase of 11% – free cash flow of $2.9 billion, and $65 billion of new orders, which takes our backlog to a record $230 billion. This continued performance reflects more than just increased customer demand – it is evidence that our 21st Century Security strategy, and its focus on integration, partnerships and operational excellence is working, resulting in increased business, and advancing the security needs of our nation and allies. We are delivering on our strategy, achieving a higher trajectory for our business and giving us confidence to raise our full year financial guidance. We now anticipate accelerated year‑over‑year sales growth of approximately 8%, driving 28% higher segment operating profit, and increased free cash flow, now projected to be over $7 billion” said Lockheed Martin Chairman, President and CEO Jim Taiclet.\n“These results are powered by consistent performance on the commitments we’ve made and by our investments to support the missions our customers will face next. Over the quarter, we took a major step forward in transforming munitions production, putting the framework agreements we announced earlier this year into action by signing a $35 billion multi-year contract with the Missile Defense Agency for THAAD. We continue to innovate at the speed our customers’ missions demand, taking our Sanctum counter-drone system from concept to successful live fire testing in just 45 days by combining a battle manager, radar, launcher, and combat-proven missile into one engagement chain. And, we are investing strategically to strengthen global defense manufacturing capabilities through our collaboration with General Motors Defense in the U.S. and our agreement with Rheinmetall to co-produce ATACMS in Europe.”\n1\nSummary Financial Results\n(in millions, except per share data) Quarters Ended Six Months Ended\nJune 28,\n2026 June 29,\n2025 June 28,\n2026 June 29,\n2025\nSales $ 20,063 $ 18,155 $ 38,084 $ 36,118\nBusiness segment operating profit 1\n$ 2,162 $ 571 $ 3,985 $ 2,656\nUnallocated items\nFAS/CAS pension operating adjustment 422 379 843 758\nImpairment and other charges — (66) — (66)\nIntangible asset amortization expense (50) (63) (100) (127)\nOther, net 2\n(55) (73) (186) (101)\nTotal unallocated items 317 177 557 464\nConsolidated operating profit $ 2,479 $ 748 $ 4,542 $ 3,120\nNet earnings $ 1,836 $ 342 $ 3,324 $ 2,054\nDiluted earnings per share $ 7.94 $ 1.46 $ 14.38 $ 8.75\nCash from operations $ 3,235 $ 201 $ 3,455 $ 1,610\nCapital expenditures (318) (351) (829) (805)\nFree cash flow 1\n$ 2,917 $ (150) $ 2,626 $ 805\n1 Business segment operating profit and free cash flow are non-GAAP measures. See the \"Use of Non-GAAP Financial Measures\" section of this news release for more information.\n2 Other, net for the quarters ended June 28, 2026 and June 29, 2025 included net gains of $36 million ($27 million, or $0.12 per share, after-tax) and $18 million ($14 million,or $0.06 per share, after tax) due to changes in fair value of net assets and liabilities for deferred compensation plans.\nSales: Second quarter 2026 sales increased $1.9 billion, or 11%, driven by growth across all segments reflecting increased volume and munitions ramps.\nConsolidated Operating Profit: Second quarter 2026 consolidated operating profit increased $1.7 billion largely driven by combined prior year reach-forward losses of $1.6 billion on a classified program at Aeronautics, and on the Canadian Maritime Helicopter Program (CMHP) and the Turkish Utility Helicopter Program (TUHP) at Rotary and Mission Systems; prior year write-off of $66 million for fixed assets; and a $43 million increase in the FAS/CAS operating adjustment.\nBusiness Segment Operating Profit: Second quarter 2026 business segment operating profit increased $1.6 billion due to the prior year reach-forward losses described above and munition ramps at Missiles and Fire Control.\nNet Earnings and Diluted EPS: Second quarter 2026 net earnings increased $1.5 billion and diluted earnings per share increased $6.48 primarily due to higher consolidated operating profit of $1.7 billion described above, partially offset by a $267 million increase in income tax expense.\nCash Flows: Second quarter 2026 cash from operations and free cash flows increased $3.0 billion primarily due to the timing of customer receipts and lower tax payments. The company's cash activities during the second quarter of 2026 included capital expenditures of $318 million and independent research and development of $558 million.\n2\n2026 Financial Outlook\nThe following guidance table contains forward-looking statements, which are based on the company's expectations at the time of this news release. Actual results may differ materially from those projected. It is the company's practice not to incorporate adjustments in its fin",
+   "signals": {
+    "deal": [
+     "This continued performance reflects more than just increased customer demand – it is evidence that our 21st Century Security strategy, and its focus on integration, partnerships and operational excellence is working, resulting in increased business, and advancing the security needs of our nation and allies.",
+     "It is the company's practice not to incorporate adjustments in its financial outlook for proposed acquisitions (such as the recently announced agreement to acquire Ultra Maritime), divestitures, joint ventures, changes in tax laws, or special items until such items have been consummated or enacted."
+    ],
+    "direction": [
+     "We are delivering on our strategy, achieving a higher trajectory for our business and giving us confidence to raise our full year financial guidance.",
+     "The increase was primarily attributable to higher sales of $190 million on strategic and missile defense programs due to increased volume (Fleet Ballistic Missile (FBM) and Next Generation Interceptor (NGI)).",
+     "Department of Treasury issued Notice 2026-7 (the Notice) providing additional interim guidance regarding the application of the CAMT."
+    ],
+    "invest": [
+     "(in millions, except per share data) Current Update April 2026 Sales ~$79,750 - $81,750 $77,500 - $80,000 Business segment operating profit 1 ~$8,500 - $8,700 $8,425 - $8,675 Total FAS/CAS pension adjustment ~$1,365 ~$1,365 Diluted earnings per share ~$29.95 - $30.65 $29.35 - $30.25 Cash from operations ~$9,200 - $9,400 $9,150 - $9,450 Capital expenditures ~$2,000 - $2,400 $2,500 - $2,800 Free cash flow 1 ~$7,000 - $7,200 $6,500 - $6,800 1 Business segment operating profit and free cash flow are non-GAAP measures.",
+     "Free cash flow Free cash flow is a non-GAAP financial measure that the company defines as cash from operations less capital expenditures.",
+     "The company's capital expenditures are comprised of equipment and facilities infrastructure and information technology (inclusive of costs for the development or purchase of internal-use software that are capitalized)."
+    ]
+   }
+  },
+  {
+   "adsh": "0001628280-26-026683",
+   "form": "8-K",
+   "filed": "2026-04-23",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026026683/ex991q12026.htm",
+   "title": "Lockheed Martin Reports First Quarter 2026 Financial Results",
+   "excerpt": "EX-99.1\n2\nex991q12026.htm\nEX-99.1\nDocument\nExhibit 99.1\nNews Release\nLockheed Martin Reports First Quarter 2026 Financial Results\n• Orion capsule successfully completes historic mission around the moon\n• Lockheed Martin and Department of War sign multiyear framework agreements to increase munitions production\n• Sales of $18.0 billion\n• Net earnings of $1.5 billion, or $6.44 per share\n• Cash from operations of $220 million and free cash flow of $(291) million\n• Reaffirms 2026 financial outlook\nBETHESDA, Md., April 23, 2026 – Lockheed Martin Corporation [NYSE: LMT] today reported first quarter 2026 sales of $18.0 billion, compared to $18.0 billion in the first quarter of 2025. Net earnings in the first quarter of 2026 were $1.5 billion, or $6.44 per share, compared to $1.7 billion, or $7.28 per share, in the first quarter of 2025. Cash from operations was $220 million in the first quarter of 2026, compared to $1.4 billion in the first quarter of 2025. Free cash flow was $(291) million in the first quarter of 2026, compared to $955 million in the first quarter of 2025.\n“Lockheed Martin’s superior capabilities in delivering advanced defense technology and systems and in space exploration have been proven again and again in 2026. Our Orion spacecraft safely carried the crew farther from Earth than ever before during NASA’s historic Artemis II mission, concluding with a precisely executed re-entry and splashdown. Our superior fifth generation fighter jets, the F-35 and F-22, continue to operate with great effectiveness in contested and difficult missions. Additionally, our layered missile defense architecture, including phased array radars, Aegis integrated command and control system, and the THAAD and advanced Patriot Missile interceptors, protected both military assets and civilians,” said Lockheed Martin Chairman, President and CEO Jim Taiclet.\n“Given the high level of demand for many of these systems, we also pioneered a number of commercially inspired, long term business arrangements with U.S. government leadership. In the first quarter, we signed several framework agreements to accelerate and scale munitions production, including advanced Patriot Missile, THAAD, and PrSM. We anticipate that these groundbreaking agreements will benefit both industry and the government and serve as the example for future contracting initiatives. The multi-year demand commitments defined in these framework agreements will in turn support strategic investments in production infrastructure, bolster our supply chain, and enhance our workforce to increase production rates of these critical systems by 3-4 times current rates,” continued Taiclet.\n“Our first quarter revenue of more than $18 billion, segment operating profit of $1.8 billion, and substantial backlog were a result of both strong customer demand, our continued commitment to operational performance and focused risk management. We reaffirm our 2026 full year guidance with anticipated sales and operating profit growth of approximately 5% and 25% year-over-year, respectively, and expected free cash flow between $6.5 and $6.8 billion.”\n1\nSummary Financial Results\nThe following table presents the company's summary financial results:\n(in millions, except per share data) Quarters Ended\nMarch 29,\n2026 March 30,\n2025\nSales $ 18,021 $ 17,963\nBusiness segment operating profit 1\n$ 1,823 $ 2,085\nUnallocated items\nFAS/CAS pension operating adjustment 421 379\nIntangible asset amortization expense (50) (64)\nOther, net 2\n(131) (28)\nTotal unallocated items 240 287\nConsolidated operating profit $ 2,063 $ 2,372\nNet earnings $ 1,488 $ 1,712\nDiluted earnings per share $ 6.44 $ 7.28\nCash from operations $ 220 $ 1,409\nCapital expenditures (511) (454)\nFree cash flow 1\n$ (291) $ 955\n1 Business segment operating profit and free cash flow are non-GAAP measures. See the \"Use of Non-GAAP Financial Measures\" section of this news release for more information.\n2 Other, net for the quarter ended March 29, 2026 included net losses of $44 million ($33 million, or $0.14 per share, after-tax) due to changes in fair value of net assets and liabilities for deferred compensation plans, compared to net gains of $29 million ($22 million, or $0.09 per share, after-tax) for the quarter ended March 30, 2025.\nCash from operations in the quarter ended March 29, 2026 was $220 million with free cash flow of $(291) million compared to $1.4 billion with $955 million of free cash flow in the quarter ended March 30, 2025. The decrease in cash from operations was primarily due to higher working capital largely as a result of timing of billing activities.\nThe company's cash activities in the quarter ended March 29, 2026, included the following:\n• capital expenditures of $511 million ;\n• independent research and development of $458 million;\n• cash dividends of $816 million; and\n• scheduled long-term debt repayments of $1.0 billion.\n2\n2026 Financial Outlook\nThe company’s financial outlook and other sections of this news release contain forward-looking statements, which reflect the company's judgment based on the information available at the time of this news release. It is the company's practice not to incorporate adjustments into its financial outlook for future gains or losses related to changes in valuations of the company's net assets and liabilities for deferred compensation plans or early-stage company investments, pension annuity contracts or discretionary contributions, financing transactions, changes in law, or new accounting standards until such items have been consummated, enacted or adopted. Actual results may differ materially from those projected. For additional factors that may impact the company's actual results, refer to the “Forward-Looking Statements” section in this news release.\n(in millions, except per share data) 2026 Outlook\nSales $77,500 - $80,000\nBusiness segment operating profit 1\n$8,425 - $8,675\nTotal FAS/CAS pension adjustment ~$1,365\nDiluted earnings per share $29.35 - $30.25\nCas",
+   "signals": {
+    "direction": [
+     "We anticipate that these groundbreaking agreements will benefit both industry and the government and serve as the example for future contracting initiatives.",
+     "It is the company's practice not to incorporate adjustments into its financial outlook for future gains or losses related to changes in valuations of the company's net assets and liabilities for deferred compensation plans or early-stage company investments, pension annuity contracts or discretionary contributions, financing transactions, changes in law, or new accounting standards until such items have been consummated, enacted or adopted.",
+     "This increase was primarily attributable to higher sales volume of $245 million for strategic and missile defense programs on the FBM and Next Generation Interceptor (NGI) programs.",
+     "Department of Treasury issued Notice 2026-7 (the Notice) providing additional interim guidance regarding the application of the CAMT.",
+     "(in millions) 2026 Outlook Business segment operating profit (non-GAAP) $8,425 - $8,675 FAS/CAS operating adjustment 1 ~1,685 Intangible asset amortization expense ~(200) Other, net ~(475) Consolidated operating profit (GAAP) $9,435 - $9,685 1 Reflects the amount by which total CAS pension cost of $1.7 billion exceeds FAS pension service cost and excludes non-service FAS pension expense."
+    ],
+    "invest": [
+     "The multi-year demand commitments defined in these framework agreements will in turn support strategic investments in production infrastructure, bolster our supply chain, and enhance our workforce to increase production rates of these critical systems by 3-4 times current rates,” continued Taiclet.",
+     "(in millions, except per share data) 2026 Outlook Sales $77,500 - $80,000 Business segment operating profit 1 $8,425 - $8,675 Total FAS/CAS pension adjustment ~$1,365 Diluted earnings per share $29.35 - $30.25 Cash from operations $9,150 - $9,450 Capital expenditures $2,500 - $2,800 Free cash flow 1 $6,500 - $6,800 1 Business segment operating profit and free cash flow are non-GAAP measures.",
+     "Free cash flow Free cash flow is a non-GAAP financial measure that the company defines as cash from operations less capital expenditures.",
+     "The company's capital expenditures are comprised of equipment and facilities infrastructure and information technology (inclusive of costs for the development or purchase of internal-use software that are capitalized)."
+    ]
+   }
+  },
+  {
+   "adsh": "0001628280-26-003970",
+   "form": "8-K",
+   "filed": "2026-01-29",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026003970/ex991q42025.htm",
+   "title": "Lockheed Martin Reports Fourth Quarter and Full Year 2025 Financial Results",
+   "excerpt": "EX-99.1\n2\nex991q42025.htm\nEX-99.1\nDocument\nExhibit 99.1\nNews Release\nLockheed Martin Reports Fourth Quarter and Full Year 2025 Financial Results\n• 2025 sales increased 6% to $75.0 billion\n• Net earnings of $5.0 billion, or $21.49 per share, in 2025, including a pension settlement charge of $479 million ($377 million, or $1.63 per share, after-tax)\n• Cash from operations of $8.6 billion and free cash flow of $6.9 billion in 2025 after a pension contribution of $860 million fulfilling 2026 obligation\n• Record backlog of $194 billion at end of 2025\n• 2026 financial outlook provided\nBETHESDA, Md., Jan. 29, 2026 – Lockheed Martin Corporation [NYSE: LMT] today reported fourth quarter 2025 sales of $20.3 billion, compared to $18.6 billion in the fourth quarter of 2024. Net earnings in the fourth quarter of 2025 were $1.3 billion, or $5.80 per share, compared to $527 million, or $2.22 per share, including $1.7 billion ($1.3 billion, or $5.45 per share, after tax) of losses for classified programs, in the fourth quarter of 2024. Cash from operations was $3.2 billion in the fourth quarter of 2025, compared to $1.0 billion in the fourth quarter of 2024. Free cash flow was $2.8 billion in the fourth quarter of 2025, after a pension contribution of $860 million, compared to $441 million in the fourth quarter of 2024, after a pension contribution of $990 million.\n“With a record $194 billion backlog, 6% year-over-year sales growth, and free cash flow generation above our prior expectation, 2025 marked a year of unprecedented demand for Lockheed Martin capabilities. This escalating demand for our signature programs and systems has been driven by combat-proven performance over recent years that has already been again demonstrated in 2026. During the U.S. military’s recent Operation Absolute Resolve, F-35 and F-22 fighter jets, RQ-170 stealth drones, and Sikorsky Black Hawk helicopters were decisive contributors to enable American soldier, sailors, marines, and airmen to successfully execute extremely difficult missions and return safely,” said Lockheed Martin Chairman, President and CEO Jim Taiclet. “To ensure we continue delivering overwhelming capability at speed and scale, we invested more than $3.5 billion during 2025 in production capacity and next-generation technologies throughout the year, underscoring our disciplined capital allocation.\n“Having long advocated for a new way of doing business between government and industry, we are well positioned to perform under the Department of War’s Acquisition Transformation Strategy, as evidenced by our landmark, seven-year framework agreement for PAC-3 missiles early in the first quarter.” Taiclet continued. “We look forward to continuing our partnership with the DoW and Congress to definitize this contract and officially unleash a new era of increased innovation, accountability and execution within the defense industrial base.\n“This notable start to 2026 reinforces our confidence in Lockheed Martin’s continued operational and financial growth in the year ahead. We expect sales and reported segment operating profit growth of approximately 5% and 25% year-over-year, respectively, and free cash flow between $6.5 to $6.8 billion, an increase compared to our prior expectation. With a strong emphasis on operational performance and clear alignment with our customers’ national defense priorities, we will continue to deliver superior, reliable capabilities to U.S. and Allied militaries to strengthen deterrence and provide overwhelming combat advantage, while providing strong results and value to our shareholders.”\n1\nSummary Financial Results\nThe following table presents the company's summary financial results:\n(in millions, except per share data) Quarters Ended Dec. 31, Years Ended Dec. 31,\n2025 2024 2025 2024\nSales $ 20,321 $ 18,622 $ 75,048 $ 71,043\nBusiness segment operating profit 1,2\n$ 2,058 $ 426 $ 6,743 $ 6,083\nUnallocated items\nFAS/CAS pension operating adjustment 380 406 1,518 1,624\nImpairment and other charges 3\n— — (66) (87)\nIntangible asset amortization expense (57) (64) (254) (247)\nOther, net (50) (72) (210) (360)\nTotal unallocated items 273 270 988 930\nConsolidated operating profit $ 2,331 $ 696 $ 7,731 $ 7,013\nNet earnings 4\n$ 1,344 $ 527 $ 5,017 $ 5,336\nDiluted earnings per share 4\n$ 5.80 $ 2.22 $ 21.49 $ 22.31\nCash from operations 5\n$ 3,219 $ 1,023 $ 8,557 $ 6,972\nCapital expenditures (463) (582) (1,649) (1,685)\nFree cash flow 1,5\n$ 2,756 $ 441 $ 6,908 $ 5,287\n1 Business segment operating profit and free cash flow are non-GAAP measures. See the \"Use of Non-GAAP Financial Measures\" section of this news release for more information.\n2 Business segment operating profit for the year ended Dec. 31, 2025 included losses, recognized in second quarter of 2025, of $950 million ($713 million, or $3.04 per share, after-tax) on a classified program at its Aeronautics business segment, and $570 million ($428 million, or $1.83 per share, after-tax) on CMHP and $95 million ($71 million, or $0.30 per share, after-tax) on TUHP at its RMS business segment.\n3 Impairment and other charges for the year ended Dec. 31, 2025 included $66 million ($52 million, or $0.22 per share, after-tax) primarily for the write-off of fixed assets at its Aeronautics business segment.\n4 Net earnings for the quarter and year ended Dec. 31, 2025 included a non-operational charge of $479 million ($377 million, or $1.63 per share, after-tax) in connection with the transfer of $943 million of our gross defined benefit pension obligations and related plan assets to insurance companies in December 2025.\n5 Cash from operations for the quarter and year ended Dec. 31, 2025 reflects a pension contribution of $860 million.\nCash from operations in the quarter and year ended Dec. 31, 2025 was $3.2 billion and $8.6 billion with free cash flow of $2.8 billion and $6.9 billion compared to $1.0 billion and $7.0 billion with $441 million and $5.3 billion in free cash flow in the quarter and year ended Dec",
+   "signals": {
+    "direction": [
+     "“To ensure we continue delivering overwhelming capability at speed and scale, we invested more than $3.5 billion during 2025 in production capacity and next-generation technologies throughout the year, underscoring our disciplined capital allocation.",
+     "We expect sales and reported segment operating profit growth of approximately 5% and 25% year-over-year, respectively, and free cash flow between $6.5 to $6.8 billion, an increase compared to our prior expectation.",
+     "The financial outlook does not include potential impacts of government shutdown, or Executive Orders issued by the Administration.",
+     "(in millions) 2026 Outlook Business segment operating profit (non-GAAP) $8,425 - $8,675 FAS/CAS operating adjustment 1 ~1,685 Intangible asset amortization expense ~(200) Other, net ~(475) Consolidated operating profit (GAAP) $9,435 - $9,685 1 Reflects the amount by which total CAS pension cost of $1.7 billion exceeds FAS pension service cost and excludes non-service FAS pension expense."
+    ],
+    "deal": [
+     "“Having long advocated for a new way of doing business between government and industry, we are well positioned to perform under the Department of War’s Acquisition Transformation Strategy, as evidenced by our landmark, seven-year framework agreement for PAC-3 missiles early in the first quarter.” Taiclet continued.",
+     "“We look forward to continuing our partnership with the DoW and Congress to definitize this contract and officially unleash a new era of increased innovation, accountability and execution within the defense industrial base.",
+     "Additionally, it is the company's practice not to incorporate adjustments into its financial outlook for proposed or potential acquisitions, divestitures, ventures, future gains or losses related to changes in valuations of the company's net assets and liabilities for deferred compensation plans or early-stage company investments, pension annuity contracts or discretionary contributions, financing transactions, changes in law, or new accounting standards until such items have been consummated, enacted or adopted.",
+     "The company believes free cash flow is a useful measure for investors because it represents the amount of cash generated from operations after reinvesting in the business and that may be available to return to stockholders and creditors (through dividends, stock repurchases and debt repayments) or available to fund acquisitions or other investments."
+    ],
+    "invest": [
+     "(in millions, except per share data) 2026 Outlook Sales $77,500 - $80,000 Business segment operating profit 1 $8,425 - $8,675 Total FAS/CAS pension adjustment ~$1,365 Diluted earnings per share $29.35 - $30.25 Cash from operations $9,150 - $9,450 Capital expenditures $2,500 - $2,800 Free cash flow 1 $6,500 - $6,800 1 Business segment operating profit and free cash flow are non-GAAP measures.",
+     "This decrease was due to $20 million of lower equity earnings from the company's investment in United Launch Alliance (ULA), partially offset by $15 million increase from higher sales volume previously described.",
+     "This increase was attributable to a $145 million increase in profit booking rate adjustments, and $30 million increase from higher sales volume previously described; which were partially offset by $40 million of lower equity earnings from the company's investment in ULA.",
+     "Free cash flow Free cash flow is cash from operations less capital expenditures.",
+     "The company's capital expenditures are comprised of equipment and facilities infrastructure and information technology (inclusive of costs for the development or purchase of internal-use software that are capitalized)."
+    ]
+   }
+  },
+  {
+   "adsh": "0000936468-25-000057",
+   "form": "8-K",
+   "filed": "2025-12-18",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000057/lmt-20251218.htm",
+   "title": "Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934",
+   "excerpt": "lmt-20251218\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): December 18, 2025\nLOCKHEED MARTIN CORPORATION\n(Exact name of registrant as specified in its charter)\nMaryland 1-11437 52-1893632\n(State or other jurisdiction (Commission File Number) (IRS Employer\nof incorporation) Identification No.)\n6801 Rockledge Drive\nBethesda, Maryland 20817\n(Address of principal executive offices) (Zip Code)\n( 301 ) 897-6000\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol Name of each exchange on which registered\nCommon Stock, $1 par value LMT New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 8.01 Other Events.\nOn December 16, 2025, Lockheed Martin Corporation (“Lockheed Martin” or “the Company”) executed buy-out conversions of group annuity contracts previously purchased using assets from certain of the Company’s defined benefit pension plans. The conversions result in the transfer of approximately $900 million of gross pension obligations from the plans to certain insurance companies with no additional costs or funding contributions required by Lockheed Martin. Under the terms of the group annuity contracts, the plans initially retained the obligation for paying the pension benefits to the covered retirees and beneficiaries and the insurance companies reimbursed the plans as those benefits were paid. The group annuity contracts also provided the Company the option to transfer the defined benefit pension obligations to the insurance companies at its discretion. Upon completion of the conversions, the insurance companies legally assumed the pension obligations and will begin paying and administering the retirement benefits for approximately 9,000 U.S. retirees and beneficiaries. There will be no change to the nature, amount, or timing of benefit payments as a result of the conversions. In connection with the transactions, the Company expects to recognize a non-cash, non-operating pretax settlement charge of approximately $480 million in the fourth quarter of 2025, which reflects the accelerated recognition of actuarial losses for the affected plan that were included in stockholders’ equity. The estimated charge was not included in the Company’s prior 2025 financial outlook released on October 21, 2025.\nForward Looking Statements\nThis current report on 8-K contains statements that, to the extent they are not recitations of historical fact, constitute forward-looking statements within the meaning of the federal securities laws, including the expected non-cash settlement charge, and are based on Lockheed Martin’s current expectations and assumptions. The words “believe,” “estimate,” “anticipate,” “project,” “intend,” “expect,” “plan,” “outlook,” “scheduled,” “forecast” and similar expressions are intended to identify forward-looking statements. These statements are not guarantees of future performance and are subject to risks and uncertainties. Actual results may differ materially due to factors such as: the amount of the expected settlement charge, the accuracy of the Company’s estimates and projections; timing and estimates regarding pension funding and movements of interest rates; other changes that may affect pension plan assumptions and actual returns on pension plan assets, stockholders’ equity, the level of the FAS/CAS adjustment and actual returns on pension plan assets; cash funding requirements and additional pension risk transfers and associated settlement charges; and the impact of pension related legislation.\nThese are only some of the factors that may affect the forward-looking statements contained in this current report on Form 8-K. For a discussion identifying additional important factors that could cause actual results to differ materially from those anticipated in the forward-looking statements, see the Company’s filings with the U.S. Securities and Exchange Commission (“SEC”) including, but not limited to, “Management’s Discussion and Analysis of Financial Condition and Results of Operations” and “Risk Factors” in the Company’s most recent Annual Report on Form 10-K and subsequent quarterly reports on Form 10-Q. The Company’s filings may be accessed through the Investor Relations page of its website, www.lockheedmartin.com/investor, or through the website maintained by the SEC at www.sec.gov. Except where required by applicable law, the Company expressly disclaims a duty to provide updates to forward-looking statements after the date of this Form 8-K to reflect subsequent events, changed circumstances, changes in expectations, or the estimates and assumptions associated with them. The forward-looking statements in this Form 8-K are intended to be subject to the safe harbor protection provid",
+   "signals": {
+    "direction": [
+     "The estimated charge was not included in the Company’s prior 2025 financial outlook released on October 21, 2025."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-25-312904",
+   "form": "8-K",
+   "filed": "2025-12-09",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000119312525312904/d28654d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): December 5, 2025\nLOCKHEED MARTIN CORPORATION\n(Exact name of registrant as specified in its charter)\nMaryland\n1-11437\n52-1893632\n(State or other jurisdiction\nof incorporation)\n(Commission\nfile number)\n(IRS Employer\nIdentification No.)\n6801 Rockledge Drive\nBethesda , Maryland\n20817\n(Address of principal executive offices)\n(Zip Code)\n(301) 897-6000\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading\nSymbol\nName of each exchange\non which registered\nCommon Stock, $1 par value\nLMT\nNew York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01. Entry Into a Material Definitive Agreement.\nOn December 5, 2025, Lockheed Martin Corporation (the “Company”) entered into a new 364-Day Revolving Credit Agreement (the “364-Day Revolving Credit Agreement”), among the Company, as borrower, the lenders listed therein (the “Lenders”), JPMorgan Chase Bank, N.A., as syndication agent, Citibank, N.A., Crédit Agricole Corporate and Investment Bank, Mizuho Bank, Ltd. and Wells Fargo Bank, National Association, as documentation agents, and Bank of America, N.A. (“BofA”), as administrative agent. The 364-Day Revolving Credit Agreement consists of a $3.0 billion 364-day unsecured revolving credit facility. The 364-Day Revolving Credit Agreement is available for any lawful corporate purposes of the Company, including supporting commercial paper borrowings.\nThe 364-Day Revolving Credit Agreement matures on December 4, 2026, however, the Company may elect to have the entire principal balance of borrowings then outstanding continued as non-revolving term loans for a period of one additional year, payable on December 4, 2027.\nBorrowings under the 364-Day Revolving Credit Agreement are unsecured and bear interest at rates, based, at the Company’s option, on (w) the “Base Rate” of interest in effect, (x) “Term SOFR,” which is a periodic fixed rate based on the Secured Overnight Financing Rate as administered by the Federal Reserve Bank of New York (“SOFR”) with a term equivalent to the interest period for such borrowing, plus the “Term SOFR Margin,” (y) “Daily Simple SOFR,” which is a daily fluctuating rate based on SOFR, plus the “Term SOFR Margin,” or (z) a rate determined by a competitive bid process with a margin over or under the applicable Term SOFR or at an absolute rate. The “Base Rate” of interest is the highest of (i) the Federal Funds Rate plus 0.50%, (ii) BofA’s prime rate, and (iii) Term SOFR for a one month interest period plus 1.00%. The “Term SOFR Margin” ranges from 0.585% to 1.085% per annum based upon the Company’s senior unsecured long-term debt securities credit ratings (the “Credit Ratings”). A facility fee accrues and is payable quarterly in arrears at a rate of 0.04% (based upon the Company’s Credit Ratings) on the aggregate commitments under the 364-Day Revolving Credit Agreement.\nThe 364-Day Revolving Credit Agreement contains customary representations, warranties and covenants, including covenants restricting the Company’s and certain of its subsidiaries’ ability to encumber assets and the Company’s ability to merge or consolidate with another entity.\nThe Company may terminate, in whole or in part, the unused portion of the total commitments under the 364-Day Revolving Credit Agreement at any time during the term of the 364-Day Revolving Credit Agreement. Once terminated, a commitment may not be reinstated.\nThe obligation of the Company to pay amounts outstanding under the 364-Day Revolving Credit Agreement may be accelerated upon the occurrence of an “Event of Default” as defined in the 364-Day Revolving Credit Agreement. Such Events of Default include (1) the Company’s failure to pay when due the principal of, or within 5 days when due, the facility fee or the interest on borrowings under the credit facility, (2) the Company’s failure to comply with certain covenants contained in the 364-Day Revolving Credit Agreement (after expiration of any applicable grace periods), (3) any representation or warranty of the Company in the 364-Day Revolving Credit Agreement proving to be incorrect in any material respect when made, (4) the Company’s failure to pay, or the acceleration of, any Material Debt (as defined in the 364-Day Revolving Credit Agreement), (5) the bankruptcy or insolvency of the Company or a Material Subsidiary (as defined in the 364-Day Revolving Credit Agreement), (6) an unsatisfied judgment in excess of $300 million against the Company or a Restricted Subsidiary (as defined in the 364-Day Revolving Credit Agreement), or (7) a change in control of the Company.\nThe foregoing summary of the 364-Day Revolving Credit Agreement is qualified in its entirety b",
+   "signals": {}
+  }
+ ]
+}

@@ -1,0 +1,3358 @@
+{
+ "ticker": "ETN",
+ "cik": 1551182,
+ "name": "Eaton Corp plc",
+ "sic": "Misc Industrial & Commercial Machinery & Equipment",
+ "country": "Ireland",
+ "links": [
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "role": "peer"
+  },
+  {
+   "code": "010120",
+   "name": "LS ELECTRIC",
+   "role": "peer"
+  }
+ ],
+ "filingsUpdated": "2026-12-16",
+ "filings": [
+  {
+   "form": "4",
+   "filed": "2026-11-30",
+   "period": "2026-11-25",
+   "adsh": "0001104659-26-132815",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/xslF345X06/tm2630844-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-23",
+   "period": "2026-11-20",
+   "adsh": "0001104659-26-131076",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131076/xslF345X06/tm2630470-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-23",
+   "period": "2026-11-20",
+   "adsh": "0001104659-26-131074",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131074/xslF345X06/tm2630470-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-17",
+   "period": "2026-11-16",
+   "adsh": "0001104659-26-129068",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926129068/xslF345X06/tm2630058-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-17",
+   "period": "2026-11-16",
+   "adsh": "0001104659-26-129065",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926129065/xslF345X06/tm2630058-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-04",
+   "period": "2026-11-03",
+   "adsh": "0001104659-26-122683",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926122683/xslF345X06/tm2629019-1_4seq1.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-11-03",
+   "period": "2026-09-30",
+   "adsh": "0001551182-26-000040",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000040/etn-20260930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-03",
+   "period": "2026-11-03",
+   "adsh": "0001551182-26-000037",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000037/etn-20261103.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-16",
+   "period": "2026-10-16",
+   "adsh": "0001551182-26-000034",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000034/etn-20261016.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-06",
+   "period": "2026-10-02",
+   "adsh": "0001104659-26-114054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926114054/xslF345X06/tm2627041-2_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-05",
+   "period": "2026-09-30",
+   "adsh": "0001140361-26-038523",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126038523/ef20083229_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-09-03",
+   "period": "2026-09-01",
+   "adsh": "0001104659-26-105152",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926105152/xslF345X06/tm2624771-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-14",
+   "period": "2026-08-12",
+   "adsh": "0001104659-26-097160",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926097160/xslF345X06/tm2623280-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-13",
+   "period": "2026-08-11",
+   "adsh": "0001104659-26-095928",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926095928/xslF345X06/tm2622986-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-07",
+   "period": "2026-08-06",
+   "adsh": "0001104659-26-092801",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926092801/xslF345X06/tm2622629-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-05",
+   "period": "2026-08-04",
+   "adsh": "0001104659-26-091116",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926091116/xslF345X06/tm2622303-1_4seq1.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-07-31",
+   "period": "2026-06-30",
+   "adsh": "0001551182-26-000030",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000030/etn-20260630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-31",
+   "period": "2026-07-31",
+   "adsh": "0001551182-26-000027",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000027/etn-20260731.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-06-11",
+   "period": "2026-06-10",
+   "adsh": "0000950142-26-001733",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000095014226001733/eh260792115_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-22",
+   "period": "2026-05-22",
+   "adsh": "0001104659-26-065726",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926065726/xslF345X06/tm2615504-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-14",
+   "period": "2026-05-13",
+   "adsh": "0001104659-26-061255",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926061255/xslF345X06/tm2614665-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-08",
+   "adsh": "0001104659-26-059459",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926059459/xslF345X06/tm2614249-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058089",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058089/xslF345X06/tm2614083-12_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058088",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058088/xslF345X06/tm2614083-11_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058086",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058086/xslF345X06/tm2614083-10_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058084",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058084/xslF345X06/tm2614083-9_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058083",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058083/xslF345X06/tm2614083-8_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058082",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058082/xslF345X06/tm2614083-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058080/xslF345X06/tm2614083-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058078",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058078/xslF345X06/tm2614083-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058076",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058076/xslF345X06/tm2614083-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058075",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058075/xslF345X06/tm2614083-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058074",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058074/xslF345X06/tm2614083-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-08",
+   "period": "2026-05-06",
+   "adsh": "0001104659-26-058071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926058071/xslF345X06/tm2614083-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-01",
+   "adsh": "0001104659-26-055716",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926055716/xslF345X06/tm2613601-1_4seq1.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-05",
+   "period": "2026-03-31",
+   "adsh": "0001551182-26-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000013/etn-20260331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-05",
+   "period": "2026-05-05",
+   "adsh": "0001551182-26-000010",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000010/etn-20260505.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-23",
+   "period": "2026-04-22",
+   "adsh": "0001140361-26-016399",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126016399/ef20071273_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-03",
+   "period": "2026-04-01",
+   "adsh": "0001104659-26-039644",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926039644/xslF345X06/tm2611143-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-20",
+   "period": "2026-03-20",
+   "adsh": "0001104659-26-032722",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926032722/xslF345X06/tm269464-1_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-10",
+   "period": "2026-03-06",
+   "adsh": "0001140361-26-008836",
+   "items": "1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126008836/ef20067414_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-03-02",
+   "adsh": "0001104659-26-022877",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926022877/xslF345X05/tm267757-10_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-02-27",
+   "adsh": "0001104659-26-022873",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926022873/xslF345X05/tm267757-9_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-02",
+   "period": "2026-02-25",
+   "adsh": "0001140361-26-007362",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126007362/ef20066947_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-27",
+   "adsh": "0001104659-26-022281",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926022281/xslF345X05/tm267757-8_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-27",
+   "adsh": "0001104659-26-022275",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926022275/xslF345X05/tm267757-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-27",
+   "adsh": "0001104659-26-022270",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926022270/xslF345X05/tm267757-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0001104659-26-022269",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926022269/xslF345X05/tm267757-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-27",
+   "adsh": "0001104659-26-022267",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926022267/xslF345X05/tm267757-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-27",
+   "adsh": "0001104659-26-022266",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926022266/xslF345X05/tm267757-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-27",
+   "adsh": "0001104659-26-022262",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926022262/xslF345X05/tm267757-2_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0001140361-26-007206",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126007206/ef20066779_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001104659-26-021745",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926021745/xslF345X05/tm267606-9_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001104659-26-021744",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926021744/xslF345X05/tm267606-8_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001104659-26-021743",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926021743/xslF345X05/tm267606-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001104659-26-021742",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926021742/xslF345X05/tm267606-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-26",
+   "adsh": "0001104659-26-021741",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926021741/xslF345X05/tm267606-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001104659-26-021740",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926021740/xslF345X05/tm267606-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001104659-26-021739",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926021739/xslF345X05/tm267606-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001104659-26-021738",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926021738/xslF345X05/tm267606-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-27",
+   "period": "2026-02-25",
+   "adsh": "0001104659-26-021737",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926021737/xslF345X05/tm267606-1_4seq1.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-02-26",
+   "period": "2025-12-31",
+   "adsh": "0001551182-26-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-23",
+   "adsh": "0001104659-26-019177",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926019177/xslF345X05/tm267173-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-23",
+   "adsh": "0001104659-26-019174",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926019174/xslF345X05/tm267173-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-23",
+   "adsh": "0001104659-26-019169",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926019169/xslF345X05/tm267173-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-23",
+   "adsh": "0001104659-26-019167",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926019167/xslF345X05/tm267173-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-24",
+   "period": "2026-02-23",
+   "adsh": "0001104659-26-019166",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926019166/xslF345X05/tm267173-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-20",
+   "period": "2026-02-03",
+   "adsh": "0001104659-26-018221",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926018221/xslF345X05/tm266915-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-13",
+   "period": "2026-02-12",
+   "adsh": "0001104659-26-015292",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926015292/xslF345X05/tm266276-1_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-06",
+   "period": "2026-02-06",
+   "adsh": "0001140361-26-004227",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126004227/ef20064951_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-03",
+   "period": "2026-02-03",
+   "adsh": "0001551182-26-000002",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000002/etn-20260203.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-26",
+   "period": "2026-01-26",
+   "adsh": "0001140361-26-002286",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126002286/ef20063889_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-20",
+   "period": "2025-11-14",
+   "adsh": "0001140361-25-042797",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036125042797/ef20059654_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-19",
+   "period": "2025-11-18",
+   "adsh": "0001104659-25-114121",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925114121/xslF345X05/tm2531750-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-12",
+   "period": "2025-11-11",
+   "adsh": "0001104659-25-110431",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925110431/xslF345X05/tm2531017-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-05",
+   "period": "2025-11-03",
+   "adsh": "0001104659-25-107050",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925107050/xslF345X05/tm2530333-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-04",
+   "period": "2025-10-31",
+   "adsh": "0001104659-25-106527",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925106527/xslF345X05/tm2530098-1_4seq1.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-11-04",
+   "period": "2025-09-30",
+   "adsh": "0001551182-25-000036",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000036/etn-20250930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-04",
+   "period": "2025-11-04",
+   "adsh": "0001551182-25-000033",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000033/etn-20251104.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-03",
+   "period": "2025-10-02",
+   "adsh": "0001104659-25-096659",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925096659/xslF345X05/tm2527955-1_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-09-29",
+   "period": "2025-09-29",
+   "adsh": "0001140361-25-036514",
+   "items": "1.01,1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036125036514/ef20056153_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-12",
+   "period": "2025-08-11",
+   "adsh": "0001104659-25-076843",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925076843/xslF345X05/tm2523267-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-11",
+   "period": "2025-08-07",
+   "adsh": "0001104659-25-076162",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925076162/xslF345X05/tm2522969-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-08",
+   "period": "2025-08-07",
+   "adsh": "0001104659-25-075701",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925075701/xslF345X05/tm2522969-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-06",
+   "period": "2025-08-04",
+   "adsh": "0001104659-25-074723",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925074723/xslF345X05/tm2522739-1_4seq1.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-08-05",
+   "period": "2025-06-30",
+   "adsh": "0001551182-25-000028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000028/etn-20250630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-05",
+   "period": "2025-08-05",
+   "adsh": "0001551182-25-000025",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000025/etn-20250805.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-23",
+   "period": "2025-07-23",
+   "adsh": "0001140361-25-026963",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036125026963/ef20052482_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-21",
+   "period": "2025-07-19",
+   "adsh": "0001140361-25-026628",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036125026628/ef20052342_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-06-06",
+   "period": "2025-06-05",
+   "adsh": "0001104659-25-057332",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925057332/xslF345X05/tm2517394-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-28",
+   "period": "2024-03-31",
+   "adsh": "0001104659-25-053566",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925053566/xslF345X05/tm2516294-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-21",
+   "period": "2025-05-20",
+   "adsh": "0001104659-25-051613",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925051613/xslF345X05/tm2515833-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-15",
+   "period": "2025-05-14",
+   "adsh": "0001104659-25-049451",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925049451/xslF345X05/tm2515258-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-13",
+   "period": "2025-05-12",
+   "adsh": "0001104659-25-047953",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925047953/xslF345X05/tm2515016-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-09",
+   "period": "2025-05-08",
+   "adsh": "0001104659-25-046883",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925046883/xslF345X05/tm2514711-1_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-09",
+   "period": "2025-05-09",
+   "adsh": "0001140361-25-018158",
+   "items": "2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036125018158/ef20048637_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-08",
+   "period": "2025-05-07",
+   "adsh": "0001104659-25-046128",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925046128/xslF345X05/tm2514502-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045714",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045714/xslF345X05/tm2514397-12_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045713",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045713/xslF345X05/tm2514397-11_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045712",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045712/xslF345X05/tm2514397-10_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045710",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045710/xslF345X05/tm2514397-9_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045709",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045709/xslF345X05/tm2514397-8_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045708",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045708/xslF345X05/tm2514397-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045707",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045707/xslF345X05/tm2514397-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045706",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045706/xslF345X05/tm2514397-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045704",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045704/xslF345X05/tm2514397-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045702",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045702/xslF345X05/tm2514397-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045701",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045701/xslF345X05/tm2514397-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-07",
+   "period": "2025-05-06",
+   "adsh": "0001104659-25-045700",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925045700/xslF345X05/tm2514397-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044665",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044665/xslF345X05/tm2514066-10_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044664",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044664/xslF345X05/tm2514066-9_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044663",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044663/xslF345X05/tm2514066-8_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044662",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044662/xslF345X05/tm2514066-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044661",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044661/xslF345X05/tm2514066-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044660",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044660/xslF345X05/tm2514066-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044659",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044659/xslF345X05/tm2514066-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044657",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044657/xslF345X05/tm2514066-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044655",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044655/xslF345X05/tm2514066-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-05",
+   "period": "2025-05-02",
+   "adsh": "0001104659-25-044654",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925044654/xslF345X05/tm2514066-1_4seq1.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-05-02",
+   "period": "2025-03-31",
+   "adsh": "0001551182-25-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000014/etn-20250331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-02",
+   "period": "2025-05-02",
+   "adsh": "0001551182-25-000011",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000011/etn-20250502.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-24",
+   "period": "2025-04-23",
+   "adsh": "0001140361-25-015476",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036125015476/ef20047887_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020396",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020396/xslF345X05/tm258265-11_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020393",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020393/xslF345X05/tm258265-10_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020392",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020392/xslF345X05/tm258265-9_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020389",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020389/xslF345X05/tm258265-8_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020388",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020388/xslF345X05/tm258265-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020386",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020386/xslF345X05/tm258265-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020385",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020385/xslF345X05/tm258265-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020383",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020383/xslF345X05/tm258265-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020381",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020381/xslF345X05/tm258265-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020379",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020379/xslF345X05/tm258265-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001104659-25-020376",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925020376/xslF345X05/tm258265-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019315",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019315/xslF345X05/tm257961-11_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019314",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019314/xslF345X05/tm257961-10_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019313",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019313/xslF345X05/tm257961-9_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019312",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019312/xslF345X05/tm257961-8_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019311",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019311/xslF345X05/tm257961-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019310",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019310/xslF345X05/tm257961-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019309",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019309/xslF345X05/tm257961-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019308",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019308/xslF345X05/tm257961-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019306",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019306/xslF345X05/tm257961-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019305",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019305/xslF345X05/tm257961-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-26",
+   "adsh": "0001104659-25-019304",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925019304/xslF345X05/tm257961-1_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-27",
+   "period": "2025-02-26",
+   "adsh": "0001140361-25-006275",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036125006275/ef20044489_8k.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-02-27",
+   "period": "2024-12-31",
+   "adsh": "0001551182-25-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000006/etn-20241231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-24",
+   "adsh": "0001104659-25-017068",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925017068/xslF345X05/tm257612-8_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-24",
+   "adsh": "0001104659-25-017067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925017067/xslF345X05/tm257612-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-24",
+   "adsh": "0001104659-25-017066",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925017066/xslF345X05/tm257612-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-24",
+   "adsh": "0001104659-25-017065",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925017065/xslF345X05/tm257612-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-24",
+   "adsh": "0001104659-25-017064",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925017064/xslF345X05/tm257612-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-24",
+   "adsh": "0001104659-25-017062",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925017062/xslF345X05/tm257612-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-24",
+   "adsh": "0001104659-25-017061",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925017061/xslF345X05/tm257612-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-25",
+   "period": "2025-02-24",
+   "adsh": "0001104659-25-017059",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925017059/xslF345X05/tm257612-1_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-31",
+   "period": "2025-01-31",
+   "adsh": "0001551182-25-000003",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118225000003/etn-20250131.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-17",
+   "period": "2024-08-13",
+   "adsh": "0001104659-25-004537",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925004537/xslF345X05/tm253734d1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2025-01-02",
+   "adsh": "0001104659-25-000805",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465925000805/xslF345X05/tm2430421-9_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-17",
+   "period": "2024-12-10",
+   "adsh": "0001104659-24-129451",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924129451/xslF345X05/tm2430421-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-17",
+   "period": "2024-12-13",
+   "adsh": "0001104659-24-129450",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924129450/xslF345X05/tm2430421-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-10",
+   "period": "2024-12-09",
+   "adsh": "0001104659-24-127298",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924127298/xslF345X05/tm2430421-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-02",
+   "period": "2024-11-29",
+   "adsh": "0001104659-24-124586",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924124586/xslF345X05/tm2429927-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-27",
+   "period": "2024-11-26",
+   "adsh": "0001104659-24-123813",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924123813/xslF345X05/tm2429782-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-26",
+   "period": "2024-11-25",
+   "adsh": "0001104659-24-123090",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924123090/xslF345X05/tm2429614-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-08",
+   "period": "2024-11-07",
+   "adsh": "0001104659-24-115869",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924115869/xslF345X05/tm2427927-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-07",
+   "period": "2024-11-06",
+   "adsh": "0001104659-24-115428",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924115428/xslF345X05/tm2427877-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-05",
+   "period": "2024-11-04",
+   "adsh": "0001104659-24-114317",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924114317/xslF345X05/tm2427550-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-04",
+   "period": "2024-11-01",
+   "adsh": "0001104659-24-113899",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924113899/xslF345X05/tm2427416-1_4seq1.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-10-31",
+   "period": "2024-09-30",
+   "adsh": "0001551182-24-000041",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000041/etn-20240930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-31",
+   "period": "2024-10-31",
+   "adsh": "0001551182-24-000038",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000038/etn-20241031.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-22",
+   "period": "2024-10-22",
+   "adsh": "0001140361-24-043911",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036124043911/ef20037491_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-03",
+   "period": "2024-10-02",
+   "adsh": "0001104659-24-105847",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924105847/xslF345X05/tm2425571-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-09-11",
+   "period": "2023-07-05",
+   "adsh": "0001104659-24-098991",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924098991/xslF345X05/tm2423659-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-09-05",
+   "period": "2024-09-03",
+   "adsh": "0001104659-24-097453",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924097453/xslF345X05/tm2423489-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-09-04",
+   "period": "2024-08-30",
+   "adsh": "0001104659-24-096980",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924096980/xslF345X05/tm2423404-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-30",
+   "period": "2024-08-29",
+   "adsh": "0001104659-24-095657",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924095657/xslF345X05/tm2423142-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-27",
+   "period": "2024-08-21",
+   "adsh": "0001104659-24-093532",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924093532/xslF345X05/tm2422869-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-16",
+   "period": "2024-08-15",
+   "adsh": "0001104659-24-090592",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924090592/xslF345X05/tm2421959-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-15",
+   "period": "2024-08-14",
+   "adsh": "0001104659-24-090205",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924090205/xslF345X05/tm2421862-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-13",
+   "period": "2024-08-12",
+   "adsh": "0001104659-24-089013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924089013/xslF345X05/tm2421593-1_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-12",
+   "period": "2024-08-08",
+   "adsh": "0001140361-24-036849",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036124036849/ef20033979_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-06",
+   "period": "2024-08-05",
+   "adsh": "0001104659-24-086298",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924086298/xslF345X05/tm2421023-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-05",
+   "period": "2024-08-02",
+   "adsh": "0001104659-24-085930",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924085930/xslF345X05/tm2420918-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-05",
+   "period": "2024-08-02",
+   "adsh": "0001104659-24-085928",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924085928/xslF345X05/tm2420918-1_4seq1.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-08-01",
+   "period": "2024-06-30",
+   "adsh": "0001551182-24-000035",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000035/etn-20240630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-01",
+   "period": "2024-08-01",
+   "adsh": "0001551182-24-000033",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000033/etn-20240801.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-29",
+   "period": "2024-07-24",
+   "adsh": "0001140361-24-034686",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036124034686/ef20033078_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-16",
+   "adsh": "0001104659-24-063010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924063010/xslF345X05/tm2414860-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-09",
+   "period": "2024-05-08",
+   "adsh": "0001104659-24-059377",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924059377/xslF345X05/tm2414045-1_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-07",
+   "period": "2024-05-03",
+   "adsh": "0001104659-24-058308",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924058308/xslF345X05/tm2413817-8_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-07",
+   "period": "2024-05-03",
+   "adsh": "0001104659-24-058307",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924058307/xslF345X05/tm2413817-7_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-07",
+   "period": "2024-05-03",
+   "adsh": "0001104659-24-058305",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924058305/xslF345X05/tm2413817-6_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-07",
+   "period": "2024-05-03",
+   "adsh": "0001104659-24-058304",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924058304/xslF345X05/tm2413817-5_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-07",
+   "period": "2024-05-03",
+   "adsh": "0001104659-24-058303",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924058303/xslF345X05/tm2413817-4_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-07",
+   "period": "2024-05-03",
+   "adsh": "0001104659-24-058302",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924058302/xslF345X05/tm2413817-3_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-07",
+   "period": "2024-05-03",
+   "adsh": "0001104659-24-058300",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924058300/xslF345X05/tm2413817-2_4seq1.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-07",
+   "period": "2024-05-03",
+   "adsh": "0001104659-24-058298",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000110465924058298/xslF345X05/tm2413817-1_4seq1.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-04-30",
+   "period": "2024-03-31",
+   "adsh": "0001551182-24-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000013/etn-20240331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-30",
+   "period": "2024-04-30",
+   "adsh": "0001551182-24-000010",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000010/etn-20240430.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-26",
+   "period": "2024-04-24",
+   "adsh": "0001140361-24-022362",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036124022362/ef20027848_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-22",
+   "period": "2024-04-18",
+   "adsh": "0001140361-24-020930",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036124020930/ef20027228_8k.htm"
+  }
+ ],
+ "financialsUpdated": "2026-12-16",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 4692000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 9907000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 5215000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 14830000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 4923000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 19628000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 4843000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 10054000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 5212000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 15368000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 5313000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 20752000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-27"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 5483000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-30"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 11349000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 5866000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 17229000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 5880000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 23196000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 5943000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 12293000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 6350000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 18638000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 6345000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 24878000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 6377000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 13404000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 7028000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 20393000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 6988000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 27448000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 7451000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 15982000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 8531000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 24929000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 8947000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    }
+   ]
+  },
+  "pretaxIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 538000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 1158000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 620000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 2271000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 1113000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 2896000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 619000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 1339000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 720000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 2060000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 720000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 2911000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-27"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 762000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-30"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1660000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 898000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 2739000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 1079000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 3827000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 1001000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 2195000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 1195000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 3399000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 1204000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 4566000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 1177000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 2363000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 1186000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 3637000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1275000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 4932000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 1107000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 2251000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 1144000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 3620000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 1370000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 458000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 964000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 506000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 1593000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 629000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 2144000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 532000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 1133000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 601000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 1741000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 607000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 2462000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-27"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 638000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-30"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1382000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 744000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 2273000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 891000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 3218000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 821000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 1814000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 993000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 2823000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 1009000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 3794000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 964000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 1945000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 982000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 2955000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1010000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 4087000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 866000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 1687000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 821000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 2765000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 1078000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 119000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 272000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 412000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 575000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 115000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 254000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 389000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 598000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-27"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 126000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-30"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 286000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 514000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 757000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 183000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 370000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 553000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 808000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 147000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 349000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 527000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 919000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 193000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 446000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 721000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    }
+   ]
+  },
+  "acquisitions": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 1700000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 4500000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 4500000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 4500000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 612000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 612000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 612000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 610000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-27"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 0,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 0,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 0,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 51000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 50000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 50000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 0,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 1450000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 1504000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 1490000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 11079000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 11079000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 11079000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    }
+   ]
+  },
+  "rnd": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 148000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 302000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 154000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 454000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 152000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 616000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 165000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 333000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 168000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 498000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 165000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 665000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-27"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 179000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-30"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 366000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 187000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-01"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 553000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 187000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 754000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 189000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-02"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 385000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 196000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 593000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 207000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-04"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 794000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 198000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 390000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 192000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 594000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 203000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 797000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 211000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 437000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 227000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-31"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 676000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 238000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-03"
+    }
+   ]
+  },
+  "backlog": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": null,
+     "end": "2021-03-31",
+     "val": 6400000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2021-05-04"
+    },
+    {
+     "start": null,
+     "end": "2021-06-30",
+     "val": 8300000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2021-08-03"
+    },
+    {
+     "start": null,
+     "end": "2021-09-30",
+     "val": 7300000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2021-11-02"
+    },
+    {
+     "start": null,
+     "end": "2021-12-31",
+     "val": 7700000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2022-02-23"
+    },
+    {
+     "start": null,
+     "end": "2022-03-31",
+     "val": 9300000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-03"
+    },
+    {
+     "start": null,
+     "end": "2022-06-30",
+     "val": 10200000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-02"
+    },
+    {
+     "start": null,
+     "end": "2022-09-30",
+     "val": 11000000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-01"
+    },
+    {
+     "start": null,
+     "end": "2022-12-31",
+     "val": 11400000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-23"
+    },
+    {
+     "start": null,
+     "end": "2023-03-31",
+     "val": 12300000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": null,
+     "end": "2023-06-30",
+     "val": 12500000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-01"
+    },
+    {
+     "start": null,
+     "end": "2023-09-30",
+     "val": 12900000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-31"
+    },
+    {
+     "start": null,
+     "end": "2023-12-31",
+     "val": 13000000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": null,
+     "end": "2024-03-31",
+     "val": 15000000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-30"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-16",
+ "events": [
+  {
+   "adsh": "0001551182-26-000037",
+   "form": "8-K",
+   "filed": "2026-11-03",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000037/etn-20261103.htm",
+   "title": "Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "etn-20261103\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): November 3, 2026\nEATON CORPORATION plc\n(Exact name of registrant as specified in its charter)\nIreland 000-54863 98-1059235\n(State or other jurisdiction\nof incorporation) (Commission File Number) (IRS Employer\nIdentification No.)\nEaton House, 30 Pembroke Road, Dublin 4, Ireland D04 Y0C2\n(Address of principal executive offices) (Zip Code)\n+353 1637 2900\n(Registrant’s telephone number, including area code)\nNot applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nOrdinary shares ($0.01 par value) ETN New York Stock Exchange\n3.850% Senior Notes due 2028 ETN/28 New York Stock Exchange\n3.950% Senior Notes due 2029 ETN/29 New York Stock Exchange\n4.450% Senior Notes due 2030 ETN/30 New York Stock Exchange\n4.200% Senior Notes due 2031 ETN/31 New York Stock Exchange\n4.500% Senior Notes due 2033 ETN/33 New York Stock Exchange\n3.550% Senior Notes due 2034 ETN/34 New York Stock Exchange\n3.625% Senior Notes due 2035 ETN/35 New York Stock Exchange\n4.800% Senior Notes due 2036 ETN/36 New York Stock Exchange\n4.000% Senior Notes due 2038 ETN/38 New York Stock Exchange\n5.450% Senior Notes due 2056 ETN/56 New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02 Results of Operations and Financial Condition.\nOn November 3, 2026, Eaton Corporation plc issued a press release announcing its financial results for the quarter ended September 30, 2026. A copy of the press release is furnished with this Report as Exhibit 99.1 and is incorporated herein by reference.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\nExhibit Description\n99.1\nPress release of Eaton Corporation plc, dated November 3 , 2026\n104 Cover Page Interactive Data File (embedded within the Inline XBRL document)\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nEaton Corporation plc\nDate: November 3, 2026\nBy: /s/ Andrea Trabacchin\nAndrea Trabacchin\nSenior Vice President and Controller",
+   "signals": {}
+  },
+  {
+   "adsh": "0001551182-26-000034",
+   "form": "8-K",
+   "filed": "2026-10-16",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000034/etn-20261016.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "etn-20261016\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): October 16, 2026\nEATON CORPORATION plc\n(Exact name of registrant as specified in its charter)\nIreland 000-54863 98-1059235\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\nEaton House, 30 Pembroke Road, Dublin 4, Ireland D04 Y0C2\n(Address of principal executive offices) (Zip Code)\n+353 1637 2900\n(Registrant’s telephone number, including area code)\nNot applicable\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol Name of each exchange on which registered\nOrdinary shares ($0.01 par value) ETN New York Stock Exchange\n3.850% Senior Notes due 2028 ETN/28 New York Stock Exchange\n3.950% Senior Notes due 2029 ETN/29 New York Stock Exchange\n4.450% Senior Notes due 2030 ETN/30 New York Stock Exchange\n4.200% Senior Notes due 2031 ETN/31 New York Stock Exchange\n4.500% Senior Notes due 2033 ETN/33 New York Stock Exchange\n3.550% Senior Notes due 2034 ETN/34 New York Stock Exchange\n3.625% Senior Notes due 2035 ETN/35 New York Stock Exchange\n4.800% Senior Notes due 2036 ETN/36 New York Stock Exchange\n4.000% Senior Notes due 2038 ETN/38 New York Stock Exchange\n5.450% Senior Notes due 2056 ETN/56 New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange Act of 1934.\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 8.01 Other Events.\nEaton Corporation plc (\"Eaton\" or the \"Company\") is filing this Current Report on Form 8-K (\"Form 8-K\") solely to recast certain segment financial information and related disclosures included in the Company's Annual Report on Form 10-K for the year ended December 31, 2025, originally filed with the Securities and Exchange Commission (the \"SEC\") on February 26, 2026 (the \"2025 Form 10-K\"). The recast information reflects a change in segment reporting implemented during the first quarter of 2026, as described below and in the Company's Quarterly Report on Form 10-Q for the period ended March 31, 2026, filed with the SEC on May 5, 2026, and Quarterly Report on Form 10-Q for the period ended June 30, 2026, filed with the SEC on July 31, 2026 (collectively referred to as the \"2026 Form 10-Qs\"). The information in this Form 8-K is not an amendment to or restatement of the 2025 Form 10-K.\nDuring the first quarter of 2026, Eaton re-segmented certain business segments due to a reorganization of the Company's businesses. The new segment is Mobility, which consists of the legacy Vehicle and eMobility segments. Historical segment information has been recast to reflect this change.\nThe rules of the SEC require that when a registrant prepares, on or after the date a registrant reports an accounting change such as the change in segment reporting described above, a new registration, proxy, or information statement (or amends a previously filed registration, proxy, or information statement) that includes or incorporates by reference financial statements, the registrant must recast the prior period financial statements included or incorporated by reference in the registration, proxy, or information statement to reflect these types of changes. Accordingly, the Company is filing this Form 8-K to recast the consolidated financial statements reported in the 2025 Form 10-K to reflect the change in segment reporting described above. The changes do not represent a restatement of previously issued financial statements.\nIncluded within Exhibit 99.1 to this Form 8-K and incorporated herein are the following items from the 2025 Form 10-K, each recast to reflect the impact of the Company's change in business segments on the Company's consolidated financial information and certain related disclosures:\na. Part I, Item 1 - Business\nb. Part II, Item 7 - Management's Discussion and Analysis of Financial Condition and Results of Operations\nc. Part II, Item 8 - Financial Statements and Supplementary Data\nd. Part IV, Item 15 - Exhibits and Financial Statement Schedules\nThe Company is also filing with this Form 8-K the Report of Independent Registered Public Accounting Firm on the Company's consolidated financial statements for the year ended December 31, 2025, which is unchanged from the 2025 Form 10-K, other than the dual date to reflect the recast of the Company's change in business segments.\nUnaffected items and unaffected portions of the 2025 Form 10-K have not been repeated in, and are not amended or modified by, Exhibit 99.1. Exhibit 99.1 does not include the report of the independent registered public accounting firm on the effectiveness of the Company’s internal control over financial reporting, Management’s Report on Financial Statements, Management’s Report on Internal Control Over Financial Reporting or the list of exhibits appearing in Part IV, Item 15 of the 2025 Form 10-K. References in Exhibit 99.1 to any ",
+   "signals": {}
+  },
+  {
+   "adsh": "0001551182-26-000027",
+   "form": "8-K",
+   "filed": "2026-07-31",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000027/etn-20260731.htm",
+   "title": "Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "etn-20260731\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): July 31, 2026\nEATON CORPORATION plc\n(Exact name of registrant as specified in its charter)\nIreland 000-54863 98-1059235\n(State or other jurisdiction\nof incorporation) (Commission File Number) (IRS Employer\nIdentification No.)\nEaton House, 30 Pembroke Road, Dublin 4, Ireland D04 Y0C2\n(Address of principal executive offices) (Zip Code)\n+353 1637 2900\n(Registrant’s telephone number, including area code)\nNot applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nOrdinary shares ($0.01 par value) ETN New York Stock Exchange\n3.850% Senior Notes due 2028 ETN/28 New York Stock Exchange\n3.950% Senior Notes due 2029 ETN/29 New York Stock Exchange\n4.450% Senior Notes due 2030 ETN/30 New York Stock Exchange\n4.200% Senior Notes due 2031 ETN/31 New York Stock Exchange\n4.500% Senior Notes due 2033 ETN/33 New York Stock Exchange\n3.550% Senior Notes due 2034 ETN/34 New York Stock Exchange\n3.625% Senior Notes due 2035 ETN/35 New York Stock Exchange\n4.800% Senior Notes due 2036 ETN/36 New York Stock Exchange\n4.000% Senior Notes due 2038 ETN/38 New York Stock Exchange\n5.450% Senior Notes due 2056 ETN/56 New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02 Results of Operations and Financial Condition.\nOn July 31, 2026, Eaton Corporation plc issued a press release announcing its financial results for the quarter ended June 30, 2026. A copy of the press release is furnished with this Report as Exhibit 99.1 and is incorporated herein by reference.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\nExhibit Description\n99.1\nPress release of Eaton Corporation plc, dated July 31 , 2026\n104 Cover Page Interactive Data File (embedded within the Inline XBRL document)\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nEaton Corporation plc\nDate: July 31, 2026\nBy: /s/ Adam Wadecki\nAdam Wadecki\nSenior Vice President and Controller",
+   "signals": {}
+  },
+  {
+   "adsh": "0000950142-26-001733",
+   "form": "8-K",
+   "filed": "2026-06-11",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000095014226001733/eh260792115_ex9901.htm",
+   "title": "Eaton Advances 2030 Growth Strategy with Announcement to Combine Mobility",
+   "excerpt": "EX-99.1\n2\neh260792115_ex9901.htm\nEXHIBIT 99.1\nEXHIBIT 99.1\nEaton Communications\nEaton Center\nCleveland, OH 44122\nDate June\n11, 2026\nEaton Advances 2030 Growth Strategy with Announcement to Combine Mobility\nGroup with Dana Incorporated\n· Enhances Eaton's focus on higher growth, higher margin Electrical\nand Aerospace businesses directly aligned to secular megatrends\n· Immediately accretive to Eaton's organic growth rate and operating\nmargins upon closing, expected in the first quarter of 2027\n· Reverse Morris Trust transaction values combined company at over $10 billion\nin enterprise value and Eaton's Mobility Group at approximately $5.1 billion\n· Eaton to receive an approximately $1.1 billion cash distribution; Eaton\nshareholders to own at least 50.1% of the combined company\n· Combined company shareholders to benefit from $250 million of run-rate\nsynergies\nDUBLIN – Intelligent power management company Eaton (NYSE:\nETN) today announced the next step in Eaton's ongoing portfolio transformation. Eaton entered into a definitive agreement with Dana\nIncorporated (NYSE: DAN) under which Eaton will separate and combine its Mobility Group with Dana in a Reverse Morris Trust (RMT) transaction\ncreating a combined company valued at over $10 billion.\nThe separation of the Mobility Group marks the next step in Eaton's\nongoing portfolio transformation and positions Eaton to execute on the Company's 2030 growth strategy. Upon closing of the transaction,\nEaton will operate a more focused portfolio concentrated on its Electrical and Aerospace businesses, which are directly aligned to secular\ngrowth themes in electrification, digitalization, AI-driven data center buildout, infrastructure modernization, aerospace aftermarket,\nand defense spending. The recent acquisitions of Ultra PCS and Boyd Thermal further strengthen the Company's strategic positioning,\nextending Eaton's capabilities in aerospace electronic controls and liquid cooling for data centers.\nThe separation is expected to be immediately accretive to Eaton's\norganic growth rate and operating margins upon closing. Eaton expects to deploy the approximately $1.1 billion cash distribution from\nthe transaction consistent with its existing capital allocation framework and priorities, including repayment of outstanding indebtedness.\nPaulo Ruiz, Eaton chief executive officer, said, \"We are pleased\nto have reached this agreement, which delivers significant value to Eaton and its shareholders, and represents a major milestone in Eaton's\n2030 growth strategy to lead, invest, and execute for growth. Eaton shareholders will benefit from the meaningful upside created by the\ncombined company, and the transaction will provide substantial cash value for Eaton to deploy to our highest-growth and highest-margin\nopportunities. Looking ahead, our portfolio will be closely aligned with the powerful megatrends driving generational growth in our Electrical\nand Aerospace businesses, and we look forward to continuing our momentum to drive meaningful value for our customers and shareholders.\"\nBenefits of Combining Mobility Group and Dana\nThe combined Mobility Group and Dana will be a scaled, global engineered\nsolutions partner, well-positioned to serve commercial vehicle and light vehicle OEMs worldwide. Together, the combined company will\noffer a comprehensive and complementary portfolio of drivetrain, propulsion, electrification, and power management solutions spanning\ninternal combustion, hybrid, and fully electric platforms to commercial vehicle and automotive OEMs, supported by comprehensive technology\ncapabilities and best in class manufacturing capabilities. The combined company expects to generate approximately $11 billion in pro\nforma revenue and $1.7 billion in pro forma estimated 2026 adjusted EBITDA (including run-rate synergies, which are expected to be fully\nrealized within 24 months following closing).\nThe combined company will benefit from increased scale, $250 million of\nrun-rate cost synergies, and greater diversification across customers, geographies, and end markets. It will also have an expanded aftermarket\npresence, which is expected to deliver more resilient revenue streams across economic cycles.\nMr. Ruiz continued, \"Combining the Mobility Group with Dana creates\na strong company that will be well-positioned to serve customers and support employees over the long term. We are proud of our mobility\nteam and what they have built and are confident the combination of talent, capabilities, and technologies will create meaningful value\nfor shareholders, customers, and employees alike.\"\nR. Bruce McDonald, Dana Chairman and Chief Executive Officer, stated, \"We\nare excited to bring together Eaton's Mobility Group with Dana. The addition of Mobility Group's leading positions in commercial\nvehicle transmissions, clutches, and power management technologies, combined with Dana's strengths in axles, driveshafts, electrification,\nthermal management, and sealing products, will create a truly differentiated global platform. Together, we will be better positioned to\nserve our customers, invest in innovation, and drive long-term value creation for shareholders of the combined company.\"\nTransaction Details\nThe transaction values Eaton's Mobility Group at approximately $5.1\nbillion. This represents a multiple of 8.3x 2026 estimated pro forma adjusted EBITDA, or 5.9x on a fully synergized basis, including $250\nmillion of run-rate synergies. Eaton shareholders will receive newly issued shares of the combined company such that Eaton shareholders\nwill own at least 50.1% of the combined company's outstanding shares following the consummation of the transaction. The agreement\nfollows Eaton's previously announced intent to separate its Mobility Group into an independent, publicly traded company.\nThe transaction is structured as a \"Reverse Morris Trust\" transaction,\nwhere Eaton will first separate its Mobility Group to Eaton shareholders through either an exchange offer (split-of",
+   "signals": {
+    "deal": [
+     "Eaton entered into a definitive agreement with Dana Incorporated (NYSE: DAN) under which Eaton will separate and combine its Mobility Group with Dana in a Reverse Morris Trust (RMT) transaction creating a combined company valued at over $10 billion.",
+     "The recent acquisitions of Ultra PCS and Boyd Thermal further strengthen the Company's strategic positioning, extending Eaton's capabilities in aerospace electronic controls and liquid cooling for data centers.",
+     "In addition, SpinCo intends to file with the SEC a registration statement on Form S-4 (the \"Form S-4\") that will include a proxy statement of Dana and that also constitutes a prospectus of SpinCo with respect to the SpinCo shares to be issued in the proposed merger (the \"proxy statement/prospectus\")."
+    ],
+    "direction": [
+     "Upon closing of the transaction, Eaton will operate a more focused portfolio concentrated on its Electrical and Aerospace businesses, which are directly aligned to secular growth themes in electrification, digitalization, AI-driven data center buildout, infrastructure modernization, aerospace aftermarket, and defense spending.",
+     "GAAP can be found in Dana's filings with the SEC except for financial guidance and other forward-looking information since such a reconciliation is not practicable without unreasonable effort as Dana is unable to reasonably forecast certain amounts that are necessary for such reconciliation."
+    ]
+   }
+  },
+  {
+   "adsh": "0001551182-26-000010",
+   "form": "8-K",
+   "filed": "2026-05-05",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000010/etn-20260505.htm",
+   "title": "Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "etn-20260505\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): May 5, 2026\nEATON CORPORATION plc\n(Exact name of registrant as specified in its charter)\nIreland 000-54863 98-1059235\n(State or other jurisdiction\nof incorporation) (Commission File Number) (IRS Employer\nIdentification No.)\nEaton House, 30 Pembroke Road, Dublin 4, Ireland D04 Y0C2\n(Address of principal executive offices) (Zip Code)\n+353 1637 2900\n(Registrant’s telephone number, including area code)\nNot applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nOrdinary shares ($0.01 par value) ETN New York Stock Exchange\n3.850% Senior Notes due 2028 ETN/28 New York Stock Exchange\n3.950% Senior Notes due 2029 ETN/29 New York Stock Exchange\n4.450% Senior Notes due 2030 ETN/30 New York Stock Exchange\n4.200% Senior Notes due 2031 ETN/31 New York Stock Exchange\n4.500% Senior Notes due 2033 ETN/33 New York Stock Exchange\n3.550% Senior Notes due 2034 ETN/34 New York Stock Exchange\n3.625% Senior Notes due 2035 ETN/35 New York Stock Exchange\n4.800% Senior Notes due 2036 ETN/36 New York Stock Exchange\n4.000% Senior Notes due 2038 ETN/38 New York Stock Exchange\n5.450% Senior Notes due 2056 ETN/56 New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02 Results of Operations and Financial Condition.\nOn May 5, 2026, Eaton Corporation plc issued a press release announcing its financial results for the quarter ended March 31, 2026. A copy of the press release is furnished with this Report as Exhibit 99.1 and is incorporated herein by reference.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\nExhibit Description\n99.1\nPress release of Eaton Corporation plc, dated May 5, 2026\n104 Cover Page Interactive Data File (embedded within the Inline XBRL document)\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nEaton Corporation plc\nDate: May 5, 2026\nBy: /s/ Adam Wadecki\nAdam Wadecki\nSenior Vice President and Controller",
+   "signals": {}
+  },
+  {
+   "adsh": "0001140361-26-004227",
+   "form": "8-K",
+   "filed": "2026-02-06",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126004227/ef20064951_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): February 6, 2026\nEATON CORPORATION plc\n(Exact name of registrant as specified in its charter)\nIreland\n000-54863\n98-1059235\n(State or other jurisdiction of incorporation)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\nEaton House , 30 Pembroke Road ,\nDublin 4 , Ireland\nD04 Y0C2\n(Address of principal executive offices)\n(Zip Code)\n+ 353 1637 2900\n(Registrant’s telephone number, including area code)\nNot applicable\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the\nfollowing provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading Symbol\nName of each exchange on which\nregistered\nOrdinary shares ($0.01 par value)\nETN\nNew York Stock Exchange\n4.450% Senior Notes due 2030\nETN/30\nNew York Stock Exchange\n3.625% Senior Notes due 2035\nETN/35\nNew York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this\nchapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new\nor revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01\nEntry into a Material Definitive Agreement\nRevolving Credit Agreement Commitment Increase\nAs previously disclosed, on September 29, 2025, Eaton Corporation (“ Eaton Corporation ”) entered into a $3,000,000,000 Revolving Credit Agreement\n(the “ Revolving Credit Agreement ”) with Eaton Corporation plc (the “ Company ”), Eaton Capital Unlimited Company (“ Eaton Capital ,” and, together with the Company, Eaton Corporation, and certain other subsidiaries of the Company\nthat become eligible borrowers, the “ Borrowers ”), certain subsidiaries of the Company as guarantors, certain banks party thereto as lenders, and Citibank, N.A. (“ Citibank ”), as administrative agent for the lenders. Under Section 2.21\nof the Revolving Credit Agreement, the Company is permitted to request an increase to the aggregate commitments up to $4,000,000,000, subject to the terms and conditions of the Revolving Credit Agreement.\nOn February 6, 2026, the parties to the Revolving Credit Agreement entered into a Commitment Increase Agreement (the “ Commitment Increase Agreement ”),\npursuant to which the aggregate commitments under the Revolving Credit Agreement were increased from $3,000,000,000 to $4,000,000,000 (the “ Commitment Increase ”). The Commitment Increase Agreement is consistent with, and did not otherwise\namend the terms of, the Revolving Credit Agreement.\nA copy of the Revolving Credit Agreement was filed by the Company as Exhibit 10.1 to its Current Report on Form 8-K, filed with the U.S. Securities and\nExchange Commission on September 29, 2025. The foregoing description of the Commitment Increase Agreement does not purport to be complete and is qualified in its entirety by reference to the provisions in such Commitment Increase Agreement, a copy\nof which is filed as Exhibit 10.1 to this Current Report on Form 8-K and incorporated herein by reference.\nTerm Credit Agreement\nOn February 6, 2026, Eaton Corporation entered into an $8,000,000,000 Term Credit Agreement (the “ Term Credit Agreement ”) with the Company,\nEaton Capital, and certain other subsidiaries of the Company that become eligible borrowers (collectively, the “ Eligible Borrowers ”), certain subsidiaries of the Company as guarantors, certain banks party thereto as lenders, and Citibank,\nN.A., as administrative agent for the lenders.\nThe Term Credit Agreement provides for a senior unsecured delayed draw term loan facility in an amount up to $8,000,000,000, with a maturity date of\nDecember 31, 2026. The loans are available in a single draw on the Closing Date (as defined in the Term Credit Agreement) upon the borrower’s delivery of a notice of borrowing to the administrative agent, subject to the agent’s receipt of customary\nclosing deliverables (including a closing certificate and a solvency certificate) and the satisfaction (or waiver) of limited funding conditions (including that there will be no Specified Event of Default (as defined in the Term Credit Agreement)\nand the truth of certain representations) at the time of funding. The Term Credit Agreement requires the Eligible Borrowers to ratably pay Citibank, for the account of each lender, a ticking fee, as set forth in Annex A to the Term Credit\nAgreement, based on Eaton Corporation’s senior unsecured long-term debt rating as reported by S&P and Moody’s, for each day from and including the date that is 60 days after February 6, 2026 until the earlier of the maturity date or the date of\nthe funding of the loans (and any other agreed fees), and includes customary negative covenants limiting the Eligible Borrowers’ and their subsidiaries’ ability to incur debt and liens, among others.\nThe foregoing description of the Term Credit Agreement does not purport to be complete and is qualified in its entirety by reference to the provisions\nin such Term Credit Agreement, a copy of which is filed as Exhibit 10.2 to this Current R",
+   "signals": {}
+  },
+  {
+   "adsh": "0001551182-26-000002",
+   "form": "8-K",
+   "filed": "2026-02-03",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000002/etn-20260203.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "etn-20260203\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): February 3, 2026\nEATON CORPORATION plc\n(Exact name of registrant as specified in its charter)\nIreland 000-54863 98-1059235\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\nEaton House, 30 Pembroke Road, Dublin 4, Ireland D04 Y0C2\n(Address of principal executive offices) (Zip Code)\n+353 1637 2900\n(Registrant’s telephone number, including area code)\nNot applicable\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol Name of each exchange on which registered\nOrdinary shares ($0.01 par value) ETN New York Stock Exchange\n4.450% Senior Notes due 2030 ETN/30 New York Stock Exchange\n3.625% Senior Notes due 2035 ETN/35 New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange Act of 1934.\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 2 – Financial Information\nItem 2.02 Results of Operations and Financial Condition\nOn February 3, 2026, Eaton Corporation plc issued a press release announcing financial results for the quarter ended December 31, 2025. A copy of this press release is attached hereto as Exhibit 99.\nSection 9 – Financial Statements and Exhibits\nItem 9.01 Financial Statements and Exhibits\n(d) Exhibits:\n99\nPress release for quarter ended December 31 , 2025, furnished herewith.\n104 Cover Page Interactive Data File (embedded within the Inline XBRL document)\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nEaton Corporation plc\nDate: February 3, 2026 By: /s/ Adam Wadecki\nAdam Wadecki\nSenior Vice President and Controller",
+   "signals": {}
+  },
+  {
+   "adsh": "0001140361-26-002286",
+   "form": "8-K",
+   "filed": "2026-01-26",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126002286/ef20063889_ex99-1.htm",
+   "title": "Eaton announces plan to spin off its Mobility Group",
+   "excerpt": "EX-99.1\n2\nef20063889_ex99-1.htm\nEXHIBIT 99.1\nExhibit 99.1\nEaton Communications\nEaton Center\nCleveland, OH 44122\nDate\nJanuary 26, 2026\nEaton announces plan to spin off its Mobility Group\n•\nTransaction supports Eaton’s 2030 growth strategy, enhancing focus on higher growth, higher margin Electrical and Aerospace\nbusinesses directly aligned to secular megatrends\n•\nEaton’s Mobility Group will be a global engineered solutions partner to commercial vehicle, automotive and off-highway OEMs, with\nstrong market position and industry leading technologies\nDUBLIN – Intelligent power management company Eaton\n(NYSE:ETN) today announced that it intends to pursue a separation of its Vehicle and eMobility segments (together, “Mobility Group” or “Mobility”) into an\nindependent, publicly traded company.\nPaulo Ruiz, Eaton chief executive officer, said, “The separation of Mobility advances Eaton’s bold new 2030 growth strategy to lead, invest, and execute for\ngrowth. Our team will have a sharpened focus on our core Electrical and Aerospace businesses, which are driven by powerful megatrends including in electrification, digitalization and AI, reindustrialization, infrastructure spending and growth in the\naerospace after-market and defense demand. We are confident that Eaton is exceptionally well ‑ positioned to capitalize on opportunities to accelerate growth and margin\nexpansion, and to create long ‑ term value for our shareholders.”\nRuiz continued, “We are incredibly proud of what our Mobility team has built and believe that now is the right time to separate that business. As an\nindependent company, Mobility will be able to build on its strong foundation as a leading supplier across the globe and have the strategic focus and agility to allocate capital and resources to best serve its customers, pursue independent growth\nopportunities, and drive innovation.”\n– more –\nEaton/Page 2\nEaton: Focused portfolio enables innovation and operational excellence\nUpon completion of the separation, Eaton will be strongly positioned to execute on the Company’s 2030 growth strategy by prioritizing allocation of capital on\nhigher-growth, higher-margin businesses with more earnings consistency. Eaton will have a focused portfolio, strengthened by the recent acquisition of Ultra PCS and the announced acquisition of Boyd Thermal, primed to capitalize on strong demand in\ndata center, utility, commercial and institutional markets, as well as Aerospace’s growing position in defense industry and commercial aftermarket.\nThe separation of the Mobility Group builds on Eaton’s strong track record of value creation and portfolio transformation and follows the divestitures of\nLighting in 2020 and Hydraulics in 2021.\nThe separation of the Mobility Group is expected on closing to be immediately accretive to Eaton’s organic growth and operating margin.\nMobility: Go-to supplier for heavy-duty and commercial vehicle applications\nMobility provides mission-critical and safety-critical engineered solutions responsible for creating, distributing and optimizing power for all types of\nvehicles and propulsion systems, with a leading position in commercial truck transmissions and clutches in the Americas, as well as high-voltage EV fuses and valve actuation technologies around the world. The business operates as a true innovation\npartner for OEM customers’ electrification needs, offering deep domain knowledge, proprietary technology and system-level integration.\nA separation will allow Mobility more flexibility to pursue near- and long-term growth opportunities, including in markets where it is well positioned with\nleading technologies serving heavy-, medium- and light-duty trucks, passenger vehicles and off-highway vehicles.\nEaton/Page 3\nTransaction details\nThrough the transaction, Eaton and Mobility are each expected to benefit from:\n•\nIncreased focus on core businesses and strategic priorities;\n•\nTailored capital allocation strategy with flexibility to invest in profitable organic and inorganic growth opportunities;\n•\nImproved ability to adapt quickly to leverage evolving market dynamics to deliver consistent returns; and\n•\nDistinct investment profiles that position each company to unlock greater long-term sustainable value.\nEaton expects to complete the anticipated spin-off by the end of the first quarter of 2027, subject to the satisfaction of customary legal and regulatory\nrequirements and approvals, including final approval of the Company’s Board of Directors and effectiveness of a Form 10 registration statement filed with the U.S. Securities and Exchange Commission. The planned separation is expected to be completed\nin a manner that is tax-free to Eaton shareholders for U.S. federal income tax purposes.\nFourth quarter 2025 results and conference call details\nEaton will announce fourth quarter 2025 earnings on Tuesday, February 3, 2026, before the opening of the New York Stock Exchange, and senior management will\ndiscuss the separation transaction and review fourth quarter 2025 earnings results on a conference call at 11:00 a.m. ET that day. The conference call will be available through a live webcast that can be accessed via the Eaton Fourth Quarter 2025\nEarnings Results link on Eaton’s home page at www.eaton.com. The call replay and news release will also be available at the same link.\nAdvisors\nMorgan Stanley & Co. LLC is serving as Eaton’s financial advisor on the transaction and Paul, Weiss, Rifkind, Wharton & Garrison LLP and Hogan Lovells\nare acting as legal counsel to Eaton. Joele Frank, Wilkinson Brimmer Katcher is serving as Eaton’s strategic communications advisor.\nEaton/Page 4\nAbout Eaton\nEaton is an intelligent power management company dedicated to protecting the environment and improving the quality of life for people everywhere. We make\nproducts for the data center, utility, industrial, commercial, machine building, residential, aerospace and mobility markets. We are guided by our commitment to do business right, to operate susta",
+   "signals": {
+    "direction": [
+     "Our team will have a sharpened focus on our core Electrical and Aerospace businesses, which are driven by powerful megatrends including in electrification, digitalization and AI, reindustrialization, infrastructure spending and growth in the aerospace after-market and defense demand."
+    ],
+    "deal": [
+     "Eaton will have a focused portfolio, strengthened by the recent acquisition of Ultra PCS and the announced acquisition of Boyd Thermal, primed to capitalize on strong demand in data center, utility, commercial and institutional markets, as well as Aerospace’s growing position in defense industry and commercial aftermarket."
+    ]
+   }
+  },
+  {
+   "adsh": "0001140361-25-042797",
+   "form": "8-K",
+   "filed": "2025-11-20",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036125042797/ef20059654_ex99-1.htm",
+   "title": "Eaton announces the planned transition of Executive Vice President and Chief Financial Officer, Olivier Leonetti, effective April 1, 2026.",
+   "excerpt": "EX-99.1\n2\nef20059654_ex99-1.htm\nEXHIBIT 99.1\nExhibit 99.1\nEaton Communications\nEaton Center\nCleveland, OH 44122\nDate\nNovember 20, 2025\nEaton announces the planned transition of Executive Vice President and Chief Financial Officer, Olivier Leonetti, effective April 1, 2026.\n•\nTo facilitate a smooth and stable transition, Leonetti will continue in his current role until a successor is named\n•\nConducting a thorough search to assess both internal and external talent\n•\nRe-affirmed full year 2025 guide as provided in the Q3 earnings call\nDUBLIN – Intelligent power management\ncompany Eaton (NYSE:ETN) today announced that Olivier Leonetti, executive vice president and chief financial officer, will be leaving Eaton on April 1, 2026, as part of a planned transition.\n“During his time with Eaton, Olivier has made significant contributions to our company and helped to build our readiness and agility as we lead, invest and\nexecute for growth. On behalf of Eaton, I thank Olivier for his commitment and leadership. He has been a valued member of our management team, and I look forward to continuing our\npartnership over the coming months as part of a smooth transition and handover,” said Paulo Ruiz, Eaton chief executive officer.\nWith the support of a third-party executive search firm, a thorough internal and external search will be conducted to assess the broadest pool of talent for\nthis critical role. Leonetti will continue with his current responsibilities until a successor is named.\n“I am very grateful for my time at Eaton, and proud for what we have accomplished together. It has been a privilege, and I want to thank our entire Eaton team\nfor their support. I look forward to our work continuing over the coming months,” said Leonetti.\nEaton/Page 2\nLeonetti joined Eaton in January 2024, having previously served almost five years as a member of Eaton’s board.\nThe company expects no changes for the full year guidance.\nEaton is an intelligent power management company dedicated to protecting the environment and improving the quality of life for people everywhere. We make\nproducts for the data center, utility, industrial, commercial, machine building, residential, aerospace and mobility markets. We are guided by our commitment to do business right, to operate sustainably and to help our customers manage power ─\ntoday and well into the future. By capitalizing on the global growth trends of electrification and digitalization, we’re helping to solve the world’s most urgent power management challenges and building a more sustainable society for people today\nand generations to come.\nFounded in 1911, Eaton has continuously evolved to meet the changing and expanding needs of our stakeholders. With revenues of nearly $25 billion in 2024, the\ncompany serves customers in more than 160 countries. For more information, visit www.eaton.com .\nFollow us on LinkedIn .\nContact:\nJennifer Tolhurst\n+1 (440) 523-4006\njennifertolhurst@eaton.com\n###",
+   "signals": {
+    "deal": [
+     "He has been a valued member of our management team, and I look forward to continuing our partnership over the coming months as part of a smooth transition and handover,” said Paulo Ruiz, Eaton chief executive officer."
+    ]
+   }
+  }
+ ]
+}

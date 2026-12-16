@@ -1,0 +1,3387 @@
+{
+ "ticker": "LHX",
+ "cik": 202058,
+ "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+ "sic": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
+ "country": "FL",
+ "links": [
+  {
+   "code": "272210",
+   "name": "한화시스템",
+   "role": "peer"
+  },
+  {
+   "code": "079550",
+   "name": "LIG넥스원",
+   "role": "peer"
+  }
+ ],
+ "filingsUpdated": "2026-12-16",
+ "filings": [
+  {
+   "form": "8-K",
+   "filed": "2026-12-04",
+   "period": "2026-12-04",
+   "adsh": "0000202058-26-000093",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000093/hrs-20261204.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-23",
+   "period": "2026-11-23",
+   "adsh": "0000202058-26-000091",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000091/hrs-20261123.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "period": "2026-11-02",
+   "adsh": "0000202058-26-000089",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000089/hrs-20261102.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-03",
+   "period": "2026-11-02",
+   "adsh": "0001773072-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000177307226000005/xslF345X06/wk-form4_1793749158.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-10-29",
+   "period": "2026-10-02",
+   "adsh": "0000202058-26-000087",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000087/hrs-20261002.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-29",
+   "period": "2026-10-29",
+   "adsh": "0000202058-26-000084",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000084/hrs-20261029.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-22",
+   "period": "2026-10-21",
+   "adsh": "0000202058-26-000074",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000074/hrs-20261021.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-02",
+   "period": "2026-10-01",
+   "adsh": "0001934429-26-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000193442926000012/xslF345X06/wk-form4_1790972327.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-02",
+   "period": "2026-10-01",
+   "adsh": "0001715932-26-000011",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000171593226000011/xslF345X06/wk-form4_1790972275.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-02",
+   "period": "2026-10-01",
+   "adsh": "0001742111-26-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000174211126000016/xslF345X06/wk-form4_1790972183.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-02",
+   "period": "2026-10-01",
+   "adsh": "0001539147-26-000011",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000153914726000011/xslF345X06/wk-form4_1790972040.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-09-02",
+   "period": "2026-09-01",
+   "adsh": "0001961104-26-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000196110426000014/xslF345X06/wk-form4_1788381483.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-09-02",
+   "period": "2026-09-01",
+   "adsh": "0002151232-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000215123226000002/xslF345X06/wk-form4_1788381204.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-09-02",
+   "period": "2026-09-01",
+   "adsh": "0002151644-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000215164426000002/xslF345X06/wk-form4_1788381027.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-17",
+   "period": "2026-08-16",
+   "adsh": "0000202058-26-000066",
+   "items": "5.02,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000066/hrs-20260816.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-03",
+   "period": "2026-08-03",
+   "adsh": "0001579263-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000157926326000008/xslF345X06/wk-form4_1785798965.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-03",
+   "period": "2026-08-03",
+   "adsh": "0001971617-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000197161726000010/xslF345X06/wk-form4_1785798903.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-03",
+   "period": "2026-08-03",
+   "adsh": "0001961104-26-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000196110426000012/xslF345X06/wk-form4_1785798880.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-03",
+   "period": "2026-08-03",
+   "adsh": "0000202058-26-000063",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000063/xslF345X06/wk-form4_1785798726.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-03",
+   "period": "2026-08-03",
+   "adsh": "0001539147-26-000009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000153914726000009/xslF345X06/wk-form4_1785798695.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-07-30",
+   "period": "2026-07-03",
+   "adsh": "0000202058-26-000058",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000058/hrs-20260703.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-29",
+   "period": "2026-07-29",
+   "adsh": "0000202058-26-000054",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000054/hrs-20260729.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-24",
+   "period": "2026-07-23",
+   "adsh": "0000202058-26-000047",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000047/hrs-20260723.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-02",
+   "period": "2026-07-01",
+   "adsh": "0000202058-26-000045",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000045/xslF345X06/wk-form4_1783036897.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-02",
+   "period": "2026-07-01",
+   "adsh": "0001934429-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000193442926000010/xslF345X06/wk-form4_1783036301.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-02",
+   "period": "2026-07-01",
+   "adsh": "0001742111-26-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000174211126000014/xslF345X06/wk-form4_1783035712.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-02",
+   "period": "2026-07-01",
+   "adsh": "0001539147-26-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000153914726000007/xslF345X06/wk-form4_1783035445.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001934429-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000193442926000008/xslF345X06/wk-form4_1778620928.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001715932-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000171593226000006/xslF345X06/wk-form4_1778620916.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001966384-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000196638426000002/xslF345X06/wk-form4_1778620898.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001182705-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000118270526000002/xslF345X06/wk-form4_1778620878.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001897706-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000189770626000002/xslF345X06/wk-form4_1778620865.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001210484-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000121048426000004/xslF345X06/wk-form4_1778620698.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001742111-26-000011",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000174211126000011/xslF345X06/wk-form4_1778620682.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001246989-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000124698926000002/xslF345X06/wk-form4_1778620663.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001221547-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000122154726000002/xslF345X06/wk-form4_1778620652.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0001234014-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000123401426000002/xslF345X06/wk-form4_1778620608.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-12",
+   "period": "2026-05-11",
+   "adsh": "0000202058-26-000037",
+   "items": "5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000037/hrs-20260511.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-01",
+   "adsh": "0001961104-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000196110426000010/xslF345X06/wk-form4_1778014579.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-01",
+   "adsh": "0001971617-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000197161726000008/xslF345X06/wk-form4_1778014491.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-05",
+   "period": "2026-05-01",
+   "adsh": "0001579263-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000157926326000006/xslF345X06/wk-form4_1778014397.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-04-30",
+   "period": "2026-04-03",
+   "adsh": "0000202058-26-000035",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000035/hrs-20260403.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-30",
+   "period": "2026-04-30",
+   "adsh": "0000202058-26-000032",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000032/hrs-20260430.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-23",
+   "period": "2026-04-16",
+   "adsh": "0000202058-26-000024",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000024/hrs-20260416.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-03",
+   "period": "2026-04-01",
+   "adsh": "0001934429-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000193442926000006/xslF345X06/wk-form4_1775239344.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-03",
+   "period": "2026-04-01",
+   "adsh": "0001715932-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000171593226000004/xslF345X06/wk-form4_1775239328.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-03",
+   "period": "2026-04-01",
+   "adsh": "0001742111-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000174211126000006/xslF345X06/wk-form4_1775239305.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-03",
+   "period": "2026-04-01",
+   "adsh": "0001539147-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000153914726000006/xslF345X06/wk-form4_1775239290.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-12",
+   "period": "2026-03-06",
+   "adsh": "0000202058-26-000022",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000022/hrs-20260306.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0001949419-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000194941926000004/xslF345X05/wk-form4_1772489063.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0001971617-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000197161726000006/xslF345X05/wk-form4_1772489050.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0001961104-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000196110426000008/xslF345X05/wk-form4_1772489040.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0001194001-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000119400126000003/xslF345X05/wk-form4_1772489028.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0002029869-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000202986926000005/xslF345X05/wk-form4_1772489011.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0002022232-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000202223226000003/xslF345X05/wk-form4_1772488982.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0001539147-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000153914726000004/xslF345X05/wk-form4_1772488933.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0000202058-26-000020",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000020/hrs-20260226.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0000202058-26-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000016/xslF345X05/wk-form4_1772152751.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0001949419-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000194941926000002/xslF345X05/wk-form4_1772152271.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0001971617-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000197161726000004/xslF345X05/wk-form4_1772152249.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0001961104-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000196110426000006/xslF345X05/wk-form4_1772152227.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-02-12",
+   "period": "2026-01-02",
+   "adsh": "0000202058-26-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-06",
+   "period": "2026-02-06",
+   "adsh": "0001188791-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000118879126000004/xslF345X05/wk-form4_1770422554.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-06",
+   "period": "2026-02-05",
+   "adsh": "0001961104-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000196110426000004/xslF345X05/wk-form4_1770413551.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-06",
+   "period": "2026-02-04",
+   "adsh": "0000202058-26-000010",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000010/hrs-20260204.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-03",
+   "period": "2026-02-01",
+   "adsh": "0001971617-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000197161726000002/xslF345X05/wk-form4_1770163440.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-03",
+   "period": "2026-02-01",
+   "adsh": "0001961104-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000196110426000002/xslF345X05/wk-form4_1770163410.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-03",
+   "period": "2026-01-30",
+   "adsh": "0002029869-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000202986926000002/xslF345X05/wk-form4_1770163387.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-29",
+   "period": "2026-01-29",
+   "adsh": "0000202058-26-000008",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000008/hrs-20260129.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-06",
+   "period": "2026-01-02",
+   "adsh": "0001934429-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000193442926000002/xslF345X05/wk-form4_1767745992.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-06",
+   "period": "2026-01-02",
+   "adsh": "0001715932-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000171593226000002/xslF345X05/wk-form4_1767745955.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-06",
+   "period": "2026-01-02",
+   "adsh": "0001188791-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000118879126000002/xslF345X05/wk-form4_1767745927.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-06",
+   "period": "2026-01-02",
+   "adsh": "0001742111-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000174211126000002/xslF345X05/wk-form4_1767745899.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-06",
+   "period": "2026-01-02",
+   "adsh": "0001539147-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000153914726000002/xslF345X05/wk-form4_1767745865.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-05",
+   "period": "2026-01-02",
+   "adsh": "0000202058-26-000002",
+   "items": "5.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000002/hrs-20260102.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-14",
+   "period": "2025-11-13",
+   "adsh": "0001647940-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000164794025000004/xslF345X05/wk-form4_1763161931.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-14",
+   "period": "2025-11-13",
+   "adsh": "0001194001-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000119400125000005/xslF345X05/wk-form4_1763161910.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-04",
+   "period": "2025-11-01",
+   "adsh": "0001949419-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000194941925000004/xslF345X05/wk-form4_1762292171.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-10-30",
+   "period": "2025-10-03",
+   "adsh": "0000202058-25-000173",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000173/hrs-20251003.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-30",
+   "period": "2025-10-30",
+   "adsh": "0000202058-25-000169",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000169/hrs-20251030.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-10-01",
+   "adsh": "0001934429-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000193442925000003/xslF345X05/wk-form4_1759444136.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-10-01",
+   "adsh": "0001715932-25-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000171593225000007/xslF345X05/wk-form4_1759444114.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-10-01",
+   "adsh": "0001188791-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000118879125000004/xslF345X05/wk-form4_1759444093.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-10-01",
+   "adsh": "0001742111-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000174211125000004/xslF345X05/wk-form4_1759444062.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-09-30",
+   "adsh": "0001539147-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000153914725000004/xslF345X05/wk-form4_1759444022.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-12",
+   "period": "2025-09-12",
+   "adsh": "0000202058-25-000159",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000159/xslF345X05/wk-form4_1757714557.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-12",
+   "period": "2025-08-11",
+   "adsh": "0000202058-25-000155",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000155/xslF345X05/wk-form4_1755042770.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-29",
+   "period": "2025-07-29",
+   "adsh": "0000202058-25-000153",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000153/xslF345X05/wk-form4_1753835708.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-07-24",
+   "period": "2025-06-27",
+   "adsh": "0000202058-25-000151",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000151/hrs-20250627.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-24",
+   "period": "2025-07-24",
+   "adsh": "0000202058-25-000147",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000147/hrs-20250724.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-18",
+   "period": "2025-07-17",
+   "adsh": "0000202058-25-000139",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000139/hrs-20250717.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-03",
+   "period": "2025-07-01",
+   "adsh": "0000202058-25-000137",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000137/xslF345X05/wk-form4_1751574206.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-03",
+   "period": "2025-07-01",
+   "adsh": "0000202058-25-000135",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000135/xslF345X05/wk-form4_1751574086.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-03",
+   "period": "2025-07-01",
+   "adsh": "0000202058-25-000133",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000133/xslF345X05/wk-form4_1751573940.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-03",
+   "period": "2025-07-01",
+   "adsh": "0000202058-25-000131",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000131/xslF345X05/wk-form4_1751573534.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-03",
+   "period": "2025-07-01",
+   "adsh": "0000202058-25-000129",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000129/xslF345X05/wk-form4_1751573341.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-06-13",
+   "period": "2025-06-13",
+   "adsh": "0000202058-25-000126",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000126/hrs-20250613.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-06-13",
+   "period": "2025-06-11",
+   "adsh": "0000202058-25-000125",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000125/xslF345X05/wk-form4_1749846418.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-30",
+   "period": "2025-05-30",
+   "adsh": "0000202058-25-000121",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000121/xslF345X05/wk-form4_1748645170.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-29",
+   "period": "2025-05-27",
+   "adsh": "0000202058-25-000109",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000109/xslF345X05/wk-form4_1748551147.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-05-02",
+   "adsh": "0000202058-25-000107",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000107/xslF345X05/wk-form4_1746235071.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-30",
+   "period": "2025-04-28",
+   "adsh": "0000202058-25-000104",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000104/hrs-20250428.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-04-24",
+   "period": "2025-03-28",
+   "adsh": "0000202058-25-000101",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000101/hrs-20250328.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-24",
+   "period": "2025-04-24",
+   "adsh": "0000202058-25-000098",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000098/hrs-20250424.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000093",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000093/xslF345X05/wk-form4_1745361573.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000091",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000091/xslF345X05/wk-form4_1745361440.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000089",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000089/xslF345X05/wk-form4_1745361212.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000087",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000087/xslF345X05/wk-form4_1745360849.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000085",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000085/xslF345X05/wk-form4_1745360704.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000083",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000083/xslF345X05/wk-form4_1745360458.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000081",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000081/xslF345X05/wk-form4_1745360278.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000079/xslF345X05/wk-form4_1745360105.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000077",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000077/xslF345X05/wk-form4_1745359960.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000075",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000075/xslF345X05/wk-form4_1745359809.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000073",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000073/xslF345X05/wk-form4_1745359667.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-22",
+   "period": "2025-04-21",
+   "adsh": "0000202058-25-000071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000071/xslF345X05/wk-form4_1745359228.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-22",
+   "period": "2025-04-18",
+   "adsh": "0000202058-25-000069",
+   "items": "5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000069/hrs-20250418.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-03",
+   "period": "2025-04-01",
+   "adsh": "0000202058-25-000062",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000062/xslF345X05/wk-form4_1743715861.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-03",
+   "period": "2025-04-01",
+   "adsh": "0000202058-25-000060",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000060/xslF345X05/wk-form4_1743715410.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-03",
+   "period": "2025-04-01",
+   "adsh": "0000202058-25-000058",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000058/xslF345X05/wk-form4_1743714329.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-03",
+   "period": "2025-04-01",
+   "adsh": "0000202058-25-000056",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000056/xslF345X05/wk-form4_1743714215.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-03",
+   "period": "2025-04-01",
+   "adsh": "0000202058-25-000054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000054/xslF345X05/wk-form4_1743713637.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-10",
+   "period": "2025-03-06",
+   "adsh": "0000202058-25-000049",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000049/xslF345X05/wk-form4_1741646023.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-10",
+   "period": "2025-03-10",
+   "adsh": "0000202058-25-000047",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000047/xslF345X05/wk-form4_1741645552.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0000202058-25-000045",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000045/xslF345X05/wk-form4_1741133009.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0000202058-25-000043",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000043/xslF345X05/wk-form4_1741132872.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0000202058-25-000041",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000041/xslF345X05/wk-form4_1741132708.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0000202058-25-000039",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000039/xslF345X05/wk-form4_1741132588.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0000202058-25-000037",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000037/xslF345X05/wk-form4_1741132499.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0000202058-25-000035",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000035/xslF345X05/wk-form4_1741132400.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0000202058-25-000033",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000033/xslF345X05/wk-form4_1741132302.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0000202058-25-000031",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000031/xslF345X05/wk-form4_1741132164.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-27",
+   "period": "2025-02-25",
+   "adsh": "0000202058-25-000029",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000029/xslF345X05/wk-form4_1740694019.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-27",
+   "period": "2025-02-25",
+   "adsh": "0000202058-25-000027",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000027/xslF345X05/wk-form4_1740693901.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-27",
+   "period": "2025-02-25",
+   "adsh": "0000202058-25-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000025/xslF345X05/wk-form4_1740693792.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-21",
+   "period": "2025-02-18",
+   "adsh": "0001104659-25-016161",
+   "items": "1.01,1.02,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000110465925016161/tm257010d1_8k.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-02-14",
+   "period": "2025-01-03",
+   "adsh": "0000202058-25-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000023/hrs-20250103.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-04",
+   "period": "2025-02-01",
+   "adsh": "0000202058-25-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000019/xslF345X05/wk-form4_1738707337.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-04",
+   "period": "2025-02-01",
+   "adsh": "0000202058-25-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000017/xslF345X05/wk-form4_1738707228.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-04",
+   "period": "2025-02-01",
+   "adsh": "0000202058-25-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000015/xslF345X05/wk-form4_1738707095.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-04",
+   "period": "2025-02-03",
+   "adsh": "0000202058-25-000013",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000013/hrs-20250203.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-30",
+   "period": "2025-01-30",
+   "adsh": "0000202058-25-000011",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000011/hrs-20250130.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-06",
+   "period": "2025-01-02",
+   "adsh": "0000202058-25-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000008/xslF345X05/wk-form4_1736201621.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-06",
+   "period": "2025-01-02",
+   "adsh": "0000202058-25-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000006/xslF345X05/wk-form4_1736201478.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-06",
+   "period": "2025-01-02",
+   "adsh": "0000202058-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000004/xslF345X05/wk-form4_1736201326.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-06",
+   "period": "2025-01-02",
+   "adsh": "0000202058-25-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000002/xslF345X05/wk-form4_1736201189.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-31",
+   "period": "2024-12-30",
+   "adsh": "0000202058-24-000188",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000188/xslF345X05/wk-form4_1735682995.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-27",
+   "period": "2024-12-23",
+   "adsh": "0000202058-24-000186",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000186/xslF345X05/wk-form4_1735334287.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-27",
+   "period": "2024-12-20",
+   "adsh": "0000202058-24-000184",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000184/hrs-20241220.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-18",
+   "period": "2024-12-16",
+   "adsh": "0000202058-24-000182",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000182/xslF345X05/wk-form4_1734565638.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-27",
+   "period": "2024-11-26",
+   "adsh": "0000202058-24-000180",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000180/hrs-20241126.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-08",
+   "period": "2024-11-06",
+   "adsh": "0000202058-24-000178",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000178/xslF345X05/wk-form4_1731101604.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-04",
+   "period": "2024-11-01",
+   "adsh": "0000202058-24-000176",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000176/xslF345X05/wk-form4_1730770180.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-04",
+   "period": "2024-11-04",
+   "adsh": "0000202058-24-000174",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000174/xslF345X05/wk-form4_1730770087.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-04",
+   "period": "2024-10-31",
+   "adsh": "0000202058-24-000172",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000172/xslF345X05/wk-form4_1730769973.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-04",
+   "period": "2024-11-01",
+   "adsh": "0000202058-24-000170",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000170/xslF345X05/wk-form4_1730769843.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-10-25",
+   "period": "2024-09-27",
+   "adsh": "0000202058-24-000168",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000168/hrs-20240927.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-24",
+   "period": "2024-10-24",
+   "adsh": "0000202058-24-000166",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000166/hrs-20241024.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-16",
+   "period": "2024-10-15",
+   "adsh": "0000202058-24-000161",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000161/hrs-20241015.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-03",
+   "period": "2024-10-01",
+   "adsh": "0000202058-24-000159",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000159/xslF345X05/wk-form4_1727991794.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-03",
+   "period": "2024-10-02",
+   "adsh": "0000202058-24-000158",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000158/xslF345X05/wk-form4_1727991769.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-03",
+   "period": "2024-10-01",
+   "adsh": "0000202058-24-000157",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000157/xslF345X05/wk-form4_1727991702.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-03",
+   "period": "2024-10-01",
+   "adsh": "0000202058-24-000156",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000156/xslF345X05/wk-form4_1727991665.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-03",
+   "period": "2024-10-01",
+   "adsh": "0000202058-24-000155",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000155/xslF345X05/wk-form4_1727991639.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-03",
+   "period": "2024-10-01",
+   "adsh": "0000202058-24-000154",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000154/xslF345X05/wk-form4_1727991611.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-09-05",
+   "period": "2024-09-03",
+   "adsh": "0000202058-24-000147",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000147/xslF345X05/wk-form4_1725568897.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-02",
+   "period": "2024-07-29",
+   "adsh": "0001104659-24-085269",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000110465924085269/tm2420603d1_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-29",
+   "period": "2024-07-29",
+   "adsh": "0000202058-24-000142",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000142/hrs-20240729.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-07-26",
+   "period": "2024-06-28",
+   "adsh": "0000202058-24-000140",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000140/hrs-20240628.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-25",
+   "period": "2024-07-25",
+   "adsh": "0000202058-24-000139",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000139/hrs-20240725.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-15",
+   "period": "2024-07-11",
+   "adsh": "0000202058-24-000134",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000134/xslF345X05/wk-form4_1721078547.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-15",
+   "period": "2024-07-15",
+   "adsh": "0000202058-24-000132",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000132/hrs-20240715.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-03",
+   "period": "2024-07-01",
+   "adsh": "0000202058-24-000130",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000130/xslF345X05/wk-form4_1720038831.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-03",
+   "period": "2024-07-01",
+   "adsh": "0000202058-24-000129",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000129/xslF345X05/wk-form4_1720038797.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-03",
+   "period": "2024-07-01",
+   "adsh": "0000202058-24-000128",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000128/xslF345X05/wk-form4_1720038760.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-03",
+   "period": "2024-07-01",
+   "adsh": "0000202058-24-000127",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000127/xslF345X05/wk-form4_1720038679.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-03",
+   "period": "2024-07-01",
+   "adsh": "0000202058-24-000126",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000126/xslF345X05/wk-form4_1720038607.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-06-18",
+   "period": "2024-06-14",
+   "adsh": "0000202058-24-000115",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000115/xslF345X05/wk-form4_1718744331.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-06-04",
+   "period": "2024-05-31",
+   "adsh": "0000202058-24-000113",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000113/xslF345X05/wk-form4_1717541825.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-24",
+   "period": "2024-05-22",
+   "adsh": "0000202058-24-000109",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000109/xslF345X05/wk-form4_1716587972.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-04-26",
+   "period": "2024-03-29",
+   "adsh": "0000202058-24-000103",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000103/hrs-20240329.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-25",
+   "period": "2024-04-25",
+   "adsh": "0000202058-24-000102",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000102/hrs-20240425.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000099",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000099/xslF345X05/wk-form4_1713908554.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000097",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000097/xslF345X05/wk-form4_1713908459.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000095",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000095/xslF345X05/wk-form4_1713908340.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000093",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000093/xslF345X05/wk-form4_1713908217.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000091",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000091/xslF345X05/wk-form4_1713908106.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000089",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000089/xslF345X05/wk-form4_1713907964.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000087",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000087/xslF345X05/wk-form4_1713907845.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000085",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000085/xslF345X05/wk-form4_1713907740.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000083",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000083/xslF345X05/wk-form4_1713907606.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000081",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000081/xslF345X05/wk-form4_1713907450.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000079/xslF345X05/wk-form4_1713907319.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000077",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000077/xslF345X05/wk-form4_1713907222.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000075",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000075/xslF345X05/wk-form4_1713907127.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-23",
+   "period": "2024-04-19",
+   "adsh": "0000202058-24-000073",
+   "items": "5.03,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000073/hrs-20240419.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-10",
+   "period": "2024-04-10",
+   "adsh": "0000202058-24-000069",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000069/hrs-20240410.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-03",
+   "period": "2024-04-01",
+   "adsh": "0000202058-24-000067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000067/xslF345X05/wk-form4_1712177266.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-03",
+   "period": "2024-04-01",
+   "adsh": "0000202058-24-000065",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000065/xslF345X05/wk-form4_1712177128.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-03",
+   "period": "2024-04-01",
+   "adsh": "0000202058-24-000063",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205824000063/xslF345X05/wk-form4_1712176675.xml"
+  }
+ ],
+ "financialsUpdated": "2026-12-16",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2020-01-04",
+     "end": "2021-01-01",
+     "val": 18194000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-24"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-04-02",
+     "val": 4567000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-29"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-07-02",
+     "val": 9235000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-29"
+    },
+    {
+     "start": "2021-04-03",
+     "end": "2021-07-02",
+     "val": 4668000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-29"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-10-01",
+     "val": 13464000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-31"
+    },
+    {
+     "start": "2021-07-03",
+     "end": "2021-10-01",
+     "val": 4229000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-31"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-12-31",
+     "val": 17814000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-20"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-04-01",
+     "val": 4103000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-07-01",
+     "val": 8238000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-26"
+    },
+    {
+     "start": "2022-04-02",
+     "end": "2022-07-01",
+     "val": 4135000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-26"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 12484000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-27"
+    },
+    {
+     "start": "2022-07-02",
+     "end": "2022-09-30",
+     "val": 4246000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-30",
+     "val": 17062000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-03-31",
+     "val": 4471000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-06-30",
+     "val": 9164000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 4693000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-09-29",
+     "val": 14079000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-29",
+     "val": 4915000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-12-29",
+     "val": 19419000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-03-29",
+     "val": 5211000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-06-28",
+     "val": 10510000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": "2024-03-30",
+     "end": "2024-06-28",
+     "val": 5299000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-09-27",
+     "val": 15802000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-06-29",
+     "end": "2024-09-27",
+     "val": 5292000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2025-01-03",
+     "val": 21325000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2024-09-28",
+     "end": "2025-01-03",
+     "val": 21325000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-03-28",
+     "val": 5132000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-06-27",
+     "val": 10558000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2025-03-29",
+     "end": "2025-06-27",
+     "val": 5426000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-10-03",
+     "val": 16217000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-06-28",
+     "end": "2025-10-03",
+     "val": 5659000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-10-04",
+     "end": "2026-01-02",
+     "val": 21865000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-04-03",
+     "val": 5744000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-07-03",
+     "val": 11625000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2026-04-04",
+     "end": "2026-07-03",
+     "val": 5881000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-10-02",
+     "val": 17685000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2026-07-04",
+     "end": "2026-10-02",
+     "val": 6060000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2020-01-04",
+     "end": "2021-01-01",
+     "val": 2162000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-24"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-12-31",
+     "val": 2109000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-20"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-30",
+     "val": 1127000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-03-31",
+     "val": 393000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-06-30",
+     "val": 793000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 400000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-09-29",
+     "val": 1272000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-29",
+     "val": 479000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-12-29",
+     "val": 1426000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-03-29",
+     "val": 378000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-06-28",
+     "val": 854000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": "2024-03-30",
+     "end": "2024-06-28",
+     "val": 476000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-09-27",
+     "val": 1349000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-06-29",
+     "end": "2024-09-27",
+     "val": 495000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2025-01-03",
+     "val": 1918000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2024-09-28",
+     "end": "2025-01-03",
+     "val": 1918000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-03-28",
+     "val": 525000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-06-27",
+     "val": 1096000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2025-03-29",
+     "end": "2025-06-27",
+     "val": 571000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-10-03",
+     "val": 1717000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-06-28",
+     "end": "2025-10-03",
+     "val": 621000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2026-01-02",
+     "val": 2110000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2025-10-04",
+     "end": "2026-01-02",
+     "val": 2110000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-04-03",
+     "val": 652000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-07-03",
+     "val": 1306000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2026-04-04",
+     "end": "2026-07-03",
+     "val": 654000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-10-02",
+     "val": 2092000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2026-07-04",
+     "end": "2026-10-02",
+     "val": 786000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    }
+   ]
+  },
+  "pretaxIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2020-01-04",
+     "end": "2021-01-01",
+     "val": 1322000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-24"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-04-02",
+     "val": 527000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-29"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-07-02",
+     "val": 1109000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-29"
+    },
+    {
+     "start": "2021-04-03",
+     "end": "2021-07-02",
+     "val": 582000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-29"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-10-01",
+     "val": 1695000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-31"
+    },
+    {
+     "start": "2021-07-03",
+     "end": "2021-10-01",
+     "val": 586000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-31"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-12-31",
+     "val": 2283000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-20"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-04-01",
+     "val": 536000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-07-01",
+     "val": 1061000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-26"
+    },
+    {
+     "start": "2022-04-02",
+     "end": "2022-07-01",
+     "val": 525000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-26"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 740000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-27"
+    },
+    {
+     "start": "2022-07-02",
+     "end": "2022-09-30",
+     "val": -321000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-30",
+     "val": 1273000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-03-31",
+     "val": 373000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-06-30",
+     "val": 745000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 372000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-09-29",
+     "val": 1145000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-29",
+     "val": 400000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-12-29",
+     "val": 1221000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-03-29",
+     "val": 290000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-06-28",
+     "val": 680000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": "2024-03-30",
+     "end": "2024-06-28",
+     "val": 390000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-09-27",
+     "val": 1110000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-06-29",
+     "end": "2024-09-27",
+     "val": 430000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2025-01-03",
+     "val": 1597000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2024-09-28",
+     "end": "2025-01-03",
+     "val": 1597000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-03-28",
+     "val": 459000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-06-27",
+     "val": 983000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2025-03-29",
+     "end": "2025-06-27",
+     "val": 524000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-10-03",
+     "val": 1550000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-06-28",
+     "end": "2025-10-03",
+     "val": 567000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2026-01-02",
+     "val": 1932000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2025-10-04",
+     "end": "2026-01-02",
+     "val": 1932000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-04-03",
+     "val": 589000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-07-03",
+     "val": 1299000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2026-04-04",
+     "end": "2026-07-03",
+     "val": 710000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-10-02",
+     "val": 2042000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2026-07-04",
+     "end": "2026-10-02",
+     "val": 743000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2020-01-04",
+     "end": "2021-01-01",
+     "val": 1119000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-24"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-04-02",
+     "val": 468000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-29"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-07-02",
+     "val": 881000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-29"
+    },
+    {
+     "start": "2021-04-03",
+     "end": "2021-07-02",
+     "val": 413000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-29"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-10-01",
+     "val": 1362000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-31"
+    },
+    {
+     "start": "2021-07-03",
+     "end": "2021-10-01",
+     "val": 481000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-31"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-12-31",
+     "val": 1846000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-20"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-04-01",
+     "val": 475000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-07-01",
+     "val": 946000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-26"
+    },
+    {
+     "start": "2022-04-02",
+     "end": "2022-07-01",
+     "val": 471000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-26"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 646000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-27"
+    },
+    {
+     "start": "2022-07-02",
+     "end": "2022-09-30",
+     "val": -300000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-30",
+     "val": 1062000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-03-31",
+     "val": 337000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-06-30",
+     "val": 686000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 349000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-09-29",
+     "val": 1069000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-29",
+     "val": 383000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-12-29",
+     "val": 1227000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-03-29",
+     "val": 283000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-06-28",
+     "val": 649000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": "2024-03-30",
+     "end": "2024-06-28",
+     "val": 366000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-09-27",
+     "val": 1049000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-06-29",
+     "end": "2024-09-27",
+     "val": 400000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2025-01-03",
+     "val": 1502000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-03-28",
+     "val": 386000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-06-27",
+     "val": 844000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2025-03-29",
+     "end": "2025-06-27",
+     "val": 458000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-10-03",
+     "val": 1306000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-06-28",
+     "end": "2025-10-03",
+     "val": 462000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2026-01-02",
+     "val": 1606000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-04-03",
+     "val": 512000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-07-03",
+     "val": 1112000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2026-04-04",
+     "end": "2026-07-03",
+     "val": 600000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-10-02",
+     "val": 1744000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2026-07-04",
+     "end": "2026-10-02",
+     "val": 632000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2020-01-04",
+     "end": "2021-01-01",
+     "val": 368000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-24"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-04-02",
+     "val": 67000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-29"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-07-02",
+     "val": 128000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-29"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-10-01",
+     "val": 207000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-31"
+    },
+    {
+     "start": "2021-01-02",
+     "end": "2021-12-31",
+     "val": 342000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-20"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-04-01",
+     "val": 55000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-07-01",
+     "val": 117000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-26"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 181000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-30",
+     "val": 252000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-03-31",
+     "val": 71000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-06-30",
+     "val": 164000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-09-29",
+     "val": 312000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-12-29",
+     "val": 449000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-03-29",
+     "val": 115000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-06-28",
+     "val": 212000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-09-27",
+     "val": 290000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2025-01-03",
+     "val": 408000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-03-28",
+     "val": 59000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-06-27",
+     "val": 147000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2025-10-03",
+     "val": 266000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2026-01-02",
+     "val": 424000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-04-03",
+     "val": 99000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-07-03",
+     "val": 207000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    },
+    {
+     "start": "2026-01-03",
+     "end": "2026-10-02",
+     "val": 386000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    }
+   ]
+  },
+  "acquisitions": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-02",
+     "end": "2021-12-31",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-20"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-04-01",
+     "val": 0,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-07-01",
+     "val": 0,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-26"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 0,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-30",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-03-31",
+     "val": 1973000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-06-30",
+     "val": 1973000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-09-29",
+     "val": 6688000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2022-12-31",
+     "end": "2023-12-29",
+     "val": 6688000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-03-29",
+     "val": 0,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-26"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-06-28",
+     "val": 0,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2024-09-27",
+     "val": 0,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": "2023-12-30",
+     "end": "2025-01-03",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": "2025-01-04",
+     "end": "2026-01-02",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    }
+   ]
+  },
+  "backlog": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": null,
+     "end": "2021-01-01",
+     "val": 21700000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2022-02-25"
+    },
+    {
+     "start": null,
+     "end": "2021-12-31",
+     "val": 21100000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-24"
+    },
+    {
+     "start": null,
+     "end": "2022-04-01",
+     "val": 21100000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-29"
+    },
+    {
+     "start": null,
+     "end": "2022-07-01",
+     "val": 19900000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-07-29"
+    },
+    {
+     "start": null,
+     "end": "2022-09-30",
+     "val": 21400000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-10-31"
+    },
+    {
+     "start": null,
+     "end": "2022-12-30",
+     "val": 22300000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-20"
+    },
+    {
+     "start": null,
+     "end": "2023-03-31",
+     "val": 24500000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-04-28"
+    },
+    {
+     "start": null,
+     "end": "2023-06-30",
+     "val": 24900000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-07-26"
+    },
+    {
+     "start": null,
+     "end": "2023-09-29",
+     "val": 31800000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-10-27"
+    },
+    {
+     "start": null,
+     "end": "2023-12-29",
+     "val": 32700000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-14"
+    },
+    {
+     "start": null,
+     "end": "2024-03-29",
+     "val": 32100000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-04-26"
+    },
+    {
+     "start": null,
+     "end": "2024-06-28",
+     "val": 31700000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-07-26"
+    },
+    {
+     "start": null,
+     "end": "2024-09-27",
+     "val": 33800000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-25"
+    },
+    {
+     "start": null,
+     "end": "2025-01-03",
+     "val": 34200000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": null,
+     "end": "2025-03-28",
+     "val": 33200000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-04-24"
+    },
+    {
+     "start": null,
+     "end": "2025-06-27",
+     "val": 35400000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-07-24"
+    },
+    {
+     "start": null,
+     "end": "2025-10-03",
+     "val": 36300000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": null,
+     "end": "2026-01-02",
+     "val": 38700000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-12"
+    },
+    {
+     "start": null,
+     "end": "2026-04-03",
+     "val": 40700000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-04-30"
+    },
+    {
+     "start": null,
+     "end": "2026-07-03",
+     "val": 42000000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-07-30"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-16",
+ "events": [
+  {
+   "adsh": "0000202058-26-000093",
+   "form": "8-K",
+   "filed": "2026-12-04",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000093/hrs-20261204.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20261204\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): December 4, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\nAttn: Corporate Secretary (Zip Code)\n(Address of principal executive offices)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 8.01 Other Events .\nOn December 4, 2026, L3Harris Technologies, Inc. issued a press release announcing the appointment of David Zack as President of the Space & Mission Systems segment, replacing Lauren Barnes, effective immediately. A copy of the press release is furnished hereto as Exhibit 99.1 and is incorporated herein by reference.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nThe following exhibits are furnished herewith:\nExhibit\nNumber Description\n99.1 Press Release issued by L3Harris Technologies, Inc. on December 4, 2026.\n104 Cover Page Interactive Data File formatted in Inline XBRL\n1\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Christoph Feddersen\nName: Christoph Feddersen\nDate: December 4, 2026 Title: Senior Vice President,General Counsel and Secretary\n2",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000091",
+   "form": "8-K",
+   "filed": "2026-11-23",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000091/hrs-20261123.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20261123\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): November 23, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\nAttn: Corporate Secretary (Zip Code)\n(Address of principal executive offices)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 8.01 Other Events .\nOn November 23, 2026, L3Harris Technologies, Inc. (the “Company”) delivered notice of the optional redemption in full of the outstanding $1,250,000,000 aggregate principal amount of the Company’s 5.400% Notes due 2027 (the “2027 Notes”) issued under the Indenture, dated as of September 3, 2003 (the “Indenture”), between The Bank of New York Mellon Trust Company, N.A., as trustee (the “Trustee”), and the Company, as issuer. The 2027 Notes will be redeemed on December 23, 2026 (the “Redemption Date”), at a redemption price equal to the greater of: (a)(i) the sum of the present values of the remaining scheduled payments of principal and interest on the 2027 Notes discounted to the Redemption Date (assuming the 2027 Notes matured on the maturity date, January 15, 2027) on a semi-annual basis (assuming a 360-day year consisting of twelve 30-day months) at the Treasury Rate (as defined in the 2027 Notes) plus 15 basis points, less (ii) unpaid interest accrued to the Redemption Date; and (b) 100% of the principal amount of the 2027 Notes. Unpaid interest accrued to, but excluding, the Redemption Date, will be paid in accordance with the terms of the 2027 Notes and the Indenture. The foregoing does not constitute a notice of redemption for the 2027 Notes.\n1\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Ken Sharp\nName: Ken Sharp\nDate: November 23, 2026 Title: Senior Vice President and Chief Financial Officer\n2",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000089",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000089/hrs-20261102.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20261102\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): November 2, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\nAttn: Corporate Secretary (Zip Code)\n(Address of principal executive offices)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 8.01 Other Events .\nOn November 5, 2026, L3Harris Technologies, Inc. (“L3Harris”) closed the issuance and sale of notes in the aggregate amount of $1.0 billion, comprised of $500 million aggregate principal amount of 5.200% Notes due 2029 and $500 million aggregate principal amount of 5.400% Notes due 2032 (collectively, the “Notes”).\nThe Notes were offered and sold under L3Harris’ “automatic shelf” Registration Statement on Form S-3 (Registration No. 333-293429) filed with the Securities and Exchange Commission (“SEC”) on February 12, 2026 (the “Registration Statement”). In connection with the issuance and sale of the Notes, L3Harris filed a Prospectus Supplement, dated November 2, 2026, to the Prospectus, dated February 12, 2026 (collectively, the “Prospectus”), which relates to the issuance and sale of the Notes, and entered into an Underwriting Agreement, dated as of November 2, 2026, with Citigroup Global Markets Inc., Scotia Capital (USA) Inc., U.S. Bancorp Investments, Inc. and Wells Fargo Securities, LLC, on behalf of themselves and the several underwriters named therein (the “Underwriting Agreement”). The foregoing description is qualified by reference to the Underwriting Agreement, a copy of which is attached hereto as Exhibit 1.1 and incorporated by reference herein. Any representations and warranties made in the Underwriting Agreement were made solely as of the dates specified in the Underwriting Agreement, subject to the qualifications and limitations agreed to by the parties, and only to the other express parties to the Underwriting Agreement. No other person may rely on such representations and warranties.\nThe Notes were issued pursuant to an Indenture, dated as of September 3, 2003 (Exhibit 4.2 to the Registration Statement), between L3Harris and The Bank of New York Mellon Trust Company, N.A., as successor to The Bank of New York, as trustee. Further information concerning the Notes and related matters is set forth in the Prospectus.\nL3Harris intends to use the net proceeds from the sale of the Notes for general corporate purposes, including: (i) funding the redemption or repayment at maturity of all the $550 million aggregate principal amount of 3.85% Senior Notes due December 15, 2026 (approximately $15 million of which was issued by a subsidiary of L3Harris, L3 Technologies, Inc.) (the “2026 notes”); and (ii) together with cash on hand, funding a portion of the redemption or repayment at maturity of the $1,250 million aggregate principal amount of 5.40% Notes due January 15, 2027 (the “2027 notes”) and, in each case, to pay any premium and accrued and unpaid interest in respect thereof. Certain of the underwriters or their affiliates may hold the 2026 notes and/or the 2027 notes.\nThe following documents relating to the sale of the Notes are filed as exhibits to this Current Report on Form 8-K and are incorporated into this Item 8.01 by reference:\na. Form of 5.200% Global Note due 2029;\nb. Form of 5.400% Global Note due 2032; and\nc. Opinion of Holland & Knight LLP as to the validity of the Notes.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nEXHIBIT INDEX\nThe following exhibits are filed herewith:\nExhibit\nNumber Description\n1.1 Underwriting Agreement, dated November 2, 2026, among L3Harris Technologies, Inc. and Citigroup Global Markets Inc., Scotia Capital (USA) Inc., U.S. Bancorp Investments, Inc. and Wells Fargo Securities, LLC, as representatives of the several underwriters named therein.\n4.1 Form of 5.200% Global Note due 2029.\n4.2 Form of 5.400% Global Note due 2032.\n5.1 Opinion of Holland & Knight LLP.\n23.1 Consent of Holland & Knight LLP (included in Exhibit 5.1).\n104 Cover Page Interactive Data File formatted in Inline XBRL\n1\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Ken Sharp\n",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000084",
+   "form": "8-K",
+   "filed": "2026-10-29",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000084/hrs-20261029.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20261029\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): October 29, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\nAttn: Corporate Secretary (Zip Code)\n(Address of principal executive offices)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 2.02 Results of Operations and Financial Condition.\nOn October 29, 2026, L3Harris Technologies, Inc. released its third quarter financial results in an earnings release.\nThe earnings release announcing the third quarter financial results and the earnings appendix are furnished herewith as Exhibits 99.1 and 99.2, respectively, and are incorporated herein by reference. The information contained in this Current Report on Form 8-K that is furnished under Item 2.02, including Exhibits 99.1 and 99.2, shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section and shall not be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language in such a filing, except as shall be expressly set forth by specific reference.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nEXHIBIT INDEX\nThe following exhibits are provided herewith:\n99.1 Earnings Release, issued by L3Harris Technologies, Inc. on October 29, 2026 (furnished pursuant to Item 2.02).\n99.2 Earnings Appendix, issued by L3Harris Technologies, Inc. on October 29, 2026 (furnished pursuant to Item 2.02).\n104 Cover Page Interactive Data File formatted in Inline XBRL\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Ken Sharp\nName: Ken Sharp\nTitle: Senior Vice President and Chief Financial Officer\nDate: October 29, 2026",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000074",
+   "form": "8-K",
+   "filed": "2026-10-22",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000074/hrs-20261021.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20261021\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): October 21, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers .\nOn October 21, 2026, on the recommendation of the Nominating and Governance Committee of the Board of Directors (the “Board”) of L3Harris Technologies, Inc. (the “Company”), the Board increased the authorized number of directors constituting the Board from eleven to twelve and appointed Kimberly Fields as an independent director to serve on the Board. Ms. Fields has served as the President and CEO of ATI, Inc. (“ATI”) since July 2024 and as Chair of ATI’s Board of Directors since May 2026. Ms. Fields joined ATI in 2019 as Executive Vice President of the Flat Rolled Products Group. She subsequently led both of ATI’s operating segments, Advanced Alloys & Solutions and High Performance Materials & Components, before being named Chief Operating Officer in 2022 and President in 2023. Ms. Fields’ initial term as a director on the Board commenced October 21, 2026 and expires at the Company’s 2027 Annual Meeting of Shareholders. Ms. Fields was not appointed to any committees of the Board at this time.\nAs a non-employee director on the Board, Ms. Fields will be compensated for service as a director in accordance with the Summary of Annual Compensation of L3Harris Technologies, Inc. Non-Employee Directors, effective as of January 1, 2026, filed as Exhibit 10.1 to the Company’s Form 8-K filed with the Securities and Exchange Commission on July 18, 2025. There are no transactions in which the Company was or is to be a participant and in which Ms. Fields had or will have a direct or indirect material interest that are required to be reported pursuant to Item 404(a) of Regulation S-K.\nItem 7.01 Regulation FD Disclosure.\nOn October 22, 2026, the Company issued a press release announcing the appointment of Ms. Fields to the Board. The full text of the press release is furnished herewith as Exhibit 99.1 and is incorporated herein by reference.\nThe information contained in this Current Report on Form 8-K that is furnished under this Item 7.01, including the accompanying Exhibit 99.1, is being furnished pursuant to Item 7.01 of Form 8-K and shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liability of that section. The information contained in this Current Report on Form 8-K that is furnished under this Item 7.01, including the accompanying Exhibit 99.1, shall not be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, whether made before or after the date hereof, except as shall be expressly set forth by specific reference in such a filing.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nEXHIBIT INDEX\nThe following exhibit is furnished herewith:\nExhibit\nNumber Description\n99.1 Press Release issued by L3Harris Technologies, Inc. on October 22, 2026.\n104 Cover Page Interactive Data File formatted in Inline XBRL\n1\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Christoph Feddersen\nName: Christoph Feddersen\nDate: October 22, 2026 Title: Senior Vice President, General Counsel and Secretary\n2",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000066",
+   "form": "8-K",
+   "filed": "2026-08-17",
+   "items": "5.02,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000066/hrs-20260816.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20260816\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): August 16, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers .\nAppointment of Chief Executive Officer\nOn August 17, 2026, L3Harris Technologies, Inc. (the “Company”) announced the appointment of Sam Mehta, as President and Chief Executive Officer of the Company, effective immediately. In addition, Mr. Mehta has been appointed to the Board of Directors (the “Board”).\nMr. Mehta, age 53, joined the Company in 2023 and brings more than 25 years of strategic and operational leadership experience across the aerospace and defense industry to the role. He is a member of the Company’s executive team and, as President of the Space & Mission Systems (SMS) and Communications & Spectrum Dominance (CSD) segments, is responsible for business strategy, financial performance, successful execution and growth of the Company’s largest segments to deliver integrated, mission-critical solutions across space, air, land, sea and cyber domains. The SMS and CSD segments comprise approximately 80% of the Company’s total revenue. Prior to joining the Company, Mr. Mehta served as President of Advanced Structures at Collins Aerospace, a business unit of RTX Corporation, from 2018 until 2022.\nIn connection with Sam Mehta’s appointment as Chief Executive Officer, the Board approved the following changes to Sam Mehta’s compensation in recognition of his significantly expanded scope of responsibilities, providing for an annual base salary of $1,250,000 and a target annual cash bonus opportunity of 200% of base salary with each of the foregoing prorated for the 2026 fiscal year. Mr. Mehta’s long-term incentive target will be set at $13,250,000 and pro-rated for 2026. Mr. Mehta will also be eligible for limited personal use of corporate aircraft and assistance with financial planning and tax preparation. Mr. Mehta will be eligible for severance benefits under the Company’s Severance Pay Plan and the Company’s Executive Change-in-Control Plan.\nMr. Mehta’s appointment was not pursuant to any arrangement or understanding with any other person. In addition, there are no family relationships between Mr. Mehta and any director or other executive officer of the Company and there are no related person transactions between the Company and Mr. Mehta reportable under Item 404(a) of Regulation S-K. Mr. Mehta is not expected to serve on any committees of the Board.\nSeparation of Chief Executive Officer\nOn August 17, 2026, the Company announced that the Company and Christopher Kubasik, its Chairman and Chief Executive Officer (the “Executive”), mutually agreed to end the Executive’s employment with the Company effective immediately (the “Separation Date”). In connection with such departure, the Executive resigned as a member of the Company’s Board and all boards of the Company’s subsidiaries and affiliates.\nThe Executive’s departure comes after an investigation conducted by the independent members of the Board, with the assistance of independent counsel. The Board determined that the Executive engaged in conduct that was not consistent with the values of the Company as outlined in its Code of Conduct. Such conduct did not involve, and has no impact on, the Company’s financial reporting, controls, customer relationships or operational performance, and the Executive’s resignation from the Company’s Board was not because of a disagreement with the Company on any matter relating to the Company’s operations, policies or practices.\nIn connection with the Executive’s departure, the Company and the Executive entered into a Separation Agreement, dated as of August 16, 2026 (the “Separation Agreement”). Pursuant to the Separation Agreement, the Executive’s employment ended on the Separation Date and he resigned as a member of the Board and all boards of the Company’s subsidiaries and affiliates. The Executive will work with the Board to assist with an efficient transition of his duties and responsib",
+   "signals": {
+    "direction": [
+     "Aebli was an engineer at the Naval Underwater Systems Center."
+    ]
+   }
+  },
+  {
+   "adsh": "0000202058-26-000054",
+   "form": "8-K",
+   "filed": "2026-07-29",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000054/hrs-20260729.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20260729\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): July 29, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 2.02 Results of Operations and Financial Condition.\nOn July 29, 2026, L3Harris Technologies, Inc. released its second quarter financial results in an earnings release.\nThe earnings release announcing the second quarter financial results is furnished herewith as Exhibit 99.1 and is incorporated herein by reference. The information contained in this Current Report on Form 8-K that is furnished under Item 2.02, including Exhibit 99.1, shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section and shall not be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language in such a filing, except as shall be expressly set forth by specific reference.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nEXHIBIT INDEX\nThe following exhibits are provided herewith:\n99.1 Earnings Release, issued by L3Harris Technologies, Inc. on July 29, 2026 (furnished pursuant to Item 2.02).\n104 Cover Page Interactive Data File formatted in Inline XBRL\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Kenneth Sharp\nName: Kenneth Sharp\nTitle: Senior Vice President and Chief Financial Officer\nDate: July 29, 2026",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000032",
+   "form": "8-K",
+   "filed": "2026-04-30",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000032/hrs-20260430.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20260430\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): April 30, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 2.02 Results of Operations and Financial Condition.\nOn April 30, 2026, L3Harris Technologies, Inc. released its first quarter financial results in an earnings release.\nThe earnings release announcing the first quarter financial results is furnished herewith as Exhibit 99.1 and is incorporated herein by reference. The information contained in this Current Report on Form 8-K that is furnished under Item 2.02, including Exhibit 99.1, shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section and shall not be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language in such a filing, except as shall be expressly set forth by specific reference.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nEXHIBIT INDEX\nThe following exhibits are provided herewith:\n99.1 Earnings Release, issued by L3Harris Technologies, Inc. on April 30, 2026 (furnished pursuant to Item 2.02).\n104 Cover Page Interactive Data File formatted in Inline XBRL\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Kenneth Sharp\nName: Kenneth Sharp\nTitle: Senior Vice President and Chief Financial Officer\nDate: April 30, 2026",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000024",
+   "form": "8-K",
+   "filed": "2026-04-23",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000024/hrs-20260416.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20260416\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): April 16, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange Act of 1934.\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 8.01 Other Events .\nAppointment of Leader of Space & Mission Systems and Communications & Spectrum Dominance Segments\nOn April 16, 2026, L3Harris Technologies, Inc. (the “Company”), through its wholly owned subsidiary, Aerojet Rocketdyne Holdings, Inc. (“AJRD”), entered into definitive agreements with the United States Department of War (the “Investor”). The agreements provide for the issuance and sale of shares of Series A Convertible Preferred Stock of AJRD (the “Series A Preferred Stock”) and warrants (the “Warrants”) to purchase common stock of AJRD (the “Common Stock”) for an aggregate purchase price of $1 billion.\nThe purpose of the investment is to strengthen the U.S. defense industrial base by providing funding for AJRD to expand and modernize its facilities, accelerate research and development, and increase production capacity for critical technologies.\nThe Series A Preferred Stock will be convertible into shares of AJRD’s Common Stock at the Investor’s option. In the event of an initial public offering (“IPO”) of AJRD’s Common Stock, the Series A Preferred Stock will automatically convert into Common Stock of the IPO Company at a conversion price equal to 80% of the price to the public in the IPO (the “IPO Price”) reflecting a mutually agreed-upon valuation that aligns with the strategic objectives of the investment, and the Warrants will be automatically exchanged for new warrants, which are exercisable from time to time to purchase 3% of the common stock of the IPO Company, on a fully diluted basis, with an average exercise price of 110% of the IPO Price. Upon completion of the IPO, the Investor is expected to own less than 10% of the IPO Company’s common stock on an as-exercised basis.\nThe agreements contain customary representations, warranties, and covenants by the Company and the Investor. The Agreement also provides for certain registration rights for the shares of Common Stock issuable upon conversion of the Series A Preferred Stock. Under the terms of the agreements, AJRD may redeem the Series A Preferred Stock and Warrants held by the Investor under certain conditions.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nThe following exhibits are provided herewith:\nExhibit\nNumber Description\n99.1 Press Release issued by L3Harris Technologies, Inc. on April 23, 2026.\n104 Cover Page Interactive Data File formatted in Inline XBRL\n1\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Christoph Feddersen\nName: Christoph Feddersen\nDate: April 23, 2026 Title: Senior Vice President, General Counsel and Secretary\n2",
+   "signals": {
+    "deal": [
+     "(“AJRD”), entered into definitive agreements with the United States Department of War (the “Investor”)."
+    ]
+   }
+  },
+  {
+   "adsh": "0000202058-26-000022",
+   "form": "8-K",
+   "filed": "2026-03-12",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000022/hrs-20260306.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20260306\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): March 6, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange Act of 1934.\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers .\nAppointment of Leader of Space & Mission Systems and Communications & Spectrum Dominance Segments\nOn March 12, 2026, L3Harris Technologies, Inc. (“L3Harris” or the “Company”) announced that Mr. Sam Mehta has been appointed President, Space & Mission Systems and Communications & Spectrum Dominance, effective March 16, 2026 (the “Effective Date”). The company expects to continue reporting financial results for each of its three segments separately, consistent with its previously announced structure.\nMr. Mehta, 53, has served as President of L3Harris’ Space & Mission Systems segment since January 3, 2026, and served as President of L3Harris’ Communication Systems segment beginning in 2023. Before joining L3Harris, Mr. Mehta served as President, Advanced Structures, with Collins Aerospace, an RTX subsidiary from 2018 to 2022. Prior to RTX, Mr. Mehta spent over 17 years with Sikorsky Aircraft, most recently serving as President, Defense Systems and Services.\nOn March 9, 2026, in connection with this appointment, L3Harris’ Compensation Committee approved the following changes in Mr. Mehta’s compensation in recognition of his significantly expanded scope of responsibilities: an annual base salary of $990,000, and an increase in annual equity compensation, in the form of a one-time grant of restricted stock units valued at $1,000,000, with terms and conditions consistent with his existing annual-cycle grants.\nOther than the foregoing, there were no changes to Mr. Mehta’s compensation arrangements, and his appointment was not pursuant to any arrangement or understanding with respect to any other person. In addition, there are no family relationships between Mr. Mehta and any director or other executive officer of L3Harris and there are no related persons transactions between L3Harris and Mr. Mehta reportable under Item 404(a) of Regulation S-K.\nOn March 6, 2026, Jonathan Rambeau, currently President of the Communications & Spectrum Dominance segment, notified the Company of his departure to pursue external opportunities, effective March 15, 2026.\nItem 7.01 Regulation FD Disclosure.\nOn March 12, 2026, L3Harris issued a press release announcing Mr. Mehta’s appointment as President, Space & Mission Systems and Communications & Spectrum Dominance. A copy of the press release is furnished with this Current Report on Form 8-K as Exhibit 99.1 and is incorporated herein by reference\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nThe following exhibits are provided herewith:\nExhibit\nNumber Description\n99.1 Press Release issued by L3Harris Technologies, Inc. on March 12, 2026, (furnished pursuant to Item 7.01)\n104 Cover Page Interactive Data File formatted in Inline XBRL\n1\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Christoph Feddersen\nName: Christoph Feddersen\nDate: March 12, 2026 Title: Senior Vice President, General Counsel and Secretary\n2",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000020",
+   "form": "8-K",
+   "filed": "2026-03-02",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000020/hrs-20260226.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20260226\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): February 26, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange Act of 1934.\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers .\nAppointment of New Senior Vice President and Chief Financial Officer\nOn March 2, 2026, L3Harris Technologies, Inc. (“L3Harris” or the “Company”) announced that Kenneth Sharp has been named Senior Vice President and Chief Financial Officer of L3Harris, effective March 16, 2026 (the “Effective Date”). Mr. Sharp succeeds Kenneth Bedingfield, who will focus exclusively on leading the Missile Solutions segment as President of Missile Solutions.\nMr. Sharp, 55, joins L3Harris from Peraton, Inc., a privately held national security company, where he served as Chief Financial Officer since 2023. He previously served as Executive Vice President and Chief Financial Officer of DXC Technology Company, a publicly traded global IT services company, from 2020 to 2023. From 2016 to 2020, Mr. Sharp was Vice President, Chief Financial Officer Defense Systems at Northrop Grumman Corporation. He began his career as an auditor at Ernst & Young and is a veteran of the Marine Corps, having served in Operations Desert Shield and Desert Storm. He holds an MBA from The George Washington University and a BS in accounting from the University of Maryland.\nOffer Letter Agreement with Mr. Sharp\nIn connection with the transition, Mr. Sharp and L3Harris entered into an offer letter agreement on February 26, 2026 (the “Offer Letter Agreement”).\nThe Offer Letter Agreement, which was previously approved by the Compensation Committee of L3Harris’ Board of Directors, provides for the following compensation and benefits:\n• annual base salary of $875,000;\n• eligibility to receive an annual cash incentive under with a target value of 100% of his base salary;\n• eligibility to receive annual equity with a target value of $3,250,000, under terms and conditions consistent with grants to L3Harris’ other executive officers;\n• a one-time grant of (i) restricted stock units valued at $3,500,000 to offset forgone equity at his prior employer, vesting ratably over four years;\n• eligibility to participate in L3Harris’ retirement, employee health, welfare and benefit plans;\n• a $1,000,000 cash sign on bonus to offset foregone incentive, subject to a 24-month clawback; and\n• relocation benefits, including a $10,000 expense allowance payment.\nMr. Sharp will also be covered by severance and change in control plans applicable to L3Harris’other executive officers. The foregoing description of the terms and conditions of Mr. Sharp’s Offer Letter Agreement is not complete, and should be read in conjunction with the complete text of the Offer Letter Agreement, which L3Harris expects to file as an exhibit to its Quarterly Report on Form 10-Q for the quarter ending April 3, 2026.\nMr. Sharp’s appointment was not pursuant to any arrangement or understanding with respect to any other person. In addition, there are no family relationships between Mr. Sharp and any director or other executive officer of L3Harris, and there are no related persons transactions between L3Harris and Mr. Sharp reportable under Item 404(a) of Regulation S-K.\nItem 7.01 Regulation FD Disclosure.\nOn March 2, 2026, L3Harris issued a press release announcing Mr. Sharp’s appointment as Senior Vice President and Chief Financial Officer of L3Harris. A copy of the press release is furnished with this Current Report on Form 8-K as Exhibit 99.1 and is incorporated herein by reference.\n1\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nThe following exhibits are provided herewith:\nExhibit\nNumber Description\n99.1 Press Release issued by L3Harris Technologies, Inc. on March 2, 2026, (furnished pursuant to Item 7.01)\n104 Cover Page Interactive Data File formatted in Inline XBRL\n2\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Christoph Feddersen\nNa",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000010",
+   "form": "8-K",
+   "filed": "2026-02-06",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000010/hrs-20260204.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20260204\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): February 4, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange Act of 1934.\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 8.01 Other Events.\nOn February 4, 2026, Christopher Kubasik, Chairman and Chief Executive Officer of L3Harris Technologies, Inc. (the “Company”), established a written pre-arranged plan adopted under Rule 10b5-1 under the Securities Exchange Act of 1934, as amended, and the Company’s policies regarding transactions in the Company’s securities by executives (the “Plan”). The Plan was established during the Company’s open trading window. In accordance with Rule 10b5-1, Mr. Kubasik will have no discretion over sales under the Plan.\nThe Plan covers vested options to purchase up to 129,501 shares granted to Mr. Kubasik in 2019, which options expire in 2029, and 60,000 shares of common stock. Subject to minimum price thresholds specified in the Plan, shares, including shares underlying unexercised options, will be sold on predetermined dates starting in May of 2026 and ending no later than October 30, 2026. Mr. Kubasik’s ownership interest in the Company is considerably in excess of the Company’s stock ownership guidelines. Transactions under the Plan will be disclosed publicly through Form 4 and Form 144 filings, as applicable, with the U.S. Securities and Exchange Commission.\nExcept as may be required in the Company’s periodic filings on Form 10-Q or Form 10-K, the Company does not undertake to report any Rule 10b5-1 plans that may be adopted by any other officers or directors of the Company or to report modifications or termination of any such plans, including the Plan.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nThe following exhibits are provided herewith:\nExhibit\nNumber Description\n104 Cover Page Interactive Data File formatted in Inline XBRL\n1\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Christoph T. Feddersen\nName: Christoph T. Feddersen\nDate: February 6, 2026 Title: Sr. Vice President, General Counsel and Secretary\n2",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000008",
+   "form": "8-K",
+   "filed": "2026-01-29",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000008/hrs-20260129.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20260129\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): January 29, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 2.02 Results of Operations and Financial Condition.\nOn January 29, 2026, L3Harris Technologies, Inc. released its fourth quarter financial results in an earnings release.\nThe earnings release announcing the release of the fourth quarter financial results is furnished herewith as Exhibit 99.1 and is incorporated herein by reference. The information contained in this Current Report on Form 8-K that is furnished under Item 2.02, including Exhibit 99.1, shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section and shall not be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language in such a filing, except as shall be expressly set forth by specific reference.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nEXHIBIT INDEX\nThe following exhibits are provided herewith:\n99.1 Earnings Release, issued by L3Harris Technologies, Inc. on January 29, 2026 (furnished pursuant to Item 2.02).\n104 Cover Page Interactive Data File formatted in Inline XBRL\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Kenneth Bedingfield\nName: Kenneth Bedingfield\nTitle: Senior Vice President, Chief Financial Officer and President, Aerojet Rocketdyne\nDate: January 29, 2026",
+   "signals": {}
+  },
+  {
+   "adsh": "0000202058-26-000002",
+   "form": "8-K",
+   "filed": "2026-01-05",
+   "items": "5.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000002/hrs-20260102.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the",
+   "excerpt": "hrs-20260102\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the\nSecurities Exchange Act of 1934\nDate of Report (Date of earliest event reported): January 2, 2026\nL3HARRIS TECHNOLOGIES, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n1-3863 34-0276860\n(State or other jurisdiction\nof incorporation) (Commission\nFile Number) (I.R.S. Employer\nIdentification No.)\n1025 West NASA Boulevard\nMelbourne, Florida 32919\n(Address of principal executive offices) (Zip Code)\nRegistrant’s telephone number, including area code: ( 321 ) 727-9100\nNo change\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCommon Stock, par value $1.00 per share LHX New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange Act of 1934.\nEmerging growth company\n☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.\n☐\nItem 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers .\nOn January 5, 2026, L3Harris Technologies, Inc. (“L3Harris”) announced that Edward Zoiss has been named Vice President, Engineering & Innovation. Mr. Zoiss ceased to serve as President of L3Harris’ Space & Airborne Systems segment at the end of L3Harris’ fiscal year on January 2, 2026.\nItem 8.01 Other Events.\nAlso on January 5, 2026, L3Harris issued a press release announcing the reorganization of its business structure from four to three business segments. A copy of the press release is furnished herewith as exhibit 99.1.\nItem 9.01 Financial Statements and Exhibits.\n(d) Exhibits.\nThe following exhibits are provided herewith:\nExhibit\nNumber Description\n99.1 Press Release issued by L3Harris Technologies, Inc. on January 5, 2026.\n104 Cover Page Interactive Data File formatted in Inline XBRL\n1\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nL3HARRIS TECHNOLOGIES, INC.\nBy: /s/ Christoph T. Feddersen\nName: Christoph T. Feddersen\nDate: January 5, 2026 Title: Senior Vice President, General Counsel and Secretary\n2",
+   "signals": {}
+  }
+ ]
+}
