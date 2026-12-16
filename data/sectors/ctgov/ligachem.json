@@ -1,0 +1,374 @@
+{
+ "sponsor": "LigaChem",
+ "kr": "리가켐바이오",
+ "updated": "2026-12-16",
+ "studies": [
+  {
+   "nct": "NCT06774963",
+   "title": "A Phase 1 Study of LNCB74 in Advanced Solid Tumors",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 145,
+   "start": "2025-01-07",
+   "primaryCompletion": "2027-12",
+   "completion": "2027-12",
+   "lastUpdate": "2026-10-29",
+   "conditions": [
+    "Ovarian Cancer",
+    "Breast Cancer",
+    "Endometrial Cancer",
+    "Non-Small Cell Lung Cancer",
+    "Advanced or Metastatic Solid Tumors"
+   ],
+   "interventions": [
+    "LNCB74"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07460375",
+   "title": "A Study to Evaluate Claudin 18.2-Directed ADC LCB02A in Advanced Solid Tumors",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 191,
+   "start": "2026-10-14",
+   "primaryCompletion": "2030-02",
+   "completion": "2030-08",
+   "lastUpdate": "2026-10-19",
+   "conditions": [
+    "Advanced Solid Tumors"
+   ],
+   "interventions": [
+    "LCB02A"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06004037",
+   "title": "Study to Evaluate the Efficacy of Delpazolid as Add-on Therapy in Refractory Mycobacterium Abscessus Complex",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 24,
+   "start": "2024-01-16",
+   "primaryCompletion": "2025-09-15",
+   "completion": "2026-06-29",
+   "lastUpdate": "2026-07-10",
+   "conditions": [
+    "Nontuberculous Mycobacterium Infection",
+    "Mycobacterium Abscessus Infection"
+   ],
+   "interventions": [
+    "Delpazolid"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05807399",
+   "title": "PanACEA - STEP2C -01",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 390,
+   "start": "2023-04-14",
+   "primaryCompletion": "2027-10-31",
+   "completion": "2027-12-30",
+   "lastUpdate": "2025-10-07",
+   "conditions": [
+    "Pulmonary Tuberculosis",
+    "Other Specified Pulmonary Tuberculosis"
+   ],
+   "interventions": [
+    "BTZ-043",
+    "Rifampicin",
+    "Isoniazid",
+    "Pyrazinamide",
+    "Moxifloxacin"
+   ],
+   "lead": "Michael Hoelscher",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT05941507",
+   "title": "A Study to Evaluate TROP2 ADC LCB84 Single Agent and in Combination With an Anti-PD-1 Ab in Advanced Solid Tumors",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 300,
+   "start": "2023-10-05",
+   "primaryCompletion": "2027-01",
+   "completion": "2027-05",
+   "lastUpdate": "2025-09-24",
+   "conditions": [
+    "Advanced Solid Tumors"
+   ],
+   "interventions": [
+    "LCB84",
+    "Anti-PD-1 monoclonal antibody"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04550832",
+   "title": "PanACEA DElpazolid Dose-finding and COmbination DEvelopment (DECODE)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 76,
+   "start": "2021-10-28",
+   "primaryCompletion": "2023-01-04",
+   "completion": "2023-09-11",
+   "lastUpdate": "2025-09-16",
+   "conditions": [
+    "Infections and Infestations",
+    "Pulmonary Tuberculosis"
+   ],
+   "interventions": [
+    "Delpazolid",
+    "Bedaquiline, Delamanid, Moxifloxacin"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05225558",
+   "title": "A Phase 2a Study, Effect of Vancomycin With vs Without Delpazolid (LCB01-0371) in Patients With MRSA Bacteremia",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 40,
+   "start": "2022-04-26",
+   "primaryCompletion": "2024-02-21",
+   "completion": "2024-03-18",
+   "lastUpdate": "2025-05-06",
+   "conditions": [
+    "MRSA Bacteremia"
+   ],
+   "interventions": [
+    "Delpazolid",
+    "Vancomycin",
+    "Placebo of Delpazolid"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04939779",
+   "title": "Trial to Evaluate Bioequivalence of LCB01-0371 in Different Batches",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 25,
+   "start": "2021-01-14",
+   "primaryCompletion": "2021-01-24",
+   "completion": "2021-02-01",
+   "lastUpdate": "2021-06-25",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "LCB01-0371 tablet 400mg (Test drug, Batch# 3183817R)",
+    "LCB01-0371 tablet 400mg (Reference drug, Batch# 1650006)"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03492996",
+   "title": "A Mass Balance Study of LCB01-0371 After a Single Oral LCB01-0371 Dose With a [14C]LCB01-0371-microtrace",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 6,
+   "start": "2020-06-21",
+   "primaryCompletion": "2020-08-03",
+   "completion": "2020-09-23",
+   "lastUpdate": "2021-03-12",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "LCB01-0371 dose with a [14C]-LCB01-0371-tracer dose"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02836483",
+   "title": "A Phase II Clinical Study of LCB01-0371 to Evaluate the EBA, Safety and PK",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 79,
+   "start": "2016-12-10",
+   "primaryCompletion": "2019-07-01",
+   "completion": "2019-07-01",
+   "lastUpdate": "2020-02-06",
+   "conditions": [
+    "Pulmonary Tuberculosis"
+   ],
+   "interventions": [
+    "LCB01-0371 800mg, QD",
+    "LCB01-0371 400mg, BID",
+    "LCB01-0371 800mg, BID",
+    "Tubes 3~5Tablet, QD",
+    "Zyvox 600mg, BID"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02882789",
+   "title": "IV Dosage Form of LCB01-0371 Phase I Study in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2016-09",
+   "primaryCompletion": "2017-07",
+   "completion": "2017-07",
+   "lastUpdate": "2018-04-10",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "LCB01-0371",
+    "LCB01-0371 400mg"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02529241",
+   "title": "An Open-label, Single Dose, Parallel Design, Phase 1 Clinical Study of LCB01-0371",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 12,
+   "start": "2015-07",
+   "primaryCompletion": "2015-12",
+   "completion": "2015-12",
+   "lastUpdate": "2016-04-08",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Group 1:LCB01-0371",
+    "Group 2:LCB01-0371"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02538003",
+   "title": "To Evaluate the Effect of Food on Pharmacokinetics(PK), Phase I Clinical Study of LCB01-0371",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2015-09",
+   "primaryCompletion": "2015-12",
+   "completion": "2015-12",
+   "lastUpdate": "2016-03-23",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "LCB01-0371 Tablet 800 mg(R)",
+    "LCB01-0371 Tablet 800 mg(T)"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02540460",
+   "title": "Multiple Ascending Dose, Phase 1 Clinical Study of LCB01-0371",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2014-06",
+   "primaryCompletion": "2014-12",
+   "completion": "2015-01",
+   "lastUpdate": "2015-09-04",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "LCB01-0371 800mg",
+    "LCB01-0371 800mg BID",
+    "LCB01-0371 1200mg BID",
+    "Placebo"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01554995",
+   "title": "A Clinical Study, Randomized, Double-blind, Placebo-controlled, Single Dose Study",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 70,
+   "start": "2012-03",
+   "primaryCompletion": "2012-12",
+   "completion": "2013-02",
+   "lastUpdate": "2014-11-17",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "LCB01-0371",
+    "Linezolid"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01842516",
+   "title": "Multiple Ascending Dose Study for LCB01-0371",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2013-03",
+   "primaryCompletion": "2013-07",
+   "completion": "2013-12",
+   "lastUpdate": "2014-11-17",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "LCB01-0371 800mg",
+    "LCB01-0371 1200mg",
+    "Placebo"
+   ],
+   "lead": "LigaChem Biosciences, Inc.",
+   "role": "lead"
+  }
+ ]
+}

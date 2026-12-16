@@ -1,0 +1,95 @@
+{
+ "sponsor": "Alteogen",
+ "kr": "알테오젠",
+ "updated": "2026-12-16",
+ "studies": [
+  {
+   "nct": "NCT05232175",
+   "title": "Clinical Study of ALT-BB4 to Determine Tolerance, Safety and Pharmacokinetics in Healthy Volunteer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 290,
+   "start": "2022-01-18",
+   "primaryCompletion": "2022-08-24",
+   "completion": "2022-08-24",
+   "lastUpdate": "2026-01-29",
+   "conditions": [
+    "Health, Subjective"
+   ],
+   "interventions": [
+    "ALT-BB4",
+    "0.9%NaCl"
+   ],
+   "lead": "Alteogen, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04058535",
+   "title": "Clinical Study of ALT-L9 to Determine Safety, Efficacy and Pharmacokinetics in Neovascular AMD",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 28,
+   "start": "2020-02-05",
+   "primaryCompletion": "2020-12-22",
+   "completion": "2020-12-22",
+   "lastUpdate": "2022-01-20",
+   "conditions": [
+    "Neovascular Age-related Macular Degeneration"
+   ],
+   "interventions": [
+    "Eylea",
+    "ALT-L9"
+   ],
+   "lead": "Alteogen, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03281824",
+   "title": "Clinical Study of ALT-P7 to Determine Safety, Tolerability and Pharmacokinetics in Breast Cancer Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 27,
+   "start": "2018-01-11",
+   "primaryCompletion": "2020-03-12",
+   "completion": "2021-01-15",
+   "lastUpdate": "2022-01-18",
+   "conditions": [
+    "HER2-positive Breast Cancer"
+   ],
+   "interventions": [
+    "ALT-P7 (HM2-MMAE)"
+   ],
+   "lead": "Alteogen, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03242239",
+   "title": "A Comparing Study Between ALT02(Trastuzumab Biosimilar) and Herceptin® in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 105,
+   "start": "2016-02-09",
+   "primaryCompletion": "2016-08-04",
+   "completion": "2016-09-30",
+   "lastUpdate": "2017-08-21",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "ALT02",
+    "EU-licensed Herceptin",
+    "US-licensed Herceptin"
+   ],
+   "lead": "Alteogen, Inc.",
+   "role": "lead"
+  }
+ ]
+}

@@ -1,0 +1,4841 @@
+{
+ "sponsor": "Hanmi",
+ "kr": "한미약품",
+ "updated": "2026-12-16",
+ "studies": [
+  {
+   "nct": "NCT07799779",
+   "title": "Early Intensive Lipid-Lowering With Inclisiran for Plaque Stabilization in Acute Coronary Syndrome",
+   "status": "NOT_YET_RECRUITING",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 294,
+   "start": "2026-11-30",
+   "primaryCompletion": "2029-09",
+   "completion": "2029-09",
+   "lastUpdate": "2026-11-18",
+   "conditions": [
+    "Acute Coronary Syndromes (ACS)"
+   ],
+   "interventions": [
+    "Inclisiran",
+    "Atorvastatin or Rosuvastatin",
+    "Ezetimibe"
+   ],
+   "lead": "Seoul National University Bundang Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT07939087",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety Between HIP2604 and RLD2606 in Healthy Volunteers",
+   "status": "NOT_YET_RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 36,
+   "start": "2027-01-12",
+   "primaryCompletion": "2027-02-05",
+   "completion": "2027-02-05",
+   "lastUpdate": "2026-11-16",
+   "conditions": [
+    "Healty Volunteers"
+   ],
+   "interventions": [
+    "RLD2606",
+    "HIP2604 1",
+    "HIP2604 2"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06724016",
+   "title": "Dose Escalation and Expansion Study of HM16390 Alone or With Pembrolizumab in Advanced or Metastatic Solid Tumors",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 292,
+   "start": "2024-12-11",
+   "primaryCompletion": "2031-07",
+   "completion": "2031-07",
+   "lastUpdate": "2026-11-03",
+   "conditions": [
+    "Advanced or Metastatic Solid Tumors"
+   ],
+   "interventions": [
+    "HM16390",
+    "pembrolizumab"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07899073",
+   "title": "A Study to Evaluate Efficacy and Safety of HIP2602 in Erectile Dysfunction Patients",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 225,
+   "start": "2026-10",
+   "primaryCompletion": "2027-09",
+   "completion": "2027-09",
+   "lastUpdate": "2026-10-27",
+   "conditions": [
+    "Erectile Dysfunction"
+   ],
+   "interventions": [
+    "HIP2602 + HPP2602-2",
+    "HPP2602-1 + HPP2602-2",
+    "HGP1201 + HPP2602-1"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06767345",
+   "title": "Comparison of Moderate-Intensity Statin Plus Ezetimibe vs. High-Intensity Statin for Coronary Plaque Stabilization",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 410,
+   "start": "2025-05-12",
+   "primaryCompletion": "2027-11",
+   "completion": "2028-06-25",
+   "lastUpdate": "2026-10-26",
+   "conditions": [
+    "Coronary Artery Disease",
+    "Atherosclerosis of Coronary Artery",
+    "Plaque, Atherosclerotic"
+   ],
+   "interventions": [
+    "Rosuvastatin",
+    "Rosuvastatin/ezetimibe"
+   ],
+   "lead": "Korea University Anam Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT07527650",
+   "title": "Study to Evaluate HM15275 in Subjects With Type 2 Diabetes Mellitus",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 180,
+   "start": "2026-05-18",
+   "primaryCompletion": "2027-10",
+   "completion": "2027-10",
+   "lastUpdate": "2026-10-19",
+   "conditions": [
+    "Type 2 Diabetes Mellitus",
+    "T2DM"
+   ],
+   "interventions": [
+    "HM15275",
+    "Placebo of HM15275"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04505436",
+   "title": "Efocipegtrutide (HM15211) in Adults With Biopsy-Confirmed Nonalcoholic Steatohepatitis (NASH)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 215,
+   "start": "2020-07-31",
+   "primaryCompletion": "2026-06-26",
+   "completion": "2026-07-15",
+   "lastUpdate": "2026-10-05",
+   "conditions": [
+    "NASH - Nonalcoholic Steatohepatitis"
+   ],
+   "interventions": [
+    "HM15211",
+    "Placebo of HM15211"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06234397",
+   "title": "Dose Escalation and Expansion Study of BH3120 Alone or With Pembrolizuamb in Advanced or Metastatic Solid Tumors",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 216,
+   "start": "2023-12-28",
+   "primaryCompletion": "2027-08",
+   "completion": "2028-01",
+   "lastUpdate": "2026-09-25",
+   "conditions": [
+    "Advanced or Metastatic Solid Tumors"
+   ],
+   "interventions": [
+    "BH3120",
+    "pembrolizumab"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06649240",
+   "title": "Optimal Target Low-density Lipoprotein Cholesterol Level for Small Vessel Occlusion Stroke",
+   "status": "RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "enrollment": 4016,
+   "start": "2024-10-04",
+   "primaryCompletion": "2030-09",
+   "completion": "2030-09",
+   "lastUpdate": "2026-09-11",
+   "conditions": [
+    "Ischemic Stroke",
+    "Small Vessel Cerebrovascular Disease",
+    "Cholesterol, LDL",
+    "Secondary Prevention",
+    "Cardiovascular Diseases"
+   ],
+   "interventions": [
+    "Statins and/or Ezetimibe",
+    "PCSK9 inhibitor"
+   ],
+   "lead": "Seoul National University Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT06174766",
+   "title": "A Study to Evaluate Efficacy and Safety of HGP2304 in Essential Hypertension Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 356,
+   "start": "2024-05-10",
+   "primaryCompletion": "2026-01-08",
+   "completion": "2026-01-08",
+   "lastUpdate": "2026-08-31",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HGP2304-1",
+    "HGP2304-2",
+    "RLD2209-1",
+    "RLD2209-2"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04732416",
+   "title": "HM15136 (Efpegerglucagon) Treatment for 8 Weeks in Subjects Aged ≥2 Years With Congenital Hyperinsulinism (CHI)",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 17,
+   "start": "2022-05-05",
+   "primaryCompletion": "2026-06-16",
+   "completion": "2027-05",
+   "lastUpdate": "2026-08-26",
+   "conditions": [
+    "Congenital Hyperinsulinism"
+   ],
+   "interventions": [
+    "HM15136"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07784296",
+   "title": "Effectiveness and Safety of Sequential Triple Combination Therapy (Amlodipine/Losartan/Chlorthalidone) in Korean Patients With Hypertension",
+   "status": "RECRUITING",
+   "phases": [],
+   "enrollment": 3500,
+   "start": "2026-03-19",
+   "primaryCompletion": "2028-08-31",
+   "completion": "2028-08-31",
+   "lastUpdate": "2026-08-25",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "AMOPREL TAB 1.67/16.67/4.17mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04775706",
+   "title": "Phase 2 Study to Assess the Safety, PK, and PD of Sonefpeglutide (HM15912) in SBS-IF Subjects",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 18,
+   "start": "2022-03-03",
+   "primaryCompletion": "2027-12",
+   "completion": "2028-05",
+   "lastUpdate": "2026-08-12",
+   "conditions": [
+    "Short Bowel Syndrome"
+   ],
+   "interventions": [
+    "HM15912 Active",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05598151",
+   "title": "Dose Escalation and Expansion Study of HM97662 in Advanced or Metastatic Solid Tumors",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 170,
+   "start": "2023-01-11",
+   "primaryCompletion": "2028-01",
+   "completion": "2028-06",
+   "lastUpdate": "2026-08-12",
+   "conditions": [
+    "Advanced or Metastatic Solid Tumors"
+   ],
+   "interventions": [
+    "HM97662"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07688356",
+   "title": "Belvarafenib for CNS Efficacy in Patients With BRAF-Altered Solid Tumors",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 30,
+   "start": "2026-06-15",
+   "primaryCompletion": "2028-06-30",
+   "completion": "2029-12-31",
+   "lastUpdate": "2026-07-08",
+   "conditions": [
+    "Primary Brain Tumor",
+    "Metastatic Brain Tumor"
+   ],
+   "interventions": [
+    "Belvarafenib"
+   ],
+   "lead": "Samsung Medical Center",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT06174779",
+   "title": "A Study to Evaluate Efficacy and Safety of HM11260C in Adult Obesity Patients Without Diabetes Mellitus",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 448,
+   "start": "2024-01-03",
+   "primaryCompletion": "2025-08-14",
+   "completion": "2026-03-13",
+   "lastUpdate": "2026-07-07",
+   "conditions": [
+    "Obesity"
+   ],
+   "interventions": [
+    "HM11260C",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07660796",
+   "title": "A Study to Evaluate Efficacy and Safety of HCP1803-4 in Patients With Essential Hypertension",
+   "status": "NOT_YET_RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 256,
+   "start": "2026-07-06",
+   "primaryCompletion": "2027-10-30",
+   "completion": "2027-11-30",
+   "lastUpdate": "2026-06-30",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1803-3",
+    "HCP1803-4",
+    "RLD2001-1",
+    "RLD2001-2"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07379333",
+   "title": "A Study to Evaluate Efficacy and Safety of HM11260C in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Metformin and Dapagliflozin",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 118,
+   "start": "2026-04-13",
+   "primaryCompletion": "2027-11",
+   "completion": "2028-01",
+   "lastUpdate": "2026-05-13",
+   "conditions": [
+    "Type 2 Diabetes"
+   ],
+   "interventions": [
+    "HM11260C",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07219589",
+   "title": "A Single and Multiple Ascending Dose Study of HM17321 in Healthy and Obese Participants",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 90,
+   "start": "2025-11-06",
+   "primaryCompletion": "2027-03",
+   "completion": "2027-03",
+   "lastUpdate": "2026-05-04",
+   "conditions": [
+    "Obesity",
+    "Obese"
+   ],
+   "interventions": [
+    "HM17321",
+    "Placebo of HM17321"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02044250",
+   "title": "Harmonizing Optimal Strategy for Treatment of Coronary Artery Stenosis- EXtended Antiplatelet Monotherapy (HOST-EXAM)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 5530,
+   "start": "2014-02",
+   "primaryCompletion": "2021-03",
+   "completion": "2025-10",
+   "lastUpdate": "2026-04-27",
+   "conditions": [
+    "Coronary Heart Disease"
+   ],
+   "interventions": [
+    "Clopidogrel",
+    "Aspirin"
+   ],
+   "lead": "Seoul National University Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT07205900",
+   "title": "Study to Evaluate HM15275 in Obese or Overweight Subjects Without Diabetes Mellitus",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 267,
+   "start": "2025-12-02",
+   "primaryCompletion": "2027-01",
+   "completion": "2027-01",
+   "lastUpdate": "2026-04-08",
+   "conditions": [
+    "Obese",
+    "Obesity"
+   ],
+   "interventions": [
+    "HM15275",
+    "Placebo of HM15275"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07359105",
+   "title": "Moderate-intensity Statin vs. Individualized LDL-C Target-based Therapy in Older Adults With Type 2 Diabetes (iTARGET-Elderly Study)",
+   "status": "RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "enrollment": 2186,
+   "start": "2026-03-09",
+   "primaryCompletion": "2029-12-31",
+   "completion": "2029-12-31",
+   "lastUpdate": "2026-03-10",
+   "conditions": [
+    "Dyslipidemia Associated With Type II Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Moderate-intensity statin monotherapy",
+    "Ezetimibe or ezetimibe-statin combination therapy"
+   ],
+   "lead": "Sin Gon Kim",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT07449754",
+   "title": "Belvarafenib in Combination With Cobimetinib in Patients With Locally Advanced or Metastatic NRAS-Mutant Melanoma",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 45,
+   "start": "2026-02-12",
+   "primaryCompletion": "2029-09",
+   "completion": "2030-03",
+   "lastUpdate": "2026-03-04",
+   "conditions": [
+    "Advanced or Metastatic Melanoma"
+   ],
+   "interventions": [
+    "Belvarafenib",
+    "Cobimetinib"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05845489",
+   "title": "Harmonizing Optimal Strategy for Treatment of Coronary Artery Stenosis- CloPidogREl for Primary preVENTION (HOST-PREVENTION)",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 11086,
+   "start": "2023-03-22",
+   "primaryCompletion": "2028-12-31",
+   "completion": "2031-12-31",
+   "lastUpdate": "2025-12-31",
+   "conditions": [
+    "Coronary Artery Disease"
+   ],
+   "interventions": [
+    "Clopidogrel treatment group",
+    "No antiplatelet or anticoagulant group"
+   ],
+   "lead": "Seoul National University Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT07297693",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety Between HIP2503 and HCP1306 in Healthy Volunteers",
+   "status": "NOT_YET_RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 60,
+   "start": "2025-12-19",
+   "primaryCompletion": "2026-03-25",
+   "completion": "2026-04-10",
+   "lastUpdate": "2025-12-22",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HIP2503",
+    "HCP1306"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06595004",
+   "title": "A Study to Evaluate the Efficacy and Safety of HCP1004 in Chronic Low-Back Pain Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 310,
+   "start": "2024-11-22",
+   "primaryCompletion": "2025-06-18",
+   "completion": "2025-06-18",
+   "lastUpdate": "2025-12-15",
+   "conditions": [
+    "Chronic Low-back Pain"
+   ],
+   "interventions": [
+    "HCP1004",
+    "RLD2401"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06858397",
+   "title": "A proof-of Concept Study to Assess Safety and Tolerability of HM15421/GC1134A in Patients With Fabry Disease",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 18,
+   "start": "2025-05-14",
+   "primaryCompletion": "2028-08-30",
+   "completion": "2028-08-30",
+   "lastUpdate": "2025-11-04",
+   "conditions": [
+    "Fabry Disesase"
+   ],
+   "interventions": [
+    "HM15421/GC1134A"
+   ],
+   "lead": "GC Biopharma Corp",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04768686",
+   "title": "FLX475 Combined With Pembrolizumab in Patients With Advanced or Metastatic Gastric Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 20,
+   "start": "2021-05-18",
+   "primaryCompletion": "2024-08-12",
+   "completion": "2024-08-12",
+   "lastUpdate": "2025-09-25",
+   "conditions": [
+    "Gastric Cancer"
+   ],
+   "interventions": [
+    "FLX475",
+    "Pembrolizumab"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01282073",
+   "title": "Mycophenolate Mofetil in Patients With Progressive Idiopathic Membranous Nephropathy",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 43,
+   "start": "2011-03",
+   "primaryCompletion": "2016-05",
+   "completion": "2016-05",
+   "lastUpdate": "2025-08-27",
+   "conditions": [
+    "Glomerulonephritis, Membranous"
+   ],
+   "interventions": [
+    "Mycophenolate mofetil, low dose steroid",
+    "Cyclosporin, low dose steroid"
+   ],
+   "lead": "Kyungpook National University Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03611725",
+   "title": "Comparison of Success Rate Between Distal Radial Approach and Radial Approach in STEMI",
+   "status": "COMPLETED",
+   "phases": [
+    "NA"
+   ],
+   "enrollment": 352,
+   "start": "2018-08-15",
+   "primaryCompletion": "2023-03-07",
+   "completion": "2023-12-13",
+   "lastUpdate": "2025-08-22",
+   "conditions": [
+    "Distal Radial Artery Approach",
+    "ST Elevation Myocardial Infarction"
+   ],
+   "interventions": [
+    "Distal radial artery",
+    "Radial artery"
+   ],
+   "lead": "Wonju Severance Christian Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03169985",
+   "title": "Randomized Controlled Trial of Moderate-Intensity Rosuvastatin With Ezetimibe Combination Therapy Versus High-Intensity Rosuvastatin on Progression of Coronary Atherosclerotic Plaque",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 280,
+   "start": "2017-07-12",
+   "primaryCompletion": "2027-01-28",
+   "completion": "2027-01-28",
+   "lastUpdate": "2025-07-16",
+   "conditions": [
+    "Coronary Artery Disease"
+   ],
+   "interventions": [
+    "Rosuvastatin 10 mg plus ezetimibe 10 mg orally once a day",
+    "Rosuvastatin 20 mg orally once a day"
+   ],
+   "lead": "Samsung Medical Center",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT06481098",
+   "title": "A Phase 1 Study to Assess HM15275 in Healthy and Obese Subjects.",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 74,
+   "start": "2024-05-28",
+   "primaryCompletion": "2025-05-02",
+   "completion": "2025-05-02",
+   "lastUpdate": "2025-05-22",
+   "conditions": [
+    "Obesity"
+   ],
+   "interventions": [
+    "HM15275",
+    "Placebo of HM15275"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05711381",
+   "title": "Phase 1 Study of PK and Safety of HM15912 (Sonefpeglutide) in Subjects With Normal and Severe Kidney Function",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 16,
+   "start": "2022-12-02",
+   "primaryCompletion": "2023-08-15",
+   "completion": "2023-08-15",
+   "lastUpdate": "2025-04-04",
+   "conditions": [
+    "Renal Impairment"
+   ],
+   "interventions": [
+    "HM15912"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06518122",
+   "title": "A Study to Evaluate the Drug-drug Interaction and Safety Between HCP1306, RLD2302 and RLD2102 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 66,
+   "start": "2024-09-01",
+   "primaryCompletion": "2025-01-03",
+   "completion": "2025-01-03",
+   "lastUpdate": "2025-02-20",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1306",
+    "RLD2302",
+    "RLD2102"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06438172",
+   "title": "A Study to Evaluate Efficacy and Safety of HCP1803 Compared to RLD2001-1 in Patients with Essential Hypertension",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 249,
+   "start": "2024-03-25",
+   "primaryCompletion": "2024-12-02",
+   "completion": "2024-12-02",
+   "lastUpdate": "2025-02-19",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1803-3",
+    "RLD2001-1",
+    "HPP2003-3",
+    "HPP2002-1"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05656092",
+   "title": "A Study to Evaluate the Effiacy and Safety of HIP0612 in Patients With Gastric Ulcer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 199,
+   "start": "2023-03-06",
+   "primaryCompletion": "2024-12-19",
+   "completion": "2024-12-19",
+   "lastUpdate": "2025-02-19",
+   "conditions": [
+    "Gastric Ulcer"
+   ],
+   "interventions": [
+    "HIP0612",
+    "HPP2202",
+    "RLD2204",
+    "HPP2201"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04076293",
+   "title": "Single Ascending Dose Study to Assess Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of HM15912(Sonefpeglutide) in Healthy Korean Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 40,
+   "start": "2019-10-08",
+   "primaryCompletion": "2020-11-10",
+   "completion": "2021-05-03",
+   "lastUpdate": "2025-02-10",
+   "conditions": [
+    "Pharmacology"
+   ],
+   "interventions": [
+    "HM15912",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03374241",
+   "title": "A First-in-human Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of HM15211(Efocipegtrutide)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 41,
+   "start": "2018-04-04",
+   "primaryCompletion": "2018-09-14",
+   "completion": "2018-09-14",
+   "lastUpdate": "2025-02-06",
+   "conditions": [
+    "Obesity"
+   ],
+   "interventions": [
+    "HM15211 or Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04032782",
+   "title": "A First-in-Human, Study to Assess Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of HM15136(Efpegerglucagon) in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 40,
+   "start": "2018-10-02",
+   "primaryCompletion": "2019-08-29",
+   "completion": "2019-08-29",
+   "lastUpdate": "2025-02-05",
+   "conditions": [
+    "Pharmacology"
+   ],
+   "interventions": [
+    "HM15136",
+    "Placebo of HM15136"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04167553",
+   "title": "Study for Multiple Doses of HM15136(Efpegerglucagon) in Obese or Overweight Subjects With Comorbidities",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 52,
+   "start": "2019-08-30",
+   "primaryCompletion": "2020-12-09",
+   "completion": "2020-12-09",
+   "lastUpdate": "2025-01-27",
+   "conditions": [
+    "Obese With Comorbidities",
+    "Overweight With Comorbidities",
+    "Type2 Diabetes"
+   ],
+   "interventions": [
+    "HM15136",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03744182",
+   "title": "A Study of Multiple Doses of HM15211(Efocipegtrutide) in Obese Subjects With NAFLD",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 66,
+   "start": "2018-11-01",
+   "primaryCompletion": "2020-03-18",
+   "completion": "2020-03-18",
+   "lastUpdate": "2025-01-27",
+   "conditions": [
+    "NAFLD"
+   ],
+   "interventions": [
+    "HM15211",
+    "Placebo of HM15211"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05407220",
+   "title": "A Study to Evaluate the Pharmacokinetics, Safety and Tolerability of HCP1904 in Healthy Male Volunteers.",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 16,
+   "start": "2022-06-29",
+   "primaryCompletion": "2022-07-25",
+   "completion": "2022-07-25",
+   "lastUpdate": "2024-10-08",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1904-1",
+    "HCP1904-3"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06346184",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety Between HCP2303 and Co-administration of Each Component in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 37,
+   "start": "2024-05-02",
+   "primaryCompletion": "2024-06-10",
+   "completion": "2024-06-10",
+   "lastUpdate": "2024-07-16",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP2303",
+    "RLD2302",
+    "RLD2102"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06357910",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety Between HCP2303 and Co-administration of Each Component in Healthy Volunteers Under Fed Conditions",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 34,
+   "start": "2024-05-17",
+   "primaryCompletion": "2024-07-01",
+   "completion": "2024-07-01",
+   "lastUpdate": "2024-07-16",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP2303",
+    "RLD2302",
+    "RLD2102"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05450601",
+   "title": "A Study to Evaluate the Efficacy and Safety of HCP2102 in Essential Hypertension Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 249,
+   "start": "2022-09-01",
+   "primaryCompletion": "2023-12-11",
+   "completion": "2023-12-11",
+   "lastUpdate": "2024-03-05",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP2102-1",
+    "HPP2104-1",
+    "HCP2102-2",
+    "HPP2104-2",
+    "RLD2106-1"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05737082",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety Between HCP2201 and Co-administration of Each Component in Healty Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 44,
+   "start": "2023-03-30",
+   "primaryCompletion": "2023-05-14",
+   "completion": "2023-05-14",
+   "lastUpdate": "2024-03-05",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP2201",
+    "RLD2205",
+    "RLD2206"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05949333",
+   "title": "Reducing Neutropenia Incidence With Pegfilgrastim Administration on Day 3 After Chemotherapy",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 100,
+   "start": "2023-11-07",
+   "primaryCompletion": "2025-01",
+   "completion": "2025-07",
+   "lastUpdate": "2024-02-23",
+   "conditions": [
+    "Breast Neoplasms"
+   ],
+   "interventions": [
+    "Eflapegrastim"
+   ],
+   "lead": "Eunseong Medical Foundation Good GANG-AN HOSPITAL",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04324905",
+   "title": "Study to Compare the Safety, Pharmacokinetics and Pharmacodynamics of HIP1802 to HGP1705 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 49,
+   "start": "2020-04-29",
+   "primaryCompletion": "2020-10-30",
+   "completion": "2020-10-30",
+   "lastUpdate": "2023-10-25",
+   "conditions": [
+    "Healthy Volunteer"
+   ],
+   "interventions": [
+    "HIP1802",
+    "HGP1705"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04975711",
+   "title": "Study to Compare the Safety, Pharmacokinetics and Pharmacodynamics of HIP2105 to RLD2104 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 48,
+   "start": "2021-07-12",
+   "primaryCompletion": "2021-11-03",
+   "completion": "2021-11-03",
+   "lastUpdate": "2023-10-25",
+   "conditions": [
+    "Healthy Volunteer"
+   ],
+   "interventions": [
+    "HIP2105",
+    "RLD2104"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05362110",
+   "title": "A Study to Evaluate Efficacy and Safety of HCP1803 in Patients With Essential Hypertension",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 361,
+   "start": "2022-05-16",
+   "primaryCompletion": "2023-06-05",
+   "completion": "2023-06-05",
+   "lastUpdate": "2023-09-26",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1803-3",
+    "RLD2002",
+    "HPP2003-3",
+    "HPP2004"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05481307",
+   "title": "A Study to Evaluate Pharmacokinetic/Pharmacodynamic Drug-drug Interaction and Safety/Tolerability Between RLD2202 and RLD2203",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2022-08-02",
+   "primaryCompletion": "2022-10-25",
+   "completion": "2022-10-25",
+   "lastUpdate": "2023-09-22",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "RLD2202",
+    "RLD2203"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04820907",
+   "title": "Clinical Efficacy and Safety Evaluation of HCP1904-1 in Essential Hypertension Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 123,
+   "start": "2020-10-27",
+   "primaryCompletion": "2021-09-30",
+   "completion": "2021-09-30",
+   "lastUpdate": "2023-09-22",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1904-1",
+    "RLD2001-1"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05155995",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety Between HCP2001 and Co-administration of Each Component in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 71,
+   "start": "2021-09-28",
+   "primaryCompletion": "2022-11-27",
+   "completion": "2022-11-27",
+   "lastUpdate": "2023-09-22",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP2001",
+    "RLD2007",
+    "RLD2008",
+    "RLD2102"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05548543",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety Between HCP2202 and Co-administration of Each Component in Healthy Volunteers Under Fed Conditions",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 40,
+   "start": "2022-10-17",
+   "primaryCompletion": "2022-12-22",
+   "completion": "2022-12-22",
+   "lastUpdate": "2023-09-22",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP2202",
+    "RLD2202",
+    "RLD2203"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05862090",
+   "title": "A Study to Evaluate the Drug-drug Interaction and Safety of RLD2301 and RLD2007 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 40,
+   "start": "2023-04-05",
+   "primaryCompletion": "2023-05-26",
+   "completion": "2023-05-26",
+   "lastUpdate": "2023-09-22",
+   "conditions": [
+    "Healthy Volunteers"
+   ],
+   "interventions": [
+    "RLD2301",
+    "RLD2007"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04830449",
+   "title": "Clinical Efficacy and Safety Evaluation of HCP1904-2 in Essential Hypertension Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 122,
+   "start": "2020-10-29",
+   "primaryCompletion": "2021-08-24",
+   "completion": "2021-08-24",
+   "lastUpdate": "2023-09-22",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1904-2",
+    "RLD2001-2"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05723549",
+   "title": "A Study to Evaluate the PK, Safety and Tolerability of HCP1803.",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 20,
+   "start": "2023-02-02",
+   "primaryCompletion": "2023-03-20",
+   "completion": "2023-03-20",
+   "lastUpdate": "2023-09-22",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1803-3",
+    "RLD2002",
+    "HCP1904-1"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05199129",
+   "title": "Clinical Efficacy and Safety Evaluation of HCP1904-3 in Essential Hypertension Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 166,
+   "start": "2021-11-17",
+   "primaryCompletion": "2022-09-14",
+   "completion": "2022-09-14",
+   "lastUpdate": "2023-09-22",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1904-3",
+    "RLD2001-1"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05548387",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety Between HCP2202 and Co-administration of Each Component in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 40,
+   "start": "2022-09-02",
+   "primaryCompletion": "2022-11-10",
+   "completion": "2022-11-10",
+   "lastUpdate": "2023-09-22",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP2202",
+    "RLD2202",
+    "RLD2203"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03284502",
+   "title": "HM95573 in Combination With Either Cobimetinib or Cetuximab in Patients With Locally Advanced or Metastatic Solid Tumors",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 148,
+   "start": "2017-05-22",
+   "primaryCompletion": "2024-09-30",
+   "completion": "2024-12-31",
+   "lastUpdate": "2023-08-01",
+   "conditions": [
+    "Locally Advanced Solid Tumor",
+    "Metastatic Solid Tumor"
+   ],
+   "interventions": [
+    "HM95573, cobimetinib",
+    "HM95573, cetuximab",
+    "HM95573, cobimetinib",
+    "HM95573, cetuximab"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03089112",
+   "title": "Pharmacokinetic Drug Interactions Between HGP1607 and HGP1501",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2017-03-31",
+   "primaryCompletion": "2017-05-28",
+   "completion": "2017-06-16",
+   "lastUpdate": "2022-11-10",
+   "conditions": [
+    "Healthy Male Volunteers"
+   ],
+   "interventions": [
+    "HGP1607",
+    "HGP1501",
+    "HGP1607+HGP1501"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04325620",
+   "title": "Safety to Evaluate the Efficacy and Safety of HIP1601 in Patients With Non Erosive Reflux Disease",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 208,
+   "start": "2019-06-10",
+   "primaryCompletion": "2020-08-03",
+   "completion": "2020-08-03",
+   "lastUpdate": "2022-11-09",
+   "conditions": [
+    "Non-erosive Gastroesphageal Reflux Disease"
+   ],
+   "interventions": [
+    "HIP1601",
+    "HGP1805"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04204629",
+   "title": "Food-effect on PK and PD of Single Oral Dose of HIP1601 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 25,
+   "start": "2020-01-13",
+   "primaryCompletion": "2020-02-20",
+   "completion": "2020-02-20",
+   "lastUpdate": "2022-11-01",
+   "conditions": [
+    "Healthy Volunteer"
+   ],
+   "interventions": [
+    "HIP1601 40mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05555238",
+   "title": "An Observational Study to Evaluate the Treatment of Newvast® Tab(Atorvastatin) in Korean Patients With Dyslipidemia",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 1716,
+   "start": "2020-01-16",
+   "primaryCompletion": "2022-01-27",
+   "completion": "2022-01-27",
+   "lastUpdate": "2022-09-26",
+   "conditions": [
+    "Dyslipidemia"
+   ],
+   "interventions": [
+    "single arm, single group(No interventional)"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03666351",
+   "title": "Study to Evaluate the Effect on Improvement of LVH by the Control of BP in Hypertension Patients With AV Disease",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 128,
+   "start": "2018-10-18",
+   "primaryCompletion": "2022-07-25",
+   "completion": "2022-07-25",
+   "lastUpdate": "2022-09-15",
+   "conditions": [
+    "Aortic Stenosis",
+    "Aortic Regurgitation",
+    "Hypertension",
+    "LVM",
+    "Left Ventricular Hypertrophy"
+   ],
+   "interventions": [
+    "Amlodipine 5mg",
+    "Losartan",
+    "Losartan and Amlodipine",
+    "Amlodipine/Losartan/Chlorthalidone",
+    "current treatment"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05487560",
+   "title": "An Observational Study to Evaluate the Incidence of MACCE According to Time Interval of Taking Medication in Patients With Acute Coronary Syndrome or Cerebral Infarction Who Received DAPT for the Secondary Prevention and Esomezol Cap for the Prevention of Gastrointestinal Bleeding",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 4133,
+   "start": "2019-04-18",
+   "primaryCompletion": "2022-06-22",
+   "completion": "2022-06-22",
+   "lastUpdate": "2022-08-04",
+   "conditions": [
+    "Acute Coronary Syndrome or B Cerebral Infarction Requiring DAPT(Clopidogrel + Aspirin) for at Least 6 Months"
+   ],
+   "interventions": [
+    "Esomezol Cap"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04946903",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety Between HCP1902 and Co-administration of RLD2007, RLD2008",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 33,
+   "start": "2021-06-10",
+   "primaryCompletion": "2021-08-10",
+   "completion": "2021-08-10",
+   "lastUpdate": "2022-08-02",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "RLD2007",
+    "RLD2008",
+    "HCP1902"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05462535",
+   "title": "An Observational Study to Evaluate Effectiveness and Safety of Amosartan Plus Tablet",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 4785,
+   "start": "2018-02-26",
+   "primaryCompletion": "2021-07-15",
+   "completion": "2021-07-15",
+   "lastUpdate": "2022-07-18",
+   "conditions": [
+    "Hypertension,Essential"
+   ],
+   "interventions": [
+    "Amosartan Plus Tab."
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03826641",
+   "title": "A Study to Evaluate the Pharmacokinetics, Safety and Tolerability of HCP1801 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 85,
+   "start": "2019-02-01",
+   "primaryCompletion": "2019-03-25",
+   "completion": "2019-04-16",
+   "lastUpdate": "2022-07-14",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1805",
+    "HCP1801"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03897868",
+   "title": "A Phase 2 Study to Assess Dose-response Relationship of HCP1803 in Patients With Essential Hypertension",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 248,
+   "start": "2019-03-21",
+   "primaryCompletion": "2020-02-26",
+   "completion": "2020-02-26",
+   "lastUpdate": "2022-07-14",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1803",
+    "Amlodipine",
+    "Losartan",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04762407",
+   "title": "A Study to Evaluate the Pharmacokinetics, Safety and Tolerability of HCP1903",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 57,
+   "start": "2020-11-20",
+   "primaryCompletion": "2021-02-24",
+   "completion": "2021-02-24",
+   "lastUpdate": "2022-07-14",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HGP1910",
+    "HGP1909",
+    "HCP1903"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05024721",
+   "title": "Study to Evaluate the Efficacy and Safety of HIP2101 in Patients With Acute or Chronic Gastritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 326,
+   "start": "2021-08-09",
+   "primaryCompletion": "2022-03-07",
+   "completion": "2022-03-07",
+   "lastUpdate": "2022-07-14",
+   "conditions": [
+    "Gastritis"
+   ],
+   "interventions": [
+    "HIP2101",
+    "RLD2101",
+    "HPP2101",
+    "HPP2102"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04959305",
+   "title": "A Phase 2 Study to Explore the Dose of HCP1803 in Patients With Essential Hypertension",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 245,
+   "start": "2021-04-22",
+   "primaryCompletion": "2022-02-28",
+   "completion": "2022-02-28",
+   "lastUpdate": "2022-07-14",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1803-3",
+    "RLD2003",
+    "RLD2004",
+    "RLD2005",
+    "HPP2003-3"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05450575",
+   "title": "An Observational Study to Evaluate Effectiveness and Safety of Amosartan Q Tablet",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 5400,
+   "start": "2018-04-17",
+   "primaryCompletion": "2021-07-20",
+   "completion": "2021-07-20",
+   "lastUpdate": "2022-07-08",
+   "conditions": [
+    "Hypertension",
+    "Dyslipidemia"
+   ],
+   "interventions": [
+    "Amosartan Q tablet"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05422677",
+   "title": "An Observational Study of Tamsulosin in Patients With Benign Prostatic Hyperplasia",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 4698,
+   "start": "2019-07-15",
+   "primaryCompletion": "2021-08-24",
+   "completion": "2021-08-24",
+   "lastUpdate": "2022-06-22",
+   "conditions": [
+    "BPH",
+    "Benign Prostatic Hyperplasia"
+   ],
+   "interventions": [
+    "Hanmi Tams® Capsule"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02418689",
+   "title": "Poziotinib in Patients With HER2+ Recurrent Stage IV BC Who Have Received at Least 2 Prior HER2-directed Regimens",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 106,
+   "start": "2015-04",
+   "primaryCompletion": "2017-06",
+   "completion": "2021-04",
+   "lastUpdate": "2022-01-20",
+   "conditions": [
+    "Metastatic Breast Cancer"
+   ],
+   "interventions": [
+    "NOV120101 (Poziotinib)"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03353350",
+   "title": "Efficacy and Safety of Efpeglenatide Versus Placebo in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Diet and Exercise",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 406,
+   "start": "2017-12-05",
+   "primaryCompletion": "2020-01-29",
+   "completion": "2020-09-07",
+   "lastUpdate": "2022-01-18",
+   "conditions": [
+    "Type 2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "efpeglenatide (SAR439977)",
+    "placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05191563",
+   "title": "A Study to Compare the Pharmacokinetics, Safety and Tolerability Between Fixed-Dose Combination of HCP1904 and Co-Administration of RLD2001-2 and RLD2006 Tablets in Healthy Subjects.",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 56,
+   "start": "2021-07-31",
+   "primaryCompletion": "2021-09-12",
+   "completion": "2021-09-12",
+   "lastUpdate": "2022-01-13",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1904-1",
+    "RLD2006",
+    "RLD2001-2"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03713684",
+   "title": "Efficacy and Safety of Efpeglenatide Versus Placebo in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Basal Insulin Alone or in Combination With Oral Antidiabetic Drug(s)",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 370,
+   "start": "2018-11-09",
+   "primaryCompletion": "2020-11-20",
+   "completion": "2021-01-04",
+   "lastUpdate": "2021-12-02",
+   "conditions": [
+    "Type 2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Efpeglenatide SAR439977",
+    "Placebo",
+    "Background therapy"
+   ],
+   "lead": "Sanofi",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03770728",
+   "title": "Efficacy and Safety of Efpeglenatide Versus Placebo in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Metformin Alone or in Combination With Sulfonylurea",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 312,
+   "start": "2019-08-01",
+   "primaryCompletion": "2020-11-28",
+   "completion": "2020-12-27",
+   "lastUpdate": "2021-12-02",
+   "conditions": [
+    "Type 2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Efpeglenatide SAR439977",
+    "Placebo",
+    "Background therapy: Metformin alone or in combination with SU"
+   ],
+   "lead": "Sanofi",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04654702",
+   "title": "Observational Study to Evaluate Therapeutic Effectiveness and Safety of Monterizine Cap.",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 2671,
+   "start": "2017-11-17",
+   "primaryCompletion": "2020-01-10",
+   "completion": "2020-07-20",
+   "lastUpdate": "2021-11-26",
+   "conditions": [
+    "Perennial Allergic Rhinitis",
+    "Asthma"
+   ],
+   "interventions": [],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03684642",
+   "title": "Efficacy and Safety of Efpeglenatide Versus Dulaglutide in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Metformin",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 908,
+   "start": "2018-09-26",
+   "primaryCompletion": "2020-10-13",
+   "completion": "2020-11-17",
+   "lastUpdate": "2021-11-01",
+   "conditions": [
+    "Type 2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Efpeglenatide",
+    "Dulaglutide",
+    "Background therapy Metformin"
+   ],
+   "lead": "Sanofi",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03496298",
+   "title": "Effect of Efpeglenatide on Cardiovascular Outcomes",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 4076,
+   "start": "2018-04-27",
+   "primaryCompletion": "2020-12-10",
+   "completion": "2020-12-10",
+   "lastUpdate": "2021-10-15",
+   "conditions": [
+    "Type 2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Efpeglenatide (SAR439977)",
+    "Placebo"
+   ],
+   "lead": "Sanofi",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04967014",
+   "title": "Study to Evaluate the Safety and Pharmacodynamic/Pharmacokinetic Characteristics of HIP2101 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 32,
+   "start": "2021-05-06",
+   "primaryCompletion": "2021-06-01",
+   "completion": "2021-06-18",
+   "lastUpdate": "2021-07-19",
+   "conditions": [
+    "Healthy Adult Volunteer"
+   ],
+   "interventions": [
+    "HIP2101",
+    "RLD2101"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04829149",
+   "title": "Statin Monotherapy and Rosuzet Tab.(Rosuvastatin/Ezetimibe) Administration in Patients With Dyslipidemia in Korea",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 5717,
+   "start": "2016-06-14",
+   "primaryCompletion": "2019-06-01",
+   "completion": "2019-08-29",
+   "lastUpdate": "2021-04-02",
+   "conditions": [
+    "Dyslipidemias"
+   ],
+   "interventions": [
+    "Observational"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04764201",
+   "title": "The Pharmacokinetic Characteristics and Safety Between HIP2001 and HGP2001 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 50,
+   "start": "2021-01-16",
+   "primaryCompletion": "2021-02-26",
+   "completion": "2021-03-08",
+   "lastUpdate": "2021-04-01",
+   "conditions": [
+    "Atrial Fibrillation"
+   ],
+   "interventions": [
+    "HIP2001",
+    "HGP2001"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03332836",
+   "title": "Multiple Ascending Dose Study of HM12460A in Type 2 Diabetes Mellitus",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 21,
+   "start": "2017-10-25",
+   "primaryCompletion": "2019-01-30",
+   "completion": "2020-09-30",
+   "lastUpdate": "2021-04-01",
+   "conditions": [
+    "Type 2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HM12460A"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04788290",
+   "title": "An Observational Study Assessing Effects in Patients With Combination Therapy With Raloxifene/Cholecalciferol",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 3907,
+   "start": "2017-11-06",
+   "primaryCompletion": "2020-07-13",
+   "completion": "2020-07-13",
+   "lastUpdate": "2021-03-09",
+   "conditions": [
+    "Osteoporosis"
+   ],
+   "interventions": [
+    "Observational"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04652349",
+   "title": "Efficacy and Safety of HGP1910 and HCP1903 in Patients With Primary Hypercholesterolemia",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 279,
+   "start": "2020-07-06",
+   "primaryCompletion": "2020-12-17",
+   "completion": "2021-01-14",
+   "lastUpdate": "2021-03-05",
+   "conditions": [
+    "Primary Hypercholesterolemia"
+   ],
+   "interventions": [
+    "HGP1910",
+    "HCP1903",
+    "HGP1909",
+    "HGP1911"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02485652",
+   "title": "Phase II Trial of HM61713 for the Treatment of ≥2nd Line T790M Mutation Positive Adenocarcinoma of the Lung",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 162,
+   "start": "2015-08-31",
+   "primaryCompletion": "2020-12-08",
+   "completion": "2020-12-08",
+   "lastUpdate": "2021-01-22",
+   "conditions": [
+    "Non Small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "HM61713"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04080726",
+   "title": "Efficacy and Safety of HIP1601 Capsule",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 213,
+   "start": "2018-10-25",
+   "primaryCompletion": "2019-12-03",
+   "completion": "2019-12-03",
+   "lastUpdate": "2020-11-30",
+   "conditions": [
+    "Erosive Gastroesophageal Reflux Disease"
+   ],
+   "interventions": [
+    "HIP1601",
+    "HGP1705",
+    "HIP1601 Placebo",
+    "HGP1705 Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04074551",
+   "title": "A Phase 3 Study to Compare the Efficacy and Safety of Co-administered HGP0608, HGP0904 and HCP1306 Versus HCP1701 in Patients With Hypertension and Dyslipidemia",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 145,
+   "start": "2019-07-16",
+   "primaryCompletion": "2020-03-17",
+   "completion": "2020-03-17",
+   "lastUpdate": "2020-11-30",
+   "conditions": [
+    "Hypertension",
+    "Dyslipidemias"
+   ],
+   "interventions": [
+    "HCP1701",
+    "Losartan",
+    "Amlodipine",
+    "Rosuvastatin and Ezetimibe"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04044170",
+   "title": "Poziotinib in Patients With NSCLC Having EGFR or HER2 Exon 20 Insertion Mutation",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 5,
+   "start": "2019-07-30",
+   "primaryCompletion": "2020-04-13",
+   "completion": "2020-04-13",
+   "lastUpdate": "2020-11-17",
+   "conditions": [
+    "NSCLC"
+   ],
+   "interventions": [
+    "Poziotinib"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03330314",
+   "title": "Molar Potency Study of HM12460A in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 38,
+   "start": "2017-10-24",
+   "primaryCompletion": "2018-02-08",
+   "completion": "2018-02-08",
+   "lastUpdate": "2020-08-12",
+   "conditions": [
+    "Healthy Volunteers"
+   ],
+   "interventions": [
+    "HM12460A"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04510415",
+   "title": "Olmutinib 600 mg QD in Patients With T790M-positive NSCLC After Treatment With an EGFR-TKI",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 2,
+   "start": "2018-03-29",
+   "primaryCompletion": "2018-12-11",
+   "completion": "2018-12-11",
+   "lastUpdate": "2020-08-12",
+   "conditions": [
+    "Non Small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "Olmutinib"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03118817",
+   "title": "Expansion Study to Evaluate the Efficacy and Safety of HM95573 in BRAF, KRAS or NRAS Mutant Solid Cancers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 65,
+   "start": "2017-05-19",
+   "primaryCompletion": "2020-02-04",
+   "completion": "2020-02-04",
+   "lastUpdate": "2020-08-10",
+   "conditions": [
+    "Solid Tumor"
+   ],
+   "interventions": [
+    "HM95573"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02405065",
+   "title": "Clinical Trial to Evaluate Safety, Tolerability and Pharmacokinetics and Anti-tumor Activity of HM95573",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 72,
+   "start": "2015-01-12",
+   "primaryCompletion": "2017-01-18",
+   "completion": "2018-05-16",
+   "lastUpdate": "2020-08-10",
+   "conditions": [
+    "Neoplasms"
+   ],
+   "interventions": [
+    "HM95573"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03426722",
+   "title": "L-carnitine vs Placebo for the Treatment of Muscle Cramps After Imatinib in Gastrointestinal Stromal Tumors",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 4,
+   "start": "2018-03-01",
+   "primaryCompletion": "2019-12-24",
+   "completion": "2019-12-24",
+   "lastUpdate": "2020-07-13",
+   "conditions": [
+    "Gastrointestinal Stromal Tumors (GISTs)"
+   ],
+   "interventions": [
+    "L-carnitine",
+    "Placebo"
+   ],
+   "lead": "Asan Medical Center",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04346862",
+   "title": "Evaluation the Effect of Acetyl-L-carnitine in Patients With Mild Cognitive Impairment Accompanied With Chronic Cerebrovascular Disease",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 636,
+   "start": "2016-01-26",
+   "primaryCompletion": "2020-06-30",
+   "completion": "2020-06-30",
+   "lastUpdate": "2020-04-21",
+   "conditions": [
+    "Mild Cognitive Impairment"
+   ],
+   "interventions": [
+    "Acetyl-L-carnitine hydrochloride 500mg",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04324918",
+   "title": "Efficacy and Safety of HCP1102 Capsule in Patients With Perennial Allergic Rhinitis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 174,
+   "start": "2018-10-23",
+   "primaryCompletion": "2019-06-24",
+   "completion": "2019-06-24",
+   "lastUpdate": "2020-03-27",
+   "conditions": [
+    "Perennial Allergic Rhinitis"
+   ],
+   "interventions": [
+    "HCP1102",
+    "HGP1408"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04322266",
+   "title": "A Study to Compare the Pharmacokinetics, Safety and Tolerability Between Fixed-Dose Combination and Co-Administration of HGP0904, HGP0608 and HCP1306 Tablets in Healthy Male Subjects.",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 61,
+   "start": "2018-12-21",
+   "primaryCompletion": "2019-02-13",
+   "completion": "2019-02-13",
+   "lastUpdate": "2020-03-26",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1701",
+    "HCP1306",
+    "HGP0904",
+    "HGP0608"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04252963",
+   "title": "Clinical Trial to Assess the Efficacy and Safety of MUCOLASE Tablet(Streptokinase • Streptodornase)",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 346,
+   "start": "2018-11-02",
+   "primaryCompletion": "2021-02",
+   "completion": "2021-05",
+   "lastUpdate": "2020-02-05",
+   "conditions": [
+    "Acute Upper Respiratory Infection",
+    "Acute Bronchitis"
+   ],
+   "interventions": [
+    "MUCOLASE tablet (streptokinase • streptodornase)",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04252872",
+   "title": "Pharmacokinetics of HCP1401 and Co-administration of HCP0605, HGP1405 in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 64,
+   "start": "2015-08",
+   "primaryCompletion": "2015-11",
+   "completion": "2015-11",
+   "lastUpdate": "2020-02-05",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP0605",
+    "HGP1405",
+    "HCP1401"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04087525",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety of HIP1701 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 31,
+   "start": "2018-10-23",
+   "primaryCompletion": "2018-11-27",
+   "completion": "2018-11-27",
+   "lastUpdate": "2019-09-12",
+   "conditions": [
+    "Health, Subjective"
+   ],
+   "interventions": [
+    "HIP1701",
+    "HGP1809"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04084197",
+   "title": "A Study to Evaluate the Pharmacokinetics, Safety and Tolerability of HIP1801 in Healthy Male Subjects.",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 61,
+   "start": "2018-12-19",
+   "primaryCompletion": "2018-12-31",
+   "completion": "2019-01-04",
+   "lastUpdate": "2019-09-10",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HIP1402",
+    "HIP1801"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04084184",
+   "title": "A Study to Evaluate the Pharmacokinetics, Safety and Tolerability of HGP1602 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 28,
+   "start": "2019-03-15",
+   "primaryCompletion": "2019-03-25",
+   "completion": "2019-03-29",
+   "lastUpdate": "2019-09-10",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HGP1812",
+    "HGP1602"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04081857",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety of HCP1704 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 48,
+   "start": "2019-06-03",
+   "primaryCompletion": "2019-08-05",
+   "completion": "2019-08-05",
+   "lastUpdate": "2019-09-09",
+   "conditions": [
+    "Health, Subjective"
+   ],
+   "interventions": [
+    "HGP1810",
+    "HCP1704"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04081844",
+   "title": "A Study to Evaluate the Pharmacokinetic and Pharmacodynamic Interactions Between HGP0904, HGP0608, and HCP1306 in Healthy Male Subjects.",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 31,
+   "start": "2018-05-03",
+   "primaryCompletion": "2018-06-28",
+   "completion": "2018-06-28",
+   "lastUpdate": "2019-09-09",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1306",
+    "HGP0904",
+    "HGP0608"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03882112",
+   "title": "Food-effect on PK and PD of Single Oral Dose of HIP1601 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2019-04-17",
+   "primaryCompletion": "2019-08-28",
+   "completion": "2019-08-28",
+   "lastUpdate": "2019-09-06",
+   "conditions": [
+    "Heathy Volunteer"
+   ],
+   "interventions": [
+    "HIP1601 40mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03228277",
+   "title": "Olmutinib Trial in T790M (+) NSCLC Patients Detected by Liquid Biopsy Using BALF Extracellular Vesicular DNA",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 25,
+   "start": "2017-07-17",
+   "primaryCompletion": "2018-07-31",
+   "completion": "2019-07-31",
+   "lastUpdate": "2019-08-28",
+   "conditions": [
+    "Non Small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "Olmutinib"
+   ],
+   "lead": "Konkuk University Medical Center",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03212625",
+   "title": "The Effect of Urea Cream on Sorafenib-associated Hand-Foot Skin Reaction",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 288,
+   "start": "2016-01-28",
+   "primaryCompletion": "2018-09-20",
+   "completion": "2018-09-20",
+   "lastUpdate": "2019-08-22",
+   "conditions": [
+    "Hepatocellular Carcinoma"
+   ],
+   "interventions": [
+    "Urea Cream 20%",
+    "Placebos"
+   ],
+   "lead": "Korea University Guro Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04039724",
+   "title": "Pharmacokinetics of HCP1305 and Co-administration of HCP0605, HGP0816 in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 61,
+   "start": "2015-02",
+   "primaryCompletion": "2015-05",
+   "completion": "2015-05",
+   "lastUpdate": "2019-07-31",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP0605 + HGP0816",
+    "HCP1305"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03912285",
+   "title": "The Pharmacokinetic Interaction Between Amlodipine and Losartan",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2008-01-10",
+   "primaryCompletion": "2009-03-17",
+   "completion": "2009-06-09",
+   "lastUpdate": "2019-04-12",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Amlodipine10mg",
+    "Losartan potassium 100mg",
+    "Amlodipine plus Losartan"
+   ],
+   "lead": "Korea University Anam Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03479073",
+   "title": "Risk Factors of Stroke or Systemic Embolism After Atrial Fibrillation Ablation",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 3198,
+   "start": "2017-05-17",
+   "primaryCompletion": "2018-06-14",
+   "completion": "2018-06-14",
+   "lastUpdate": "2018-06-18",
+   "conditions": [
+    "Atrial Fibrillation"
+   ],
+   "interventions": [],
+   "lead": "Korea University Guro Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT01588145",
+   "title": "Phase I/II Trial to Evaluate Safety, Tolerability and Pharmacokinetic Profile of HM61713 in NSCLC Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 273,
+   "start": "2012-03",
+   "primaryCompletion": "2017-08",
+   "completion": "2017-08",
+   "lastUpdate": "2018-04-24",
+   "conditions": [
+    "Non Small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "HM61713"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02444819",
+   "title": "Phase II Trial to Evaluate the Efficacy and Safety of HM61713 as the 1st-line NSCLC Anticancer Therapy",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 33,
+   "start": "2015-03",
+   "primaryCompletion": "2017-08",
+   "completion": "2017-08",
+   "lastUpdate": "2018-04-24",
+   "conditions": [
+    "Non Small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "HM61713"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03110874",
+   "title": "Clinical Trial on Education Method of Fluterol® Inhalation Inhaler for Asthma Control",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 184,
+   "start": "2015-10-08",
+   "primaryCompletion": "2016-09-01",
+   "completion": "2017-05-10",
+   "lastUpdate": "2018-02-23",
+   "conditions": [
+    "Asthma"
+   ],
+   "interventions": [
+    "one-way education",
+    "two-way education"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03372850",
+   "title": "Safety, Pharmacokinetics and Pharmacodynamics of the Two Esomeprazole Formulations",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 96,
+   "start": "2018-02-15",
+   "primaryCompletion": "2018-06-15",
+   "completion": "2018-06-15",
+   "lastUpdate": "2018-01-17",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HIP1601",
+    "HGP1705"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03371849",
+   "title": "PK and Safety Study of HCP1102, HGP0813 and HGP1408",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2017-07-19",
+   "primaryCompletion": "2017-08-03",
+   "completion": "2017-08-03",
+   "lastUpdate": "2017-12-13",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "montelukast and levocetirizine FDC",
+    "Singulair + xyzal"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01913847",
+   "title": "Safety and Efficacy Study of HGP1207 in Patients With Pulmonary Hypertension",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 144,
+   "start": "2013-09",
+   "primaryCompletion": "2018-12",
+   "completion": "2018-12",
+   "lastUpdate": "2017-11-27",
+   "conditions": [
+    "Pulmonary Hypertension",
+    "Systolic Dysfunction"
+   ],
+   "interventions": [
+    "Sildenafil",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01724814",
+   "title": "A First-in-human Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of HM12460A",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 86,
+   "start": "2012-12-20",
+   "primaryCompletion": "2014-07-01",
+   "completion": "2014-07-01",
+   "lastUpdate": "2017-11-08",
+   "conditions": [
+    "Healthy",
+    "Type 1 Diabetes Mellitus",
+    "Type 2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HM12460A",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02302443",
+   "title": "A First-in-human Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of HM12470",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 100,
+   "start": "2015-01",
+   "primaryCompletion": "2017-05",
+   "completion": "2017-05",
+   "lastUpdate": "2017-11-08",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HM12470",
+    "Active comparator"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03330327",
+   "title": "Molar Potency Study of HM12470 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 56,
+   "start": "2015-03-30",
+   "primaryCompletion": "2017-08-17",
+   "completion": "2017-08-17",
+   "lastUpdate": "2017-11-06",
+   "conditions": [
+    "Healthy Subjects"
+   ],
+   "interventions": [
+    "HM12470"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03332849",
+   "title": "Multiple Ascending Dose Study of HM12470 in Type 1 and Type 2 Diabetes Mellitus",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 60,
+   "start": "2015-07-28",
+   "primaryCompletion": "2018-04-30",
+   "completion": "2018-04-30",
+   "lastUpdate": "2017-11-06",
+   "conditions": [
+    "Type1 Diabetes Mellitus",
+    "Type2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HM12470"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02294539",
+   "title": "Comparison of Effects Between Amlodipine and Hydrochlorothiazide in Combination With Losartan on 24-hr Central Blood Pressure in Hypertensive Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 231,
+   "start": "2014-08",
+   "primaryCompletion": "2016-05-18",
+   "completion": "2016-05-18",
+   "lastUpdate": "2017-03-15",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "Losartan 50mg/amlodipine 5mg",
+    "Losartan 100mg/amlodipine 5mg",
+    "Losartan 50mg/Hydrochlorothiazide 12.5mg",
+    "Losartan 100mg/Hydrochlorothiazide 25mg"
+   ],
+   "lead": "Chong-Jin Kim",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT01894399",
+   "title": "Study to Evaluate a Pharmacokinetic of HM61713 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 59,
+   "start": "2013-09",
+   "primaryCompletion": "2013-11",
+   "completion": "2013-11",
+   "lastUpdate": "2016-12-15",
+   "conditions": [
+    "Healthy Volunteers"
+   ],
+   "interventions": [
+    "HM61713"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02587988",
+   "title": "Trial to Evaluate the Efficacy and Safety of HCP1302",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 232,
+   "start": "2014-09",
+   "primaryCompletion": "2015-05",
+   "completion": "2015-08",
+   "lastUpdate": "2016-11-01",
+   "conditions": [
+    "Erectile Dysfunction",
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1302",
+    "HGP0904",
+    "Placebo (for HCP1302)",
+    "Placebo (for HGP0904)"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02943356",
+   "title": "Effect of Tadalafil on Erectile Dysfunction Treatment and QOL Improvement Effect (by SF-12) in Andropause Patients With Erectile Dysfunction",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 40,
+   "start": "2016-07",
+   "primaryCompletion": "2017-07",
+   "completion": "2017-07",
+   "lastUpdate": "2016-10-24",
+   "conditions": [
+    "Erectile Dysfunction",
+    "Andropause"
+   ],
+   "interventions": [
+    "Tadalafil"
+   ],
+   "lead": "The Catholic University of Korea",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT02941679",
+   "title": "Clinical Efficacy and Safety Evaluation of HCP1202 in COPD Patients",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 252,
+   "start": "2016-10",
+   "primaryCompletion": "2018-02",
+   "completion": "2018-04",
+   "lastUpdate": "2016-10-21",
+   "conditions": [
+    "Chronic Obstructive Pulmonary Disease"
+   ],
+   "interventions": [
+    "HCP1202",
+    "HGP1011",
+    "HCP0910"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02941731",
+   "title": "Evaluating the Bioequivalence of HIP1403 and HGP0919 Suspensions",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 32,
+   "start": "2015-04",
+   "primaryCompletion": "2015-09",
+   "completion": "2015-09",
+   "lastUpdate": "2016-10-21",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HIP1403",
+    "HGP0919"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02941848",
+   "title": "Evaluate the Pharmacokinetics and Safety of HCP1306 and Co-administration of HGP0816, HGP1404 in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 60,
+   "start": "2014-11",
+   "primaryCompletion": "2014-12",
+   "completion": "2015-01",
+   "lastUpdate": "2016-10-21",
+   "conditions": [
+    "Primary Hypercholesterolemia"
+   ],
+   "interventions": [
+    "HGP0816",
+    "HGP1404",
+    "HCP1306"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02941796",
+   "title": "Pharmacokinetics and Safety of HCP1105 and Co-administration of HGP0918, HGP0816 in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 68,
+   "start": "2016-06",
+   "primaryCompletion": "2016-07",
+   "completion": "2016-10",
+   "lastUpdate": "2016-10-21",
+   "conditions": [
+    "Hyperlipidemias"
+   ],
+   "interventions": [
+    "HCP1105",
+    "HCP0918",
+    "HCP0816"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01864863",
+   "title": "To Compare the Pharmacokinetics of Traclear 62.5 mg Tablets and HGP1206 125mg 1 Tablet in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 28,
+   "start": "2013-04",
+   "primaryCompletion": "2013-05",
+   "completion": "2013-05",
+   "lastUpdate": "2016-10-21",
+   "conditions": [
+    "Pulmonary Arterial Hypertension"
+   ],
+   "interventions": [
+    "HGP1206",
+    "Traclear"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02940314",
+   "title": "Safety and Pharmacokinetic Characteristics After Administration of HIP1503 and HGP1103 in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 36,
+   "start": "2016-03",
+   "primaryCompletion": "2016-05",
+   "completion": "2016-05",
+   "lastUpdate": "2016-10-20",
+   "conditions": [
+    "Overactive Bladder"
+   ],
+   "interventions": [
+    "HIP1503",
+    "HGP1103"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02899455",
+   "title": "Clinical Efficacy and Safety Evaluation of Co-administered HGP0904, HGP0608 and HGP0816 in Patients With Hypertension and Dyslipidemia",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 146,
+   "start": "2014-07",
+   "primaryCompletion": "2016-06",
+   "completion": "2016-06",
+   "lastUpdate": "2016-10-20",
+   "conditions": [
+    "Hypertension",
+    "Hyperlipidemia"
+   ],
+   "interventions": [
+    "HGP0904",
+    "HGP0608",
+    "HGP0816",
+    "HGP0904 Placebo",
+    "HGP0816 Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02243319",
+   "title": "Investigating the Pharmacokinetic Drug Interactions Between HGP1201 and HGP0904",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2014-09",
+   "primaryCompletion": "2014-12",
+   "completion": "2014-12",
+   "lastUpdate": "2016-10-20",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HGP1201",
+    "HGP0904",
+    "HGP0904 and HGP1201 co-administraion"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02916602",
+   "title": "A Study to Evaluate Efficacy and Safety of HCP1401 for Stage 2 Hypertension Patients Not Controlled by HCP0605",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 340,
+   "start": "2015-04",
+   "primaryCompletion": "2016-09",
+   "completion": "2016-09",
+   "lastUpdate": "2016-10-20",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "HCP1401",
+    "HCP0605"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02667938",
+   "title": "A Phase 3 Clinical Trial to Evaluate the Efficacy and Safety of HCP1303 Capsules",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 510,
+   "start": "2015-03",
+   "primaryCompletion": "2016-01",
+   "completion": "2016-05",
+   "lastUpdate": "2016-10-13",
+   "conditions": [
+    "Benign Prostatic Hyperplasia"
+   ],
+   "interventions": [
+    "HCP1303 capsule 5/0.2mg",
+    "HCP1303 capsule 5/0.4mg",
+    "HGP1201",
+    "HCP1303 capsule 5/0.2mg placebo",
+    "HCP1303 capsule 5/0.4mg placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02473900",
+   "title": "Evaluating the Bioequivalence of HIP1403, HGP0919",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 32,
+   "start": "2015-04",
+   "primaryCompletion": "2015-04",
+   "completion": "2015-04",
+   "lastUpdate": "2016-10-13",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HIP1403",
+    "HGP0919"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02390882",
+   "title": "A Phase 3 Clinical Trial to Evaluate the Efficacy and Safety of HGP0412 and HIP1402 in Patients With BPH",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 494,
+   "start": "2014-10",
+   "primaryCompletion": "2015-05",
+   "completion": "2015-07",
+   "lastUpdate": "2016-10-13",
+   "conditions": [
+    "Benign Prostate Hyperplasia"
+   ],
+   "interventions": [
+    "Placebo",
+    "HGP0412 capsule",
+    "HIP1402 capsule"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02529800",
+   "title": "Investigating the Pharmacokinetic Characteristics of HIP1402 in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2015-09",
+   "primaryCompletion": "2015-10",
+   "completion": "2015-10",
+   "lastUpdate": "2016-10-13",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HIP1402",
+    "HGP0412"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02545829",
+   "title": "Evaluating the Bioequivalence of HIP1302, HGP1406",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 38,
+   "start": "2015-08",
+   "primaryCompletion": "2015-10",
+   "completion": "2015-10",
+   "lastUpdate": "2016-10-13",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HIP1302",
+    "HGP1406"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01830491",
+   "title": "Comparison of Effect & Safety of Clopidogrel Napadisilate With Clopidogrel Bisulfate in Coronary Artery Disease Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 162,
+   "start": "2009-03",
+   "primaryCompletion": "2009-08",
+   "completion": "2009-12",
+   "lastUpdate": "2016-10-12",
+   "conditions": [
+    "Coronary Artery Disease (CAD)"
+   ],
+   "interventions": [
+    "Clopidogrel",
+    "aspirin 100mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02127320",
+   "title": "Investigating the Pharmacokinetic Drug Interactions Between Rosuvastatin and Ezetimibe",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2014-06",
+   "primaryCompletion": "2014-09",
+   "completion": "2014-11",
+   "lastUpdate": "2016-10-12",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Rosuvastatin 20mg",
+    "Ezetimibe 10mg",
+    "Rosuvastatin 20mg + Ezetimibe 10mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01514903",
+   "title": "Pharmacokinetics of Sildenafil Following Administration of an Chewable Tablet of Sildenafil Relative to Viagra® Conventional Oral Tablet in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 54,
+   "start": "2011-12",
+   "primaryCompletion": "2011-12",
+   "completion": "2011-12",
+   "lastUpdate": "2016-10-12",
+   "conditions": [
+    "Erectile Dysfunction"
+   ],
+   "interventions": [
+    "HIP0908",
+    "viagra"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00973115",
+   "title": "Efficacy and Safety of Morning Versus Evening Intake of Simvast Controlled Release (CR) Tablet in Patients With Hyperlipidemia",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 132,
+   "start": "2007-11",
+   "primaryCompletion": "2009-08",
+   "completion": "2009-08",
+   "lastUpdate": "2016-10-12",
+   "conditions": [
+    "Hyperlipidemia"
+   ],
+   "interventions": [
+    "Simvastatin CR"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00940667",
+   "title": "Efficacy/Safety of Amlodipine Plus Losartan Versus Amlodipine in Patients With Essential Hypertension",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 185,
+   "start": "2008-05",
+   "primaryCompletion": "2008-12",
+   "completion": "2008-12",
+   "lastUpdate": "2016-10-12",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "Amlodipine plus Losartan",
+    "Amlodipine"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01872182",
+   "title": "Efficacy and Safety Study of ALS-L1023 in Patients With Abdominal Obesity of Metabolic Syndrome",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 200,
+   "start": "2013-05",
+   "primaryCompletion": "2015-01",
+   "completion": "2015-01",
+   "lastUpdate": "2016-10-11",
+   "conditions": [
+    "Abdominal Obesity Metabolic Syndrome"
+   ],
+   "interventions": [
+    "ALS-L1023",
+    "placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02057172",
+   "title": "Glycaemic Control of Weekly LAPS-Exendin Versus Placebo in Subjects of Type 2 Diabetes",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 254,
+   "start": "2014-01",
+   "primaryCompletion": "2014-10",
+   "completion": "2014-12",
+   "lastUpdate": "2016-08-09",
+   "conditions": [
+    "Type 2 Diabetes"
+   ],
+   "interventions": [
+    "HM11260C",
+    "liraglutide",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02075281",
+   "title": "Effect of LAPS-Exendin on Body Weight in Obese Population",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 297,
+   "start": "2014-02",
+   "primaryCompletion": "2015-01",
+   "completion": "2015-02",
+   "lastUpdate": "2016-08-09",
+   "conditions": [
+    "Obesity"
+   ],
+   "interventions": [
+    "HM11260C",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01452451",
+   "title": "Safety, Tolerability, Pharmacokinetics,Pharmacodynamics Study of LAPS-Exendin in Subjects of Type 2 Diabetes Mellitus",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 72,
+   "start": "2011-12",
+   "primaryCompletion": "2013-06",
+   "lastUpdate": "2016-08-09",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HM11260C",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02081118",
+   "title": "Glycaemic Control of Monthly LAPS-Exendin Versus Placebo in Subjects of Type 2 Diabetes",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 209,
+   "start": "2014-02",
+   "primaryCompletion": "2015-03",
+   "completion": "2015-04",
+   "lastUpdate": "2016-08-09",
+   "conditions": [
+    "Type 2 Diabetes"
+   ],
+   "interventions": [
+    "HM11260C",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02715401",
+   "title": "PK and Safety of HCP1303 and Co-administration of HGP1201, HIP1402 Under Fed Condition in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 36,
+   "start": "2015-10",
+   "primaryCompletion": "2015-11",
+   "completion": "2015-11",
+   "lastUpdate": "2016-03-22",
+   "conditions": [
+    "Erectile Dysfunction",
+    "Prostatic Hyperplasia"
+   ],
+   "interventions": [
+    "HCP1303",
+    "HGP1201",
+    "HIP1402"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02712411",
+   "title": "Pharmacokinetics and Safety of HCP1303 and Co-administration of HGP1201, HIP1402 in Healthy Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2015-07",
+   "primaryCompletion": "2015-08",
+   "completion": "2015-09",
+   "lastUpdate": "2016-03-18",
+   "conditions": [
+    "Erectile Dysfunction",
+    "Prostatic Hyperplasia"
+   ],
+   "interventions": [
+    "HCP1303",
+    "HGP1201",
+    "HIP1402"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01746771",
+   "title": "A Phase I-II Study of HM781-36B Combined With Paclitaxel and Trastuzumab in HER-2 Positive Advanced Gastric Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 44,
+   "start": "2012-11",
+   "primaryCompletion": "2015-08",
+   "completion": "2015-08",
+   "lastUpdate": "2016-03-03",
+   "conditions": [
+    "HER-2 Positive Advanced Gastric Cancer"
+   ],
+   "interventions": [
+    "HM781-36B(Poziotinib)",
+    "Paclitaxel",
+    "Trastuzumab"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01819428",
+   "title": "NOV120101 (Poziotinib) for 1st Line Monotherapy in Patients With Lung Adenocarcinoma",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 22,
+   "start": "2013-03",
+   "primaryCompletion": "2015-11",
+   "completion": "2015-11",
+   "lastUpdate": "2016-03-01",
+   "conditions": [
+    "Adenocarcinoma of Lung Stage IIIB",
+    "Adenocarcinoma of Lung Stage IV"
+   ],
+   "interventions": [
+    "NOV120101 (Poziotinib)"
+   ],
+   "lead": "National OncoVenture",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT01822340",
+   "title": "Safety and Efficacy Study of Recombinant Human Growth Hormone in Adult Growth Hormone Deficiency Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 72,
+   "start": "2011-10",
+   "primaryCompletion": "2015-06",
+   "completion": "2016-02",
+   "lastUpdate": "2016-02-19",
+   "conditions": [
+    "Adult Growth Hormone Deficiency"
+   ],
+   "interventions": [
+    "HM10560A",
+    "Genotropin"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02205606",
+   "title": "Efficacy/Safety of HCP1306 Tablet Versus HGP0816 Tablet in Patients With Primary Hypercholesterolemia",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 412,
+   "start": "2014-06",
+   "primaryCompletion": "2015-02",
+   "completion": "2015-04",
+   "lastUpdate": "2015-09-22",
+   "conditions": [
+    "Primary Hypercholesterolemia"
+   ],
+   "interventions": [
+    "HGP0816 5mg",
+    "HGP0816 10mg",
+    "HGP0816 20mg",
+    "HCP1306 5/10mg",
+    "HCP1306 10/10mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02554136",
+   "title": "Evaluating a Pharmacokinetic Drug Interaction Between HGP0918 and HGP0816",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 36,
+   "start": "2015-07",
+   "primaryCompletion": "2015-08",
+   "completion": "2015-08",
+   "lastUpdate": "2015-09-18",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HGP0918",
+    "HGP0816",
+    "HGP0918 + HGP0816"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02552667",
+   "title": "Efficacy and Safety of HCP1102 Capsule",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 228,
+   "start": "2014-09",
+   "primaryCompletion": "2015-07",
+   "completion": "2015-07",
+   "lastUpdate": "2015-09-17",
+   "conditions": [
+    "Asthma With Allergic Rhinitis"
+   ],
+   "interventions": [
+    "HCP1102+HGP0711Placebo",
+    "HCP1102Placebo+HGP0711"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02551172",
+   "title": "Evaluating the Efficacy and Safety of HCP1105 in Combined Hyperlipidemic Patients With High Risk for CHD",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 270,
+   "start": "2014-10",
+   "primaryCompletion": "2016-01",
+   "completion": "2016-02",
+   "lastUpdate": "2015-09-16",
+   "conditions": [
+    "Hyperlipidemias"
+   ],
+   "interventions": [
+    "HCP1105",
+    "HGP0816",
+    "Placebo of HCP1105",
+    "Placebo of HGP0816"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01718847",
+   "title": "NOV120101 Phase 2 Study in NSCLC Patients With Aquired Resistance to 1st Generation EGFR Tyrosine Kinase Inhibitors",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 40,
+   "start": "2013-01",
+   "primaryCompletion": "2014-09",
+   "completion": "2014-09",
+   "lastUpdate": "2015-08-14",
+   "conditions": [
+    "Increased Drug Resistance"
+   ],
+   "interventions": [
+    "NOV120101 (Poziotinib)"
+   ],
+   "lead": "National OncoVenture",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT02523547",
+   "title": "Study to Evaluate the Non-inferiority of Cavir in HBeAg(+)Chronic Hepatitis B Patients Treated With Baraclude",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 134,
+   "start": "2015-01",
+   "primaryCompletion": "2017-02",
+   "completion": "2017-02",
+   "lastUpdate": "2015-08-14",
+   "conditions": [
+    "Chronic Hepatitis B"
+   ],
+   "interventions": [
+    "Cavir",
+    "Baraclude"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02387554",
+   "title": "Pharmacokinetic Interaction Between HGP0904, HGP0608 and HGP1405",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 33,
+   "start": "2014-08",
+   "primaryCompletion": "2014-10",
+   "completion": "2014-10",
+   "lastUpdate": "2015-06-12",
+   "conditions": [
+    "Hypertension(HTN)"
+   ],
+   "interventions": [
+    "HGP0904",
+    "HGP0608",
+    "HGP1405"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01765478",
+   "title": "Safety,PK/PD, Food Effect Study of Orally Administered HM71224 in Healthy Adult Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 62,
+   "start": "2013-01",
+   "primaryCompletion": "2014-11",
+   "completion": "2014-11",
+   "lastUpdate": "2015-05-18",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "HM71224 single ascending dose",
+    "HM71224 food effect",
+    "HM71224 Multiple ascending dose"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01764087",
+   "title": "A Study of KX2-391 With Paclitaxel in Patients With Solid Tumors",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 60,
+   "start": "2012-12",
+   "primaryCompletion": "2015-12",
+   "completion": "2016-05",
+   "lastUpdate": "2015-05-18",
+   "conditions": [
+    "Unspecified Adult Solid Tumor, Protocol Specific",
+    "Gastric Cancer",
+    "Breast Cancer"
+   ],
+   "interventions": [
+    "KX2-391 and Paclitaxel"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01463982",
+   "title": "Phase I of OratecanTM in Combination With Capecitabine in Patients With Advanced Solid Malignancies",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 21,
+   "start": "2010-12",
+   "primaryCompletion": "2012-04",
+   "completion": "2013-12",
+   "lastUpdate": "2015-04-23",
+   "conditions": [
+    "Solid Tumor",
+    "Advanced Cancer"
+   ],
+   "interventions": [
+    "Oratecan and Capecitabine"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02239484",
+   "title": "Evaluating a Pharmacokinetic Drug Interaction Between Tadalafil and Tamsulosin",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2014-03",
+   "primaryCompletion": "2014-09",
+   "completion": "2014-09",
+   "lastUpdate": "2014-09-12",
+   "conditions": [
+    "Erectile Dysfunction",
+    "Benign Prostatic Hyperplasia"
+   ],
+   "interventions": [
+    "Tadalafil",
+    "Tamsulosin",
+    "Tadalafil + Tamsulosin"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02140489",
+   "title": "Evaluating a Pharmacokinetic Drug Interaction Between Amlodipine/Losartan and Rosuvastatin",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2014-02",
+   "primaryCompletion": "2014-05",
+   "completion": "2014-08",
+   "lastUpdate": "2014-05-16",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "amosartan",
+    "rosuvastatin",
+    "amosartan and rosuvastatin"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01638286",
+   "title": "Study to Evaluate a Pharmacokinetic Drug Interaction Between Eperisone Hydrochloride and Aceclofenac in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 24,
+   "start": "2012-08",
+   "primaryCompletion": "2012-10",
+   "completion": "2013-04",
+   "lastUpdate": "2014-03-11",
+   "conditions": [
+    "Acute Low Back Pain"
+   ],
+   "interventions": [],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02026817",
+   "title": "Comparison of PK After Administration of HCP1201 and Co-administration of Metformin SR 750mg and Rosuvastatin 10mg",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 36,
+   "start": "2013-12",
+   "primaryCompletion": "2013-12",
+   "completion": "2014-01",
+   "lastUpdate": "2014-03-11",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HCP1201 750/10mg",
+    "Metformin SR 750mg",
+    "Rosuvastatin 10mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01869985",
+   "title": "Partial Replicated Crossover Clinical Study to Compare Pharmacokinectic Characteristics of Eperisone Hydrochloride and Aceclofenac With HCP1104 Treatment to Those of Co-administration of Eperisone Hydrochloride 50mg Tablet and Aceclofenac 100mg Tablet in Healthy Adult Male Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2013-08",
+   "primaryCompletion": "2013-09",
+   "completion": "2014-01",
+   "lastUpdate": "2014-03-11",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1104 / Mulex Tab. and Airtal Tab."
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02011633",
+   "title": "Comparison of PK After Administration of HCP1201 and Co-administration of Metformin SR 500mg and Rosuvastatin 10mg",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 72,
+   "start": "2013-10",
+   "primaryCompletion": "2013-11",
+   "completion": "2013-12",
+   "lastUpdate": "2014-03-11",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HCP1201 500/10mg",
+    "Metformin SR 500mg",
+    "Rosuvastatin 10mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01929070",
+   "title": "A Pilot Study to Evaluate the Pharmacokinetics of Omega-3 Between Rosuvastatin and Omega-3 Coadministration and HCP1007",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 12,
+   "start": "2013-02",
+   "primaryCompletion": "2013-03",
+   "completion": "2013-03",
+   "lastUpdate": "2014-03-10",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1007",
+    "Omarco and Crestor"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01455571",
+   "title": "Phase I Study to Determine the Maximum Tolerated Dose and to Assess the Safety and Pharmacokinetic Profile of HM781-36B in Patients With Advanced Solid Tumors",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 55,
+   "start": "2009-11",
+   "primaryCompletion": "2013-01",
+   "completion": "2013-01",
+   "lastUpdate": "2014-02-26",
+   "conditions": [
+    "Advanced Solid Tumor"
+   ],
+   "interventions": [
+    "HM781-36B"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01030315",
+   "title": "A Study of HM10760A (Long-acting Erythropoietin) in Healthy Adult Caucasian and Japanese Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 65,
+   "start": "2009-10",
+   "primaryCompletion": "2010-12",
+   "completion": "2011-01",
+   "lastUpdate": "2014-02-26",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HM10760A or placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02059564",
+   "title": "A Phase 1b Study of LAPS-Exendin in Subjects of Type 2 Diabetes Mellitus",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 44,
+   "start": "2013-12",
+   "primaryCompletion": "2014-10",
+   "completion": "2014-12",
+   "lastUpdate": "2014-02-11",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HM11260C",
+    "Placebo",
+    "Victoza"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01504581",
+   "title": "Safety, Pharmacokinetic, Pharmacodynamic Study of LAPS-IFNa in Healthy Adult Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 48,
+   "start": "2011-03",
+   "primaryCompletion": "2011-09",
+   "lastUpdate": "2014-02-07",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HM10660A",
+    "HM10660A placebo",
+    "Pegasys"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01093729",
+   "title": "A Study of HM11260C in Healthy Male Subject",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 41,
+   "start": "2010-02",
+   "primaryCompletion": "2010-10",
+   "completion": "2010-10",
+   "lastUpdate": "2014-02-07",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HM11260C",
+    "HM11260C",
+    "HM11260C",
+    "HM11260C",
+    "HM11260C"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01013064",
+   "title": "A Study of HM10760A (Long-acting Erythropoietin (EPO)) in Healthy Korean Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 48,
+   "start": "2009-11",
+   "primaryCompletion": "2010-12",
+   "completion": "2011-01",
+   "lastUpdate": "2014-02-07",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HM10760A or Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00998283",
+   "title": "Assess the Safety, Tolerability, and Pharmacokinetic (PK) Characteristics of HM10460A (HNK460) in Healthy Adult Korean Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 40,
+   "start": "2009-10",
+   "primaryCompletion": "2010-09",
+   "completion": "2010-09",
+   "lastUpdate": "2014-02-07",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HM10460A 5μg/kg",
+    "HM10460A 15μg/kg",
+    "HM10460A 45μg/kg",
+    "HM10460A 135μg/kg",
+    "HM10460A 350μg/kg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02057887",
+   "title": "Safety,Tolerability and Pharmacokinetic Study of Recombinant Human Interferon Alfa 2B in Chronic Hepatitis C Patients (HM10660A)",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 64,
+   "start": "2013-07",
+   "primaryCompletion": "2014-08",
+   "lastUpdate": "2014-02-07",
+   "conditions": [
+    "Chronic Hepatitis C Virus Genotype I"
+   ],
+   "interventions": [
+    "HM10660A",
+    "Pegasys"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01093742",
+   "title": "A Study of HM10560A in Healthy Male Subject",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 32,
+   "start": "2010-03",
+   "primaryCompletion": "2010-08",
+   "completion": "2010-08",
+   "lastUpdate": "2014-02-07",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HM10560A",
+    "Placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01037543",
+   "title": "Safety and PK of HM10460A (HNK460) in Healthy Adult Japanese and Caucasian Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 84,
+   "start": "2009-11",
+   "primaryCompletion": "2011-02",
+   "completion": "2011-04",
+   "lastUpdate": "2014-02-07",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HM10460A or placebo or Neulasta"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01929512",
+   "title": "Comparison of PK After Administration of HCP1201 and Co-administration of Metformin SR 750mg and Rosuvastatin 20mg",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 72,
+   "start": "2013-06",
+   "primaryCompletion": "2013-08",
+   "completion": "2013-08",
+   "lastUpdate": "2013-08-30",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HCP1201 750/20mg",
+    "Metformin SR 750mg",
+    "Rosuvastatin 20mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01521455",
+   "title": "Therapeutic Equivalence Study of HCP0910 250/50 Mcg to Seretide 250 Diskus in Asthmatic Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 56,
+   "start": "2012-02",
+   "primaryCompletion": "2013-06",
+   "completion": "2013-07",
+   "lastUpdate": "2013-08-23",
+   "conditions": [
+    "Asthma"
+   ],
+   "interventions": [
+    "HCP0910",
+    "Seretide Diskus"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01806818",
+   "title": "Comparing Efficacy and Safety Between Eperisone a BID and a TID Regimen in Acute Low Back Pain Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 98,
+   "start": "2013-02",
+   "primaryCompletion": "2013-07",
+   "completion": "2013-07",
+   "lastUpdate": "2013-08-23",
+   "conditions": [
+    "Low Back Pain"
+   ],
+   "interventions": [
+    "Epirisone 50mg or placebo TID"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01775579",
+   "title": "Evaluating a Pharmacokinetic Drug Interaction Between Metformin Hydrochloride and Rosuvastatin Calcium",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 36,
+   "start": "2013-01",
+   "primaryCompletion": "2013-03",
+   "completion": "2013-06",
+   "lastUpdate": "2013-08-23",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Glucophage SR tablet 750 mg, Crestor tablet 20 mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01651481",
+   "title": "Study to Evaluate the Pharmacokinetics and Safety of Singulair and Xyzal in Free Combination and Fixed-dose Combination",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 28,
+   "start": "2012-07",
+   "primaryCompletion": "2012-09",
+   "completion": "2012-12",
+   "lastUpdate": "2013-08-13",
+   "conditions": [
+    "Rhinitis"
+   ],
+   "interventions": [
+    "HCP1102",
+    "Singulair and Xyzal"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01901757",
+   "title": "Single-dose, 2-way Crossover Open Study to Evaluate the Food Effect on the PK of HCP1201 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 12,
+   "start": "2013-06",
+   "primaryCompletion": "2013-07",
+   "completion": "2013-07",
+   "lastUpdate": "2013-08-13",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "HCP1201, Fasted followed by fed",
+    "HCP1201, Fed followed by fasted"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01442987",
+   "title": "Efficacy and Safety of Irbesartan and Atorvastatin in Hypertension and Hyperlipidemia",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 230,
+   "start": "2011-05",
+   "primaryCompletion": "2013-04",
+   "completion": "2013-05",
+   "lastUpdate": "2013-08-13",
+   "conditions": [
+    "Hypertension",
+    "Hyperlipidemia"
+   ],
+   "interventions": [
+    "Irbesartan/Atorvastatin A",
+    "Irbesartan",
+    "Atorvastatin A",
+    "Placebo",
+    "Irbesartan/Atorvastatin B"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01548157",
+   "title": "Clinical Trial to Evaluate the Effect on the Pharmacokinetic Characteristics of HCP1007 Capsule",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 28,
+   "start": "2012-03",
+   "primaryCompletion": "2012-03",
+   "completion": "2012-12",
+   "lastUpdate": "2013-06-04",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP1007 / omarco and crestor"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01509209",
+   "title": "Efficacy/Safety of Pseudoephedrine Plus Levocetirizine Versus Placebo in Patients With Vasomotor Rhinitis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 137,
+   "start": "2011-05",
+   "primaryCompletion": "2013-04",
+   "completion": "2013-04",
+   "lastUpdate": "2013-05-23",
+   "conditions": [
+    "Vasomotor Rhinitis"
+   ],
+   "interventions": [
+    "Pseudoephedrine / Levocetirizine"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01455584",
+   "title": "Clinical Trial to Determine the MTD of HM781-36B in Patients With Advanced Solid Tumors",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 20,
+   "start": "2011-06",
+   "primaryCompletion": "2013-05",
+   "completion": "2013-05",
+   "lastUpdate": "2013-05-23",
+   "conditions": [
+    "Advanced Solid Malignancies"
+   ],
+   "interventions": [
+    "HM781-36B tablets"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01830517",
+   "title": "Diurnal Variation in Hypertensive Stroke Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 84,
+   "start": "2007-08",
+   "primaryCompletion": "2011-06",
+   "completion": "2012-02",
+   "lastUpdate": "2013-04-12",
+   "conditions": [
+    "Hypertension",
+    "Stroke"
+   ],
+   "interventions": [
+    "Amlodipine, Losartan"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01828359",
+   "title": "The Efficacy and Safety Study of Anti-hypertension Combination Drug in Patients Uncontrolled With Monotherapy.",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 199,
+   "start": "2010-08",
+   "primaryCompletion": "2013-01",
+   "completion": "2013-01",
+   "lastUpdate": "2013-04-10",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "Amosartan® tab",
+    "Cozaar® plus pro tab"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01555398",
+   "title": "Clinical Trial to Evaluate the Effect of Food on the Pharmacokinetic Characteristics of HIP0901 Capsule",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 48,
+   "start": "2012-02",
+   "primaryCompletion": "2012-03",
+   "completion": "2012-05",
+   "lastUpdate": "2013-04-08",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HIP0901 capsule (Fenofibric acid) Fasting conditions/ Fed conditions"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01640535",
+   "title": "Efficacy and Safety of Concomitant Montelukast Sodium and Levocetirizine Dihydrochloride in Perennial Allergic Rhinitis (PAR) Patients",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 283,
+   "start": "2012-06",
+   "primaryCompletion": "2013-02",
+   "completion": "2013-02",
+   "lastUpdate": "2013-04-08",
+   "conditions": [
+    "Perennial Allergic Rhinitis"
+   ],
+   "interventions": [
+    "Montelukast + Levocetirizine",
+    "Levocetirizine",
+    "Montelukast"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00986843",
+   "title": "Clinical Trial to Evaluate Safety and Tolerability of OratecanTM in Patients With Advanced Solid Malignancies (Oratecan-102)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 14,
+   "start": "2008-06",
+   "primaryCompletion": "2010-02",
+   "completion": "2012-09",
+   "lastUpdate": "2013-04-05",
+   "conditions": [
+    "Advanced Solid Malignancies"
+   ],
+   "interventions": [
+    "HM30181AK tablet + Irinotecan tablets"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01505777",
+   "title": "Exploratory Clinical Study to Evaluate the Optimal Dosage of Mosapride and Probiotics in Irritable Bowel Syndrome Without Predominant Diarrhea",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 280,
+   "start": "2011-05",
+   "primaryCompletion": "2012-06",
+   "completion": "2012-06",
+   "lastUpdate": "2013-04-05",
+   "conditions": [
+    "Irritable Bowel Syndrome Without Diarrhea"
+   ],
+   "interventions": [
+    "Probiotics (Medirac)",
+    "Probiotics (Medirac)",
+    "Probiotics (Medirac)",
+    "Probiotics (Medirac)",
+    "Probiotics (Medirac) placebo/mosapride placebo"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01491503",
+   "title": "A Drug Interaction Study of Montelukast and Levocetirizine",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2011-11",
+   "primaryCompletion": "2012-01",
+   "completion": "2012-01",
+   "lastUpdate": "2013-04-05",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Levocetirizine",
+    "montelukast sodium",
+    "Montelukast & levocetirizine"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01688193",
+   "title": "Study to Evaluate and Compare Safety and Pharmacokinetics of the HCP1004 and VIMOVO 500/20mg in Healthy Korean Male",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 68,
+   "start": "2012-10",
+   "primaryCompletion": "2012-12",
+   "completion": "2012-12",
+   "lastUpdate": "2013-01-07",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01573663",
+   "title": "A Drug-Drug Interaction Study of Ambroxol and Levodropropizine",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 21,
+   "start": "2012-02",
+   "primaryCompletion": "2012-04",
+   "completion": "2012-04",
+   "lastUpdate": "2012-07-19",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Ambroxol and Levodropropizine",
+    "Ambroxol",
+    "Levodropropizine"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01584791",
+   "title": "Korean Multicenter Randomized Controlled Trial (RCT) of Pidogul for Patients With Coronary Stenting",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 148,
+   "start": "2010-10",
+   "primaryCompletion": "2012-02",
+   "lastUpdate": "2012-04-25",
+   "conditions": [
+    "Coronary Artery Disease"
+   ],
+   "interventions": [
+    "clopidogrel napadisilate + aspirin",
+    "clopidogrel bisulfate + aspirin"
+   ],
+   "lead": "Seoul National University Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT01447797",
+   "title": "A Bioequivalence Study Comparing Irbesartan/Atorvastatin Combination Tablet With Coadministration of Irbesartan and Atorvastatin",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 52,
+   "start": "2011-09",
+   "primaryCompletion": "2011-11",
+   "completion": "2011-12",
+   "lastUpdate": "2012-04-03",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP0912 / Irbesartan and Atorvastatin"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01509196",
+   "title": "A Bioequivalence Study Comparing HIP0901 Capsule With Lipidilsupra Tablet",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 28,
+   "start": "2011-11",
+   "primaryCompletion": "2011-12",
+   "completion": "2012-02",
+   "lastUpdate": "2012-03-29",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HIP0901 / Lipidilsupra"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01564875",
+   "title": "Efficacy and Safety of Simvast Controlled Release (CR) and Zocor in Chronic Kidney Disease(CKD) Stage 3, 4 and 5 Patients With Hyperlipidemia",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 122,
+   "start": "2010-12",
+   "primaryCompletion": "2012-05",
+   "completion": "2012-05",
+   "lastUpdate": "2012-03-28",
+   "conditions": [
+    "Chronic Kidney Disease",
+    "Hyperlipidemia"
+   ],
+   "interventions": [
+    "Simvast CR",
+    "Zocor"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01448330",
+   "title": "A Bioequivalence Study Comparing Clopidogrel/Aspirin Combination Tablet With Coadministration of Clopidogrel and Aspirin",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 64,
+   "start": "2011-07",
+   "primaryCompletion": "2011-09",
+   "completion": "2011-09",
+   "lastUpdate": "2011-12-30",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HCP0911 / clopidogrel, aspirin"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01491204",
+   "title": "Clinical Trial to Determine the Maximum Tolerated Dose and to Assess the Safety and Pharmacokinetic Profile of Oral Paclitaxel in Patients With Advanced Solid Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 25,
+   "start": "2006-08",
+   "primaryCompletion": "2008-10",
+   "completion": "2008-10",
+   "lastUpdate": "2011-12-13",
+   "conditions": [
+    "Advanced Solid Tumors"
+   ],
+   "interventions": [
+    "Paclitaxel+HM30181"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01491217",
+   "title": "A Study of Oraxol® in Gastric Cancer Patients",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 53,
+   "start": "2009-05",
+   "primaryCompletion": "2012-03",
+   "completion": "2012-12",
+   "lastUpdate": "2011-12-13",
+   "conditions": [
+    "Advanced Metastatic Gastric Cancer",
+    "Recurrent Gastric Cancer"
+   ],
+   "interventions": [
+    "Paclitaxel"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00979563",
+   "title": "Clinical Trial to Evaluate Safety and Tolerability of OratecanTM in Patients With Advanced Solid Malignancies",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 15,
+   "start": "2008-07",
+   "primaryCompletion": "2010-03",
+   "completion": "2010-11",
+   "lastUpdate": "2011-12-07",
+   "conditions": [
+    "Advanced Solid Malignancies"
+   ],
+   "interventions": [
+    "HM30181AK tablet + Irinotecan tablets"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01197001",
+   "title": "A Bioequivalence Study of Amlodipine Plus Losartan Versus Amlodipine and Losartan",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 72,
+   "start": "2010-08",
+   "primaryCompletion": "2010-10",
+   "completion": "2010-11",
+   "lastUpdate": "2011-04-27",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Amlodipine plus Losartan",
+    "Amlodipine, Losartan"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01197014",
+   "title": "A Bioequivalence Study of Amlodipine Plus Losartan Versus Amlodipine and Losartan",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 72,
+   "start": "2010-09",
+   "primaryCompletion": "2010-11",
+   "completion": "2010-12",
+   "lastUpdate": "2011-04-27",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Amlodipine plus Losartan",
+    "Amlodipine, Losartan"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01127217",
+   "title": "Efficacy/Safety of Amlodipine Plus Losartan Versus Amlodipine in Patients With Stage 2 Hypertension",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 149,
+   "start": "2009-05",
+   "primaryCompletion": "2010-03",
+   "completion": "2010-03",
+   "lastUpdate": "2010-09-14",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "amlodipine/losartan",
+    "amlodipine"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00954304",
+   "title": "Duration of P-glycoprotein Inhibition After Oral Administration of HM30181AK Tablet",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2009-06",
+   "primaryCompletion": "2009-08",
+   "completion": "2009-09",
+   "lastUpdate": "2010-09-13",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "HM30181AK 1mg",
+    "HM30181AK 5mg",
+    "HM30181AK 15mg",
+    "HM30181AK 60mg",
+    "Loperamide 2mg"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00942344",
+   "title": "Efficacy and Safety of Amlodipine and Losartan in Patients With Essential Hypertension",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 320,
+   "start": "2007-05",
+   "primaryCompletion": "2007-12",
+   "completion": "2007-12",
+   "lastUpdate": "2009-07-20",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "Amlodipine plus Losartan",
+    "Amlodipine",
+    "Losartan"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00940680",
+   "title": "Efficacy/Safety of Amlodipine Plus Losartan Versus Losartan in Patients With Essential Hypertension",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 142,
+   "start": "2008-04",
+   "primaryCompletion": "2008-11",
+   "completion": "2008-11",
+   "lastUpdate": "2009-07-16",
+   "conditions": [
+    "Hypertension"
+   ],
+   "interventions": [
+    "Amlodipine plus Losartan",
+    "Losartan"
+   ],
+   "lead": "Hanmi Pharmaceutical Company Limited",
+   "role": "lead"
+  }
+ ]
+}

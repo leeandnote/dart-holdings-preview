@@ -1,0 +1,33 @@
+{
+ "sponsor": "Evolus",
+ "kr": "대웅제약 파트너(JEUVEAU)",
+ "updated": "2026-12-16",
+ "applications": [
+  {
+   "application": "BLA761085",
+   "sponsor": "EVOLUS INC",
+   "products": [
+    "JEUVEAU"
+   ],
+   "ingredients": [
+    "PRABOTULINUMTOXINA-XVFS"
+   ],
+   "submissions": [
+    {
+     "type": "SUPPL",
+     "number": "1",
+     "status": "AP",
+     "date": "20190712",
+     "class": "Labeling"
+    },
+    {
+     "type": "ORIG",
+     "number": "1",
+     "status": "AP",
+     "date": "20190201",
+     "class": "Type 1 - New Molecular Entity"
+    }
+   ]
+  }
+ ]
+}

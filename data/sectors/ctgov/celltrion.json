@@ -1,0 +1,2252 @@
+{
+ "sponsor": "Celltrion",
+ "kr": "셀트리온",
+ "updated": "2026-12-16",
+ "studies": [
+  {
+   "nct": "NCT06939595",
+   "title": "A Study to Compare Effects and Safety of CT-P51 and Keytruda in Patients With Previously Untreated Metastatic Lung Cancer",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 225,
+   "start": "2025-01-30",
+   "primaryCompletion": "2027-02",
+   "completion": "2028-07",
+   "lastUpdate": "2026-11-19",
+   "conditions": [
+    "Non Squamous Non Small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "CT-P51",
+    "EU-approved Keytruda"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05072782",
+   "title": "Management of Moderate POstoperative Recurrence in Crohn's Disease: a randoMizEd contROLled Trial of Therapeutic Escalation, the POMEROL Trial. (POMEROL)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 213,
+   "start": "2021-12-21",
+   "primaryCompletion": "2026-10-15",
+   "completion": "2026-10-15",
+   "lastUpdate": "2026-11-06",
+   "conditions": [
+    "Crohn Disease"
+   ],
+   "interventions": [
+    "Infliximab CT-P13",
+    "Immunosuppressors (Thiopurines or Methotrexate)"
+   ],
+   "lead": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT06952478",
+   "title": "A Study to Compare Pharmacokinetics, Efficacy and Safety of Subcutaneous CT-P44 and Darzalex Faspro in Combination With Lenalidomide and Dexamethasone in Patients With Refractory or Relapsed Multiple Myeloma",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 473,
+   "start": "2025-08-12",
+   "primaryCompletion": "2027-03-08",
+   "completion": "2028-09-18",
+   "lastUpdate": "2026-10-27",
+   "conditions": [
+    "Refractory or Relapsed Multiple Myeloma"
+   ],
+   "interventions": [
+    "CT-P44(Daratumumab)",
+    "Darzalex Faspro(Daratumumab)"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07013578",
+   "title": "TIDHI Mental Health in IBD Patients Study",
+   "status": "RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "enrollment": 100,
+   "start": "2025-07-22",
+   "primaryCompletion": "2027-07-01",
+   "completion": "2027-12-31",
+   "lastUpdate": "2026-09-29",
+   "conditions": [
+    "Crohn Disease (CD)",
+    "Ulcerative Colitis (UC)",
+    "Inflammatory Bowel Disease (IBD)"
+   ],
+   "interventions": [
+    "Healing Circuits™ sessions",
+    "self-directed Healing Circuits™ curriculum"
+   ],
+   "lead": "TIDHI Innovation Inc.",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT07237516",
+   "title": "Zymfentra (Infliximab-dyyb) REal World Cohort STudy",
+   "status": "RECRUITING",
+   "phases": [],
+   "enrollment": 200,
+   "start": "2025-11-20",
+   "primaryCompletion": "2028-11-03",
+   "completion": "2028-11-03",
+   "lastUpdate": "2026-08-05",
+   "conditions": [
+    "Ulcerative Colitis (UC)",
+    "Crohn's Disease (CD)",
+    "Indeterminate Colitis",
+    "Inflammatory Bowel Disease (IBD)"
+   ],
+   "interventions": [],
+   "lead": "University of North Carolina, Chapel Hill",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT07533539",
+   "title": "Phase I Study to Evaluate the Pharmacokinetics and Safety After Co-administration of L03RD1 and L03RD2 or Administration of L03TD1 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 48,
+   "start": "2026-05-09",
+   "primaryCompletion": "2026-05-28",
+   "completion": "2026-06-16",
+   "lastUpdate": "2026-07-28",
+   "conditions": [
+    "Type 2 Diabetes Mellitus (T2DM)"
+   ],
+   "interventions": [
+    "L03RD1",
+    "L03RD2",
+    "L03TD1"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07367958",
+   "title": "A Study to Compare the Auto-injector and Pre-filled Syringe of CT-P52 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 218,
+   "start": "2026-01-26",
+   "primaryCompletion": "2026-07-01",
+   "completion": "2026-07-08",
+   "lastUpdate": "2026-07-17",
+   "conditions": [
+    "Healthy Male Subjects"
+   ],
+   "interventions": [
+    "CT-P52"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06571591",
+   "title": "Efficacy and Safety of Pioglitazone Combination Therapy in Type 2 Diabetes Patients on a Background of Empagliflozin With Metformin",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 606,
+   "start": "2024-08-27",
+   "primaryCompletion": "2026-04-16",
+   "completion": "2026-05-04",
+   "lastUpdate": "2026-05-15",
+   "conditions": [
+    "T2DM"
+   ],
+   "interventions": [
+    "CT-L03 Group 1",
+    "CT-L03 Group 2",
+    "Placebo",
+    "Empagliflozin",
+    "Metformin"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07564726",
+   "title": "Efficacy and Safety of Ezetimibe/Rosuvastatin and Amlodipine Patients With High Blood Pressure and High Cholesterol",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 163,
+   "start": "2022-08-05",
+   "primaryCompletion": "2024-02-13",
+   "completion": "2024-02-13",
+   "lastUpdate": "2026-05-08",
+   "conditions": [
+    "Hypertension",
+    "Hypercholesterolemia"
+   ],
+   "interventions": [
+    "Amlodipine",
+    "Ezetimibe/Rosuvastatin",
+    "Ezetimibe/Rosuvastatin Placebo",
+    "Amlodipine Placebo"
+   ],
+   "lead": "Celltrion Pharm, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03474744",
+   "title": "Copanlisib and Rituximab in Marginal Zone Lymphoma Patients",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 36,
+   "start": "2019-12-15",
+   "primaryCompletion": "2027-12-30",
+   "completion": "2027-12-31",
+   "lastUpdate": "2026-05-06",
+   "conditions": [
+    "Marginal Zone Lymphoma"
+   ],
+   "interventions": [
+    "Copanlisib",
+    "Rituximab"
+   ],
+   "lead": "Christian Buske",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT06687928",
+   "title": "To Compare the Pharmacokinetics, Safety, and Immunogenicity of Subcutaneous CT-P6 and Herceptin in Healthy Male Subjects (Trastuzumab)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 200,
+   "start": "2025-03-26",
+   "primaryCompletion": "2025-08-05",
+   "completion": "2025-08-05",
+   "lastUpdate": "2026-04-23",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CT-P6 SC",
+    "EU-Approved Herceptin SC"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04627753",
+   "title": "Study of Lenalidomide/Rituximab Maintenance for Transplantation Ineligible Patients With PCNSL.",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 30,
+   "start": "2020-11-02",
+   "primaryCompletion": "2028-11-02",
+   "completion": "2028-11-02",
+   "lastUpdate": "2026-04-23",
+   "conditions": [
+    "Primary CNS Lymphoma"
+   ],
+   "interventions": [
+    "Rituximab, lenalidomide"
+   ],
+   "lead": "Kim, Seok Jin",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT06738719",
+   "title": "A Phase 3 Study to Evaluate Efficacy & Safety of Subcutaneous CT-P13 in Patients With Moderate to Severe Active Rheumatoid Arthritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 192,
+   "start": "2025-01-03",
+   "primaryCompletion": "2025-06-25",
+   "completion": "2026-04-13",
+   "lastUpdate": "2026-04-23",
+   "conditions": [
+    "Moderately to Severely Active Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "CT-P13 SC Auto-Injector",
+    "Placebo Auto-Injector"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05866614",
+   "title": "A Study to Evaluate the Safety of Remsima® SC in the Treatment of RA, AS, PsA and Ps",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [],
+   "enrollment": 881,
+   "start": "2023-01-13",
+   "primaryCompletion": "2027-03",
+   "completion": "2027-03",
+   "lastUpdate": "2026-03-31",
+   "conditions": [
+    "Rheumatoid Arthritis",
+    "Ankylosing Spondylitis",
+    "Psoriatic Arthritis",
+    "Psoriasis"
+   ],
+   "interventions": [
+    "Remsima IV",
+    "Remsima SC"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03499704",
+   "title": "A Study to Evaluate the Effect of add-on Pioglitazone or Dapagliflozin in Participants With Type 2 Diabetes Mellitus Inadequately Controlled by DPP-4 Inhibitor and Metformin Therapy",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 133,
+   "start": "2020-02-11",
+   "primaryCompletion": "2024-01-02",
+   "completion": "2024-01-16",
+   "lastUpdate": "2026-03-18",
+   "conditions": [
+    "Diabetes Mellitus, Type 2"
+   ],
+   "interventions": [
+    "Pioglitazone + Alogliptin",
+    "Alogliptin",
+    "Metformin",
+    "Dapagliflozin"
+   ],
+   "lead": "Celltrion Pharm, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04268277",
+   "title": "Pembrolizumab in MarginalzoneLymphoma A MULTICENTER OPEN LABEL SINGLE-ARM PHASE II STUDY",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 22,
+   "start": "2022-03-01",
+   "primaryCompletion": "2024-12-06",
+   "completion": "2024-12-06",
+   "lastUpdate": "2026-02-27",
+   "conditions": [
+    "Marginal Zone Lymphoma"
+   ],
+   "interventions": [
+    "Rituximab",
+    "Pembrolizumab"
+   ],
+   "lead": "University of Ulm",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT06951828",
+   "title": "A Study to Compare the Auto-injector and Pre-filled Syringe of CT-P43 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 162,
+   "start": "2025-05-30",
+   "primaryCompletion": "2025-11-26",
+   "completion": "2025-12-24",
+   "lastUpdate": "2026-02-24",
+   "conditions": [
+    "Healthy Male Subjects"
+   ],
+   "interventions": [
+    "CT-P43",
+    "CT-P43"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06630559",
+   "title": "A Study to Compare Efficacy and Safety of CT-P55 and Cosentyx in Patients With Moderate to Severe Psoriasis",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 153,
+   "start": "2025-05-26",
+   "primaryCompletion": "2026-02-18",
+   "completion": "2026-10",
+   "lastUpdate": "2026-02-23",
+   "conditions": [
+    "Plaque Psoriasis"
+   ],
+   "interventions": [
+    "CT-P55",
+    "EU-approved Cosentyx"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07425639",
+   "title": "ROLL'YN-OMA: an Observational Study in Patients Treated by Omlyclo®, an Omalizumab Biosimilar",
+   "status": "RECRUITING",
+   "phases": [],
+   "enrollment": 225,
+   "start": "2025-10-02",
+   "primaryCompletion": "2028-03",
+   "completion": "2028-09",
+   "lastUpdate": "2026-02-23",
+   "conditions": [
+    "Chronic Spontaneous Urticaria (CSU)",
+    "Allergic Asthma"
+   ],
+   "interventions": [
+    "Omalizumab"
+   ],
+   "lead": "Celltrion HealthCare France",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07200986",
+   "title": "Study to Compare Pharmacokinetics and Safety of CT-P52 and US-licensed Taltz in Healthy Subjects",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 218,
+   "start": "2025-09-17",
+   "primaryCompletion": "2026-03-31",
+   "completion": "2026-03-31",
+   "lastUpdate": "2025-12-31",
+   "conditions": [
+    "Healthy Participants"
+   ],
+   "interventions": [
+    "Ixekizumab"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07158346",
+   "title": "Phase I Study to Evaluate the Pharmacokinetics and Safety After Co-administration of L03RD1 and L03RD2 or Administration of CT-L03 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 49,
+   "start": "2025-08-18",
+   "primaryCompletion": "2025-10-03",
+   "completion": "2025-10-23",
+   "lastUpdate": "2025-11-21",
+   "conditions": [
+    "Type 2 Diabetes Mellitus (T2DM)"
+   ],
+   "interventions": [
+    "L03RD1",
+    "L03RD2",
+    "CT-L03"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07128654",
+   "title": "A Bioequivalence Study of CT-L02 Compared to Co-administration (CTL0201 and CTL0202) in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 40,
+   "start": "2025-09-17",
+   "primaryCompletion": "2025-10-05",
+   "completion": "2025-10-26",
+   "lastUpdate": "2025-11-17",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CTL02",
+    "CTL0201",
+    "CTL0202"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05385770",
+   "title": "Study to Evaluate and Compare the Efficacy and Safety of AZM and AML Combined and Alone in Mild-to-moderate Essential Hypertensive Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 890,
+   "start": "2022-07-08",
+   "primaryCompletion": "2024-07-11",
+   "completion": "2024-07-19",
+   "lastUpdate": "2025-09-11",
+   "conditions": [
+    "Essential Hypertension"
+   ],
+   "interventions": [
+    "AZM X mg + AML Y mg",
+    "AZM X mg + AML Y' mg",
+    "AZM X' mg + AML Y mg",
+    "AZM X' mg + AML Y' mg",
+    "AZM X mg"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07093476",
+   "title": "Efficacy and Safety of Add-On Therapy With Empagliflozin in Patients With Type 2 Diabetes on a Background of Alogliptin and Metformin",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 171,
+   "start": "2025-07-18",
+   "primaryCompletion": "2026-12",
+   "completion": "2027-04",
+   "lastUpdate": "2025-08-11",
+   "conditions": [
+    "T2DM",
+    "Diabete Type 2",
+    "DM"
+   ],
+   "interventions": [
+    "Metformin",
+    "Alogliptin",
+    "empagliflozin"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04426890",
+   "title": "To Compare Efficacy and Safety of CT-P39 and EU-approved Xolair in Patients With Chronic Spontaneous Urticaria",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 634,
+   "start": "2020-12-09",
+   "primaryCompletion": "2022-10-21",
+   "completion": "2023-04-27",
+   "lastUpdate": "2025-07-29",
+   "conditions": [
+    "Chronic Spontaneous Urticaria"
+   ],
+   "interventions": [
+    "CT-P39",
+    "EU-approved Xolair"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07054970",
+   "title": "To Compare the Pharmacokinetics, Safety and Immunogenicity of CT-P55 and Cosentyx in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 172,
+   "start": "2024-01-12",
+   "primaryCompletion": "2024-08-29",
+   "completion": "2024-09-06",
+   "lastUpdate": "2025-07-08",
+   "conditions": [
+    "Healthy Male Subjects"
+   ],
+   "interventions": [
+    "CT-P55",
+    "US-licensed Cosentyx",
+    "EU-approved Cosentyx"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06997055",
+   "title": "ROLL'YN-UST: an Observational Study in Patients Treated by Steqeyma®, an Ustekinumab Biosimilar",
+   "status": "RECRUITING",
+   "phases": [],
+   "enrollment": 225,
+   "start": "2025-03-17",
+   "primaryCompletion": "2027-09-30",
+   "completion": "2027-12-31",
+   "lastUpdate": "2025-05-30",
+   "conditions": [
+    "Crohn Disease",
+    "Plaque Psoriasis"
+   ],
+   "interventions": [
+    "Ustekinumab 45 mg",
+    "Ustekinumab 90 mg"
+   ],
+   "lead": "Celltrion HealthCare France",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06989723",
+   "title": "Pioglitazone and Empagliflozin for Fatty Liver Disease in Type 2 Diabetes",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 120,
+   "start": "2025-01-01",
+   "primaryCompletion": "2026-12-31",
+   "completion": "2027-06-30",
+   "lastUpdate": "2025-05-25",
+   "conditions": [
+    "Type 2 Diabetes",
+    "Fatty Liver"
+   ],
+   "interventions": [
+    "Pioglitazone 15 MG [Actos]",
+    "Empagliflozin 10 MG [Jardiance]",
+    "Empagliflozin 10 MG [Jardiance] + Pioglitazone 15 MG [Actos]"
+   ],
+   "lead": "Seoul National University Bundang Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT06627322",
+   "title": "A Registry-based Randomized Controlled Trial in Type 2 Diabetes With Cardiovascular Risk Factors (REMATCH)",
+   "status": "RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "enrollment": 5950,
+   "start": "2024-11-21",
+   "primaryCompletion": "2029-09-30",
+   "completion": "2029-09-30",
+   "lastUpdate": "2025-04-24",
+   "conditions": [
+    "Type 2 Diabetes"
+   ],
+   "interventions": [
+    "Dual-combination therapy",
+    "Triple-combination therapy",
+    "Dexcom G7, Pasta"
+   ],
+   "lead": "Kyu Chang Won",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03676192",
+   "title": "To Compare Efficacy and Safety of CT-P16 and European Union-Approved Avastin as First-Line Treatment for Metastatic or Recurrent Non-Squamous Non-Small Cell Lung Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 689,
+   "start": "2019-02-01",
+   "primaryCompletion": "2021-04-22",
+   "completion": "2023-09-19",
+   "lastUpdate": "2025-03-17",
+   "conditions": [
+    "Adenocarcinoma of Lung"
+   ],
+   "interventions": [
+    "CT-P16",
+    "Avastin"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01084876",
+   "title": "Demonstrate Efficacy and Safety of Metastatic Breast Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 475,
+   "start": "2010-06",
+   "primaryCompletion": "2012-07",
+   "completion": "2015-03",
+   "lastUpdate": "2025-02-11",
+   "conditions": [
+    "Metastatic Breast Cancer"
+   ],
+   "interventions": [
+    "CT-P6",
+    "Herceptin",
+    "Paclitaxel"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01084863",
+   "title": "Evaluate Safety, Efficacy and Pharmacokinetics",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 143,
+   "start": "2010-02",
+   "primaryCompletion": "2011-12",
+   "completion": "2023-12",
+   "lastUpdate": "2025-01-24",
+   "conditions": [
+    "Metastatic Breast Cancer"
+   ],
+   "interventions": [
+    "CT-P6",
+    "Herceptin",
+    "Paclitaxel"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06059989",
+   "title": "InDuctIon TREatment with SubCuTaneous Infliximab for Crohn's Disease",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 158,
+   "start": "2021-11-25",
+   "primaryCompletion": "2025-06",
+   "completion": "2025-12",
+   "lastUpdate": "2024-12-10",
+   "conditions": [
+    "Inflammatory Disease",
+    "Disease Crohn",
+    "Bowel Disease"
+   ],
+   "interventions": [
+    "Infliximab subcutaneous",
+    "Immunosuppressive Agents"
+   ],
+   "lead": "Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT02557308",
+   "title": "An Observational Study to Evaluate Safety and Efficacy of Remsima™ in Patients With Ankylosing Spondylitis",
+   "status": "TERMINATED",
+   "phases": [],
+   "enrollment": 329,
+   "start": "2015-05-26",
+   "primaryCompletion": "2021-02-28",
+   "completion": "2021-02-28",
+   "lastUpdate": "2024-12-09",
+   "conditions": [
+    "Ankylosing Spondylitis"
+   ],
+   "interventions": [],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02557295",
+   "title": "An Observational Study to Evaluate Safety and Efficacy of Remsima™ in Patients With RA",
+   "status": "TERMINATED",
+   "phases": [],
+   "enrollment": 248,
+   "start": "2013-12-17",
+   "primaryCompletion": "2020-03-02",
+   "completion": "2020-03-02",
+   "lastUpdate": "2024-11-26",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05489224",
+   "title": "A Study to Compare Efficacy and Safety of CT-P47 and RoActemra in Patients With Rheumatoid Arthritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 471,
+   "start": "2022-09-14",
+   "primaryCompletion": "2023-06-29",
+   "completion": "2023-11-23",
+   "lastUpdate": "2024-10-08",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "CT-P47",
+    "EU-approved RoActemra"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05495568",
+   "title": "To Compare Pharmacokinetics, Efficacy, and Safety of CT-P17 With Humira in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 367,
+   "start": "2022-11-07",
+   "primaryCompletion": "2023-08-14",
+   "completion": "2024-02-05",
+   "lastUpdate": "2024-08-21",
+   "conditions": [
+    "Moderate to Severe Chronic Plaque Psoriasis"
+   ],
+   "interventions": [
+    "CT-P17",
+    "EU-approved Humira"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06274294",
+   "title": "Pharmacokinetics, Efficacy and Safety of CT-P13 Subcutaneous as Induction Therapy in Patients With Active CD or UC",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 130,
+   "start": "2024-07-10",
+   "primaryCompletion": "2025-01",
+   "completion": "2025-01",
+   "lastUpdate": "2024-07-31",
+   "conditions": [
+    "Inflammatory Bowel Diseases"
+   ],
+   "interventions": [
+    "CT-P13"
+   ],
+   "lead": "CMC Ambroise Paré",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT06113913",
+   "title": "Subcutaneous Infliximab After A Previous Intravenous Dose Optimization",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 275,
+   "start": "2024-04-09",
+   "primaryCompletion": "2026-05",
+   "completion": "2026-11",
+   "lastUpdate": "2024-07-26",
+   "conditions": [
+    "Inflammatory Bowel Diseases",
+    "Crohn Disease",
+    "Ulcerative Colitis"
+   ],
+   "interventions": [
+    "Infliximab",
+    "Infliximab",
+    "Infliximab"
+   ],
+   "lead": "Belgian Inflammatory Bowel Disease Research and Development (BIRD) VZW",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04757376",
+   "title": "A Phase 3 Study to Compare Between CT-P41 and US-licensed Prolia in Postmenopausal Women With Osteoporosis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 479,
+   "start": "2021-06-17",
+   "primaryCompletion": "2023-05-18",
+   "completion": "2023-11-16",
+   "lastUpdate": "2024-06-14",
+   "conditions": [
+    "Postmenopausal Women With Osteoporosis"
+   ],
+   "interventions": [
+    "CT-P41",
+    "US-licensed Prolia"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05906992",
+   "title": "A Study to Compare Efficacy, Pharmacokinetics, Pharmacodynamics and Safety of CT-P53 and Ocrevus in Patients With Relapsing-remitting Multiple Sclerosis",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 512,
+   "start": "2024-01-11",
+   "primaryCompletion": "2027-02",
+   "completion": "2029-01",
+   "lastUpdate": "2024-05-22",
+   "conditions": [
+    "Relapsing-remitting Multiple Sclerosis"
+   ],
+   "interventions": [
+    "CT-P53",
+    "US-Ocrevus",
+    "EU-Ocrevus"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04990258",
+   "title": "A 24-month Real Life PErsistence Efficacy and Safety Study in IBD Patients in REMission Switched From Intravenous Infliximab to Subcutaneous Infliximab CT-P13 Remsima®SC",
+   "status": "UNKNOWN",
+   "phases": [],
+   "enrollment": 444,
+   "start": "2021-09-06",
+   "primaryCompletion": "2024-06-30",
+   "completion": "2024-09-30",
+   "lastUpdate": "2024-01-24",
+   "conditions": [
+    "Inflammatory Bowel Diseases"
+   ],
+   "interventions": [
+    "Subcutaneous infliximab CT-P13 Remsima®SC"
+   ],
+   "lead": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04739306",
+   "title": "Study to Compare Efficacy and Safety of CT-P42 in Comparison With Eylea in Patients With Diabetic Macular Edema",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 348,
+   "start": "2021-07-22",
+   "primaryCompletion": "2022-10-14",
+   "completion": "2023-04-24",
+   "lastUpdate": "2023-12-05",
+   "conditions": [
+    "Diabetic Macular Edema (DME)"
+   ],
+   "interventions": [
+    "CT-P42",
+    "Eylea"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06152991",
+   "title": "Clinical Trial Assessing Godex Carnitine Orotate Complex in Nonalcoholic Fatty Liver Disease Patients for Efficacy",
+   "status": "ENROLLING_BY_INVITATION",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 196,
+   "start": "2023-09-25",
+   "primaryCompletion": "2026-06-30",
+   "completion": "2027-02-26",
+   "lastUpdate": "2023-12-01",
+   "conditions": [
+    "Non-Alcoholic Fatty Liver Disease"
+   ],
+   "interventions": [
+    "GODEX",
+    "Placebo"
+   ],
+   "lead": "Yoon Jun Kim",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04470817",
+   "title": "A Study for PMS of AZL-M in the Treatment of Adult Participants With Essential Hypertension in South Korea",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 3438,
+   "start": "2018-08-07",
+   "primaryCompletion": "2023-05-25",
+   "completion": "2023-05-25",
+   "lastUpdate": "2023-10-26",
+   "conditions": [
+    "Essential Hypertension"
+   ],
+   "interventions": [
+    "Azilsartan Medoxomil"
+   ],
+   "lead": "Celltrion Pharm, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04470830",
+   "title": "A Study for PMS of AZL-M/CLD FDC in the Treatment of Participants With Essential HTN in South Korea",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 718,
+   "start": "2019-09-11",
+   "primaryCompletion": "2023-05-25",
+   "completion": "2023-05-25",
+   "lastUpdate": "2023-10-26",
+   "conditions": [
+    "Essential Hypertension"
+   ],
+   "interventions": [],
+   "lead": "Celltrion Pharm, Inc.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03945019",
+   "title": "CT-P13 (Infliximab) Subcutaneous Administration in Patients With Moderately to Severely Active Crohn's Disease (LIBERTY-CD)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 396,
+   "start": "2019-10-28",
+   "primaryCompletion": "2022-08-23",
+   "completion": "2023-08-22",
+   "lastUpdate": "2023-10-23",
+   "conditions": [
+    "Crohn's Disease"
+   ],
+   "interventions": [
+    "CT-P13 SC (Infliximab)",
+    "Placebo SC"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04205643",
+   "title": "CT-P13 (Infliximab) Subcutaneous Administration in Patients With Moderately to Severely Active Ulcerative Colitis (LIBERTY-UC)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 548,
+   "start": "2020-09-01",
+   "primaryCompletion": "2022-07-07",
+   "completion": "2023-07-11",
+   "lastUpdate": "2023-09-28",
+   "conditions": [
+    "Ulcerative Colitis"
+   ],
+   "interventions": [
+    "CT-P13 SC (Infliximab)",
+    "Placebo SC"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06037395",
+   "title": "Phase I Study to Compare the Pharmacokinetics, Pharmacodynamics, and Safety Between CT-P41 and US-licensed Prolia in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 154,
+   "start": "2021-10-06",
+   "primaryCompletion": "2022-10-20",
+   "completion": "2022-10-20",
+   "lastUpdate": "2023-09-14",
+   "conditions": [
+    "Healthy Subject"
+   ],
+   "interventions": [
+    "CT-P41",
+    "US-licensed Prolia"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05993806",
+   "title": "A Bioequivalence Study of L04TD3 Compared to Administration of L04RD1 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 50,
+   "start": "2023-06-02",
+   "primaryCompletion": "2023-06-12",
+   "completion": "2023-06-29",
+   "lastUpdate": "2023-08-15",
+   "conditions": [
+    "Essential Hypertension"
+   ],
+   "interventions": [
+    "L04RD1",
+    "L04TD3"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04922827",
+   "title": "Infliximab in the Treatment of Patients With Severe COVID-19 Disease",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 9,
+   "start": "2021-06-18",
+   "primaryCompletion": "2023-03-31",
+   "completion": "2023-07-01",
+   "lastUpdate": "2023-07-12",
+   "conditions": [
+    "COVID-19"
+   ],
+   "interventions": [
+    "Infliximab",
+    "Standard of Care"
+   ],
+   "lead": "Jena University Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04673786",
+   "title": "A Study to Compare the Efficacy and Safety of CT-P43 to Stelara in Patients With Plaque Psoriasis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 509,
+   "start": "2021-01-11",
+   "primaryCompletion": "2021-08-04",
+   "completion": "2022-05-12",
+   "lastUpdate": "2023-06-05",
+   "conditions": [
+    "Psoriasis"
+   ],
+   "interventions": [
+    "CT-P43",
+    "Stelara"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04018313",
+   "title": "To Compare the PK and Safety of Omalizumab (CT-P39, EU-approved Xolair, and US-licensed Xolair) in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 176,
+   "start": "2020-05-28",
+   "primaryCompletion": "2021-03-27",
+   "completion": "2021-04-30",
+   "lastUpdate": "2023-05-11",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CT-P39",
+    "EU-approved Xolair",
+    "CT-P39",
+    "EU-approved Xolair",
+    "US-licensed Xolair"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05617183",
+   "title": "Compare the Auto-injector and Pre-filled Syringe of CT-P47 in Healthy Subjects",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 268,
+   "start": "2022-11-15",
+   "primaryCompletion": "2023-04",
+   "completion": "2023-09",
+   "lastUpdate": "2023-03-27",
+   "conditions": [
+    "Healthy Subjects"
+   ],
+   "interventions": [
+    "CT-P47",
+    "CT-P47"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04418297",
+   "title": "A Phase I Study to Assess the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of CT-G20 in Subjects With Obstructive Hypertrophic Cardiomyopathy",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 23,
+   "start": "2020-10-23",
+   "primaryCompletion": "2022-11-22",
+   "completion": "2022-11-22",
+   "lastUpdate": "2023-03-02",
+   "conditions": [
+    "Cardiomyopathy, Hypertrophic Obstructive"
+   ],
+   "interventions": [
+    "CT-G20",
+    "Placebo"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05725434",
+   "title": "A Study to Evaluate Usability of Subcutaneous Auto-injector of CT-P47 in Patients With Active Rheumatoid Arthritis",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 30,
+   "start": "2023-02-06",
+   "primaryCompletion": "2023-04-01",
+   "completion": "2023-07-31",
+   "lastUpdate": "2023-02-16",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "CT-P47 AI (tocilizumab)",
+    "CT-P47 PFS (tocilizumab)"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05364164",
+   "title": "A Food Effect Study of CT-L01 After Oral Administration in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2022-07-09",
+   "primaryCompletion": "2022-07-19",
+   "completion": "2022-07-25",
+   "lastUpdate": "2023-01-12",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CT-L01 12.5/1,000 mg",
+    "CT-L01 12.5/1,000 mg"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05581693",
+   "title": "A Bioequivalence Study of L04TD2 Compared to Administration of L04RD1 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 50,
+   "start": "2022-09-30",
+   "primaryCompletion": "2022-11-01",
+   "completion": "2022-11-29",
+   "lastUpdate": "2023-01-12",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "L04RD1",
+    "L04TD2",
+    "L04TD2",
+    "L04RD1"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05363384",
+   "title": "A Bioequivalence Study of CT-L01 Compared to Co-administration (ALO 25 mg and MET XR 1,000 mg) in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 48,
+   "start": "2022-06-11",
+   "primaryCompletion": "2022-06-21",
+   "completion": "2022-07-12",
+   "lastUpdate": "2023-01-12",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CT-L01",
+    "Alogliptin Benzoate 25 mg",
+    "Metformin HCl XR 1,000 mg"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05568121",
+   "title": "A Bioequivalence Study of L04TD1 Compared to Administration of L04RD1 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 50,
+   "start": "2022-09-01",
+   "primaryCompletion": "2022-10-09",
+   "completion": "2022-10-27",
+   "lastUpdate": "2023-01-12",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "L04RD1",
+    "L04TD1",
+    "L04TD1",
+    "L04RD1"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05363592",
+   "title": "A Bioequivalence Study of CT-L01 Compared to Co-administration (ALO 12.5 mg and MET XR 500 mg) in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 48,
+   "start": "2022-06-25",
+   "primaryCompletion": "2022-07-05",
+   "completion": "2022-07-25",
+   "lastUpdate": "2023-01-12",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CT-L01 12.5/500 mg",
+    "Alogliptin Benzoate 12.5 mg",
+    "Metformin HCl XR 500 mg"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03511066",
+   "title": "A Study to Evaluate the Efficacy and Safety of CT-P27 in Acute Uncomplicated Influenza A Infection",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 228,
+   "start": "2016-12-09",
+   "primaryCompletion": "2018-03-09",
+   "completion": "2018-06-15",
+   "lastUpdate": "2022-10-31",
+   "conditions": [
+    "Influenza A"
+   ],
+   "interventions": [
+    "CT-P27 90 mg/kg",
+    "CT-P27 45 mg/kg",
+    "Placebo"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05017168",
+   "title": "To Evaluate the Safety, Tolerability and Pharmacokinetics of CT-P63 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 24,
+   "start": "2021-10-11",
+   "primaryCompletion": "2021-11-12",
+   "completion": "2022-01-25",
+   "lastUpdate": "2022-08-11",
+   "conditions": [
+    "SARS-CoV-2 Infection"
+   ],
+   "interventions": [
+    "CT-P63",
+    "Placebo"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02162667",
+   "title": "Efficacy and Safety Evaluating Study of CT-P6 in Her2 Positive Early Breast Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 562,
+   "start": "2014-06",
+   "primaryCompletion": "2016-05-26",
+   "completion": "2018-10",
+   "lastUpdate": "2022-08-03",
+   "conditions": [
+    "HER2-positive Carcinoma of Breast"
+   ],
+   "interventions": [
+    "Trastuzumab"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05224856",
+   "title": "To Evaluate the Safety and Efficacy of Inhaled CT-P63 and CT-P66 Combination Therapy in Symptomatic Patients With COVID-19 Not Requiring Supplemental Oxygen",
+   "status": "WITHDRAWN",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 0,
+   "start": "2022-04",
+   "primaryCompletion": "2022-11",
+   "completion": "2023-01",
+   "lastUpdate": "2022-07-25",
+   "conditions": [
+    "COVID-19"
+   ],
+   "interventions": [
+    "CT-P63 and CT-P66 / Placebo"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04602000",
+   "title": "A Phase 2/3 Study to Evaluate the Efficacy and Safety of CT-P59 in Patients With Mild to Moderate SARS-CoV-2 Infection",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2",
+    "PHASE3"
+   ],
+   "enrollment": 1642,
+   "start": "2020-10-05",
+   "primaryCompletion": "2021-05-21",
+   "completion": "2021-10-20",
+   "lastUpdate": "2022-07-20",
+   "conditions": [
+    "SARS-CoV-2 Infection"
+   ],
+   "interventions": [
+    "CT-P59",
+    "CT-P59",
+    "Placebo",
+    "CT-P59",
+    "Placebo"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05427942",
+   "title": "Yuflyma® (Adalimumab), Patient Experience After Switching",
+   "status": "UNKNOWN",
+   "phases": [],
+   "enrollment": 300,
+   "start": "2022-06-03",
+   "primaryCompletion": "2022-12-31",
+   "completion": "2023-03-01",
+   "lastUpdate": "2022-06-22",
+   "conditions": [
+    "Rheumatoid Arthritis",
+    "Ankylosing Spondylarthritis",
+    "Axial Spondyloarthritis Without Radiographic Evidence of Ankylosing Spondylitis",
+    "Psoriatic Arthritis",
+    "Crohn Disease"
+   ],
+   "interventions": [
+    "Adalimumab"
+   ],
+   "lead": "Celltrion HealthCare France",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04593641",
+   "title": "This is a Phase 1 Study to Evaluate the Safety,Tolerability and Virology of CT P59 in Patients With Mild Symptoms of Symptoms of Coronavirus Disease (COVID-19)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 18,
+   "start": "2020-09-04",
+   "primaryCompletion": "2020-10-26",
+   "completion": "2021-04-05",
+   "lastUpdate": "2022-04-08",
+   "conditions": [
+    "SARS-CoV-2 Infection"
+   ],
+   "interventions": [
+    "CT-P59"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02326155",
+   "title": "To Evaluate the Safety and Efficacy of Remsima™ in Patients With Crohn's Disease (CD) or Ulcerative Colitis (UC)",
+   "status": "TERMINATED",
+   "phases": [],
+   "enrollment": 470,
+   "start": "2014-12-08",
+   "primaryCompletion": "2020-02-28",
+   "completion": "2020-02-28",
+   "lastUpdate": "2022-02-21",
+   "conditions": [
+    "Crohn's Disease",
+    "Ulcerative Colitis"
+   ],
+   "interventions": [],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05188378",
+   "title": "A Study to Compare the Pharmacokinetics and Safety of CT-P47 and RoActemra in Healthy Subjects",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 300,
+   "start": "2021-12-22",
+   "primaryCompletion": "2022-10-01",
+   "completion": "2023-01-31",
+   "lastUpdate": "2022-01-12",
+   "conditions": [
+    "Healthy Subjects"
+   ],
+   "interventions": [
+    "CT-P47",
+    "EU-approved RoActemra,"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05002244",
+   "title": "A Drug-Drug Interaction Study of CTL0801 and CTL0802 Compared to Coadministration in Healthy Adult Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 37,
+   "start": "2021-07-23",
+   "primaryCompletion": "2021-08-29",
+   "completion": "2021-09-13",
+   "lastUpdate": "2021-12-23",
+   "conditions": [
+    "Health, Subjective"
+   ],
+   "interventions": [
+    "CTL0801 (Azilsartan)",
+    "CTL0802 (Rosuvastatin)",
+    "CTL0801 (Azilsartan) + CTL0802 (Rosuvastatin)"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05009368",
+   "title": "A Drug-Drug Interaction Study of CTL0901 and CTL0902 Compared to Coadministration in Healthy Adult Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 41,
+   "start": "2021-07-23",
+   "primaryCompletion": "2021-10-08",
+   "completion": "2021-10-15",
+   "lastUpdate": "2021-12-23",
+   "conditions": [
+    "Health, Subjective"
+   ],
+   "interventions": [
+    "Drug: Treatment A",
+    "Drug: Treatment B",
+    "Drug: Treatment C"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02149121",
+   "title": "PK Similarity Prospective Phase 3 Study in Patients With Rheumatoid Arthritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 384,
+   "start": "2014-08",
+   "primaryCompletion": "2016-01",
+   "completion": "2017-01",
+   "lastUpdate": "2021-12-16",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "CT-P10",
+    "Rituxan",
+    "MabThera"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03970824",
+   "title": "To Compare the Pharmacokinetics and Safety of CT-P17 and Humira in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 312,
+   "start": "2019-05-31",
+   "primaryCompletion": "2019-11-13",
+   "completion": "2020-01-15",
+   "lastUpdate": "2021-11-18",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CT-P17",
+    "US-licensed Humira",
+    "EU-approved Humira"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03789292",
+   "title": "A Study to Compare Efficacy and Safety of CT-P17 With Humira in Patients With Active Rheumatoid Arthritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 648,
+   "start": "2018-11-26",
+   "primaryCompletion": "2019-10-08",
+   "completion": "2020-04-24",
+   "lastUpdate": "2021-11-17",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "CT-P17 SC",
+    "Humira SC"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04171414",
+   "title": "A Study to Evaluate Usability of Subcutaneous Auto-injector of CT-P17 in Patients With Active Rheumatoid Arthritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 62,
+   "start": "2019-09-09",
+   "primaryCompletion": "2019-11-04",
+   "completion": "2020-04-24",
+   "lastUpdate": "2021-11-17",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "CT-P17 SC AI (adalimumab)"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04525079",
+   "title": "To Evaluate the Safety, Tolerability and Pharmacokinetics of CT-P59 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 32,
+   "start": "2020-07-18",
+   "primaryCompletion": "2020-08-07",
+   "completion": "2020-11-05",
+   "lastUpdate": "2021-11-16",
+   "conditions": [
+    "SARS-CoV-2 Infection"
+   ],
+   "interventions": [
+    "CT-P59",
+    "Placebo"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03707535",
+   "title": "To Compare the Efficacy, Pharmacokinetics and Safety Between CT-P13 and China Approved Remicade When Co-administered With Methotrexate in Patients With Active Rheumatoid Arthritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 270,
+   "start": "2018-11-12",
+   "primaryCompletion": "2020-03-16",
+   "completion": "2021-03-05",
+   "lastUpdate": "2021-09-14",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "CT-P13",
+    "Remicade"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04512872",
+   "title": "A Phase I Study to Evaluate the Safety and Pharmacokinetics of CT-P41 and EU-approved Prolia in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2020-10-20",
+   "primaryCompletion": "2021-05-04",
+   "completion": "2021-05-04",
+   "lastUpdate": "2021-09-01",
+   "conditions": [
+    "Healthy Male Subjects"
+   ],
+   "interventions": [
+    "CT-P41",
+    "EU-approved Prolia"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04428814",
+   "title": "Study to Compare PK and Safety of Subcutaneous Injection of Ustekinumab and CT-P43 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 271,
+   "start": "2020-08-03",
+   "primaryCompletion": "2021-02-24",
+   "completion": "2021-02-24",
+   "lastUpdate": "2021-08-05",
+   "conditions": [
+    "Healthy Subjects"
+   ],
+   "interventions": [
+    "CT-P43",
+    "EU-approved Stelara",
+    "US-licensed Stelara"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02260804",
+   "title": "To Compare Efficacy and Safety Between CT-P10 and Rituxan in Patients With Low Tumour Burden Follicular Lymphoma",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 258,
+   "start": "2015-11-09",
+   "primaryCompletion": "2018-01-04",
+   "completion": "2019-09-04",
+   "lastUpdate": "2021-04-08",
+   "conditions": [
+    "Follicular Lymphoma"
+   ],
+   "interventions": [
+    "CT-P10",
+    "Rituxan"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04295356",
+   "title": "To Compare the Pharmacokinetics and Safety of the Auto-injector and Pre-filled Syringe of CT-P17",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 180,
+   "start": "2019-06-21",
+   "primaryCompletion": "2019-11-15",
+   "completion": "2019-11-15",
+   "lastUpdate": "2021-01-19",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CT-P17",
+    "CT-P17"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03569995",
+   "title": "[CREMA]Combination of R-M Followed by R-A in Elderly Patients With Primary CNS Lymphoma",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 35,
+   "start": "2018-11-30",
+   "primaryCompletion": "2024-06",
+   "completion": "2025-06",
+   "lastUpdate": "2020-10-22",
+   "conditions": [
+    "Primary CNS Lymphoma"
+   ],
+   "interventions": [
+    "Rituximab",
+    "Methotrexate",
+    "Cytarabine Injection"
+   ],
+   "lead": "Won Seog Kim",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT02883452",
+   "title": "A Phase I Study to Evaluate Pharmacokinetics, Efficacy and Safety of CT-P13 Subcutaneous in Patients With Active Crohn's Disease and Ulcerative Colitis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 181,
+   "start": "2016-09-29",
+   "primaryCompletion": "2019-02-04",
+   "completion": "2019-10-02",
+   "lastUpdate": "2020-06-09",
+   "conditions": [
+    "Crohn's Disease",
+    "Ulcerative Colitis (Part 2 Only)"
+   ],
+   "interventions": [
+    "CT-P13",
+    "CT-P13",
+    "CT-P13",
+    "CT-P13",
+    "CT-P13"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03918967",
+   "title": "Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of CT-G20 or CT-G11 and Food Effect of CT-G20 in Human Participants",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 72,
+   "start": "2019-04-08",
+   "primaryCompletion": "2020-06-06",
+   "completion": "2020-06-06",
+   "lastUpdate": "2020-06-09",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CT-G11",
+    "CT-G20",
+    "CT-G11 Placebo",
+    "CT-G20 Placebo"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03147248",
+   "title": "A Phase I/III Study to Evaluate Efficacy, PK and Safety Between CT-P13 SC and CT-P13 IV in Patients With Active RA",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 407,
+   "start": "2016-09-12",
+   "primaryCompletion": "2018-05-21",
+   "completion": "2019-04-15",
+   "lastUpdate": "2020-04-08",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "CT-P13",
+    "CT-P13",
+    "CT-P13",
+    "CT-P13",
+    "CT-P13"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02071914",
+   "title": "A Study to Evaluate the Efficacy and Safety of CT-P27 in an Influenza Challenge Model",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 81,
+   "start": "2014-02-15",
+   "primaryCompletion": "2014-05-19",
+   "completion": "2014-06-19",
+   "lastUpdate": "2020-04-08",
+   "conditions": [
+    "Influenza A"
+   ],
+   "interventions": [
+    "CT-P27",
+    "Placebo"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03247673",
+   "title": "To Demonstrate Similarity of Pharmacokinetics and Evaluate Safety of CT-P16, EU-Approved Avastin and US-licensed Avastin",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 141,
+   "start": "2017-08-07",
+   "primaryCompletion": "2017-12-22",
+   "completion": "2018-01-17",
+   "lastUpdate": "2020-03-26",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "CT-P16",
+    "EU-approved Avastin",
+    "US-licensed Avastin"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02162771",
+   "title": "To Demonstrate Equivalence of Pharmacokinetics and Noninferiority of Efficacy for CT-P10 in Comparison With Rituxan",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 140,
+   "start": "2014-07-14",
+   "primaryCompletion": "2016-01-12",
+   "completion": "2018-12-29",
+   "lastUpdate": "2020-01-29",
+   "conditions": [
+    "Lymphoma, Follicular"
+   ],
+   "interventions": [
+    "Rituxan",
+    "CT-P10",
+    "Cyclophosphamide",
+    "Vincristine",
+    "Prednisone"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02579733",
+   "title": "Azathioprine Based on Endoscopy After Clinical Remission in Moderate to Severe Ulcerative Colitis",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 16,
+   "start": "2016-02-01",
+   "primaryCompletion": "2018-12-01",
+   "completion": "2018-12-01",
+   "lastUpdate": "2019-08-14",
+   "conditions": [
+    "Ulcerative Colitis"
+   ],
+   "interventions": [
+    "Azathioprine",
+    "Placebo"
+   ],
+   "lead": "Kyungpook National University Hospital",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03446976",
+   "title": "CT-P13 (Infliximab) Subcutaneous Administration by Pre-filled Syringe and Auto-injector in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 218,
+   "start": "2018-02-21",
+   "primaryCompletion": "2018-07-26",
+   "completion": "2018-07-26",
+   "lastUpdate": "2019-07-26",
+   "conditions": [
+    "Health, Subjective"
+   ],
+   "interventions": [
+    "CT-P13 SC Auto-injector",
+    "CT-P13 SC Pre-filled Syringe"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03588533",
+   "title": "Herzuma-capecitabine/Cisplatin for Gastric Cancer",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 50,
+   "start": "2018-06-10",
+   "primaryCompletion": "2019-08-31",
+   "completion": "2021-08-31",
+   "lastUpdate": "2018-07-17",
+   "conditions": [
+    "HER-2 Positive Gastric Cancer",
+    "Metastatic Cancer"
+   ],
+   "interventions": [
+    "Trastuzumab",
+    "Capecitabine",
+    "Cisplatin"
+   ],
+   "lead": "Sung Yong Oh",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT02096861",
+   "title": "Demonstrate Noninferiority in Efficacy and to Assess Safety of CT-P13 in Patients With Active Crohn's Disease",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 220,
+   "start": "2014-09-19",
+   "primaryCompletion": "2016-01-11",
+   "completion": "2017-02-15",
+   "lastUpdate": "2018-05-09",
+   "conditions": [
+    "Crohn's Disease"
+   ],
+   "interventions": [
+    "CT-P13",
+    "Remicade"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01571219",
+   "title": "An Extension Study to Demonstrate Long-Term Efficacy and Safety of CT-P13 When Co-administered With Methotrexate in Patient With Rheumatoid Arthritis Who Were Treated With Infliximab (Remicade or CT-P13) in Study CT-P13 3.1",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 302,
+   "start": "2012-03",
+   "primaryCompletion": "2013-07",
+   "completion": "2013-07",
+   "lastUpdate": "2017-08-01",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "Infliximab"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02665637",
+   "title": "Study Comparing Pharmacokinetics, Safety and Immunogenicity of CT-P6 and US-licensed Herceptin",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 70,
+   "start": "2015-12",
+   "primaryCompletion": "2016-04",
+   "completion": "2016-04",
+   "lastUpdate": "2016-08-26",
+   "conditions": [
+    "Healthy Volunteers"
+   ],
+   "interventions": [
+    "Trastuzumab"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01873443",
+   "title": "Long-Term Efficacy and Safety of CT-P10 in Patients With RA",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 87,
+   "start": "2013-05",
+   "primaryCompletion": "2014-10",
+   "completion": "2014-10",
+   "lastUpdate": "2015-11-26",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "Rituximab, MTX, folic acid"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01534884",
+   "title": "Demonstrate the Equivalence of CT-P10 to MabThera With Respect to the Pharmacokinetic Profile in Patients With Rheumatoid Arthritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 154,
+   "start": "2012-02",
+   "primaryCompletion": "2013-08",
+   "completion": "2014-02",
+   "lastUpdate": "2015-05-22",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "rituximab"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01534949",
+   "title": "Provide Initial Evidence of Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy to Support the Pivotal CT-P10 Therapeutic Equivalence Trial",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 1,
+   "start": "2012-02",
+   "primaryCompletion": "2013-02",
+   "completion": "2013-02",
+   "lastUpdate": "2014-07-23",
+   "conditions": [
+    "Diffuse Large B-Cell Lymphoma"
+   ],
+   "interventions": [
+    "rituximab"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01571206",
+   "title": "An Extension Study to Demonstrate the Equivalence of Long-Term Efficacy and Safety of CT-P13 in Patients With Ankylosing Spondylitis Who Were Treated With Infliximab (Remicade or CT-P13) in Study CT-P13 1.1",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 174,
+   "start": "2012-03",
+   "primaryCompletion": "2013-05",
+   "completion": "2013-05",
+   "lastUpdate": "2013-07-31",
+   "conditions": [
+    "Ankylosing Spondylitis"
+   ],
+   "interventions": [
+    "Infliximab"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01220518",
+   "title": "Program evaLuating the Autoimmune Disease iNvEstigational Drug cT-p13 in AS Patients(PLANETAS)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 257,
+   "start": "2010-10",
+   "primaryCompletion": "2011-11",
+   "completion": "2012-06",
+   "lastUpdate": "2013-03-12",
+   "conditions": [
+    "Ankylosing Spondylitis"
+   ],
+   "interventions": [
+    "Infliximab"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01217086",
+   "title": "Program evaLuating the Autoimmune Disease iNvEstigational Drug cT-p13 in RA Patients(PLANETRA)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 617,
+   "start": "2010-10",
+   "primaryCompletion": "2011-11",
+   "completion": "2012-07",
+   "lastUpdate": "2013-03-12",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "Infliximab"
+   ],
+   "lead": "Celltrion",
+   "role": "lead"
+  }
+ ]
+}

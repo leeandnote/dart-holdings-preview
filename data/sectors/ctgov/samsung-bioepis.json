@@ -1,0 +1,809 @@
+{
+ "sponsor": "Samsung Bioepis",
+ "kr": "삼성바이오에피스",
+ "updated": "2026-12-16",
+ "studies": [
+  {
+   "nct": "NCT07524348",
+   "title": "A Trial to Investigate the Safety of E303 in Participants With Advanced Refractory Solid Tumors",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 149,
+   "start": "2026-03-23",
+   "primaryCompletion": "2030-07",
+   "completion": "2030-07",
+   "lastUpdate": "2026-12-03",
+   "conditions": [
+    "Advanced Solid Tumors"
+   ],
+   "interventions": [
+    "E303"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06348199",
+   "title": "A Study to Compare the Efficacy, Safety, Pharmacokinetics, and Immunogenicity Between SB27 and Keytruda in Subjects With Metastatic Non-squamous Non-small Cell Lung Cancer",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 555,
+   "start": "2024-03-12",
+   "primaryCompletion": "2026-03-10",
+   "completion": "2027-08",
+   "lastUpdate": "2026-10-26",
+   "conditions": [
+    "Non-small Cell Lung Cancer Stage IV"
+   ],
+   "interventions": [
+    "SB27",
+    "Keytruda"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07844343",
+   "title": "A Trial to Evaluate the Safety and Usability of the SB15 PFS in Trial Participants With AMD, Macular Oedema Secondary to RVO, or Diabetic Macular Oedema",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 33,
+   "start": "2026-09-07",
+   "primaryCompletion": "2026-09-22",
+   "completion": "2026-09-22",
+   "lastUpdate": "2026-10-15",
+   "conditions": [
+    "Neovascular Age-related Macular Degeneration",
+    "Macular Oedema Secondary to RVO",
+    "Diabetic Macular Oedema"
+   ],
+   "interventions": [
+    "SB15 PFS"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07789964",
+   "title": "A Study to Compare the Pharmacokinetics, Safety, Tolerability, and Immunogenicity of SB35 (Proposed Ixekizumab Biosimilar) to Taltz in Healthy Participants",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 174,
+   "start": "2026-09-04",
+   "primaryCompletion": "2027-06-09",
+   "completion": "2027-06-09",
+   "lastUpdate": "2026-10-14",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Ixekizumab"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06268613",
+   "title": "A Study to Compare the Pharmacokinetics, Efficacy, Safety, and Immunogenicity of Pembrolizumab (SB27, EU Sourced Keytruda, and US Sourced Keytruda) in Subjects With Stage II-IIIA NSCLC Following Complete Resection and Adjuvant Platinum-based Chemotherapy",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 163,
+   "start": "2024-01-16",
+   "primaryCompletion": "2026-02-19",
+   "completion": "2026-11",
+   "lastUpdate": "2026-05-05",
+   "conditions": [
+    "Non-small Cell Lung Cancer Stage II",
+    "Non-small Cell Lung Cancer Stage IIIA"
+   ],
+   "interventions": [
+    "SB27",
+    "EU sourced Keytruda",
+    "US sourced Keytruda"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT07550504",
+   "title": "A Study to Evaluate the Usability of the SB11 PFS in Trial Participants With Wet AMD, Macular Oedema Secondary to RVO, or mCNV",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 30,
+   "start": "2026-03-30",
+   "primaryCompletion": "2026-03-31",
+   "completion": "2026-04-09",
+   "lastUpdate": "2026-04-24",
+   "conditions": [
+    "Age-Related Macular Degeneration",
+    "Branch Retinal Vein Occlusion With Macular Edema",
+    "Central Retinal Vein Occlusion With Macular Edema",
+    "Myopic Choroidal Neovascularization"
+   ],
+   "interventions": [
+    "SB11 PFS"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04967508",
+   "title": "A Study to Compare SB17 (Proposed Ustekinumab Biosimilar) to Stelara® in Subject With Moderate to Severe Plaque Psoriasis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 503,
+   "start": "2021-07-06",
+   "primaryCompletion": "2022-02-24",
+   "completion": "2022-11-25",
+   "lastUpdate": "2025-05-25",
+   "conditions": [
+    "Psoriasis",
+    "Moderate to Severe Plaque Psoriasis"
+   ],
+   "interventions": [
+    "Stelara® (Ustekinumab)",
+    "SB17 (Proposed Ustekinumab Biosimilar)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04664959",
+   "title": "A Study to Compare SB16 (Proposed Denosumab Biosimilar) to Prolia® in Postmenopausal Women With Osteoporosis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 457,
+   "start": "2020-11-26",
+   "primaryCompletion": "2022-06-20",
+   "completion": "2023-01-03",
+   "lastUpdate": "2025-02-04",
+   "conditions": [
+    "Postmenopausal Osteoporosis"
+   ],
+   "interventions": [
+    "SB16 (Proposed Denosumab Biosimilar)",
+    "Prolia® (Denosumab)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT06176963",
+   "title": "A Study to Evaluate the Usability of the SB11 PFS in Subjects With Wet AMD or Macular Oedema Secondary to RVO",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 34,
+   "start": "2023-11-21",
+   "primaryCompletion": "2023-11-30",
+   "completion": "2023-12-12",
+   "lastUpdate": "2024-12-30",
+   "conditions": [
+    "Neovascular Age-related Macular Degeneration",
+    "Macular Edema",
+    "Retinal Vein Occlusion"
+   ],
+   "interventions": [
+    "SB11 PFS"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02754882",
+   "title": "A Study Comparing SB8 and Avastin® in Patients With Advanced Non-squamous Non-small Cell Lung Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 763,
+   "start": "2016-07-05",
+   "primaryCompletion": "2018-01-24",
+   "completion": "2018-10-09",
+   "lastUpdate": "2024-12-16",
+   "conditions": [
+    "Lung Cancer",
+    "Non-small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "Bevacizumab",
+    "SB8",
+    "Carboplatin",
+    "Paclitaxel"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04058158",
+   "title": "A Study to Compare SB12 (Proposed Eculizumab Biosimilar) to Soliris in Subjects With Paroxysmal Nocturnal Haemoglobinuria",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 50,
+   "start": "2019-08-07",
+   "primaryCompletion": "2021-09-21",
+   "completion": "2021-10-21",
+   "lastUpdate": "2024-03-26",
+   "conditions": [
+    "Paroxysmal Nocturnal Hemoglobinuria"
+   ],
+   "interventions": [
+    "SB12 (proposed eculizumab biosimilar)",
+    "Soliris (eculizumab)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04450329",
+   "title": "A Study to Compare SB15 (Proposed Aflibercept Biosimilar) to Eylea in Subjects With Neovascular Age-related Macular Degeneration (AMD)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 449,
+   "start": "2020-06-23",
+   "primaryCompletion": "2021-04-15",
+   "completion": "2022-03-16",
+   "lastUpdate": "2024-02-05",
+   "conditions": [
+    "Neovascular Age-related Macular Degeneration"
+   ],
+   "interventions": [
+    "SB15 (Proposed aflibercept biosimilar)",
+    "Eylea (Aflibercept)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02771795",
+   "title": "A Long-term Follow-up Study for Cardiac Safety in the Patients With HER2 (+) Breast Cancer Who Have Completed the SB3-G31-BC",
+   "status": "TERMINATED",
+   "phases": [],
+   "enrollment": 538,
+   "start": "2016-04",
+   "primaryCompletion": "2020-12",
+   "completion": "2020-12",
+   "lastUpdate": "2024-02-02",
+   "conditions": [
+    "Breast Neoplasms"
+   ],
+   "interventions": [
+    "Herceptin (trastuzumab)",
+    "SB3 (proposed trastuzumab biosimilar)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05510063",
+   "title": "Pharmacokinetics, Efficacy, Safety, and Immunogenicity of SB5 Versus Humira in Subjects With Moderate to Severe Chronic Plaque Psoriasis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 371,
+   "start": "2022-08-04",
+   "primaryCompletion": "2023-04-04",
+   "completion": "2023-05-04",
+   "lastUpdate": "2023-05-25",
+   "conditions": [
+    "Plaque Psoriasis"
+   ],
+   "interventions": [
+    "Humira (Adalimumab)",
+    "SB5 (Adalimumab Biosimilar)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT05036005",
+   "title": "Neoadjuvant Ontruzant (SB3) in Patients With HER2-positive Early Breast Cancer: An Open-Label (NeoON)",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 108,
+   "start": "2021-07-11",
+   "primaryCompletion": "2023-04",
+   "completion": "2023-07",
+   "lastUpdate": "2023-04-18",
+   "conditions": [
+    "Breast Cancer",
+    "Breast Neoplasms",
+    "Breast Cancer Female",
+    "HER2-positive Breast Cancer"
+   ],
+   "interventions": [
+    "Ontruzant",
+    "Chemotherapy",
+    "Pertuzumab"
+   ],
+   "lead": "Institut fuer Frauengesundheit",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT04621318",
+   "title": "Pharmacokinetics, Pharmacodynamics, Safety, Tolerability, and Immunogenicity Study of SB16 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 168,
+   "start": "2020-10-19",
+   "primaryCompletion": "2022-11-09",
+   "completion": "2022-11-09",
+   "lastUpdate": "2022-11-28",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Denosumab"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04772274",
+   "title": "A Study to Compare SB17 (Proposed Ustekinumab Biosimilar) to European Union (EU) Sourced Stelara and United States of America (US) Sourced Stelara in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 201,
+   "start": "2021-02-04",
+   "primaryCompletion": "2022-04-01",
+   "completion": "2022-04-01",
+   "lastUpdate": "2022-04-05",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Ustekinumab"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04514796",
+   "title": "Pharmacokinetics, Safety, Tolerability, and Immunogenicity of Two Formulations of SB5 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 188,
+   "start": "2020-08-13",
+   "primaryCompletion": "2021-05-15",
+   "completion": "2021-05-15",
+   "lastUpdate": "2021-05-26",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Adalimumab"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03150589",
+   "title": "A Study to Compare SB11 (Proposed Ranibizumab Biosimilar) to Lucentis in Subjects With Neovascular Age-related Macular Degeneration (AMD)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 705,
+   "start": "2018-03-14",
+   "primaryCompletion": "2019-05-24",
+   "completion": "2019-12-09",
+   "lastUpdate": "2021-05-21",
+   "conditions": [
+    "Age-Related Macular Degeneration"
+   ],
+   "interventions": [
+    "SB11 (Proposed ranibizumab biosimilar)",
+    "Lucentis (ranibizumab)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03100734",
+   "title": "Observational Study to Evaluate the Real-Life Effectiveness of Benepali Following Transition From Enbrel",
+   "status": "COMPLETED",
+   "phases": [],
+   "enrollment": 585,
+   "start": "2017-06-01",
+   "primaryCompletion": "2018-11-30",
+   "completion": "2018-11-30",
+   "lastUpdate": "2021-02-05",
+   "conditions": [
+    "Rheumatoid Arthritis",
+    "Axial Spondyloarthritis"
+   ],
+   "interventions": [
+    "Benepali",
+    "Enbrel"
+   ],
+   "lead": "Biogen",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03630627",
+   "title": "A Phase I Study of SB26 in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 58,
+   "start": "2018-08-22",
+   "primaryCompletion": "2020-04-16",
+   "completion": "2020-04-16",
+   "lastUpdate": "2020-04-24",
+   "conditions": [
+    "Healthy Volunteers"
+   ],
+   "interventions": [
+    "SB26",
+    "Placebo"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03722329",
+   "title": "Pharmacokinetic, Safety, Tolerability, Immunogenicity, and Pharmacodynamic Study of SB12 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 240,
+   "start": "2018-11-13",
+   "primaryCompletion": "2019-03-29",
+   "completion": "2019-04-08",
+   "lastUpdate": "2020-01-09",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Eculizumab"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01865552",
+   "title": "Pharmacokinetic, Safety, Tolerability and Immunogenicity Study of SB4 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 138,
+   "start": "2013-05",
+   "primaryCompletion": "2013-08",
+   "completion": "2013-08",
+   "lastUpdate": "2019-06-04",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "SB4",
+    "EU sourced Enbrel",
+    "US sourced Enbrel"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02453672",
+   "title": "Pharmacokinetic, Safety, Tolerability, and Immunogenicity Study of SB8 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 119,
+   "start": "2015-04",
+   "primaryCompletion": "2015-09",
+   "completion": "2015-09",
+   "lastUpdate": "2019-06-03",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "SB8",
+    "EU sourced Avastin®",
+    "US Sourced Avastin®"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02565810",
+   "title": "An Multicentre Clinical Study to Evaluate the Usability and Safety of the Pre-filled Pen and Pre-filled Syringe of SB5 in Subjects With Rheumatoid Arthritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 49,
+   "start": "2015-09",
+   "primaryCompletion": "2016-03",
+   "completion": "2016-03",
+   "lastUpdate": "2019-04-01",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "Adalimumab PFS and Pen"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02326233",
+   "title": "Pharmacokinetics, Safety, and Tolerability Study of the Pen and PFS of SB5 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 190,
+   "start": "2015-06",
+   "primaryCompletion": "2015-09",
+   "completion": "2015-09",
+   "lastUpdate": "2019-03-18",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Pen of SB5",
+    "PFS of SB5"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01922336",
+   "title": "Pharmacokinetic, Safety, Tolerability and Immunogenicity Study of SB2 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 159,
+   "start": "2013-07",
+   "primaryCompletion": "2013-10",
+   "completion": "2013-10",
+   "lastUpdate": "2019-02-21",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "SB2",
+    "EU Remicade",
+    "US Remicade"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03813771",
+   "title": "Targeted Treatment Early With Etanercept + Methotrexate vs.T2T Care for DMARD-naïve Early RA Patients Based on naïve T-cell Stratification",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 106,
+   "start": "2019-03",
+   "primaryCompletion": "2023-02",
+   "completion": "2023-02",
+   "lastUpdate": "2019-01-23",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "Benepali",
+    "Sulfasalazine",
+    "Methotrexate",
+    "Hydroxychloroquine"
+   ],
+   "lead": "University of Leeds",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT02144714",
+   "title": "Pharmacokinetic, Safety, Tolerability and Immunogenicity Study of SB5 in Healthy Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 189,
+   "start": "2014-05",
+   "primaryCompletion": "2014-09",
+   "completion": "2014-09",
+   "lastUpdate": "2018-11-14",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "SB5",
+    "EU sourced Humira®",
+    "US sourced Humira®"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02149524",
+   "title": "A Study to Compare the Effect of SB3 and Herceptin® in Women With HER2 Positive Breast Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 875,
+   "start": "2014-04",
+   "primaryCompletion": "2016-03",
+   "completion": "2017-02",
+   "lastUpdate": "2018-10-24",
+   "conditions": [
+    "HER2 Positive Early or Locally Advanced Breast Cancer"
+   ],
+   "interventions": [
+    "Herceptin (trastuzuamb)",
+    "SB3 (proposed trastuzumab biosimilar)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03193957",
+   "title": "An Multicentre Clinical Study to Evaluate the Usability and Safety of the Autoinjector and Pre-filled Syringe of SB4 in Subjects With Rheumatoid Arthritis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 50,
+   "start": "2017-05-15",
+   "primaryCompletion": "2017-08-03",
+   "completion": "2017-09-25",
+   "lastUpdate": "2017-10-13",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "Etanercept",
+    "Autoinjector"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03193203",
+   "title": "Pharmacokinetics, Safety, and Tolerability Study of the Autoinjector and Pre-filled Syringe of SB4 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 50,
+   "start": "2017-03-24",
+   "primaryCompletion": "2017-08-07",
+   "completion": "2017-08-07",
+   "lastUpdate": "2017-09-28",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Etanercept"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02075073",
+   "title": "Pharmacokinetic, Safety, Tolerability and Immunogenicity Study of SB3 in Healthy Male Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 109,
+   "start": "2014-02",
+   "primaryCompletion": "2014-04",
+   "completion": "2014-04",
+   "lastUpdate": "2017-09-14",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "SB3",
+    "EU sourced Herceptin®",
+    "US sourced Herceptin®"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01936181",
+   "title": "A Study Comparing SB2 to Remicade® in Subjects With Moderate to Severe Rheumatoid Arthritis Despite Methotrexate Therapy",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 584,
+   "start": "2013-08",
+   "primaryCompletion": "2014-09",
+   "completion": "2015-09",
+   "lastUpdate": "2017-09-14",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "Remicade (infliximab)",
+    "SB2 (proposed biosimilar to infliximab)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02167139",
+   "title": "A Study Comparing SB5 to Humira® in Subjects With Moderate to Severe Rheumatoid Arthritis Despite Methotrexate Therapy",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 544,
+   "start": "2014-05",
+   "primaryCompletion": "2015-04",
+   "completion": "2015-10",
+   "lastUpdate": "2017-08-17",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "Humira (adalimumab)",
+    "SB5 (proposed biosimilar to adalimumab)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01895309",
+   "title": "A Study Comparing SB4 to Enbrel® in Subjects With Moderate to Severe Rheumatoid Arthritis Despite Methotrexate Therapy",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 596,
+   "start": "2013-06",
+   "primaryCompletion": "2014-04",
+   "completion": "2015-10",
+   "lastUpdate": "2017-08-17",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "Enbrel (etanercept)",
+    "SB4 (proposed biosimilar to etanercept)"
+   ],
+   "lead": "Samsung Bioepis Co., Ltd.",
+   "role": "lead"
+  }
+ ]
+}

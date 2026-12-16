@@ -1,0 +1,2040 @@
+{
+ "key": "ships",
+ "label": "선박 낙찰",
+ "cpv": "34500000",
+ "notices": [
+  {
+   "id": "870917-2026",
+   "date": "2026-12-16",
+   "type": "can-standard",
+   "title": "Sweden – Repair and maintenance services – Varvsöversyn Oden",
+   "buyer": "Sjöfartsverket",
+   "country": "SWE",
+   "winners": [
+    "Oresund Drydocks AB"
+   ],
+   "value": 6324896,
+   "currency": "SEK",
+   "cpv": [
+    "50000000",
+    "34500000",
+    "50200000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/870917-2026"
+  },
+  {
+   "id": "874825-2026",
+   "date": "2026-12-16",
+   "type": "can-standard",
+   "title": "Netherlands – Marker buoys – 31212103: Voor de diensten Assemblage en Reparatie Drijvende Vaarwegmarkering",
+   "buyer": "Rijkswaterstaat Programma's, Projecten en Onderhoud",
+   "country": "NLD",
+   "winners": [
+    "Rombouts Kunststof Techniek B.V."
+   ],
+   "value": 39772123,
+   "currency": "EUR",
+   "cpv": [
+    "34515100",
+    "63724310"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/874825-2026"
+  },
+  {
+   "id": "861263-2026",
+   "date": "2026-12-11",
+   "type": "can-standard",
+   "title": "Denmark – Hull and mechanical spare parts for warships – Levering og vedligeholdelse af sonar domer",
+   "buyer": "Forsvarsministeriets Materiel- og Indkøbsstyrelse",
+   "country": "DNK",
+   "winners": [],
+   "value": 25000000,
+   "currency": "DKK",
+   "cpv": [
+    "35521000",
+    "34510000",
+    "38113000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/861263-2026"
+  },
+  {
+   "id": "861697-2026",
+   "date": "2026-12-11",
+   "type": "can-standard",
+   "title": "Slovakia – Dredgers – SVD G-N, st. Gabčíkovo, st. Čunovo – dodávka sacích bagrov s príslušenstvom",
+   "buyer": "VODOHOSPODÁRSKA VÝSTAVBA, ŠTÁTNY PODNIK",
+   "country": "SVK",
+   "winners": [],
+   "value": 27000000,
+   "currency": "EUR",
+   "cpv": [
+    "34513250",
+    "34514500",
+    "43200000",
+    "45231112"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/861697-2026"
+  },
+  {
+   "id": "841947-2026",
+   "date": "2026-12-03",
+   "type": "can-standard",
+   "title": "Romania – Ships – Achiziție publică care se finalizează cu încheierea unui contract de furnizare finanțat prin Programul Security Action for Europe - SAFE - Șalupă SAR, 2 complete",
+   "buyer": "Inspectoratul General pentru Situatii de Urgenta",
+   "country": "ROU",
+   "winners": [
+    "ȘANTIERUL NAVAL MANGALIA SA"
+   ],
+   "value": 9910000,
+   "currency": "EUR",
+   "cpv": [
+    "34510000",
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/841947-2026"
+  },
+  {
+   "id": "834541-2026",
+   "date": "2026-12-01",
+   "type": "can-modif",
+   "title": "Greece – Marine patrol vessels – Προμήθεια πέντε (05) ταχύπλοων περιπολικών σκαφών με δικαίωμα προαίρεσης μέχρι και πέντε (05) επιπλέον όμοιων, καινούριων, αμεταχείριστων, σύγχρονων και με τα ίδια τεχνικά χαρακτηριστικά",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ/ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ & ΕΠΟΠΤΕΙΑΣ ΑΠΟΘΗΚΩΝ",
+   "country": "GRC",
+   "winners": [],
+   "value": 34000000,
+   "currency": "EUR",
+   "cpv": [
+    "34511100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/834541-2026"
+  },
+  {
+   "id": "827839-2026",
+   "date": "2026-11-27",
+   "type": "can-modif",
+   "title": "Romania, Bulgaria – Ships – Furnizare nave tehnice pentru semnalizare costiera",
+   "buyer": "REGIA AUTONOMA \"ADMINISTRATIA FLUVIALA A DUNARII DE JOS\" GALATI",
+   "country": "ROU,BGR",
+   "winners": [],
+   "value": 6482000,
+   "currency": "EUR",
+   "cpv": [
+    "34510000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/827839-2026"
+  },
+  {
+   "id": "820895-2026",
+   "date": "2026-11-26",
+   "type": "can-standard",
+   "title": "Ireland – Rescue vessels – PROJ000009697 - SSB058C Provision of Search and Rescue Complete Vessel Solutions to the Minister for Transport, Irish Coast Guard (IRCG)",
+   "buyer": "Department of Transport",
+   "country": "IRL",
+   "winners": [
+    "Zodiac Milpro International SASU"
+   ],
+   "value": 16250000,
+   "currency": "EUR",
+   "cpv": [
+    "34513700",
+    "34223300",
+    "34500000",
+    "34513750",
+    "34520000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/820895-2026"
+  },
+  {
+   "id": "821668-2026",
+   "date": "2026-11-26",
+   "type": "can-standard",
+   "title": "Finland – Ships and boats – Avustusjäänmurtajan hankinta",
+   "buyer": "Väylävirasto",
+   "country": "FIN",
+   "winners": [
+    "DNY Finland Oy"
+   ],
+   "value": 373950312,
+   "currency": "EUR",
+   "cpv": [
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/821668-2026"
+  },
+  {
+   "id": "821788-2026",
+   "date": "2026-11-26",
+   "type": "can-standard",
+   "title": "Poland – Vehicles for the emergency services – Lekki samochód ratownictwa wodnego dla specjalistycznej grupy sonarowej, z napędem 4x4, wraz z łodzią kabinową - 4 sztuki",
+   "buyer": "Komenda Wojewódzka Państwowej Straży Pożarnej w Toruniu",
+   "country": "POL",
+   "winners": [
+    "Przedsiębiorstwo Specjalistyczne bocar Sp. z o.o."
+   ],
+   "value": 9960000,
+   "currency": "PLN",
+   "cpv": [
+    "34144200",
+    "34520000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/821788-2026"
+  },
+  {
+   "id": "801744-2026",
+   "date": "2026-11-18",
+   "type": "can-standard",
+   "title": "Spain – Ships and boats – Adquisición buque multipropósito clase Carnota con capacidad de remolque de altura",
+   "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+   "country": "ESP",
+   "winners": [
+    "Navaleva, S.L."
+   ],
+   "value": 28900000,
+   "currency": "EUR",
+   "cpv": [
+    "34500000",
+    "34513200"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/801744-2026"
+  },
+  {
+   "id": "771334-2026",
+   "date": "2026-11-05",
+   "type": "can-standard",
+   "title": "Romania – Lighting for river guidance and illumination – Sistem semnalizare șenal: Lot 1 – Geamanduri navigație – 150 buc., Lot 2- Geamanduri monitorizare – 10 buc.",
+   "buyer": "REGIA AUTONOMA \"ADMINISTRATIA FLUVIALA A DUNARII DE JOS\" GALATI",
+   "country": "ROU",
+   "winners": [],
+   "value": 13192436,
+   "currency": "RON",
+   "cpv": [
+    "34994100",
+    "34515100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/771334-2026"
+  },
+  {
+   "id": "761318-2026",
+   "date": "2026-11-03",
+   "type": "can-standard",
+   "title": "Sweden – Special-purpose mobile containers – Container",
+   "buyer": "Jönköpings kommun",
+   "country": "SWE",
+   "winners": [
+    "Containerhandel CARU AB"
+   ],
+   "value": 7500000,
+   "currency": "SEK",
+   "cpv": [
+    "34221000",
+    "34512600",
+    "44613000",
+    "44613300"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/761318-2026"
+  },
+  {
+   "id": "756617-2026",
+   "date": "2026-11-02",
+   "type": "can-standard",
+   "title": "Lithuania – Ships and boats – Teršimo incidentų likvidavimo bei paieškos ir gelbėjimo laivo pirkimas",
+   "buyer": "Lietuvos Respublikos aplinkos ministerijos Aplinkos projektų valdymo agentūra",
+   "country": "LTU",
+   "winners": [
+    "Damen Workboats B.V."
+   ],
+   "value": 46950000,
+   "currency": "EUR",
+   "cpv": [
+    "34500000",
+    "34513000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/756617-2026"
+  },
+  {
+   "id": "753231-2026",
+   "date": "2026-10-30",
+   "type": "can-standard",
+   "title": "Czechia – Floating structures – Stavba č. 47087 Plovoucí heliport Praha - Vyšehrad",
+   "buyer": "HLAVNÍ MĚSTO PRAHA",
+   "country": "CZE",
+   "winners": [
+    "TECHNISERV, spol. s r.o.",
+    "LABSKÁ, strojní a stavební společnost s.r.o."
+   ],
+   "value": 59200000,
+   "currency": "CZK",
+   "cpv": [
+    "34515000",
+    "45230000",
+    "45235000",
+    "45235110",
+    "31200000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/753231-2026"
+  },
+  {
+   "id": "738265-2026",
+   "date": "2026-10-26",
+   "type": "can-standard",
+   "title": "Greece – Marine patrol vessels – Προμήθεια επτά (07) ταχύπλοων περιπολικών σκαφών με δικαίωμα προαίρεσης μέχρι και επτά (07) επιπλέον όμοιων, καινούριων, αμεταχείριστων, σύγχρονων και με τα ίδια τεχνικά χαρακτηριστικά",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ/ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ & ΕΠΟΠΤΕΙΑΣ ΑΠΟΘΗΚΩΝ",
+   "country": "GRC",
+   "winners": [
+    "VIKING LIFE – SAVING EQUIPMENT HELLAS ΜΟΝΟΠΡΟΣΩΠΗ AΝΩΝΥΜΗ EΤΑΙΡΕΙΑ"
+   ],
+   "value": 23799895,
+   "currency": "EUR",
+   "cpv": [
+    "34511100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/738265-2026"
+  },
+  {
+   "id": "740885-2026",
+   "date": "2026-10-26",
+   "type": "can-standard",
+   "title": "Sweden – Repair, maintenance and associated services related to aircraft, railways, roads and marine equipment – Upphandling av Batch 9 Båtar Norrlandskusten",
+   "buyer": "FMV",
+   "country": "SWE",
+   "winners": [
+    "Norrkust Marina Varvs AB"
+   ],
+   "value": 30651920,
+   "currency": "SEK",
+   "cpv": [
+    "50200000",
+    "34520000",
+    "34521000",
+    "50245000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/740885-2026"
+  },
+  {
+   "id": "741072-2026",
+   "date": "2026-10-26",
+   "type": "can-modif",
+   "title": "Poland – Dredgers – Zakup pogłębiarki dla utrzymania torów podejściowych do Świnoujścia i toru Świnoujście – Szczecin.",
+   "buyer": "Dyrektor Urzędu Morskiego w Szczecinie",
+   "country": "POL",
+   "winners": [],
+   "value": 227000000,
+   "currency": "PLN",
+   "cpv": [
+    "34513250"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/741072-2026"
+  },
+  {
+   "id": "730235-2026",
+   "date": "2026-10-22",
+   "type": "can-standard",
+   "title": "Norway – Hire of water transport equipment with crew – Hire vessel for quantity estimation of NVG herring 2027-2028",
+   "buyer": "Havforskningsinstituttet",
+   "country": "NOR",
+   "winners": [
+    "Teige Rederi AS"
+   ],
+   "value": 10040000,
+   "currency": "NOK",
+   "cpv": [
+    "60650000",
+    "34513100",
+    "60600000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/730235-2026"
+  },
+  {
+   "id": "727872-2026",
+   "date": "2026-10-21",
+   "type": "can-standard",
+   "title": "Norway – Repair and maintenance services of warships – 2025028879 A respite agreement for ship engineering maintenance AT",
+   "buyer": "FORSVARSMATERIELL",
+   "country": "NOR",
+   "winners": [
+    "Coast Center Base AS",
+    "WESTCON YARDS AS",
+    "APPLY AS"
+   ],
+   "value": 970000000,
+   "currency": "NOK",
+   "cpv": [
+    "50640000",
+    "34510000",
+    "35500000",
+    "35510000",
+    "35520000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/727872-2026"
+  },
+  {
+   "id": "729148-2026",
+   "date": "2026-10-21",
+   "type": "can-standard",
+   "title": "Norway – Hire of boats with crew – Hire of vessel for clearing of lost fishing equipment",
+   "buyer": "The Directorate of Fisheries",
+   "country": "NOR",
+   "winners": [
+    "CETUS AS"
+   ],
+   "value": 5350000,
+   "currency": "NOK",
+   "cpv": [
+    "60653000",
+    "34500000",
+    "34513000",
+    "34513100",
+    "60600000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/729148-2026"
+  },
+  {
+   "id": "723192-2026",
+   "date": "2026-10-20",
+   "type": "can-standard",
+   "title": "France – Boats – Fourniture d’embarcations et prestations associées au profit des clients de l’EdA",
+   "buyer": "ECONOMAT DES ARMEES",
+   "country": "FRA",
+   "winners": [
+    "SILLINGER"
+   ],
+   "value": 6000000,
+   "currency": "EUR",
+   "cpv": [
+    "34520000",
+    "34522450"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/723192-2026"
+  },
+  {
+   "id": "713697-2026",
+   "date": "2026-10-15",
+   "type": "can-standard",
+   "title": "Sweden – Ships and boats – Ramavtal maskindelar och marintekniska produkter",
+   "buyer": "Sjöfartsverket",
+   "country": "SWE",
+   "winners": [
+    "AB DFS International"
+   ],
+   "value": 60000000,
+   "currency": "SEK",
+   "cpv": [
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/713697-2026"
+  },
+  {
+   "id": "714408-2026",
+   "date": "2026-10-15",
+   "type": "can-standard",
+   "title": "Spain – Rescue vessels – Contrato de diseño, construcción y suministro de fabricación de dos buques de salvamento y asistencia marítima para la Sociedad de Salvamento y Seguridad Marítima",
+   "buyer": "Presidencia de la Sociedad de Salvamento y Seguridad Marítima",
+   "country": "ESP",
+   "winners": [
+    "ASTILLEROS ARMON VIGO, S.A."
+   ],
+   "value": 79980000,
+   "currency": "EUR",
+   "cpv": [
+    "34513700"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/714408-2026"
+  },
+  {
+   "id": "707957-2026",
+   "date": "2026-10-14",
+   "type": "can-modif",
+   "title": "Greece – Marine patrol vessels – Προμήθεια πέντε (05) ταχύπλοων περιπολικών σκαφών με δικαίωμα προαίρεσης μέχρι και πέντε (05) επιπλέον όμοιων, καινούριων, αμεταχείριστων, σύγχρονων και με τα ίδια τεχνικά χαρακτηριστικά",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ/ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ & ΕΠΟΠΤΕΙΑΣ ΑΠΟΘΗΚΩΝ",
+   "country": "GRC",
+   "winners": [],
+   "value": 34000000,
+   "currency": "EUR",
+   "cpv": [
+    "34511100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/707957-2026"
+  },
+  {
+   "id": "701468-2026",
+   "date": "2026-10-12",
+   "type": "can-standard",
+   "title": "Norway – Hire of water transport equipment with crew – Hire vessel for amounts estimation of a blue whiting 2027-2028.",
+   "buyer": "Havforskningsinstituttet",
+   "country": "NOR",
+   "winners": [
+    "Vendla AS"
+   ],
+   "value": 13500000,
+   "currency": "NOK",
+   "cpv": [
+    "60650000",
+    "34513100",
+    "60600000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/701468-2026"
+  },
+  {
+   "id": "700180-2026",
+   "date": "2026-10-09",
+   "type": "can-standard",
+   "title": "Denmark – Maritime safety inspection services – BIO_Farvandsafmærkning_26-32_PA",
+   "buyer": "Ørsted Bioenergy & Thermal Power A/S",
+   "country": "DNK",
+   "winners": [
+    "Maritim Consult & Service Aps"
+   ],
+   "value": 22090740,
+   "currency": "DKK",
+   "cpv": [
+    "71631420",
+    "63724300",
+    "34515100",
+    "63724310"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/700180-2026"
+  },
+  {
+   "id": "676175-2026",
+   "date": "2026-10-01",
+   "type": "can-standard",
+   "title": "Netherlands – Ships and boats – Delivery of Littoral Assault Craft (LAC)",
+   "buyer": "Ministerie van Defensie",
+   "country": "NLD",
+   "winners": [
+    "Marine Alutech Oy Ab"
+   ],
+   "value": 76000000,
+   "currency": "EUR",
+   "cpv": [
+    "34500000",
+    "35500000",
+    "35510000",
+    "35511400"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/676175-2026"
+  },
+  {
+   "id": "663563-2026",
+   "date": "2026-09-25",
+   "type": "can-standard",
+   "title": "Netherlands – Marker buoys – 31212107: Levering Drijvende Vaarwegmarkeringen",
+   "buyer": "Rijkswaterstaat Programma's, Projecten en Onderhoud",
+   "country": "NLD",
+   "winners": [
+    "MOBILIS",
+    "Protonna B.V."
+   ],
+   "value": 45720810,
+   "currency": "EUR",
+   "cpv": [
+    "34515100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/663563-2026"
+  },
+  {
+   "id": "649892-2026",
+   "date": "2026-09-21",
+   "type": "can-standard",
+   "title": "Sweden – Ships and boats – Ramavtal Stålvajer",
+   "buyer": "Trafikverket Myndighet",
+   "country": "SWE",
+   "winners": [
+    "Bedsab B. Edström Aktiebolag",
+    "CERTEX Svenska AB",
+    "Gunnebo Industrier Aktiebolag"
+   ],
+   "value": 13500000,
+   "currency": "SEK",
+   "cpv": [
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/649892-2026"
+  },
+  {
+   "id": "633938-2026",
+   "date": "2026-09-15",
+   "type": "can-standard",
+   "title": "France – Surveillance boats – Fourniture, en métropole et en outre-mer de Vedettes côtières de surveillance maritime et réalisation de prestations associées.",
+   "buyer": "Direction Générale de l’Armement / DOMN / Service des achats d'armement",
+   "country": "FRA",
+   "winners": [
+    "CHANTIER NAVAL COUACH"
+   ],
+   "value": 108659948.99,
+   "currency": "EUR",
+   "cpv": [
+    "34521100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/633938-2026"
+  },
+  {
+   "id": "634050-2026",
+   "date": "2026-09-15",
+   "type": "can-standard",
+   "title": "Belgium – Specialised boats – Plateforme de lancement TRIDENT (K-STER)",
+   "buyer": "Ministère de la Défense",
+   "country": "BEL",
+   "winners": [
+    "Exail Robotics Belgium"
+   ],
+   "value": 9866476,
+   "currency": "EUR",
+   "cpv": [
+    "34521000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/634050-2026"
+  },
+  {
+   "id": "618969-2026",
+   "date": "2026-09-08",
+   "type": "can-standard",
+   "title": "Norway – Repair and maintenance services of warships – 2025036162 Qualification Respite Care Contract Ramsund Orlogstasjon's workshop",
+   "buyer": "FORSVARSMATERIELL",
+   "country": "NOR",
+   "winners": [
+    "Harstad Mek Verksted AS"
+   ],
+   "value": 350000000,
+   "currency": "NOK",
+   "cpv": [
+    "50640000",
+    "34510000",
+    "34515000",
+    "35500000",
+    "35510000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/618969-2026"
+  },
+  {
+   "id": "597602-2026",
+   "date": "2026-08-31",
+   "type": "can-standard",
+   "title": "Romania – Ships – Achiziție publică care se finalizează cu încheierea unui contract de furnizare finanțat prin Programul Security Action for Europe - SAFE - Șalupă SAR, 2 complete",
+   "buyer": "Inspectoratul General pentru Situatii de Urgenta",
+   "country": "ROU",
+   "winners": [
+    "ȘANTIERUL NAVAL MANGALIA SA"
+   ],
+   "value": 9910000,
+   "currency": "EUR",
+   "cpv": [
+    "34510000",
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/597602-2026"
+  },
+  {
+   "id": "583018-2026",
+   "date": "2026-08-24",
+   "type": "can-standard",
+   "title": "Greece – Software package and information systems – Η αριθ. 06/2025 Διακήρυξη Υ.ΝΑ.Ν.Π./Γ.Δ.Ο.Υ./ΔΙ.Π.Ε.Α. 2ου",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ/ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ ΚΑΙ ΕΠΟΠΤΕΙΑΣ ΑΠΟΘΗΚΩΝ",
+   "country": "GRC",
+   "winners": [],
+   "value": 5919354.84,
+   "currency": "EUR",
+   "cpv": [
+    "48000000",
+    "31710000",
+    "38425000",
+    "38100000",
+    "38127000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/583018-2026"
+  },
+  {
+   "id": "583154-2026",
+   "date": "2026-08-24",
+   "type": "can-standard",
+   "title": "Greece – Software package and information systems – Η αριθ. 06/2025 Διακήρυξη Υ.ΝΑ.Ν.Π./Γ.Δ.Ο.Υ./ΔΙ.Π.Ε.Α. 2ου",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ/ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ ΚΑΙ ΕΠΟΠΤΕΙΑΣ ΑΠΟΘΗΚΩΝ",
+   "country": "GRC",
+   "winners": [],
+   "value": 5919354.84,
+   "currency": "EUR",
+   "cpv": [
+    "48000000",
+    "31710000",
+    "38425000",
+    "38100000",
+    "38127000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/583154-2026"
+  },
+  {
+   "id": "580375-2026",
+   "date": "2026-08-21",
+   "type": "can-standard",
+   "title": "Greece – Software package and information systems – Η αριθ. 06/2025 Διακήρυξη Υ.ΝΑ.Ν.Π./Γ.Δ.Ο.Υ./ΔΙ.Π.Ε.Α. 2ου",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ/ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ ΚΑΙ ΕΠΟΠΤΕΙΑΣ ΑΠΟΘΗΚΩΝ",
+   "country": "GRC",
+   "winners": [],
+   "value": 5919354.84,
+   "currency": "EUR",
+   "cpv": [
+    "48000000",
+    "31710000",
+    "38425000",
+    "38100000",
+    "38127000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/580375-2026"
+  },
+  {
+   "id": "580768-2026",
+   "date": "2026-08-21",
+   "type": "can-standard",
+   "title": "Greece – Software package and information systems – Η αριθ. 06/2025 Διακήρυξη Υ.ΝΑ.Ν.Π./Γ.Δ.Ο.Υ./ΔΙ.Π.Ε.Α. 2ου",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ/ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ ΚΑΙ ΕΠΟΠΤΕΙΑΣ ΑΠΟΘΗΚΩΝ",
+   "country": "GRC",
+   "winners": [],
+   "value": 5919354.84,
+   "currency": "EUR",
+   "cpv": [
+    "48000000",
+    "31710000",
+    "38425000",
+    "38100000",
+    "38127000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/580768-2026"
+  },
+  {
+   "id": "569908-2026",
+   "date": "2026-08-18",
+   "type": "can-standard",
+   "title": "Sweden – Boats – Aluminiumbåt (Farledsdrift)",
+   "buyer": "Sjöfartsverket",
+   "country": "SWE",
+   "winners": [],
+   "value": 7000000,
+   "currency": "SEK",
+   "cpv": [
+    "34520000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/569908-2026"
+  },
+  {
+   "id": "572240-2026",
+   "date": "2026-08-18",
+   "type": "can-modif",
+   "title": "Romania – Ships and boats – Achiziția de bărci semi-rigide - Rigid Hull Inflatable Boats",
+   "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
+   "country": "ROU",
+   "winners": [],
+   "value": 5996000,
+   "currency": "RON",
+   "cpv": [
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/572240-2026"
+  },
+  {
+   "id": "545682-2026",
+   "date": "2026-08-06",
+   "type": "can-modif",
+   "title": "Romania – Ships and boats – Achiziția de bărci semi-rigide - Rigid Hull Inflatable Boats",
+   "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
+   "country": "ROU",
+   "winners": [],
+   "value": 5996000,
+   "currency": "RON",
+   "cpv": [
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/545682-2026"
+  },
+  {
+   "id": "532108-2026",
+   "date": "2026-07-31",
+   "type": "can-standard",
+   "title": "Italy – Ships and similar vessels for the transport of persons or goods – Acquisto di una nave traghetto (Ro-Ro Passengers ship/Ferry boat) già costruita (a partire dal 2015), da adibire al trasporto di passeggeri e veicoli nellambito della laguna di Venezia.",
+   "buyer": "ACTV S.p.A.",
+   "country": "ITA",
+   "winners": [],
+   "value": 8000000,
+   "currency": "EUR",
+   "cpv": [
+    "34512000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/532108-2026"
+  },
+  {
+   "id": "520999-2026",
+   "date": "2026-07-28",
+   "type": "can-standard",
+   "title": "Denmark – Monitoring and control services – Lot_Tender for Supply, Delivery, Installation and Operation of a Vessel Monitoring System",
+   "buyer": "Ørsted Wind Power A/S",
+   "country": "DNK",
+   "winners": [
+    "Reygar Limited"
+   ],
+   "value": 7000000,
+   "currency": "EUR",
+   "cpv": [
+    "71700000",
+    "48951000",
+    "51240000",
+    "34931500",
+    "63726000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/520999-2026"
+  },
+  {
+   "id": "517579-2026",
+   "date": "2026-07-27",
+   "type": "can-standard",
+   "title": "France – Ships and similar vessels for the transport of persons or goods – Conception et réalisation d'un bateau à passagers pour la liaison Fouras-Aix",
+   "buyer": "DEPARTEMENT DE CHARENTE-MARITIME",
+   "country": "FRA",
+   "winners": [
+    "GLEHEN CHANTIER NAVAL"
+   ],
+   "value": 9693995,
+   "currency": "EUR",
+   "cpv": [
+    "34512000",
+    "34521000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/517579-2026"
+  },
+  {
+   "id": "511463-2026",
+   "date": "2026-07-23",
+   "type": "can-standard",
+   "title": "Romania – Marine patrol vessels – Achiziţie navă maritimă de patrulare costieră",
+   "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
+   "country": "ROU",
+   "winners": [],
+   "value": 114644250,
+   "currency": "RON",
+   "cpv": [
+    "34511100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/511463-2026"
+  },
+  {
+   "id": "492990-2026",
+   "date": "2026-07-16",
+   "type": "can-modif",
+   "title": "Greece – Marine patrol vessels – Προμήθεια πέντε (05) ταχύπλοων περιπολικών σκαφών με δικαίωμα προαίρεσης μέχρι και πέντε (05) επιπλέον όμοιων, καινούριων, αμεταχείριστων, σύγχρονων και με τα ίδια τεχνικά χαρακτηριστικά",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ/ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ & ΕΠΟΠΤΕΙΑΣ ΑΠΟΘΗΚΩΝ",
+   "country": "GRC",
+   "winners": [],
+   "value": 34000000,
+   "currency": "EUR",
+   "cpv": [
+    "34511100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/492990-2026"
+  },
+  {
+   "id": "464551-2026",
+   "date": "2026-07-06",
+   "type": "can-standard",
+   "title": "Sweden – Rubber dinghies – Framework agreement Packrafts",
+   "buyer": "FMV",
+   "country": "SWE",
+   "winners": [
+    "Svensk Konstruktionstjänst AB"
+   ],
+   "value": 128515562,
+   "currency": "SEK",
+   "cpv": [
+    "34522500"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/464551-2026"
+  },
+  {
+   "id": "436458-2026",
+   "date": "2026-06-25",
+   "type": "can-standard",
+   "title": "Poland – Ships and boats – Dostawa 1 szt. nowej wielozadaniowej ratowniczej specjalistycznej jednostki pływającej dla Służby SAR",
+   "buyer": "Morska Służba Poszukiwania i Ratownictwa",
+   "country": "POL",
+   "winners": [
+    "Remontowa Shipbuilding S.A."
+   ],
+   "value": 249946046,
+   "currency": "PLN",
+   "cpv": [
+    "34500000",
+    "34510000",
+    "34513000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/436458-2026"
+  },
+  {
+   "id": "437163-2026",
+   "date": "2026-06-25",
+   "type": "can-standard",
+   "title": "Norway – Shipping operations – Ship Management-contract for MS Elektron",
+   "buyer": "Statnett SF",
+   "country": "NOR",
+   "winners": [
+    "OSM Offshore Bergen AS"
+   ],
+   "value": 13600000,
+   "currency": "NOK",
+   "cpv": [
+    "60640000",
+    "34512000",
+    "50200000",
+    "60600000",
+    "60651400"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/437163-2026"
+  },
+  {
+   "id": "425990-2026",
+   "date": "2026-06-22",
+   "type": "can-standard",
+   "title": "Norway – Small craft – Cancellation of P1109 Small boats for the Norwegian Home Guard",
+   "buyer": "FORSVARSMATERIELL",
+   "country": "NOR",
+   "winners": [],
+   "value": 3500000000,
+   "currency": "NOK",
+   "cpv": [
+    "34522300"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/425990-2026"
+  },
+  {
+   "id": "424342-2026",
+   "date": "2026-06-19",
+   "type": "can-standard",
+   "title": "Denmark – Transport equipment and auxiliary products to transportation – Anskaffelse af amfibiske RHIB fartøjer til Kystredningstjenesten",
+   "buyer": "Danish Ministry of Defence Acquisition and Logistics Organisation",
+   "country": "DNK",
+   "winners": [],
+   "value": 15000000,
+   "currency": "DKK",
+   "cpv": [
+    "34000000",
+    "34500000",
+    "34520000",
+    "34521000",
+    "34521400"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/424342-2026"
+  },
+  {
+   "id": "416932-2026",
+   "date": "2026-06-17",
+   "type": "can-standard",
+   "title": "Romania – Ships – Achiziție publică care se finalizează cu încheierea unui contract de furnizare finanțat prin Programul Security Action for Europe - SAFE - Șalupă SAR, 2 complete",
+   "buyer": "Inspectoratul General pentru Situatii de Urgenta",
+   "country": "ROU",
+   "winners": [
+    "ȘANTIERUL NAVAL MANGALIA SA"
+   ],
+   "value": 9910000,
+   "currency": "EUR",
+   "cpv": [
+    "34510000",
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/416932-2026"
+  },
+  {
+   "id": "400890-2026",
+   "date": "2026-06-11",
+   "type": "can-standard",
+   "title": "Italy – Jack-up rigs – prj_117911",
+   "buyer": "e-distribuzione S.p.A",
+   "country": "ITA",
+   "winners": [
+    "CO.ME.T. OFFICINE S.p.A."
+   ],
+   "value": 6329928,
+   "currency": "EUR",
+   "cpv": [
+    "34514200"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/400890-2026"
+  },
+  {
+   "id": "391796-2026",
+   "date": "2026-06-09",
+   "type": "can-modif",
+   "title": "Greece – Marine patrol vessels – Προμήθεια πέντε (05) ταχύπλοων περιπολικών σκαφών με δικαίωμα προαίρεσης μέχρι και πέντε (05) επιπλέον όμοιων, καινούριων, αμεταχείριστων, σύγχρονων και με τα ίδια τεχνικά χαρακτηριστικά",
+   "buyer": "ΥΠΟΥΡΓΕΙΟ ΝΑΥΤΙΛΙΑΣ ΚΑΙ ΝΗΣΙΩΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ/ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ/ΔΙΕΥΘΥΝΣΗ ΠΡΟΜΗΘΕΙΩΝ & ΕΠΟΠΤΕΙΑΣ ΑΠΟΘΗΚΩΝ",
+   "country": "GRC",
+   "winners": [],
+   "value": 34000000,
+   "currency": "EUR",
+   "cpv": [
+    "34511100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/391796-2026"
+  },
+  {
+   "id": "392836-2026",
+   "date": "2026-06-09",
+   "type": "can-standard",
+   "title": "Norway – Customs patrol boats – Patrol vessel for maritime efforts in the Norwegian Customs.",
+   "buyer": "Tolletaten",
+   "country": "NOR",
+   "winners": [
+    "VIKING NORSAFE LIFE-SAVING EQUIPMENT NORWAY AS"
+   ],
+   "value": 45000000,
+   "currency": "NOK",
+   "cpv": [
+    "34521200"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/392836-2026"
+  },
+  {
+   "id": "371470-2026",
+   "date": "2026-06-01",
+   "type": "can-standard",
+   "title": "Portugal – Tug boats – Concurso Público com Publicidade Internacional para Aquisição de Dois Rebocadores Eléctricos de 70 Toneladas para a Portos dos Açores, S.A.",
+   "buyer": "Portos dos Açores, SA",
+   "country": "PRT",
+   "winners": [
+    "Damen Marine Services B.V. (DMS)"
+   ],
+   "value": 30000000,
+   "currency": "EUR",
+   "cpv": [
+    "34513200"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/371470-2026"
+  },
+  {
+   "id": "363487-2026",
+   "date": "2026-05-28",
+   "type": "can-standard",
+   "title": "Romania – Landscaping work for parks – Executia lucrarilor pentru obiectivul de investitii Reabilitare și revitalizare Parc Arini - Investiții în infrastructura verde, cod SMIS 320104",
+   "buyer": "Municipiul Sebes",
+   "country": "ROU",
+   "winners": [
+    "ELIS PAVAJE"
+   ],
+   "value": 6527763.51,
+   "currency": "RON",
+   "cpv": [
+    "45112711",
+    "34515000",
+    "34928400"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/363487-2026"
+  },
+  {
+   "id": "359412-2026",
+   "date": "2026-05-27",
+   "type": "can-standard",
+   "title": "Estonia – Ferry boats – Parvlaeva ostmine",
+   "buyer": "Riigilaevastik",
+   "country": "EST",
+   "winners": [
+    "CRIST S.A."
+   ],
+   "value": 49933000,
+   "currency": "EUR",
+   "cpv": [
+    "34512100",
+    "71300000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/359412-2026"
+  },
+  {
+   "id": "353329-2026",
+   "date": "2026-05-22",
+   "type": "can-standard",
+   "title": "Norway – Fire engines – Crew vehicle",
+   "buyer": "Sirdal kommune",
+   "country": "NOR",
+   "winners": [
+    "Egenes Brannteknikk AS"
+   ],
+   "value": 6000000,
+   "currency": "NOK",
+   "cpv": [
+    "34144213",
+    "34144210",
+    "34144212",
+    "34513650",
+    "34913700"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/353329-2026"
+  },
+  {
+   "id": "343571-2026",
+   "date": "2026-05-20",
+   "type": "can-standard",
+   "title": "Spain – Tanker ships – Acuerdo Marco para la Adquisición de cinco embarcaciones autopropulsadas para transporte y suministro de combustible para el Tren Naval de los Arsenales y Bases Navales de la Armada. Petroleras",
+   "buyer": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+   "country": "ESP",
+   "winners": [
+    "Navaleva S.l."
+   ],
+   "value": 48200000,
+   "currency": "EUR",
+   "cpv": [
+    "34512800"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/343571-2026"
+  },
+  {
+   "id": "329784-2026",
+   "date": "2026-05-13",
+   "type": "can-standard",
+   "title": "Sweden – Fishing, emergency and other special vessels – Construction and delivery of one new icebreaker",
+   "buyer": "Sjöfartsverket",
+   "country": "SWE",
+   "winners": [
+    "Hyundai Heavy Industries"
+   ],
+   "value": 366441439,
+   "currency": "USD",
+   "cpv": [
+    "34513000"
+   ],
+   "korean": true,
+   "url": "https://ted.europa.eu/en/notice/-/detail/329784-2026"
+  },
+  {
+   "id": "310050-2026",
+   "date": "2026-05-06",
+   "type": "can-modif",
+   "title": "Romania – Ships and boats – Achiziția de bărci semi-rigide - Rigid Hull Inflatable Boats",
+   "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
+   "country": "ROU",
+   "winners": [],
+   "value": 5996000,
+   "currency": "RON",
+   "cpv": [
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/310050-2026"
+  },
+  {
+   "id": "311443-2026",
+   "date": "2026-05-06",
+   "type": "can-standard",
+   "title": "Slovakia – Floating structures – 12 typizovaných prístavísk vo všetkých strediskách v okolí Domaše, domovské prístavisko pre výletnú loď a plávajúca promenáda",
+   "buyer": "Prešovský samosprávny kraj",
+   "country": "SVK",
+   "winners": [],
+   "value": 6346881.33,
+   "currency": "EUR",
+   "cpv": [
+    "34515000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/311443-2026"
+  },
+  {
+   "id": "297695-2026",
+   "date": "2026-04-30",
+   "type": "can-standard",
+   "title": "Norway – Fishing, emergency and other special vessels – Prequalification - Teaching vessel for Nord-Troms VGS (2nd publication).",
+   "buyer": "Troms fylkeskommune",
+   "country": "NOR",
+   "winners": [
+    "Selfa Arctic AS"
+   ],
+   "value": 50000000,
+   "currency": "NOK",
+   "cpv": [
+    "34513000",
+    "34513100",
+    "34520000",
+    "34521000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/297695-2026"
+  },
+  {
+   "id": "285850-2026",
+   "date": "2026-04-27",
+   "type": "can-standard",
+   "title": "Italy – Ships and similar vessels for the transport of persons or goods – COSTRUZIONE E FORNITURA DI N. 4 FORANEI IBRIDI SERIE H E N. 13 MOTOBATTELLI IBRIDI SERIE 120",
+   "buyer": "ACTV S.p.A.",
+   "country": "ITA",
+   "winners": [
+    "CNV SRL",
+    "GIACALONE SHIPYARD SRL"
+   ],
+   "value": 48616620,
+   "currency": "EUR",
+   "cpv": [
+    "34512000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/285850-2026"
+  },
+  {
+   "id": "283147-2026",
+   "date": "2026-04-24",
+   "type": "can-standard",
+   "title": "Romania – Telecommunications system – Sistem integrat de monitorizare a sturionilor sălbatici și prevenirea braconajului pe maxim 1500 km Dunăre, inclusiv execuția stațiilor de monitorizare DKMR – Rețea de monitorizare, comunicații și transmitere date (de ex. LoRa-NET) cu aplicațiile software personalizate pentru interconectarea parametrilor tehnici și de mediu",
+   "buyer": "INSTITUTUL NATIONAL DE CERCETARE-DEZVOLTARE PENTRU PROTECTIA MEDIULUI BUCURESTI",
+   "country": "ROU",
+   "winners": [
+    "INOVA INTERNATIONAL"
+   ],
+   "value": 16679403.54,
+   "currency": "RON",
+   "cpv": [
+    "32524000",
+    "32522000",
+    "34515000",
+    "44212225",
+    "45262600"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/283147-2026"
+  },
+  {
+   "id": "278595-2026",
+   "date": "2026-04-23",
+   "type": "can-standard",
+   "title": "Romania – Pollution-control vessels – Proiectarea și construcția a două nave specializate de intervenție pentru desfășurarea barajului antipoluant în acvatoriul portul Constanța (zonele Constanța, Midia și Mangalia)",
+   "buyer": "COMPANIA NATIONALA \"ADMINISTRATIA PORTURILOR MARITIME\" SA CONSTANTA",
+   "country": "ROU",
+   "winners": [],
+   "value": 10712716,
+   "currency": "RON",
+   "cpv": [
+    "34513600",
+    "79930000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/278595-2026"
+  },
+  {
+   "id": "275017-2026",
+   "date": "2026-04-22",
+   "type": "can-standard",
+   "title": "Austria – Ships and boats – Liefervertrag zur Lieferung von 6 Dienstbooten einschließlich Wartung und Reparatur für das Bundesministerium für Innovation, Mobilität und Infrastruktur",
+   "buyer": "Auftraggeberin ist die Republik Österreich (Bund), vertreten durch den Bundesminister für Innovation, Mobilität und Infrastruktur",
+   "country": "AUT",
+   "winners": [
+    "ÖSWAG Werft Linz GmbH"
+   ],
+   "value": 11269500,
+   "currency": "EUR",
+   "cpv": [
+    "34500000",
+    "50240000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/275017-2026"
+  },
+  {
+   "id": "223121-2026",
+   "date": "2026-04-01",
+   "type": "can-standard",
+   "title": "Sweden – Warships – Militarisering Arbetsfartyg",
+   "buyer": "FMV",
+   "country": "SWE",
+   "winners": [
+    "Hasslö Varv AB"
+   ],
+   "value": 400000000,
+   "currency": "SEK",
+   "cpv": [
+    "35510000",
+    "34500000",
+    "35513400"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/223121-2026"
+  },
+  {
+   "id": "208154-2026",
+   "date": "2026-03-26",
+   "type": "can-standard",
+   "title": "Croatia – Ships – Obalni ophodni brod (CPV)",
+   "buyer": "MINISTARSTVO UNUTARNJIH POSLOVA",
+   "country": "HRV",
+   "winners": [
+    "ISKRA brodogradilište 1 d.o.o."
+   ],
+   "value": 13990000,
+   "currency": "EUR",
+   "cpv": [
+    "34510000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/208154-2026"
+  },
+  {
+   "id": "210169-2026",
+   "date": "2026-03-26",
+   "type": "can-standard",
+   "title": "Denmark – Transport services (excl. Waste transport) – Udbud af kontrakt om levering af transportkapacitet til og fra Skagen havn, samt personoverførsel",
+   "buyer": "Søfartsstyrelsen",
+   "country": "DNK",
+   "winners": [
+    "Saga Shipping A/S"
+   ],
+   "value": 10000000,
+   "currency": "DKK",
+   "cpv": [
+    "60000000",
+    "34512000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/210169-2026"
+  },
+  {
+   "id": "197085-2026",
+   "date": "2026-03-23",
+   "type": "can-standard",
+   "title": "Hungary – Ships and similar vessels for the transport of persons or goods – Hajók és kapcsolódó eszközök beszerzése 2026",
+   "buyer": "Kovács Katalin Nemzeti Kajak-Kenu Akadémia Alapítvány",
+   "country": "HUN",
+   "winners": [
+    "ART-MONTAGE Kereskedelmi és Szolgáltató Korlátolt Felelőségű Társaság",
+    "Kajak.hu Kft",
+    "Kajner-Sport Korlátolt Felelősségű Társaság"
+   ],
+   "value": 82754685,
+   "currency": "HUF",
+   "cpv": [
+    "34512000",
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/197085-2026"
+  },
+  {
+   "id": "189164-2026",
+   "date": "2026-03-19",
+   "type": "can-standard",
+   "title": "Romania – Boats – AMBARCATIUNE PENTRU MASURATORI HIDROGRAFICE",
+   "buyer": "COMPANIA NATIONALA ADMINISTRATIA CANALELOR NAVIGABILE SA CONSTANTA",
+   "country": "ROU",
+   "winners": [
+    "ELECTROSCOICA MAR S.R.L.",
+    "NAVTRON"
+   ],
+   "value": 5958950,
+   "currency": "RON",
+   "cpv": [
+    "34520000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/189164-2026"
+  },
+  {
+   "id": "170137-2026",
+   "date": "2026-03-11",
+   "type": "can-standard",
+   "title": "Greece – Floating structures – ΑΝΑΒΑΘΜΙΣΗ ΚΑΙ ΕΚΣΥΓΧΡΟΝΙΣΜΟΣ ΤΟΥΡΙΣΤΙΚΟΥ ΚΑΤΑΦΥΓΙΟΥ ΠΟΡΟΥ",
+   "buyer": "ΔΗΜΟΤΙΚΟ ΛΙΜΕΝΙΚΟ ΤΑΜΕΙΟ ΠΟΡΟΥ",
+   "country": "GRC",
+   "winners": [
+    "NOVA INFORMATION AND COMMUNICATION TECHNOLOGIES ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ"
+   ],
+   "value": 5960000,
+   "currency": "EUR",
+   "cpv": [
+    "34515000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/170137-2026"
+  },
+  {
+   "id": "165873-2026",
+   "date": "2026-03-10",
+   "type": "can-standard",
+   "title": "Finland – Ships and boats – Keskeytysilmoitus: Avustusjäänmurtajan hankinta",
+   "buyer": "Väylävirasto",
+   "country": "FIN",
+   "winners": [],
+   "value": 370000000,
+   "currency": "EUR",
+   "cpv": [
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/165873-2026"
+  },
+  {
+   "id": "141969-2026",
+   "date": "2026-03-02",
+   "type": "can-standard",
+   "title": "Poland – Dredgers – Zakup pogłębiarki dla utrzymania torów podejściowych do Świnoujścia i toru Świnoujście – Szczecin.",
+   "buyer": "Dyrektor Urzędu Morskiego w Szczecinie",
+   "country": "POL",
+   "winners": [
+    "PARTNER STOCZNIA Sp. z o.o"
+   ],
+   "value": 227000000,
+   "currency": "PLN",
+   "cpv": [
+    "34513250"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/141969-2026"
+  },
+  {
+   "id": "135134-2026",
+   "date": "2026-02-26",
+   "type": "can-standard",
+   "title": "Belgium – Ferry boats – Ontwerpen en bouwen van één elektrisch veer voor de Schelde",
+   "buyer": "Vlaamse Overheid",
+   "country": "BEL",
+   "winners": [
+    "Baltic Workboats as"
+   ],
+   "value": 7339147,
+   "currency": "EUR",
+   "cpv": [
+    "34512100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/135134-2026"
+  },
+  {
+   "id": "131652-2026",
+   "date": "2026-02-25",
+   "type": "can-standard",
+   "title": "Italy – Ships and similar vessels for the transport of persons or goods – Gara telematica a procedura ristretta indetta ai sensi dellart.156 del D.Lgs 36/2023 per il completamento della costruzione di n.2 navi da 250 passeggeri destinate alla Navigazione Lago di Como e alla Navigazione Lago Maggiore",
+   "buyer": "Direzione Generale",
+   "country": "ITA",
+   "winners": [
+    "RM SRL UNIPERSONALE"
+   ],
+   "value": 10429900,
+   "currency": "EUR",
+   "cpv": [
+    "34512000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/131652-2026"
+  },
+  {
+   "id": "132317-2026",
+   "date": "2026-02-25",
+   "type": "can-standard",
+   "title": "Spain – Rescue vessels – Suministro de dos (2) patrulleras todo tiempo para el Servicio Marítimo de la Guardia Civil.",
+   "buyer": "Jefatura de Asuntos Económicos de la Guardia Civil",
+   "country": "ESP",
+   "winners": [
+    "RODMAN POLYSHIPS S.A.U."
+   ],
+   "value": 5594268,
+   "currency": "EUR",
+   "cpv": [
+    "34513700",
+    "34521100",
+    "34521200",
+    "34521300"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/132317-2026"
+  },
+  {
+   "id": "114566-2026",
+   "date": "2026-02-18",
+   "type": "can-standard",
+   "title": "Sweden – Repair, maintenance and associated services related to aircraft, railways, roads and marine equipment – Varvsöversyn på fartyget Scandica",
+   "buyer": "Sjöfartsverket",
+   "country": "SWE",
+   "winners": [
+    "falkvarv ab"
+   ],
+   "value": 10716139,
+   "currency": "SEK",
+   "cpv": [
+    "50200000",
+    "34500000",
+    "50000000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/114566-2026"
+  },
+  {
+   "id": "115724-2026",
+   "date": "2026-02-18",
+   "type": "can-standard",
+   "title": "Greece – Floating structures – «ΑΝΑΒΑΘΜΙΣΗ ΤΟΥΡΙΣΤΙΚΟΥ ΛΙΜΕΝΑ / PATRADISE MEGA YACHT MARINA»",
+   "buyer": "Οργανισμός Λιμένος Πατρών Α.Ε.",
+   "country": "GRC",
+   "winners": [],
+   "value": 9989260,
+   "currency": "EUR",
+   "cpv": [
+    "34515000",
+    "32420000",
+    "45311000",
+    "30210000",
+    "64200000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/115724-2026"
+  },
+  {
+   "id": "104870-2026",
+   "date": "2026-02-13",
+   "type": "can-standard",
+   "title": "Romania – Buoy maintenance services – Întreținere, reparații și furnizare piese de schimb la sistemul de semnalizare maritimă",
+   "buyer": "COMPANIA NATIONALA \"ADMINISTRATIA PORTURILOR MARITIME\" SA CONSTANTA",
+   "country": "ROU",
+   "winners": [
+    "UTILNAVOREP",
+    "UTILNAVOREP SERVICE"
+   ],
+   "value": 12530000,
+   "currency": "RON",
+   "cpv": [
+    "50246200",
+    "31430000",
+    "31518000",
+    "34515100",
+    "34994000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/104870-2026"
+  },
+  {
+   "id": "95568-2026",
+   "date": "2026-02-10",
+   "type": "can-standard",
+   "title": "Sweden – Tug boats – Design of an ice breaking ASD harbour tug with ice class",
+   "buyer": "Skellefteå kommun",
+   "country": "SWE",
+   "winners": [
+    "Robert Allan Ltd."
+   ],
+   "value": 5000000,
+   "currency": "SEK",
+   "cpv": [
+    "34513200"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/95568-2026"
+  },
+  {
+   "id": "93111-2026",
+   "date": "2026-02-09",
+   "type": "can-modif",
+   "title": "Greece – Marine patrol vessels – Προμήθεια πλωτών επιχειρησιακών μέσων με δικαίωμα προαίρεσης (option), προς κάλυψη των αναγκών τού Λ.Σ. - Ελ. Ακτ. και των πλοίων ανοικτής θαλάσσης 050-060-070-080 τού Υ.ΝΑ.Ν.Π..",
+   "buyer": "Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής - Γενική Διεύθυνση Οικονομικών Υπηρεσιών - Διεύθυνση Προμηθειών και Εποπτείας Αποθηκών",
+   "country": "GRC",
+   "winners": [],
+   "value": 9800000,
+   "currency": "EUR",
+   "cpv": [
+    "34511100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/93111-2026"
+  },
+  {
+   "id": "66529-2026",
+   "date": "2026-01-29",
+   "type": "can-standard",
+   "title": "Slovakia – Floating structures – 12 typizovaných prístavísk vo všetkých strediskách v okolí Domaše, domovské prístavisko pre výletnú loď a plávajúca promenáda",
+   "buyer": "Prešovský samosprávny kraj",
+   "country": "SVK",
+   "winners": [],
+   "value": 6346881.33,
+   "currency": "EUR",
+   "cpv": [
+    "34515000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/66529-2026"
+  },
+  {
+   "id": "53242-2026",
+   "date": "2026-01-23",
+   "type": "can-standard",
+   "title": "Sweden – Boats – Workboat - Invitation to participate in procurement",
+   "buyer": "Swedish Defence Research Agency",
+   "country": "SWE",
+   "winners": [],
+   "value": 10000000,
+   "currency": "SEK",
+   "cpv": [
+    "34520000",
+    "34521000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/53242-2026"
+  },
+  {
+   "id": "43356-2026",
+   "date": "2026-01-21",
+   "type": "can-standard",
+   "title": "Romania – Reservoirs – Acord-cadru de furnizare a produsului „Machetă rezervor”",
+   "buyer": "Inspectoratul General pentru Situatii de Urgenta",
+   "country": "ROU",
+   "winners": [
+    "QWERTY DEVELOPMENT MACADA-M"
+   ],
+   "value": 13000000,
+   "currency": "RON",
+   "cpv": [
+    "44611600",
+    "34514700"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/43356-2026"
+  },
+  {
+   "id": "43488-2026",
+   "date": "2026-01-21",
+   "type": "can-standard",
+   "title": "France – Car carriers – Acquisition de systèmes de franchissement léger lourd (SYFRALL), soutien et Prestations associées",
+   "buyer": "Direction Générale de l'Armement / DOMN / Service des Achats d'Armement",
+   "country": "FRA",
+   "winners": [
+    "CNIM Systèmes Industriels. Cotraitants: CEFA et SOFRAME",
+    "CEFA",
+    "SOFRAME"
+   ],
+   "value": 697254995.16,
+   "currency": "EUR",
+   "cpv": [
+    "34512900",
+    "35400000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/43488-2026"
+  },
+  {
+   "id": "43780-2026",
+   "date": "2026-01-21",
+   "type": "can-standard",
+   "title": "Netherlands – Buoy maintenance services – Meetboeien DEM inclusief Beheer en Onderhoud",
+   "buyer": "Rijkswaterstaat Centrale Informatievoorziening",
+   "country": "NLD",
+   "winners": [
+    "Adasa Sistemas"
+   ],
+   "value": 10836361,
+   "currency": "EUR",
+   "cpv": [
+    "50246200",
+    "34515000",
+    "38290000",
+    "38300000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/43780-2026"
+  },
+  {
+   "id": "45916-2026",
+   "date": "2026-01-21",
+   "type": "can-standard",
+   "title": "Norway – Transport equipment and auxiliary products to transportation – Procurement of a farming vessel for Måløy sixth form college.",
+   "buyer": "Vestland fylkeskommune",
+   "country": "NOR",
+   "winners": [],
+   "value": 13000000,
+   "currency": "NOK",
+   "cpv": [
+    "34000000",
+    "34500000",
+    "34520000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/45916-2026"
+  },
+  {
+   "id": "41207-2026",
+   "date": "2026-01-20",
+   "type": "can-standard",
+   "title": "Spain – Rescue vessels – Suministro de cuatro embarcaciones de intervención rápida tipo salvamar (2 lotes).",
+   "buyer": "Presidencia de la Sociedad de Salvamento y Seguridad Marítima",
+   "country": "ESP",
+   "winners": [
+    "AUXILIAR NAVAL DEL PRINCIPADO, S.A."
+   ],
+   "value": 11360000,
+   "currency": "EUR",
+   "cpv": [
+    "34513700"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/41207-2026"
+  },
+  {
+   "id": "37377-2026",
+   "date": "2026-01-19",
+   "type": "can-standard",
+   "title": "Finland – Construction structures and materials; auxiliary products to construction (except electric apparatus) – Satamatarvikkeiden ja satamaimulaitteiden hankinta 2025",
+   "buyer": "Espoon kaupunki",
+   "country": "FIN",
+   "winners": [
+    "Axxa-Tech Oy",
+    "Marinetek Finland Oy",
+    "Aureskosken Jalostetehdas Oy"
+   ],
+   "value": 6560000,
+   "currency": "EUR",
+   "cpv": [
+    "44000000",
+    "31700000",
+    "34515100",
+    "44100000",
+    "44114000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/37377-2026"
+  },
+  {
+   "id": "30866-2026",
+   "date": "2026-01-16",
+   "type": "can-standard",
+   "title": "Romania – Boats – Furnizarea de ambarcațiuni multiplatformă, tip RHIB, pentru 12 persoane",
+   "buyer": "Unitatea Militara 02655",
+   "country": "ROU",
+   "winners": [
+    "ELECTROSCOICA MAR S.R.L.",
+    "BLUE LINE"
+   ],
+   "value": 114400000,
+   "currency": "RON",
+   "cpv": [
+    "34520000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/30866-2026"
+  },
+  {
+   "id": "33660-2026",
+   "date": "2026-01-16",
+   "type": "can-standard",
+   "title": "Romania – Boats – Achiziţia/furnizarea de echipamente pentru proiectul de investiţii „DANUBIUS-RO\". Ambarcațiuni specializate pentru Supersite",
+   "buyer": "INSTITUTUL NATIONAL DE CERCETARE-DEZVOLTARE PENTRU GEOLOGIE SI GEOECOLOGIE MARINA GEOECOMAR",
+   "country": "ROU",
+   "winners": [
+    "BLUE LINE SRL",
+    "S.C. ELECTROSCOICA MAR S.R.L. S.R.L."
+   ],
+   "value": 5400000,
+   "currency": "RON",
+   "cpv": [
+    "34520000",
+    "34500000",
+    "34510000",
+    "34521000",
+    "34522300"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/33660-2026"
+  },
+  {
+   "id": "33682-2026",
+   "date": "2026-01-16",
+   "type": "can-standard",
+   "title": "France – Specialised boats – FOURNITURE D'UN NAVIRE DE NIVELAGE MECANIQUE ET PAR INJECTION D'EAU",
+   "buyer": "GRAND PORT FLUVIO-MARITIME DE L'AXE SEINE - DIRECTION TERRITORIALE DU HAVRE",
+   "country": "FRA",
+   "winners": [
+    "Neptune Construction B.V."
+   ],
+   "value": 12275000,
+   "currency": "EUR",
+   "cpv": [
+    "34521000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/33682-2026"
+  },
+  {
+   "id": "6048-2026",
+   "date": "2026-01-07",
+   "type": "can-standard",
+   "title": "Portugal – Oil spillage control services – Stand-by Oil Spill Recovery Vessel(s)",
+   "buyer": "European Maritime Safety Agency",
+   "country": "PRT",
+   "winners": [],
+   "value": 34424750,
+   "currency": "EUR",
+   "cpv": [
+    "90741200",
+    "34513600",
+    "63725200"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/6048-2026"
+  },
+  {
+   "id": "6113-2026",
+   "date": "2026-01-07",
+   "type": "can-standard",
+   "title": "Portugal – Oil spillage control services – Stand-by Oil Spill Recovery Vessel(s)",
+   "buyer": "European Maritime Safety Agency",
+   "country": "PRT",
+   "winners": [],
+   "value": 34424750,
+   "currency": "EUR",
+   "cpv": [
+    "90741200",
+    "34513600",
+    "63725200"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/6113-2026"
+  },
+  {
+   "id": "7210-2026",
+   "date": "2026-01-07",
+   "type": "can-standard",
+   "title": "Portugal – Oil spillage control services – Stand-by Oil Spill Recovery Vessel(s)",
+   "buyer": "European Maritime Safety Agency",
+   "country": "PRT",
+   "winners": [
+    "SEAOWL SASU",
+    "PENINSULA PETROLEUM SL"
+   ],
+   "value": 17256104.76,
+   "currency": "EUR",
+   "cpv": [
+    "90741200",
+    "34513600",
+    "63725200"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/7210-2026"
+  },
+  {
+   "id": "3672-2026",
+   "date": "2026-01-06",
+   "type": "can-standard",
+   "title": "Romania – Ships and boats – Achiziția de bărci semi-rigide - Rigid Hull Inflatable Boats",
+   "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
+   "country": "ROU",
+   "winners": [
+    "MARCELLI DI MARCELLI ALESSANDRO",
+    "STEMAR COMPOSITE TECHNOLOGY"
+   ],
+   "value": 5996000,
+   "currency": "RON",
+   "cpv": [
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/3672-2026"
+  },
+  {
+   "id": "4666-2026",
+   "date": "2026-01-06",
+   "type": "can-standard",
+   "title": "France – Marine patrol vessels – Acquisition de vedettes garde-côtes (VGC) pour la Direction générale des douanes et des droits indirects (DGDDI)",
+   "buyer": "DGDDI Bureau Achats",
+   "country": "FRA",
+   "winners": [
+    "CHANTIER NAVAL COUACH (CNC)"
+   ],
+   "value": 17864747.15,
+   "currency": "EUR",
+   "cpv": [
+    "34511100",
+    "34510000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/4666-2026"
+  },
+  {
+   "id": "869187-2025",
+   "date": "2025-12-31",
+   "type": "can-standard",
+   "title": "Romania – Floating or submersible drilling or production platforms – PLATFORMĂ PLUTITOARE PENTRU SCAFANDRI",
+   "buyer": "Ministerul Apararii Nationale - U.M. 02145 Constanta",
+   "country": "ROU",
+   "winners": [
+    "Dobre&Fiii",
+    "MARINE TECHNOLOGIES"
+   ],
+   "value": 24800000,
+   "currency": "RON",
+   "cpv": [
+    "34514000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/869187-2025"
+  },
+  {
+   "id": "867398-2025",
+   "date": "2025-12-30",
+   "type": "can-social",
+   "title": "Bulgaria – Boats – \"Доставка и гаранционно обслужване на гранично-полицейски патрулен кораб\"",
+   "buyer": "Главна дирекция \"Гранична полиция\" /ГДГП/ към Министерство на вътрешните работи /МВР/",
+   "country": "BGR",
+   "winners": [],
+   "value": 32596666.67,
+   "currency": "BGN",
+   "cpv": [
+    "34520000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/867398-2025"
+  },
+  {
+   "id": "854156-2025",
+   "date": "2025-12-22",
+   "type": "can-standard",
+   "title": "Sweden – Repair, maintenance and associated services related to aircraft, railways, roads and marine equipment – Varvsöversyn fartyget Fyrbjörn",
+   "buyer": "Sjöfartsverket",
+   "country": "SWE",
+   "winners": [
+    "Stockholms Reparationsvarv"
+   ],
+   "value": 6298358,
+   "currency": "SEK",
+   "cpv": [
+    "50200000",
+    "34500000",
+    "50000000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/854156-2025"
+  },
+  {
+   "id": "846909-2025",
+   "date": "2025-12-19",
+   "type": "can-standard",
+   "title": "Netherlands – Ships – “het huren van een schip met platform voor helikopter kwalificatie”",
+   "buyer": "Ministerie van Defensie",
+   "country": "NLD",
+   "winners": [
+    "SEAOWL"
+   ],
+   "value": 140000000,
+   "currency": "EUR",
+   "cpv": [
+    "34510000",
+    "60651100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/846909-2025"
+  },
+  {
+   "id": "846962-2025",
+   "date": "2025-12-19",
+   "type": "can-standard",
+   "title": "Romania – Ships and boats – Achiziția de bărci semi-rigide - Rigid Hull Inflatable Boats",
+   "buyer": "INSPECTORATUL GENERAL AL POLITIEI DE FRONTIERA",
+   "country": "ROU",
+   "winners": [
+    "MARCELLI DI MARCELLI ALESSANDRO",
+    "STEMAR COMPOSITE TECHNOLOGY"
+   ],
+   "value": 5996000,
+   "currency": "RON",
+   "cpv": [
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/846962-2025"
+  },
+  {
+   "id": "848491-2025",
+   "date": "2025-12-19",
+   "type": "can-standard",
+   "title": "Norway – Specialised boats – Procurement of a fire and rescuing vessel",
+   "buyer": "Oslo kommune v/ Utviklings- og kompetanseetaten",
+   "country": "NOR",
+   "winners": [
+    "GOT Marine as"
+   ],
+   "value": 80000000,
+   "currency": "NOK",
+   "cpv": [
+    "34521000",
+    "34500000",
+    "34513000",
+    "34520000",
+    "34521100"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/848491-2025"
+  },
+  {
+   "id": "842435-2025",
+   "date": "2025-12-18",
+   "type": "can-standard",
+   "title": "Finland – Ships – Procurement of three hovercraft",
+   "buyer": "Finnish Border Guard",
+   "country": "FIN",
+   "winners": [
+    "Griffon Marine Limited"
+   ],
+   "value": 9135600,
+   "currency": "EUR",
+   "cpv": [
+    "34510000",
+    "34000000",
+    "34500000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/842435-2025"
+  }
+ ],
+ "rule": "낙찰 공고 중 5,000,000 이상 또는 한국 기업 낙찰",
+ "updated": "2026-12-16"
+}

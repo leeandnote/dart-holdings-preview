@@ -1,0 +1,1105 @@
+{
+ "sponsor": "Halozyme",
+ "kr": "할로자임(알테오젠 경쟁)",
+ "updated": "2026-12-16",
+ "studies": [
+  {
+   "nct": "NCT06689085",
+   "title": "52 Week Study + 24-Month Long-Term Extension of Safety, PK, & Efficacy of XYOSTED® for Testosterone Replacement in Male Adolescents With Hypogonadism",
+   "status": "RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 100,
+   "start": "2025-03-07",
+   "primaryCompletion": "2028-03",
+   "completion": "2030-03",
+   "lastUpdate": "2026-11-06",
+   "conditions": [
+    "Hypogonadism, Male"
+   ],
+   "interventions": [
+    "Testosterone enanthate"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02921022",
+   "title": "Study Of Gemcitabine, Nab-paclitaxel, PEGPH20 and Rivaroxaban for Advanced Pancreatic Adenocarcinoma",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "enrollment": 110,
+   "start": "2016-10",
+   "primaryCompletion": "2027-10",
+   "completion": "2027-10",
+   "lastUpdate": "2026-11-04",
+   "conditions": [
+    "Pancreatic Cancer",
+    "Advanced Pancreatic Ductal Adenocarcinoma"
+   ],
+   "interventions": [
+    "Gemcitabine",
+    "Nab-paclitaxel",
+    "PEGPH20"
+   ],
+   "lead": "Memorial Sloan Kettering Cancer Center",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT05625399",
+   "title": "A Study of Subcutaneous Nivolumab + Relatlimab Fixed-dose Combination (FDC) in Previously Untreated Metastatic or Unresectable Melanoma",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 579,
+   "start": "2023-03-06",
+   "primaryCompletion": "2025-08-04",
+   "completion": "2027-11-18",
+   "lastUpdate": "2026-08-26",
+   "conditions": [
+    "Melanoma"
+   ],
+   "interventions": [
+    "Nivolumab + Relatlimab",
+    "rHuPH20"
+   ],
+   "lead": "Bristol-Myers Squibb",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03281369",
+   "title": "A Study of Multiple Immunotherapy-Based Treatment Combinations in Patients With Locally Advanced Unresectable or Metastatic Gastric or Gastroesophageal Junction Cancer (G/GEJ) or Esophageal Cancer (Morpheus-Gastric and Esophageal Cancer)",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 219,
+   "start": "2017-10-13",
+   "primaryCompletion": "2025-10-09",
+   "completion": "2025-10-09",
+   "lastUpdate": "2026-08-03",
+   "conditions": [
+    "Gastric Adenocarcinoma or Gastroesophageal Junction Adenocarcinoma or Esophageal Carcinoma"
+   ],
+   "interventions": [
+    "5-Fluorouracil (5-FU)",
+    "Leucovorin",
+    "Oxaliplatin",
+    "Atezolizumab",
+    "Cobimetinib"
+   ],
+   "lead": "Hoffmann-La Roche",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT01959139",
+   "title": "S1313, PEGPH20 in Treating Patients With Newly Diagnosed Metastatic Pancreatic Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 126,
+   "start": "2014-01-23",
+   "primaryCompletion": "2019-04",
+   "completion": "2023-11-09",
+   "lastUpdate": "2024-02-09",
+   "conditions": [
+    "Metastatic Pancreatic Adenocarcinoma"
+   ],
+   "interventions": [
+    "PEGPH20",
+    "Oxaliplatin",
+    "Leucovorin",
+    "Irinotecan",
+    "5-fluorouracil"
+   ],
+   "lead": "SWOG Cancer Research Network",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT00928447",
+   "title": "Study of the Intradermal Injection of rHuPH20 or Placebo in Participants With Nickel Allergic Contact Dermatitis",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 22,
+   "start": "2009-06-23",
+   "primaryCompletion": "2009-09-13",
+   "completion": "2009-09-13",
+   "lastUpdate": "2021-12-17",
+   "conditions": [
+    "Dermatitis, Allergic Contact"
+   ],
+   "interventions": [
+    "rHuPH20",
+    "Placebo"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00318643",
+   "title": "Safety Study of Recombinant Human Hyaluronidase (Chemophase) in Combination With Mitomycin in Participants With Superficial Bladder Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 27,
+   "start": "2006-03-30",
+   "primaryCompletion": "2009-08-11",
+   "completion": "2009-08-11",
+   "lastUpdate": "2021-10-29",
+   "conditions": [
+    "Bladder Cancer"
+   ],
+   "interventions": [
+    "Mitomycin C",
+    "Chemophase"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01426763",
+   "title": "A Study to Evaluate the Safety and Pharmacology of Subcutaneous Administration of CINRYZE With Recombinant Human Hyaluronidase",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 12,
+   "start": "2011-09-12",
+   "primaryCompletion": "2011-11-28",
+   "completion": "2011-11-28",
+   "lastUpdate": "2021-07-19",
+   "conditions": [
+    "Hereditary Angioedema"
+   ],
+   "interventions": [
+    "CINRYZE with rHuPH20"
+   ],
+   "lead": "Shire",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03979066",
+   "title": "Study Evaluating NEOadjuvant Immunotherapy in Resectable PANCreatic Ductal Adenocarcinoma",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 1,
+   "start": "2019-11-01",
+   "primaryCompletion": "2019-11-03",
+   "completion": "2019-11-03",
+   "lastUpdate": "2020-12-23",
+   "conditions": [
+    "Pancreatic Ductal Adenocarcinoma"
+   ],
+   "interventions": [
+    "Atezolizumab",
+    "PEGPH20"
+   ],
+   "lead": "Gulam Manji",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT01839487",
+   "title": "PEGPH20 Plus Nab-Paclitaxel Plus Gemcitabine Compared With Nab-Paclitaxel Plus Gemcitabine in Participants With Stage IV Untreated Pancreatic Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 279,
+   "start": "2013-05-14",
+   "primaryCompletion": "2018-05-01",
+   "completion": "2018-09-26",
+   "lastUpdate": "2020-07-20",
+   "conditions": [
+    "Metastatic Pancreatic Cancer"
+   ],
+   "interventions": [
+    "PEGPH20",
+    "Nab-paclitaxel",
+    "Gemcitabine",
+    "Dexamethasone",
+    "Enoxaparin"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02715804",
+   "title": "A Study of PEGylated Recombinant Human Hyaluronidase in Combination With Nab-Paclitaxel Plus Gemcitabine Compared With Placebo Plus Nab-Paclitaxel and Gemcitabine in Participants With Hyaluronan-High Stage IV Previously Untreated Pancreatic Ductal Adenocarcinoma",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 492,
+   "start": "2016-03-14",
+   "primaryCompletion": "2019-11-04",
+   "completion": "2019-11-04",
+   "lastUpdate": "2020-07-14",
+   "conditions": [
+    "Pancreatic Ductal Carcinoma"
+   ],
+   "interventions": [
+    "Biological: PEGylated Recombinant Human Hyaluronidase (PEGPH20)",
+    "Placebo",
+    "nab-Paclitaxel",
+    "Gemcitabine"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02753595",
+   "title": "Study of Eribulin Mesylate in Combination With PEGylated Recombinant Human Hyaluronidase (PEGPH20) Versus Eribulin Mesylate Alone in Subjects With Human Epidermal Growth Factor Receptor 2 (HER2)-Negative, High-Hyaluronan (HA) Metastatic Breast Cancer (MBC)",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 25,
+   "start": "2016-07-13",
+   "primaryCompletion": "2019-08-16",
+   "completion": "2019-08-16",
+   "lastUpdate": "2020-07-13",
+   "conditions": [
+    "Metastatic Breast Cancer"
+   ],
+   "interventions": [
+    "Eribulin mesylate",
+    "Eribulin mesylate",
+    "Eribulin mesylate",
+    "Biologic: PEGylated recombinant human hyaluronidase (PEGPH20)",
+    "Biologic: PEGylated recombinant human hyaluronidase"
+   ],
+   "lead": "Eisai Inc.",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03267940",
+   "title": "Study of PEGPH20 With Cisplatin (CIS) and Gemcitabine (GEM); PEGPH20 With Atezolizumab (ATEZO), CIS, and GEM; and CIS and GEM Alone in Participants With Previously Untreated, Unresectable, Locally Advanced, or Metastatic Intrahepatic and Extrahepatic Cholangiocarcinoma and Gallbladder Adenocarcinoma",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 85,
+   "start": "2017-10-02",
+   "primaryCompletion": "2019-11-11",
+   "completion": "2019-11-11",
+   "lastUpdate": "2020-02-07",
+   "conditions": [
+    "Cholangiocarcinoma Non-resectable",
+    "Cholangiocarcinoma, Intrahepatic",
+    "Cholangiocarcinoma, Extrahepatic",
+    "Gallbladder Adenocarcinoma"
+   ],
+   "interventions": [
+    "PEGPH20",
+    "CIS",
+    "GEM",
+    "Atezolizumab"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02563548",
+   "title": "A Study of PEGylated Recombinant Human Hyaluronidase (PEGPH20) With Pembrolizumab in Participants With Selected Hyaluronan High Solid Tumors",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 56,
+   "start": "2015-10-22",
+   "primaryCompletion": "2019-03-26",
+   "completion": "2019-03-26",
+   "lastUpdate": "2020-02-07",
+   "conditions": [
+    "NSCLC",
+    "Gastric Cancer"
+   ],
+   "interventions": [
+    "PEGPH20",
+    "Pembrolizumab"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT04134468",
+   "title": "MRI Effects of Pegvorhyaluronidase Alfa (PEGPH20) in Pancreatic Ductal Adenocarcinoma",
+   "status": "WITHDRAWN",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 0,
+   "start": "2020-01",
+   "primaryCompletion": "2021-02-11",
+   "completion": "2022-11-11",
+   "lastUpdate": "2020-01-31",
+   "conditions": [
+    "Pancreatic Ductal Adenocarcinoma"
+   ],
+   "interventions": [
+    "Pegvorhyaluronidase alfa",
+    "Abraxane",
+    "Gemcitabine"
+   ],
+   "lead": "Abramson Cancer Center at Penn Medicine",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT03634332",
+   "title": "Second-line Study of PEGPH20 and Pembro for HA High Metastatic PDAC",
+   "status": "UNKNOWN",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 35,
+   "start": "2019-05-01",
+   "primaryCompletion": "2020-10",
+   "completion": "2021-01",
+   "lastUpdate": "2019-05-07",
+   "conditions": [
+    "Pancreatic Ductal Adenocarcinoma",
+    "Pancreatic Cancer",
+    "Pancreatic Neoplasms"
+   ],
+   "interventions": [
+    "PEGPH20",
+    "Pembrolizumab"
+   ],
+   "lead": "Pancreatic Cancer Research Team",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT01194245",
+   "title": "Safety/Efficacy Study of Subcutaneously Injected Prandial Insulins Compared to Insulin Lispro Alone in Participants With Type 1 Diabetes Mellitus",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 135,
+   "start": "2010-08",
+   "primaryCompletion": "2011-08",
+   "completion": "2011-08",
+   "lastUpdate": "2019-02-26",
+   "conditions": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "interventions": [
+    "Insulin lispro",
+    "recombinant human hyaluronidase PH20",
+    "Insulin aspart",
+    "Insulin glulisine",
+    "Insulin glargine"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01526733",
+   "title": "Randomized, Double Blind, 2 Way Crossover Study of CSII With, Versus Without, Pretreatment With Human Hyaluronidase",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 25,
+   "start": "2011-12",
+   "primaryCompletion": "2012-08",
+   "completion": "2013-09",
+   "lastUpdate": "2019-02-26",
+   "conditions": [
+    "Type 1 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Sham Injection",
+    "Recombinant human hyaluronidase PH20",
+    "Insulin aspart",
+    "Insulin lispro"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00705536",
+   "title": "Pharmacokinetic (PK), Pharmacodynamic (PD), and Safety Study of Subcutaneously Administered Humalog® With and Without Recombinant Human Hyaluronidase (rHuPH20)and Humulin-R® With and Without rHuPH20",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 26,
+   "start": "2007-12",
+   "primaryCompletion": "2008-02",
+   "completion": "2008-02",
+   "lastUpdate": "2019-02-26",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Humalog",
+    "Humulin-R",
+    "Recombinant human hyaluronidase PH20 (rHuPH20)"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00774800",
+   "title": "Phase II Pharmacokinetics Study of Humalog and Humulin-R With and Without rHuPH20 in Type 1 Diabetes Mellitus",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 22,
+   "start": "2008-10",
+   "primaryCompletion": "2009-03",
+   "completion": "2009-03",
+   "lastUpdate": "2019-02-26",
+   "conditions": [
+    "Type 1 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Humalog",
+    "Humulin-R",
+    "Recombinant human hyaluronidase PH20 (rHuPH20)",
+    "Liquid meal"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT02346370",
+   "title": "A Phase 1b Study of PEGylated Recombinant Human Hyaluronidase (PEGPH20) Combined With Docetaxel in Subjects With Recurrent Previously Treated Locally Advanced or Metastatic NSCLC",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 16,
+   "start": "2015-02-10",
+   "primaryCompletion": "2016-08-09",
+   "completion": "2016-11-14",
+   "lastUpdate": "2019-02-08",
+   "conditions": [
+    "Non-small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "PEGylated recombinant human hyaluronidase PH20",
+    "Docetaxel"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT03662334",
+   "title": "A Study of Continuous Subcutaneous Insulin Infusion (CSII) Pump Function in Subjects With Type 1 Diabetes With Recombinant Human Hyaluronidase (rHuPH20)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 14,
+   "start": "2013-10-03",
+   "primaryCompletion": "2014-02-27",
+   "completion": "2014-02-27",
+   "lastUpdate": "2019-02-01",
+   "conditions": [
+    "Type 1 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Rapid Acting insulin with pre-treatment of rHuPH20",
+    "Sham injection"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01453153",
+   "title": "Study of Gemcitabine + PEGPH20 vs Gemcitabine Alone in Stage IV Previously Untreated Pancreatic Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "enrollment": 28,
+   "start": "2011-09",
+   "primaryCompletion": "2014-02",
+   "completion": "2015-05",
+   "lastUpdate": "2018-11-30",
+   "conditions": [
+    "Stage IV Pancreatic Cancer"
+   ],
+   "interventions": [
+    "Gemcitabine",
+    "PEGPH20",
+    "Placebo"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01848990",
+   "title": "CONSISTENT 1: Metabolic and Safety Outcomes of Hylenex Recombinant (Hyaluronidase Human Injection) Preadministered at CSII Infusion Site in Participants With Type 1 Diabetes Mellitus (T1DM)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 456,
+   "start": "2013-03",
+   "primaryCompletion": "2014-02",
+   "completion": "2014-09",
+   "lastUpdate": "2018-11-07",
+   "conditions": [
+    "Type 1 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Commercial Hylenex® recombinant (hyaluronidase human injection)",
+    "Precommercial Hylenex recombinant (hyaluronidase human injection)",
+    "Insulin lispro",
+    "Insulin aspart",
+    "Insulin glulisine"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00773175",
+   "title": "Subcutaneous Rehydration Compared to Intravenous Rehydration",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 148,
+   "start": "2008-10",
+   "primaryCompletion": "2009-11",
+   "completion": "2009-12",
+   "lastUpdate": "2018-11-07",
+   "conditions": [
+    "Dehydration"
+   ],
+   "interventions": [
+    "recombinant human hyaluronidase"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00656370",
+   "title": "Study of Subcutaneous Hydration Enabled by Human Recombinant Hyaluronidase (Hylenex)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 15,
+   "start": "2007-12",
+   "primaryCompletion": "2008-01-30",
+   "completion": "2008-01-30",
+   "lastUpdate": "2018-10-17",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "recombinant human hyaluronidase"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00803972",
+   "title": "Dose-Ranging, Pharmacokinetic (PK), Glucodynamic (GD), Safety and Tolerability Study of Subcutaneously (SC) Administered Humulin R and Humalog With or Without rHuPH20",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 42,
+   "start": "2008-11",
+   "primaryCompletion": "2009-08-28",
+   "completion": "2009-08-28",
+   "lastUpdate": "2018-08-15",
+   "conditions": [
+    "Healthy Volunteers"
+   ],
+   "interventions": [
+    "rHuPH20",
+    "Insulin Human Injection",
+    "Insulin Lispro Injection"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00807963",
+   "title": "Pharmacokinetic, Safety and Tolerability Study of SC Administered Bisphosphonate With rHuPH20 vs Bisphosphonate Alone",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 31,
+   "start": "2008-12",
+   "primaryCompletion": "2009-09-21",
+   "completion": "2009-09-21",
+   "lastUpdate": "2018-08-15",
+   "conditions": [
+    "Risk Factors for or a Diagnosis of Osteoporosis"
+   ],
+   "interventions": [
+    "rHuPH20",
+    "zoledronic acid"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01120431",
+   "title": "Efficacy and Time and Resources for Hylenex-facilitated SC Rehydration Versus ORT for Dehydrated Children in the Emergency Department (ED)",
+   "status": "WITHDRAWN",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 0,
+   "start": "2010-05",
+   "primaryCompletion": "2010-05",
+   "completion": "2010-05",
+   "lastUpdate": "2017-05-08",
+   "conditions": [
+    "Dehydration"
+   ],
+   "interventions": [
+    "Oral rehydration fluid",
+    "Isotonic hydration fluid and recombinant human hyaluronidase"
+   ],
+   "lead": "Baxter Healthcare Corporation",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT02667223",
+   "title": "Pharmacokinetic and Pharmacodynamic Study of Bococizumab Alone and When Combined With Recombinant Human Hyaluronidase",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 60,
+   "start": "2016-02",
+   "primaryCompletion": "2016-07",
+   "completion": "2016-07",
+   "lastUpdate": "2016-10-21",
+   "conditions": [
+    "Healthy",
+    "Hypercholesterolemia"
+   ],
+   "interventions": [
+    "Cohort 1: bococizumab 150 mg + rHuPH20",
+    "Cohort 2: bococizumab 300 mg",
+    "Cohort 3: bococizumab 300 mg + rHuPH20",
+    "Cohort 5: bococizumab 450 mg + rHuPH20",
+    "Cohort 4: bococizumab 300 mg + rHuPH20"
+   ],
+   "lead": "Pfizer",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT00883558",
+   "title": "Safety Study of Subcutaneously-Injected Prandial INSULIN-PH20 NP Compared to Insulin Lispro Injection in Participants With Type 1 Diabetes Mellitus",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 48,
+   "start": "2009-05",
+   "primaryCompletion": "2010-02",
+   "completion": "2010-04",
+   "lastUpdate": "2014-09-08",
+   "conditions": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "interventions": [
+    "Insulin Lispro",
+    "regular human insulin",
+    "recombinant human hyaluronidase PH20",
+    "Insulin glargine"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01194258",
+   "title": "Safety/Efficacy Study of Subcutaneously Injected Prandial Insulins Compared to Insulin Lispro Alone in Patients With Type 2 Diabetes Mellitus",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 132,
+   "start": "2010-08",
+   "primaryCompletion": "2011-08",
+   "completion": "2011-08",
+   "lastUpdate": "2014-08-20",
+   "conditions": [
+    "Diabetes Mellitus, Type II"
+   ],
+   "interventions": [
+    "Insulin lispro",
+    "Insulin aspart",
+    "Recombinant human hyaluronidase PH20",
+    "Insulin glulisine",
+    "Insulin glargine"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00916357",
+   "title": "Liquid Meal Study With Insulin Lispro With/Without Recombinant Human Hyaluronidase PH20 (rHuPH20) and Regular Human Insulin With rHuPH20 to Compare Pharmacokinetics, Postprandial Glycemic Response, and Optimal Insulin Dose in Participants With Type 2 Diabetes Mellitus (T2DM)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollment": 23,
+   "start": "2009-07",
+   "primaryCompletion": "2009-11",
+   "completion": "2009-11",
+   "lastUpdate": "2014-08-18",
+   "conditions": [
+    "Diabetes Mellitus, Type 2"
+   ],
+   "interventions": [
+    "Humalog",
+    "Humulin-R",
+    "Recombinant human hyaluronidase PH20 (rHuPH20)"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01275131",
+   "title": "Randomized, Double-blind, Crossover, Pharmacokinetic (PK) and Glucodynamic (GD) Study of Continuous Subcutaneous Insulin Infusion (CSII) in Participants With Type 1 Diabetes Mellitus (T1DM)",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 45,
+   "start": "2011-01",
+   "primaryCompletion": "2011-12",
+   "completion": "2011-12",
+   "lastUpdate": "2014-07-25",
+   "conditions": [
+    "Type 1 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Insulin aspart",
+    "Recombinant human hyaluronidase PH20 (rHuPH20)"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00862849",
+   "title": "Pharmacokinetic and Glucodynamic Crossover Study of Subcutaneously (SC) Administered Insulin Lispro + Recombinant Human Hyaluronidase (rHuPH20) and Regular Human Insulin + rHuPH20 Compared to Insulin Lispro Alone",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 22,
+   "start": "2009-03",
+   "primaryCompletion": "2009-06",
+   "completion": "2009-08",
+   "lastUpdate": "2014-07-22",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Insulin Lispro",
+    "Regular Human Insulin",
+    "rHuPH20"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00979875",
+   "title": "A Pharmacokinetic and Glucodynamic Study of Subcutaneously Administered Insulin Analogs With rHuPH20 Compared to Insulin Analogs Alone",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 14,
+   "start": "2009-09",
+   "primaryCompletion": "2010-02",
+   "completion": "2010-05",
+   "lastUpdate": "2014-07-14",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Recombinant human hyaluronidase PH20 (rHuPH20)",
+    "Insulin lispro",
+    "Insulin glulisine",
+    "Insulin aspart"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01170897",
+   "title": "Study of PEGPH20 With Initial Dexamethasone Premedication Given Intravenously to Patients With Advanced Solid Tumors",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 27,
+   "start": "2010-07",
+   "primaryCompletion": "2013-10",
+   "completion": "2014-01",
+   "lastUpdate": "2014-01-29",
+   "conditions": [
+    "Solid Tumor"
+   ],
+   "interventions": [
+    "PEGPH20"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT01572012",
+   "title": "Phase 1 Safety, Tolerability and PK Study of Ondansetron and Hylenex Recombinant in Healthy Volunteers",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 12,
+   "start": "2012-02",
+   "primaryCompletion": "2013-11",
+   "completion": "2013-11",
+   "lastUpdate": "2014-01-24",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Ondansetron",
+    "Ondansetron + Hylenex",
+    "Zofran ODT",
+    "Ondansetron solution"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00834704",
+   "title": "Safety Study of PEGPH20 Given to Patients With Advanced Solid Tumors",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 14,
+   "start": "2009-02",
+   "primaryCompletion": "2012-06",
+   "completion": "2012-11",
+   "lastUpdate": "2013-03-26",
+   "conditions": [
+    "Solid Tumor"
+   ],
+   "interventions": [
+    "PEGPH20"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00493220",
+   "title": "Pharmacokinetic and Safety Study of HYLENEX Recombinant-Augmented Subcutaneous Ceftriaxone Administration",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 30,
+   "start": "2007-06",
+   "primaryCompletion": "2007-09",
+   "completion": "2007-09",
+   "lastUpdate": "2011-12-02",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "SC HYLENEX and Ceftriaxone",
+    "SC Placebo and Ceftriaxone",
+    "IV Ceftriaxone"
+   ],
+   "lead": "Baxter Healthcare Corporation",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT00477152",
+   "title": "Study of Subcutaneous Rehydration With Recombinant Human Hyaluronidase for Infants and Children",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 52,
+   "start": "2007-08",
+   "primaryCompletion": "2008-06",
+   "completion": "2008-06",
+   "lastUpdate": "2011-12-01",
+   "conditions": [
+    "Dehydration"
+   ],
+   "interventions": [
+    "hyaluronidase (human recombinant)/rehydration fluid"
+   ],
+   "lead": "Baxter Healthcare Corporation",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT00807885",
+   "title": "Study of Techniques of Subcutaneous Administration of Fluids Enabled by Human Recombinant Hyaluronidase",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 100,
+   "start": "2008-12",
+   "primaryCompletion": "2009-01",
+   "completion": "2009-01",
+   "lastUpdate": "2011-10-26",
+   "conditions": [
+    "Dehydration"
+   ],
+   "interventions": [
+    "hylenex-facilitated subcutaneous Lactated Ringer's infusion"
+   ],
+   "lead": "Baxter Healthcare Corporation",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT01116102",
+   "title": "Study of In-line Pressure Using Various Techniques of Subcutaneous Administration of Fluids Enabled by Human Recombinant Hyaluronidase (INFUSE-AT1A)",
+   "status": "TERMINATED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 20,
+   "start": "2010-05",
+   "primaryCompletion": "2010-05",
+   "completion": "2010-06",
+   "lastUpdate": "2011-10-24",
+   "conditions": [
+    "Dehydration"
+   ],
+   "interventions": [
+    "Subcutaneous HYLENEX (recombinant human hyaluronidase) and Lactated Ringer's solution"
+   ],
+   "lead": "Baxter Healthcare Corporation",
+   "role": "collaborator"
+  },
+  {
+   "nct": "NCT00435604",
+   "title": "A Study of the Subcutaneous Injection of a Viscous Antibody Solution With Recombinant Human Hyaluronidase",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 15,
+   "start": "2007-02",
+   "completion": "2007-05",
+   "lastUpdate": "2011-10-17",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Hylenex"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00782587",
+   "title": "Study of Immediate Post-Operative Intravesical Instillation of Chemophase® in Patients With Superficial Bladder Cancer",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE1"
+   ],
+   "enrollment": 14,
+   "start": "2008-10",
+   "primaryCompletion": "2009-03",
+   "completion": "2009-08",
+   "lastUpdate": "2010-02-08",
+   "conditions": [
+    "Superficial Bladder Cancer"
+   ],
+   "interventions": [
+    "Chemophase"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00593281",
+   "title": "INFUSE Morphine Study",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE3"
+   ],
+   "enrollment": 13,
+   "start": "2006-01",
+   "primaryCompletion": "2006-10",
+   "completion": "2006-10",
+   "lastUpdate": "2008-01-14",
+   "conditions": [
+    "Pain"
+   ],
+   "interventions": [
+    "Hylenex"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00369187",
+   "title": "Study of a Large Protein Molecule Administered With Escalating Doses of Recombinant Human Hyaluronidase",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 15,
+   "start": "2006-07",
+   "completion": "2006-10",
+   "lastUpdate": "2008-01-10",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "interventions": [
+    "large protein molecule"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  },
+  {
+   "nct": "NCT00311519",
+   "title": "A Phase IIIB Dose Comparison Study of Subcutaneous Hydration With and Without Human Recombinant Hyaluronidase (HYLENEX) in Volunteer Subjects",
+   "status": "COMPLETED",
+   "phases": [
+    "PHASE4"
+   ],
+   "enrollment": 50,
+   "start": "2005-11",
+   "completion": "2006-01",
+   "lastUpdate": "2006-04-06",
+   "conditions": [
+    "Healthy"
+   ],
+   "interventions": [
+    "Hylenex"
+   ],
+   "lead": "Halozyme Therapeutics",
+   "role": "lead"
+  }
+ ]
+}
