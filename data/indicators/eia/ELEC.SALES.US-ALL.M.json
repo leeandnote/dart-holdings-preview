@@ -1,430 +1,430 @@
 {
  "id": "ELEC.SALES.US-ALL.M",
  "label": "미국 전력 판매량",
- "units": null,
+ "units": "million kilowatt hours",
  "description": null,
  "source": "EIA (U.S. Energy Information Administration)",
  "updated": "2026-12-16",
  "values": [
   {
    "date": "2018-01",
-   "value": null
+   "value": 344477.68735
   },
   {
    "date": "2018-02",
-   "value": null
+   "value": 292732.28568
   },
   {
    "date": "2018-03",
-   "value": null
+   "value": 296999.30431
   },
   {
    "date": "2018-04",
-   "value": null
+   "value": 278467.98771
   },
   {
    "date": "2018-05",
-   "value": null
+   "value": 303248.00751
   },
   {
    "date": "2018-06",
-   "value": null
+   "value": 338082.98543
   },
   {
    "date": "2018-07",
-   "value": null
+   "value": 375023.42713
   },
   {
    "date": "2018-08",
-   "value": null
+   "value": 381130.62934
   },
   {
    "date": "2018-09",
-   "value": null
+   "value": 337262.54868
   },
   {
    "date": "2018-10",
-   "value": null
+   "value": 309113.58697
   },
   {
    "date": "2018-11",
-   "value": null
+   "value": 290507.09977
   },
   {
    "date": "2018-12",
-   "value": null
+   "value": 312139.71096
   },
   {
    "date": "2019-01",
-   "value": null
+   "value": 328609.25104
   },
   {
    "date": "2019-02",
-   "value": null
+   "value": 295797.69323
   },
   {
    "date": "2019-03",
-   "value": null
+   "value": 301852.69315
   },
   {
    "date": "2019-04",
-   "value": null
+   "value": 273899.83766
   },
   {
    "date": "2019-05",
-   "value": null
+   "value": 296801.73615
   },
   {
    "date": "2019-06",
-   "value": null
+   "value": 321461.60493
   },
   {
    "date": "2019-07",
-   "value": null
+   "value": 376094.82072
   },
   {
    "date": "2019-08",
-   "value": null
+   "value": 372574.08721
   },
   {
    "date": "2019-09",
-   "value": null
+   "value": 340462.80117
   },
   {
    "date": "2019-10",
-   "value": null
+   "value": 308241.20549
   },
   {
    "date": "2019-11",
-   "value": null
+   "value": 285532.04149
   },
   {
    "date": "2019-12",
-   "value": null
+   "value": 309822.6908
   },
   {
    "date": "2020-01",
-   "value": null
+   "value": 315532.78974
   },
   {
    "date": "2020-02",
-   "value": null
+   "value": 294659.40487
   },
   {
    "date": "2020-03",
-   "value": null
+   "value": 289893.78032
   },
   {
    "date": "2020-04",
-   "value": null
+   "value": 262400.56179
   },
   {
    "date": "2020-05",
-   "value": null
+   "value": 274707.0812
   },
   {
    "date": "2020-06",
-   "value": null
+   "value": 320055.72389
   },
   {
    "date": "2020-07",
-   "value": null
+   "value": 379530.04105
   },
   {
    "date": "2020-08",
-   "value": null
+   "value": 368884.50417
   },
   {
    "date": "2020-09",
-   "value": null
+   "value": 322554.51332
   },
   {
    "date": "2020-10",
-   "value": null
+   "value": 296876.57754
   },
   {
    "date": "2020-11",
-   "value": null
+   "value": 277249.20095
   },
   {
    "date": "2020-12",
-   "value": null
+   "value": 315330.30203
   },
   {
    "date": "2021-01",
-   "value": null
+   "value": 321496.47552
   },
   {
    "date": "2021-02",
-   "value": null
+   "value": 299698.03448
   },
   {
    "date": "2021-03",
-   "value": null
+   "value": 295345.00171
   },
   {
    "date": "2021-04",
-   "value": null
+   "value": 272778.6964
   },
   {
    "date": "2021-05",
-   "value": null
+   "value": 290060.60198
   },
   {
    "date": "2021-06",
-   "value": null
+   "value": 338415.38015
   },
   {
    "date": "2021-07",
-   "value": null
+   "value": 373948.29907
   },
   {
    "date": "2021-08",
-   "value": null
+   "value": 381039.30375
   },
   {
    "date": "2021-09",
-   "value": null
+   "value": 336444.01047
   },
   {
    "date": "2021-10",
-   "value": null
+   "value": 302127.47063
   },
   {
    "date": "2021-11",
-   "value": null
+   "value": 287133.80021
   },
   {
    "date": "2021-12",
-   "value": null
+   "value": 307387.1788
   },
   {
    "date": "2022-01",
-   "value": null
+   "value": 338656.04633
   },
   {
    "date": "2022-02",
-   "value": null
+   "value": 305863.07052
   },
   {
    "date": "2022-03",
-   "value": null
+   "value": 304300.02693
   },
   {
    "date": "2022-04",
-   "value": null
+   "value": 284932.86674
   },
   {
    "date": "2022-05",
-   "value": null
+   "value": 309696.95397
   },
   {
    "date": "2022-06",
-   "value": null
+   "value": 347106.33234
   },
   {
    "date": "2022-07",
-   "value": null
+   "value": 389214.17473
   },
   {
    "date": "2022-08",
-   "value": null
+   "value": 389626.2823
   },
   {
    "date": "2022-09",
-   "value": null
+   "value": 340543.84071
   },
   {
    "date": "2022-10",
-   "value": null
+   "value": 297195.94414
   },
   {
    "date": "2022-11",
-   "value": null
+   "value": 292257.74617
   },
   {
    "date": "2022-12",
-   "value": null
+   "value": 327775.78446
   },
   {
    "date": "2023-01",
-   "value": null
+   "value": 325414.64493
   },
   {
    "date": "2023-02",
-   "value": null
+   "value": 292945.66208
   },
   {
    "date": "2023-03",
-   "value": null
+   "value": 306453.94244
   },
   {
    "date": "2023-04",
-   "value": null
+   "value": 280811.14791
   },
   {
    "date": "2023-05",
-   "value": null
+   "value": 298705.56959
   },
   {
    "date": "2023-06",
-   "value": null
+   "value": 328798.08365
   },
   {
    "date": "2023-07",
-   "value": null
+   "value": 387256.1072
   },
   {
    "date": "2023-08",
-   "value": null
+   "value": 392436.03404
   },
   {
    "date": "2023-09",
-   "value": null
+   "value": 346476.44135
   },
   {
    "date": "2023-10",
-   "value": null
+   "value": 308065.40868
   },
   {
    "date": "2023-11",
-   "value": null
+   "value": 294248.48557
   },
   {
    "date": "2023-12",
-   "value": null
+   "value": 312641.83476
   },
   {
    "date": "2024-01",
-   "value": null
+   "value": 343716.52172
   },
   {
    "date": "2024-02",
-   "value": null
+   "value": 303258.34281
   },
   {
    "date": "2024-03",
-   "value": null
+   "value": 297278.27618
   },
   {
    "date": "2024-04",
-   "value": null
+   "value": 286256.79709
   },
   {
    "date": "2024-05",
-   "value": null
+   "value": 313961.45312
   },
   {
    "date": "2024-06",
-   "value": null
+   "value": 355881.96752
   },
   {
    "date": "2024-07",
-   "value": null
+   "value": 397872.58566
   },
   {
    "date": "2024-08",
-   "value": null
+   "value": 394199.46181
   },
   {
    "date": "2024-09",
-   "value": null
+   "value": 343070.70554
   },
   {
    "date": "2024-10",
-   "value": null
+   "value": 315901.9817
   },
   {
    "date": "2024-11",
-   "value": null
+   "value": 295796.04266
   },
   {
    "date": "2024-12",
-   "value": null
+   "value": 328187.69582
   },
   {
    "date": "2025-01",
-   "value": null
+   "value": 363365.83546
   },
   {
    "date": "2025-02",
-   "value": null
+   "value": 320640.52312
   },
   {
    "date": "2025-03",
-   "value": null
+   "value": 308834.30765
   },
   {
    "date": "2025-04",
-   "value": null
+   "value": 296558.74295
   },
   {
    "date": "2025-05",
-   "value": null
+   "value": 314448.58285
   },
   {
    "date": "2025-06",
-   "value": null
+   "value": 359009.59767
   },
   {
    "date": "2025-07",
-   "value": null
+   "value": 409606.99325
   },
   {
    "date": "2025-08",
-   "value": null
+   "value": 394418.86544
   },
   {
    "date": "2025-09",
-   "value": null
+   "value": 347960.55482
   },
   {
    "date": "2025-10",
-   "value": null
+   "value": 322484.21792
   },
   {
    "date": "2025-11",
-   "value": null
+   "value": 301336.37796
   },
   {
    "date": "2025-12",
-   "value": null
+   "value": 341244.7547
   },
   {
    "date": "2026-01",
-   "value": null
+   "value": 356989.36379
   },
   {
    "date": "2026-02",
-   "value": null
+   "value": 323409.2279
   },
   {
    "date": "2026-03",
-   "value": null
+   "value": 315390.80241
   },
   {
    "date": "2026-04",
-   "value": null
+   "value": 303227.22416
   },
   {
    "date": "2026-05",
-   "value": null
+   "value": 320327.61412
   },
   {
    "date": "2026-06",
-   "value": null
+   "value": 362745.11042
   },
   {
    "date": "2026-07",
-   "value": null
+   "value": 415228.50923
   },
   {
    "date": "2026-08",
-   "value": null
+   "value": 412568.37437
   },
   {
    "date": "2026-09",
-   "value": null
+   "value": 379304.93257
   }
  ]
 }
