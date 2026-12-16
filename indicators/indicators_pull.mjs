@@ -68,9 +68,11 @@ async function eia() {
       const j = await getJSON(`https://api.eia.gov/v2/seriesid/${id}?api_key=${key}`);
       if (j.error) throw new Error(JSON.stringify(j.error).slice(0, 200));
       const r = j.response || {}, rows = r.data || [], from = cfg.from;
-      const values = rows.map(d => ({ date: String(d.period), value: d.value === null || d.value === '' ? null : +d.value }))
+      // 시리즈마다 값 필드 이름이 다름(value, sales, generation 등) → 단위 필드와 짝인 숫자 필드를 찾는다
+      const vKey = rows[0] && ('value' in rows[0] ? 'value' : Object.keys(rows[0]).find(k => `${k}-units` in rows[0])) || 'value';
+      const values = rows.map(d => ({ date: String(d.period), value: d[vKey] === null || d[vKey] === '' || d[vKey] === undefined ? null : +d[vKey] }))
         .filter(v => v.date >= from).sort((a, b) => a.date.localeCompare(b.date));
-      writeJSON(path.join(OUT, 'eia', `${id}.json`), { id, label, units: rows[0]?.units || rows[0]?.['value-units'] || null, description: rows[0]?.['series-description'] || rows[0]?.seriesDescription || null,
+      writeJSON(path.join(OUT, 'eia', `${id}.json`), { id, label, units: rows[0]?.units || rows[0]?.[${vKey}-units`] || null, description: rows[0]?.['series-description'] || rows[0]?.seriesDescription || null,
         source: 'EIA (U.S. Energy Information Administration)', updated: today(), values });
       console.log('eia', id, label, values.length, values.at(-1)?.date, values.at(-1)?.value);
     } catch (e) { console.error('eia', id, '실패', hide(e.message)); process.exitCode = 1; }
