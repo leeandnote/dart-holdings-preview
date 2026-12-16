@@ -1,4 +1,25 @@
 {
  "updated": "2026-12-16",
- "series": []
+ "series": [
+  {
+   "id": "jp_machine_orders_type",
+   "label": "일본 기종별 기계수주(월, 원계열)"
+  },
+  {
+   "id": "jp_machine_orders_mfg",
+   "label": "일본 제조업 업종별 기계수주(월, 계절조정)"
+  },
+  {
+   "id": "jp_ship_orders",
+   "label": "일본 강선 수주(월, 국내·수출, 용도별)"
+  },
+  {
+   "id": "jp_exports_semi_ship_2026",
+   "label": "일본 수출: 반도체장비·검사기기·선박, 국가별 월별(2026 확보)"
+  },
+  {
+   "id": "jp_exports_semi_ship_2021_2025",
+   "label": "일본 수출: 반도체장비·검사기기·선박, 국가별 연간(2021~2025 확정)"
+  }
+ ]
 }
