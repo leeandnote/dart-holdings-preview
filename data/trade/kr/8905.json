@@ -1,0 +1,1660 @@
+{
+ "hs": "8905",
+ "label": "해양플랜트·시추선",
+ "source": "관세청 품목별 국가별 수출입실적",
+ "unit": "USD",
+ "rows": [
+  {
+   "ym": "202101",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 11000000,
+   "impUsd": 0,
+   "expKg": 11828000,
+   "impKg": 0
+  },
+  {
+   "ym": "202101",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 1735306200,
+   "impUsd": 109,
+   "expKg": 63024000,
+   "impKg": 4
+  },
+  {
+   "ym": "202104",
+   "country": "IQ",
+   "countryName": "이라크",
+   "hs": "890590",
+   "expUsd": 20341983,
+   "impUsd": 0,
+   "expKg": 4646632,
+   "impKg": 0
+  },
+  {
+   "ym": "202104",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 595368,
+   "expKg": 0,
+   "impKg": 849960
+  },
+  {
+   "ym": "202105",
+   "country": "SE",
+   "countryName": "스웨덴",
+   "hs": "890520",
+   "expUsd": 150,
+   "impUsd": 0,
+   "expKg": 10,
+   "impKg": 0
+  },
+  {
+   "ym": "202106",
+   "country": "CA",
+   "countryName": "캐나다",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 127598,
+   "expKg": 0,
+   "impKg": 12349
+  },
+  {
+   "ym": "202106",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 1340,
+   "impUsd": 0,
+   "expKg": 3,
+   "impKg": 0
+  },
+  {
+   "ym": "202106",
+   "country": "SA",
+   "countryName": "사우디아라비아",
+   "hs": "890590",
+   "expUsd": 1300,
+   "impUsd": 0,
+   "expKg": 3,
+   "impKg": 0
+  },
+  {
+   "ym": "202106",
+   "country": "SG",
+   "countryName": "싱가포르",
+   "hs": "890590",
+   "expUsd": 312,
+   "impUsd": 0,
+   "expKg": 1,
+   "impKg": 0
+  },
+  {
+   "ym": "202106",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 389839540,
+   "impUsd": 0,
+   "expKg": 20975860,
+   "impKg": 0
+  },
+  {
+   "ym": "202107",
+   "country": "HK",
+   "countryName": "홍콩",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 1690700,
+   "expKg": 0,
+   "impKg": 1735700
+  },
+  {
+   "ym": "202108",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 1235,
+   "expKg": 0,
+   "impKg": 68
+  },
+  {
+   "ym": "202108",
+   "country": "HK",
+   "countryName": "홍콩",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 1690000,
+   "expKg": 0,
+   "impKg": 1910500
+  },
+  {
+   "ym": "202108",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 2219405,
+   "expKg": 0,
+   "impKg": 1980500
+  },
+  {
+   "ym": "202108",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 1395577,
+   "expKg": 0,
+   "impKg": 1437000
+  },
+  {
+   "ym": "202108",
+   "country": "PH",
+   "countryName": "필리핀",
+   "hs": "890510",
+   "expUsd": 1258830,
+   "impUsd": 0,
+   "expKg": 28000,
+   "impKg": 0
+  },
+  {
+   "ym": "202108",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 2576,
+   "impUsd": 0,
+   "expKg": 11,
+   "impKg": 0
+  },
+  {
+   "ym": "202109",
+   "country": "MY",
+   "countryName": "말레이시아",
+   "hs": "890520",
+   "expUsd": 105220,
+   "impUsd": 0,
+   "expKg": 4777,
+   "impKg": 0
+  },
+  {
+   "ym": "202109",
+   "country": "TR",
+   "countryName": "튀르키예",
+   "hs": "890590",
+   "expUsd": 15467271,
+   "impUsd": 0,
+   "expKg": 19023000,
+   "impKg": 0
+  },
+  {
+   "ym": "202109",
+   "country": "VN",
+   "countryName": "베트남",
+   "hs": "890520",
+   "expUsd": 21998,
+   "impUsd": 0,
+   "expKg": 1467,
+   "impKg": 0
+  },
+  {
+   "ym": "202111",
+   "country": "BS",
+   "countryName": "바하마",
+   "hs": "890590",
+   "expUsd": 241855841,
+   "impUsd": 0,
+   "expKg": 37151500,
+   "impKg": 0
+  },
+  {
+   "ym": "202111",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 1805877,
+   "expKg": 0,
+   "impKg": 1305300
+  },
+  {
+   "ym": "202111",
+   "country": "MZ",
+   "countryName": "모잠비크",
+   "hs": "890520",
+   "expUsd": 2498670211,
+   "impUsd": 0,
+   "expKg": 200552000,
+   "impKg": 0
+  },
+  {
+   "ym": "202111",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 1737,
+   "impUsd": 0,
+   "expKg": 315,
+   "impKg": 0
+  },
+  {
+   "ym": "202112",
+   "country": "AE",
+   "countryName": "아랍에미리트 연합",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 951500,
+   "expKg": 0,
+   "impKg": 790216
+  },
+  {
+   "ym": "202112",
+   "country": "ZZ",
+   "countryName": "기타국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 469440,
+   "expKg": 0,
+   "impKg": 289000
+  },
+  {
+   "ym": "202201",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 30,
+   "impUsd": 0,
+   "expKg": 8,
+   "impKg": 0
+  },
+  {
+   "ym": "202201",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 687340,
+   "expKg": 0,
+   "impKg": 1113000
+  },
+  {
+   "ym": "202201",
+   "country": "QA",
+   "countryName": "카타르",
+   "hs": "890590",
+   "expUsd": 11000000,
+   "impUsd": 0,
+   "expKg": 5776000,
+   "impKg": 0
+  },
+  {
+   "ym": "202202",
+   "country": "BS",
+   "countryName": "바하마",
+   "hs": "890590",
+   "expUsd": 180696405,
+   "impUsd": 0,
+   "expKg": 41914000,
+   "impKg": 0
+  },
+  {
+   "ym": "202202",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 2200522,
+   "expKg": 0,
+   "impKg": 2853000
+  },
+  {
+   "ym": "202203",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 8,
+   "expKg": 0,
+   "impKg": 1
+  },
+  {
+   "ym": "202203",
+   "country": "IN",
+   "countryName": "인도",
+   "hs": "890520",
+   "expUsd": 111,
+   "impUsd": 0,
+   "expKg": 100,
+   "impKg": 0
+  },
+  {
+   "ym": "202204",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 475,
+   "expKg": 0,
+   "impKg": 23
+  },
+  {
+   "ym": "202204",
+   "country": "HK",
+   "countryName": "홍콩",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 371010,
+   "expKg": 0,
+   "impKg": 1032632
+  },
+  {
+   "ym": "202205",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 69,
+   "expKg": 0,
+   "impKg": 11
+  },
+  {
+   "ym": "202205",
+   "country": "IQ",
+   "countryName": "이라크",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 6498330,
+   "expKg": 0,
+   "impKg": 4145632
+  },
+  {
+   "ym": "202205",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 506616,
+   "expKg": 0,
+   "impKg": 618000
+  },
+  {
+   "ym": "202206",
+   "country": "IN",
+   "countryName": "인도",
+   "hs": "890520",
+   "expUsd": 350,
+   "impUsd": 0,
+   "expKg": 30,
+   "impKg": 0
+  },
+  {
+   "ym": "202206",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 497763,
+   "expKg": 0,
+   "impKg": 997000
+  },
+  {
+   "ym": "202206",
+   "country": "SI",
+   "countryName": "슬로베니아",
+   "hs": "890520",
+   "expUsd": 6845,
+   "impUsd": 0,
+   "expKg": 460,
+   "impKg": 0
+  },
+  {
+   "ym": "202207",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 53,
+   "expKg": 0,
+   "impKg": 3
+  },
+  {
+   "ym": "202207",
+   "country": "IN",
+   "countryName": "인도",
+   "hs": "890520",
+   "expUsd": 977527856,
+   "impUsd": 0,
+   "expKg": 41876000,
+   "impKg": 0
+  },
+  {
+   "ym": "202207",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 476591,
+   "expKg": 0,
+   "impKg": 932000
+  },
+  {
+   "ym": "202207",
+   "country": "PH",
+   "countryName": "필리핀",
+   "hs": "890510",
+   "expUsd": 509154,
+   "impUsd": 0,
+   "expKg": 28000,
+   "impKg": 0
+  },
+  {
+   "ym": "202207",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 191865949,
+   "impUsd": 0,
+   "expKg": 20361000,
+   "impKg": 0
+  },
+  {
+   "ym": "202208",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 143,
+   "expKg": 0,
+   "impKg": 2
+  },
+  {
+   "ym": "202208",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 6138167,
+   "expKg": 0,
+   "impKg": 1440000
+  },
+  {
+   "ym": "202208",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 3295410,
+   "expKg": 0,
+   "impKg": 1291000
+  },
+  {
+   "ym": "202208",
+   "country": "MY",
+   "countryName": "말레이시아",
+   "hs": "890590",
+   "expUsd": 2356,
+   "impUsd": 0,
+   "expKg": 57,
+   "impKg": 0
+  },
+  {
+   "ym": "202208",
+   "country": "VN",
+   "countryName": "베트남",
+   "hs": "890520",
+   "expUsd": 20800,
+   "impUsd": 0,
+   "expKg": 67,
+   "impKg": 0
+  },
+  {
+   "ym": "202209",
+   "country": "MY",
+   "countryName": "말레이시아",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 3323,
+   "expKg": 0,
+   "impKg": 42
+  },
+  {
+   "ym": "202210",
+   "country": "AE",
+   "countryName": "아랍에미리트 연합",
+   "hs": "890590",
+   "expUsd": 25507,
+   "impUsd": 0,
+   "expKg": 178,
+   "impKg": 0
+  },
+  {
+   "ym": "202210",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 1,
+   "expKg": 0,
+   "impKg": 0
+  },
+  {
+   "ym": "202210",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 1633586,
+   "expKg": 0,
+   "impKg": 2250000
+  },
+  {
+   "ym": "202210",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 72841,
+   "expKg": 0,
+   "impKg": 8000
+  },
+  {
+   "ym": "202211",
+   "country": "PH",
+   "countryName": "필리핀",
+   "hs": "890510",
+   "expUsd": 507800,
+   "impUsd": 0,
+   "expKg": 31000,
+   "impKg": 0
+  },
+  {
+   "ym": "202212",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 1,
+   "expKg": 0,
+   "impKg": 0
+  },
+  {
+   "ym": "202212",
+   "country": "ID",
+   "countryName": "인도네시아",
+   "hs": "890590",
+   "expUsd": 2600000,
+   "impUsd": 0,
+   "expKg": 483000,
+   "impKg": 0
+  },
+  {
+   "ym": "202212",
+   "country": "PA",
+   "countryName": "파나마",
+   "hs": "890590",
+   "expUsd": 346230215,
+   "impUsd": 0,
+   "expKg": 78691900,
+   "impKg": 0
+  },
+  {
+   "ym": "202301",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 158591,
+   "expKg": 0,
+   "impKg": 820000
+  },
+  {
+   "ym": "202301",
+   "country": "MM",
+   "countryName": "미얀마",
+   "hs": "890590",
+   "expUsd": 48193000,
+   "impUsd": 0,
+   "expKg": 4602000,
+   "impKg": 0
+  },
+  {
+   "ym": "202304",
+   "country": "EG",
+   "countryName": "이집트",
+   "hs": "890590",
+   "expUsd": 73078945,
+   "impUsd": 0,
+   "expKg": 11721000,
+   "impKg": 0
+  },
+  {
+   "ym": "202304",
+   "country": "IN",
+   "countryName": "인도",
+   "hs": "890520",
+   "expUsd": 2045,
+   "impUsd": 0,
+   "expKg": 205,
+   "impKg": 0
+  },
+  {
+   "ym": "202304",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 442218,
+   "expKg": 0,
+   "impKg": 485000
+  },
+  {
+   "ym": "202304",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 2902657,
+   "expKg": 0,
+   "impKg": 2231767
+  },
+  {
+   "ym": "202304",
+   "country": "NO",
+   "countryName": "노르웨이",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 1102669,
+   "expKg": 0,
+   "impKg": 6385
+  },
+  {
+   "ym": "202304",
+   "country": "TW",
+   "countryName": "대만",
+   "hs": "890590",
+   "expUsd": 653512,
+   "impUsd": 0,
+   "expKg": 16917,
+   "impKg": 0
+  },
+  {
+   "ym": "202305",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 154964,
+   "expKg": 0,
+   "impKg": 421000
+  },
+  {
+   "ym": "202305",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 281589,
+   "expKg": 0,
+   "impKg": 2613000
+  },
+  {
+   "ym": "202306",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 3921585,
+   "expKg": 0,
+   "impKg": 7255918
+  },
+  {
+   "ym": "202306",
+   "country": "PA",
+   "countryName": "파나마",
+   "hs": "890590",
+   "expUsd": 402169110,
+   "impUsd": 0,
+   "expKg": 192772500,
+   "impKg": 0
+  },
+  {
+   "ym": "202307",
+   "country": "NZ",
+   "countryName": "뉴질랜드",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 36275,
+   "expKg": 0,
+   "impKg": 910
+  },
+  {
+   "ym": "202309",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 1663215,
+   "expKg": 0,
+   "impKg": 2818000
+  },
+  {
+   "ym": "202309",
+   "country": "KY",
+   "countryName": "영령 캐이맨 군도",
+   "hs": "890590",
+   "expUsd": 200723602,
+   "impUsd": 0,
+   "expKg": 41395300,
+   "impKg": 0
+  },
+  {
+   "ym": "202310",
+   "country": "MM",
+   "countryName": "미얀마",
+   "hs": "890520",
+   "expUsd": 303057287,
+   "impUsd": 0,
+   "expKg": 12067000,
+   "impKg": 0
+  },
+  {
+   "ym": "202310",
+   "country": "SG",
+   "countryName": "싱가포르",
+   "hs": "890590",
+   "expUsd": 418044960,
+   "impUsd": 0,
+   "expKg": 67226605,
+   "impKg": 0
+  },
+  {
+   "ym": "202312",
+   "country": "DZ",
+   "countryName": "알제리",
+   "hs": "890590",
+   "expUsd": 3200,
+   "impUsd": 0,
+   "expKg": 212,
+   "impKg": 0
+  },
+  {
+   "ym": "202312",
+   "country": "MH",
+   "countryName": "마샬군도",
+   "hs": "890590",
+   "expUsd": 1124500000,
+   "impUsd": 0,
+   "expKg": 79645500,
+   "impKg": 0
+  },
+  {
+   "ym": "202312",
+   "country": "SG",
+   "countryName": "싱가포르",
+   "hs": "890590",
+   "expUsd": 741702000,
+   "impUsd": 0,
+   "expKg": 90624900,
+   "impKg": 0
+  },
+  {
+   "ym": "202312",
+   "country": "TW",
+   "countryName": "대만",
+   "hs": "890590",
+   "expUsd": 76030373,
+   "impUsd": 0,
+   "expKg": 10586000,
+   "impKg": 0
+  },
+  {
+   "ym": "202401",
+   "country": "GB",
+   "countryName": "영국",
+   "hs": "890590",
+   "expUsd": 314722100,
+   "impUsd": 0,
+   "expKg": 64555000,
+   "impKg": 0
+  },
+  {
+   "ym": "202401",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 282,
+   "impUsd": 0,
+   "expKg": 360,
+   "impKg": 0
+  },
+  {
+   "ym": "202402",
+   "country": "AE",
+   "countryName": "아랍에미리트 연합",
+   "hs": "890590",
+   "expUsd": 24999,
+   "impUsd": 0,
+   "expKg": 114,
+   "impKg": 0
+  },
+  {
+   "ym": "202402",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 602115,
+   "expKg": 0,
+   "impKg": 3298000
+  },
+  {
+   "ym": "202402",
+   "country": "MT",
+   "countryName": "몰타",
+   "hs": "890590",
+   "expUsd": 190553300,
+   "impUsd": 0,
+   "expKg": 58182600,
+   "impKg": 0
+  },
+  {
+   "ym": "202402",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 457,
+   "impUsd": 0,
+   "expKg": 16,
+   "impKg": 0
+  },
+  {
+   "ym": "202403",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 125,
+   "expKg": 0,
+   "impKg": 3
+  },
+  {
+   "ym": "202403",
+   "country": "MX",
+   "countryName": "멕시코",
+   "hs": "890520",
+   "expUsd": 23684,
+   "impUsd": 0,
+   "expKg": 2962,
+   "impKg": 0
+  },
+  {
+   "ym": "202403",
+   "country": "PA",
+   "countryName": "파나마",
+   "hs": "890590",
+   "expUsd": 225927993,
+   "impUsd": 0,
+   "expKg": 58975200,
+   "impKg": 0
+  },
+  {
+   "ym": "202404",
+   "country": "CA",
+   "countryName": "캐나다",
+   "hs": "890590",
+   "expUsd": 8000000,
+   "impUsd": 0,
+   "expKg": 4945000,
+   "impKg": 0
+  },
+  {
+   "ym": "202404",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 6778559,
+   "expKg": 0,
+   "impKg": 4061700
+  },
+  {
+   "ym": "202404",
+   "country": "DZ",
+   "countryName": "알제리",
+   "hs": "890590",
+   "expUsd": 1200,
+   "impUsd": 0,
+   "expKg": 112,
+   "impKg": 0
+  },
+  {
+   "ym": "202405",
+   "country": "ID",
+   "countryName": "인도네시아",
+   "hs": "890590",
+   "expUsd": 33400,
+   "impUsd": 0,
+   "expKg": 10089,
+   "impKg": 0
+  },
+  {
+   "ym": "202405",
+   "country": "MT",
+   "countryName": "몰타",
+   "hs": "890590",
+   "expUsd": 82100000,
+   "impUsd": 0,
+   "expKg": 17826100,
+   "impKg": 0
+  },
+  {
+   "ym": "202405",
+   "country": "SG",
+   "countryName": "싱가포르",
+   "hs": "890590",
+   "expUsd": 27221,
+   "impUsd": 0,
+   "expKg": 939,
+   "impKg": 0
+  },
+  {
+   "ym": "202406",
+   "country": "AE",
+   "countryName": "아랍에미리트 연합",
+   "hs": "890590",
+   "expUsd": 24999,
+   "impUsd": 0,
+   "expKg": 78,
+   "impKg": 0
+  },
+  {
+   "ym": "202406",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 12,
+   "expKg": 0,
+   "impKg": 2
+  },
+  {
+   "ym": "202406",
+   "country": "SG",
+   "countryName": "싱가포르",
+   "hs": "890590",
+   "expUsd": 3937,
+   "impUsd": 0,
+   "expKg": 65,
+   "impKg": 0
+  },
+  {
+   "ym": "202406",
+   "country": "TW",
+   "countryName": "대만",
+   "hs": "890590",
+   "expUsd": 13000000,
+   "impUsd": 0,
+   "expKg": 12811000,
+   "impKg": 0
+  },
+  {
+   "ym": "202407",
+   "country": "HU",
+   "countryName": "헝가리",
+   "hs": "890520",
+   "expUsd": 2412,
+   "impUsd": 0,
+   "expKg": 100,
+   "impKg": 0
+  },
+  {
+   "ym": "202407",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 4472788,
+   "impUsd": 0,
+   "expKg": 1626000,
+   "impKg": 0
+  },
+  {
+   "ym": "202408",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 405611,
+   "expKg": 0,
+   "impKg": 1606000
+  },
+  {
+   "ym": "202408",
+   "country": "SG",
+   "countryName": "싱가포르",
+   "hs": "890590",
+   "expUsd": 1570,
+   "impUsd": 0,
+   "expKg": 6,
+   "impKg": 0
+  },
+  {
+   "ym": "202410",
+   "country": "SG",
+   "countryName": "싱가포르",
+   "hs": "890590",
+   "expUsd": 52821,
+   "impUsd": 0,
+   "expKg": 240,
+   "impKg": 0
+  },
+  {
+   "ym": "202410",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 1000,
+   "impUsd": 1000,
+   "expKg": 1,
+   "impKg": 1
+  },
+  {
+   "ym": "202411",
+   "country": "AE",
+   "countryName": "아랍에미리트 연합",
+   "hs": "890590",
+   "expUsd": 104181,
+   "impUsd": 0,
+   "expKg": 161,
+   "impKg": 0
+  },
+  {
+   "ym": "202411",
+   "country": "SG",
+   "countryName": "싱가포르",
+   "hs": "890590",
+   "expUsd": 1195,
+   "impUsd": 0,
+   "expKg": 3,
+   "impKg": 0
+  },
+  {
+   "ym": "202412",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 4483,
+   "impUsd": 0,
+   "expKg": 120,
+   "impKg": 0
+  },
+  {
+   "ym": "202412",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 682976,
+   "expKg": 0,
+   "impKg": 893528
+  },
+  {
+   "ym": "202412",
+   "country": "MT",
+   "countryName": "몰타",
+   "hs": "890590",
+   "expUsd": 262784916,
+   "impUsd": 0,
+   "expKg": 59178500,
+   "impKg": 0
+  },
+  {
+   "ym": "202412",
+   "country": "PG",
+   "countryName": "파푸아 뉴기니",
+   "hs": "890510",
+   "expUsd": 1068700,
+   "impUsd": 0,
+   "expKg": 80100,
+   "impKg": 0
+  },
+  {
+   "ym": "202412",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 629785286,
+   "impUsd": 0,
+   "expKg": 24608400,
+   "impKg": 0
+  },
+  {
+   "ym": "202501",
+   "country": "MH",
+   "countryName": "마샬군도",
+   "hs": "890590",
+   "expUsd": 341514995,
+   "impUsd": 0,
+   "expKg": 29016000,
+   "impKg": 0
+  },
+  {
+   "ym": "202501",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890590",
+   "expUsd": 500,
+   "impUsd": 0,
+   "expKg": 11,
+   "impKg": 0
+  },
+  {
+   "ym": "202503",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 50,
+   "expKg": 0,
+   "impKg": 10
+  },
+  {
+   "ym": "202503",
+   "country": "VN",
+   "countryName": "베트남",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 300000,
+   "expKg": 0,
+   "impKg": 1105000
+  },
+  {
+   "ym": "202504",
+   "country": "BR",
+   "countryName": "브라질",
+   "hs": "890590",
+   "expUsd": 200500000,
+   "impUsd": 0,
+   "expKg": 41498670,
+   "impKg": 0
+  },
+  {
+   "ym": "202504",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 19922,
+   "expKg": 0,
+   "impKg": 124
+  },
+  {
+   "ym": "202504",
+   "country": "VN",
+   "countryName": "베트남",
+   "hs": "890510",
+   "expUsd": 4050000,
+   "impUsd": 0,
+   "expKg": 1176000,
+   "impKg": 0
+  },
+  {
+   "ym": "202505",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 895,
+   "impUsd": 0,
+   "expKg": 2379,
+   "impKg": 0
+  },
+  {
+   "ym": "202505",
+   "country": "ID",
+   "countryName": "인도네시아",
+   "hs": "890590",
+   "expUsd": 168000,
+   "impUsd": 0,
+   "expKg": 5700,
+   "impKg": 0
+  },
+  {
+   "ym": "202505",
+   "country": "PH",
+   "countryName": "필리핀",
+   "hs": "890590",
+   "expUsd": 50000,
+   "impUsd": 0,
+   "expKg": 21000,
+   "impKg": 0
+  },
+  {
+   "ym": "202505",
+   "country": "PL",
+   "countryName": "폴란드",
+   "hs": "890520",
+   "expUsd": 13888,
+   "impUsd": 0,
+   "expKg": 900,
+   "impKg": 0
+  },
+  {
+   "ym": "202506",
+   "country": "ID",
+   "countryName": "인도네시아",
+   "hs": "890510",
+   "expUsd": 218860,
+   "impUsd": 0,
+   "expKg": 109299,
+   "impKg": 0
+  },
+  {
+   "ym": "202506",
+   "country": "SK",
+   "countryName": "슬로바키아",
+   "hs": "890520",
+   "expUsd": 4541,
+   "impUsd": 0,
+   "expKg": 115,
+   "impKg": 0
+  },
+  {
+   "ym": "202506",
+   "country": "TW",
+   "countryName": "대만",
+   "hs": "890590",
+   "expUsd": 5400000,
+   "impUsd": 0,
+   "expKg": 1657000,
+   "impKg": 0
+  },
+  {
+   "ym": "202507",
+   "country": "MX",
+   "countryName": "멕시코",
+   "hs": "890520",
+   "expUsd": 11924,
+   "impUsd": 0,
+   "expKg": 1490,
+   "impKg": 0
+  },
+  {
+   "ym": "202507",
+   "country": "PL",
+   "countryName": "폴란드",
+   "hs": "890520",
+   "expUsd": 25221,
+   "impUsd": 0,
+   "expKg": 3280,
+   "impKg": 0
+  },
+  {
+   "ym": "202508",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 46090,
+   "expKg": 0,
+   "impKg": 9000
+  },
+  {
+   "ym": "202508",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 154797,
+   "expKg": 0,
+   "impKg": 89304
+  },
+  {
+   "ym": "202508",
+   "country": "MX",
+   "countryName": "멕시코",
+   "hs": "890520",
+   "expUsd": 1226,
+   "impUsd": 0,
+   "expKg": 56,
+   "impKg": 0
+  },
+  {
+   "ym": "202508",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 44564,
+   "expKg": 0,
+   "impKg": 5507
+  },
+  {
+   "ym": "202509",
+   "country": "AE",
+   "countryName": "아랍에미리트 연합",
+   "hs": "890590",
+   "expUsd": 15000,
+   "impUsd": 15415,
+   "expKg": 25,
+   "impKg": 20
+  },
+  {
+   "ym": "202509",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 180977,
+   "expKg": 0,
+   "impKg": 882368
+  },
+  {
+   "ym": "202510",
+   "country": "BR",
+   "countryName": "브라질",
+   "hs": "890590",
+   "expUsd": 2465410800,
+   "impUsd": 0,
+   "expKg": 151014000,
+   "impKg": 0
+  },
+  {
+   "ym": "202510",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 10,
+   "expKg": 0,
+   "impKg": 0
+  },
+  {
+   "ym": "202511",
+   "country": "MH",
+   "countryName": "마샬군도",
+   "hs": "890590",
+   "expUsd": 324405894,
+   "impUsd": 0,
+   "expKg": 28637500,
+   "impKg": 0
+  },
+  {
+   "ym": "202512",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 11814396,
+   "expKg": 0,
+   "impKg": 2365000
+  },
+  {
+   "ym": "202512",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 7302,
+   "expKg": 0,
+   "impKg": 26
+  },
+  {
+   "ym": "202512",
+   "country": "MX",
+   "countryName": "멕시코",
+   "hs": "890520",
+   "expUsd": 1587,
+   "impUsd": 0,
+   "expKg": 100,
+   "impKg": 0
+  },
+  {
+   "ym": "202512",
+   "country": "TW",
+   "countryName": "대만",
+   "hs": "890590",
+   "expUsd": 56660,
+   "impUsd": 0,
+   "expKg": 330,
+   "impKg": 0
+  },
+  {
+   "ym": "202601",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 8348,
+   "expKg": 0,
+   "impKg": 38
+  },
+  {
+   "ym": "202601",
+   "country": "TW",
+   "countryName": "대만",
+   "hs": "890590",
+   "expUsd": 55254,
+   "impUsd": 0,
+   "expKg": 640,
+   "impKg": 0
+  },
+  {
+   "ym": "202602",
+   "country": "BR",
+   "countryName": "브라질",
+   "hs": "890520",
+   "expUsd": 1373,
+   "impUsd": 0,
+   "expKg": 74,
+   "impKg": 0
+  },
+  {
+   "ym": "202602",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 34,
+   "expKg": 0,
+   "impKg": 8
+  },
+  {
+   "ym": "202602",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 30461574,
+   "expKg": 0,
+   "impKg": 3981000
+  },
+  {
+   "ym": "202602",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 857643,
+   "expKg": 0,
+   "impKg": 2284120
+  },
+  {
+   "ym": "202603",
+   "country": "AU",
+   "countryName": "호주",
+   "hs": "890520",
+   "expUsd": 747695632,
+   "impUsd": 0,
+   "expKg": 26176000,
+   "impKg": 0
+  },
+  {
+   "ym": "202603",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 41,
+   "expKg": 0,
+   "impKg": 9
+  },
+  {
+   "ym": "202603",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 7275010,
+   "expKg": 0,
+   "impKg": 2998823
+  },
+  {
+   "ym": "202603",
+   "country": "PH",
+   "countryName": "필리핀",
+   "hs": "890590",
+   "expUsd": 3028140,
+   "impUsd": 0,
+   "expKg": 101000,
+   "impKg": 0
+  },
+  {
+   "ym": "202604",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 4486,
+   "impUsd": 0,
+   "expKg": 36,
+   "impKg": 0
+  },
+  {
+   "ym": "202604",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890590",
+   "expUsd": 8500000,
+   "impUsd": 0,
+   "expKg": 5350000,
+   "impKg": 0
+  },
+  {
+   "ym": "202605",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 38586,
+   "expKg": 0,
+   "impKg": 2017
+  },
+  {
+   "ym": "202606",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 113,
+   "expKg": 0,
+   "impKg": 9
+  },
+  {
+   "ym": "202607",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 1614194,
+   "expKg": 0,
+   "impKg": 129491
+  },
+  {
+   "ym": "202607",
+   "country": "SE",
+   "countryName": "스웨덴",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 119340,
+   "expKg": 0,
+   "impKg": 1797
+  },
+  {
+   "ym": "202609",
+   "country": "CN",
+   "countryName": "중국",
+   "hs": "890520",
+   "expUsd": 0,
+   "impUsd": 12,
+   "expKg": 0,
+   "impKg": 0
+  },
+  {
+   "ym": "202609",
+   "country": "ID",
+   "countryName": "인도네시아",
+   "hs": "890590",
+   "expUsd": 39482,
+   "impUsd": 0,
+   "expKg": 180,
+   "impKg": 0
+  },
+  {
+   "ym": "202609",
+   "country": "JP",
+   "countryName": "일본",
+   "hs": "890590",
+   "expUsd": 0,
+   "impUsd": 542929,
+   "expKg": 0,
+   "impKg": 1237777
+  },
+  {
+   "ym": "202609",
+   "country": "PH",
+   "countryName": "필리핀",
+   "hs": "890590",
+   "expUsd": 6790,
+   "impUsd": 0,
+   "expKg": 458000,
+   "impKg": 0
+  },
+  {
+   "ym": "202610",
+   "country": "DE",
+   "countryName": "독일",
+   "hs": "890510",
+   "expUsd": 0,
+   "impUsd": 254541,
+   "expKg": 0,
+   "impKg": 4220
+  },
+  {
+   "ym": "202610",
+   "country": "US",
+   "countryName": "미국",
+   "hs": "890520",
+   "expUsd": 3356,
+   "impUsd": 0,
+   "expKg": 285,
+   "impKg": 0
+  },
+  {
+   "ym": "202611",
+   "country": "TH",
+   "countryName": "태국",
+   "hs": "890510",
+   "expUsd": 1623500,
+   "impUsd": 0,
+   "expKg": 1702000,
+   "impKg": 0
+  }
+ ],
+ "lastYm": "202611",
+ "updated": "2026-12-16"
+}
