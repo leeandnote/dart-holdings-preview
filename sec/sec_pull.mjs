@@ -275,7 +275,14 @@ async function nport() {
 }
 
 // ---------- 실행 ----------
-const run = { filings, financials, events, sections, mentions, nport };
+async function probe() { // 실행 환경에서 SEC 호스트별 접근 가능 여부 확인
+  for (const u of ['https://www.sec.gov/files/company_tickers.json', 'https://data.sec.gov/submissions/CIK0000320193.json',
+    'https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/index.json', 'https://efts.sec.gov/LATEST/search-index?q=%22Koh%20Young%22&forms=10-K']) {
+    const r = await fetch(u, { headers: { 'User-Agent': UA } }).catch(e => ({ status: e.message }));
+    console.log('probe', r.status, u);
+  }
+}
+const run = { probe, filings, financials, events, sections, mentions, nport };
 if (!modules.length) { console.error('모듈을 지정하세요:', Object.keys(run).join(' ')); process.exit(1); }
 for (const m of modules) {
   if (!run[m]) { console.error('알 수 없는 모듈', m); process.exit(1); }
