@@ -175,9 +175,14 @@ async function events() {
 }
 
 // ---------- sections: 10-K/20-F 본문 ----------
+// 제목 표기 차이 흡수: "Item 1." "Item 1:" "Items 1 and 2." 줄바꿈, 글자 사이 공백("B usiness")
+const words = t => t.split(' ').map(w => [...w].map(c => c === "'" ? '.' : c).join('\\s?')).join('\\s+');
+const head = (n, title) => new RegExp(`items?\\s*${n}\\b\\s*[.:–—-]?\\s*${words(title)}`, 'gi');
 const SECTION_RULES = {
-  '10-K': [['business', /item\s*1\.?\s*business/gi, /item\s*1a\.?\s*risk factors/i], ['mdna', /item\s*7\.?\s*management.s discussion/gi, /item\s*7a\.?/i]],
-  '20-F': [['business', /item\s*4\.?\s*information on the company/gi, /item\s*4a\.?/i], ['mdna', /item\s*5\.?\s*operating and financial review/gi, /item\s*6\.?\s*directors/i]],
+  '10-K': [['business', head('1(?:\\.?\\s*(?:and|&)\\s*2)?', 'business'), head('1A', 'risk factors')],
+    ['mdna', head('7', "management's discussion"), head('7A', 'quantitative')]],
+  '20-F': [['business', head('4', 'information on the company'), head('4A', 'unresolved')],
+    ['mdna', head('5', 'operating and financial review'), head('6', 'directors')]],
 };
 function cut(text, startRe, endRe) { // 목차가 아닌 실제 본문: 가장 긴 구간
   let best = '';
@@ -194,7 +199,7 @@ async function sections() {
     const annual = recentRows(await submissions(m.cik)).find(r => cfg.sections.forms.includes(r.form));
     if (!annual) { console.log('sections', t, '연간보고서 없음(10-K/20-F 미제출)'); continue; }
     const tf = path.join(OUT, 'text', `${t}.json`);
-    if (readJSON(tf, {}).adsh === annual.adsh) { console.log('sections', t, '변경 없음'); continue; }
+    if (!args.includes('--force') && readJSON(tf, {}).adsh === annual.adsh) { console.log('sections', t, '변경 없음'); continue; }
     const html = await get(docUrl(m.cik, annual.adsh, annual.doc), 'text'); if (!html) continue;
     const text = toText(html), out = { ticker: t, form: annual.form, filed: annual.filed, period: annual.period, adsh: annual.adsh, url: docUrl(m.cik, annual.adsh, annual.doc), sections: {}, signals: {} };
     for (const [key, s, e] of SECTION_RULES[annual.form]) {
