@@ -220,7 +220,8 @@ async function annual() {
     const done = new Set(args.includes('--force') ? [] : (doc.reports || []).map(r => r.docID));
     const todo = doc.filings.filter(x => x.role === 'self' && ['120', '130', '160', '170'].includes(x.docTypeCode) && x.csvFlag === '1' && !done.has(x.docID)).slice(0, maxDocs);
     const reports = (doc.reports || []).filter(r => !todo.some(t => t.docID === r.docID)), tf = path.join(OUT, 'text', `${k}.json`), texts = readJSON(tf, { key: k, docs: {} });
-    for (const x of todo) {
+    for (const x0 of todo) {
+      const x = { ...x0, periodEnd: x0.periodEnd || x0.submitDateTime.slice(0, 10) }; // 정정 보고서는 기간이 비어 있음
       const buf = await get(`${API}/documents/${x.docID}?type=5&Subscription-Key=${KEY}`, 'bin'); if (!buf) continue;
       const { fin, text } = extract(buf);
       reports.push({ docID: x.docID, docTypeCode: x.docTypeCode, type: x.type, periodStart: x.periodStart, periodEnd: x.periodEnd, submitted: x.submitDateTime, financials: fin });
