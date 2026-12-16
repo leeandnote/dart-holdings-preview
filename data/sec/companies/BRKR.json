@@ -1,0 +1,3518 @@
+{
+ "ticker": "BRKR",
+ "cik": 1109354,
+ "name": "BRUKER CORP",
+ "sic": "Laboratory Analytical Instruments",
+ "country": "MA",
+ "links": [
+  {
+   "code": "140860",
+   "name": "파크시스템스",
+   "role": "peer"
+  }
+ ],
+ "filingsUpdated": "2026-12-16",
+ "filings": [
+  {
+   "form": "8-K",
+   "filed": "2026-11-16",
+   "period": "2026-11-12",
+   "adsh": "0001193125-26-461982",
+   "items": "5.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526461982/brkr-20261112.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "period": "2026-11-05",
+   "adsh": "0001193125-26-449782",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526449782/brkr-20261105.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-11-05",
+   "period": "2026-09-30",
+   "adsh": "0001193125-26-449731",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526449731/brkr-20260930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-04",
+   "period": "2026-11-04",
+   "adsh": "0001193125-26-446176",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526446176/brkr-20261104.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-29",
+   "period": "2026-10-29",
+   "adsh": "0001193125-26-437771",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526437771/brkr-20261029.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-09-16",
+   "period": "2026-09-15",
+   "adsh": "0001544635-26-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000025/xslF345X06/form4-09162026_040907.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-18",
+   "period": "2026-08-15",
+   "adsh": "0001544726-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154472626000002/xslF345X06/form4-08182026_040819.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-18",
+   "period": "2026-08-15",
+   "adsh": "0002143997-26-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000214399726000007/xslF345X06/form4-08182026_040817.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-18",
+   "period": "2026-08-15",
+   "adsh": "0001787029-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000178702926000004/xslF345X06/form4-08182026_040822.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-18",
+   "period": "2026-08-15",
+   "adsh": "0001569832-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000156983226000002/xslF345X06/form4-08182026_040820.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-18",
+   "period": "2026-08-15",
+   "adsh": "0001133649-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000113364926000005/xslF345X06/form4-08182026_040814.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-18",
+   "period": "2026-08-15",
+   "adsh": "0001327294-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000132729426000005/xslF345X06/form4-08182026_040812.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-18",
+   "period": "2026-08-14",
+   "adsh": "0001544635-26-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000023/xslF345X06/form4-08182026_040809.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-14",
+   "period": "2026-08-14",
+   "adsh": "0001193125-26-352279",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526352279/brkr-20260814.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-13",
+   "period": "2026-08-11",
+   "adsh": "0001544635-26-000021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000021/xslF345X06/form4-08132026_040810.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-13",
+   "period": "2026-08-11",
+   "adsh": "0001327294-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000132729426000003/xslF345X06/form4-08132026_040808.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-13",
+   "period": "2026-08-11",
+   "adsh": "0001133649-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000113364926000003/xslF345X06/form4-08132026_040805.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-11",
+   "period": "2026-08-09",
+   "adsh": "0001544635-26-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000020/xslF345X06/form4-08112026_040807.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-11",
+   "period": "2026-08-09",
+   "adsh": "0001327294-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000132729426000002/xslF345X06/form4-08112026_040805.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-11",
+   "period": "2026-08-09",
+   "adsh": "0001133649-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000113364926000002/xslF345X06/form4-08112026_040803.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-05",
+   "period": "2026-06-30",
+   "adsh": "0001193125-26-335226",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526335226/brkr-20260630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-04",
+   "period": "2026-08-04",
+   "adsh": "0001193125-26-331511",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526331511/brkr-20260804.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-30",
+   "period": "2026-07-30",
+   "adsh": "0001193125-26-326150",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526326150/brkr-20260730.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-16",
+   "period": "2026-07-15",
+   "adsh": "0001544635-26-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000018/xslF345X06/form4-07162026_040701.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-16",
+   "period": "2026-06-15",
+   "adsh": "0001544635-26-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000016/xslF345X06/form4-06162026_040601.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-21",
+   "period": "2026-05-21",
+   "adsh": "0001193125-26-234630",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526234630/brkr-20260521.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0001815490-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000181549026000004/xslF345X06/form4-05192026_050501.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-18",
+   "period": "2026-05-15",
+   "adsh": "0001544635-26-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000014/xslF345X06/form4-05182026_040501.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-15",
+   "period": "2026-05-15",
+   "adsh": "0001193125-26-226767",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526226767/brkr-20260515.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-07",
+   "period": "2026-03-31",
+   "adsh": "0001193125-26-211889",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526211889/brkr-20260331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-06",
+   "period": "2026-05-06",
+   "adsh": "0001193125-26-207498",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526207498/brkr-20260506.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-28",
+   "period": "2026-04-28",
+   "adsh": "0001193125-26-187102",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526187102/brkr-20260428.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-16",
+   "period": "2026-04-15",
+   "adsh": "0001544635-26-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000012/xslF345X06/form4-04162026_040403.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-10",
+   "period": "2026-04-10",
+   "adsh": "0001193125-26-151220",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526151220/brkr-20260410.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-01",
+   "period": "2026-04-01",
+   "adsh": "0001193125-26-135660",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526135660/brkr-20260401.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-16",
+   "period": "2026-03-13",
+   "adsh": "0001544635-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000010/xslF345X05/form4-03162026_040304.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-02-27",
+   "period": "2025-12-31",
+   "adsh": "0001193125-26-082523",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526082523/brkr-20251231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-20",
+   "period": "2026-02-20",
+   "adsh": "0001193125-26-061500",
+   "items": "5.02,8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526061500/brkr-20260220.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0000929638-26-000682",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000092963826000682/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001784805-26-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000178480526000007/xslF345X05/form4-02182026_040219.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001186875-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000118687526000002/xslF345X05/form4-02182026_040211.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001243154-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000124315426000002/xslF345X05/form4-02182026_040218.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001375124-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000137512426000002/xslF345X05/form4-02182026_040209.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001237765-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000123776526000002/xslF345X05/form4-02182026_040216.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001675108-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000167510826000002/xslF345X05/form4-02182026_040207.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001203911-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000120391126000002/xslF345X05/form4-02182026_040214.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001787029-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000178702926000002/xslF345X05/form4-02182026_040205.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001651105-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000165110526000002/xslF345X05/form4-02182026_040212.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-13",
+   "adsh": "0001544635-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000008/xslF345X05/form4-02182026_040203.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001588970-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000158897026000002/xslF345X05/form4-02182026_040201.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-12",
+   "period": "2026-02-12",
+   "adsh": "0001193125-26-047618",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526047618/brkr-20260212.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-16",
+   "period": "2026-01-12",
+   "adsh": "0001544635-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000006/xslF345X05/form4-01162026_040102.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-13",
+   "period": "2026-01-12",
+   "adsh": "0001544635-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000004/xslF345X05/form4-01132026_040101.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-12",
+   "period": "2026-01-12",
+   "adsh": "0001193125-26-010106",
+   "items": "2.02,7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526010106/brkr-20260112.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-06",
+   "period": "2026-01-05",
+   "adsh": "0001544635-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000154463526000002/xslF345X05/form4-01062026_040115.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-12-09",
+   "period": "2025-12-09",
+   "adsh": "0001193125-25-312106",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312525312106/brkr-20251209.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-02",
+   "period": "2025-12-01",
+   "adsh": "0001237765-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000123776525000005/xslF345X05/form4-12022025_041203.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-10",
+   "period": "2025-11-06",
+   "adsh": "0001186875-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000118687525000003/xslF345X05/form4-11102025_091112.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-11-05",
+   "period": "2025-09-30",
+   "adsh": "0001193125-25-267049",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312525267049/brkr-20250930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-03",
+   "period": "2025-11-03",
+   "adsh": "0001193125-25-261638",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312525261638/brkr-20251103.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-12",
+   "period": "2025-09-12",
+   "adsh": "0001415889-25-024370",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925024370/xslF345X05/form4-09122025_040919.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-09-08",
+   "period": "2025-09-03",
+   "adsh": "0001140361-25-034295",
+   "items": "3.03,5.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000114036125034295/ef20055284_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-19",
+   "period": "2025-08-15",
+   "adsh": "0001415889-25-022299",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925022299/xslF345X05/form4-08192025_040810.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-19",
+   "period": "2025-08-15",
+   "adsh": "0001415889-25-022298",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925022298/xslF345X05/form4-08192025_040808.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-19",
+   "period": "2025-08-15",
+   "adsh": "0001415889-25-022297",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925022297/xslF345X05/form4-08192025_040806.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-19",
+   "period": "2025-08-15",
+   "adsh": "0001415889-25-022296",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925022296/xslF345X05/form4-08192025_040805.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-19",
+   "period": "2025-08-15",
+   "adsh": "0001415889-25-022295",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925022295/xslF345X05/form4-08192025_040803.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-12",
+   "period": "2025-08-09",
+   "adsh": "0001415889-25-021492",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925021492/xslF345X05/form4-08122025_040809.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-12",
+   "period": "2025-08-09",
+   "adsh": "0001415889-25-021490",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925021490/xslF345X05/form4-08122025_040804.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-12",
+   "period": "2025-08-09",
+   "adsh": "0001415889-25-021491",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925021491/xslF345X05/form4-08122025_040806.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-07",
+   "period": "2025-08-05",
+   "adsh": "0001415889-25-021251",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925021251/xslF345X05/form4-08072025_040809.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-07",
+   "period": "2025-08-05",
+   "adsh": "0001415889-25-021250",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925021250/xslF345X05/form4-08072025_040807.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-07",
+   "period": "2025-08-05",
+   "adsh": "0001415889-25-021249",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925021249/xslF345X05/form4-08072025_040804.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-08-06",
+   "period": "2025-06-30",
+   "adsh": "0000950170-25-103333",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025103333/brkr-20250630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-04",
+   "period": "2025-08-04",
+   "adsh": "0000950170-25-101605",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025101605/brkr-20250804.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-21",
+   "period": "2025-07-21",
+   "adsh": "0000950170-25-097082",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025097082/brkr-20250721.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-06-09",
+   "period": "2025-06-06",
+   "adsh": "0001415889-25-016232",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925016232/xslF345X05/form4-06092025_080657.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-29",
+   "period": "2025-05-29",
+   "adsh": "0000950170-25-079029",
+   "items": "5.02,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025079029/brkr-20250529.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001415889-25-013660",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925013660/xslF345X05/form4-05192025_090523.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-14",
+   "period": "2025-05-13",
+   "adsh": "0001415889-25-012869",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925012869/xslF345X05/form4-05142025_080540.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-14",
+   "period": "2025-05-14",
+   "adsh": "0000950170-25-071353",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025071353/brkr-20250514.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-05-07",
+   "period": "2025-03-31",
+   "adsh": "0000950170-25-065610",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025065610/brkr-20250331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-07",
+   "period": "2025-05-07",
+   "adsh": "0000950170-25-064973",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025064973/brkr-20250507.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-24",
+   "period": "2025-04-22",
+   "adsh": "0001415889-25-011288",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925011288/xslF345X05/form4-04242025_040401.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-11",
+   "period": "2025-04-11",
+   "adsh": "0000950170-25-053032",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025053032/brkr-20250411.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-11",
+   "period": "2025-03-10",
+   "adsh": "0001415889-25-007649",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925007649/xslF345X05/form4-03112025_080323.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-03-03",
+   "period": "2024-12-31",
+   "adsh": "0000950170-25-030897",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025030897/brkr-20241231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-21",
+   "period": "2025-02-21",
+   "adsh": "0000950170-25-024543",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025024543/brkr-20250221.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-15",
+   "adsh": "0001415889-25-004656",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004656/xslF345X05/form4-02192025_090238.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-15",
+   "adsh": "0001415889-25-004654",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004654/xslF345X05/form4-02192025_090249.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-15",
+   "adsh": "0001415889-25-004652",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004652/xslF345X05/form4-02192025_090256.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-15",
+   "adsh": "0001415889-25-004650",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004650/xslF345X05/form4-02192025_090259.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-15",
+   "adsh": "0001415889-25-004648",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004648/xslF345X05/form4-02192025_090201.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-15",
+   "adsh": "0001415889-25-004626",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004626/xslF345X05/form4-02192025_090240.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-15",
+   "adsh": "0001415889-25-004623",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004623/xslF345X05/form4-02192025_090243.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-15",
+   "adsh": "0001415889-25-004619",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004619/xslF345X05/form4-02192025_090250.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-15",
+   "adsh": "0001415889-25-004616",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004616/xslF345X05/form4-02192025_090211.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-19",
+   "period": "2025-02-18",
+   "adsh": "0001415889-25-004613",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588925004613/xslF345X05/form4-02192025_090222.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-13",
+   "period": "2025-02-13",
+   "adsh": "0000950170-25-019332",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025019332/brkr-20250213.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-16",
+   "period": "2025-01-16",
+   "adsh": "0000950170-25-006262",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025006262/brkr-20250116.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-13",
+   "period": "2025-01-13",
+   "adsh": "0000950170-25-004646",
+   "items": "2.02,7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017025004646/brkr-20250113.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-03",
+   "period": "2024-12-02",
+   "adsh": "0001415889-24-028115",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924028115/xslF345X05/form4-12032024_091225.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-25",
+   "period": "2024-11-22",
+   "adsh": "0001415889-24-027631",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924027631/xslF345X05/form4-11252024_091155.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-19",
+   "period": "2024-11-18",
+   "adsh": "0001415889-24-027187",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924027187/xslF345X05/form4-11192024_091115.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-11-07",
+   "period": "2024-09-30",
+   "adsh": "0000950170-24-123298",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024123298/brkr-20240930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-05",
+   "period": "2024-11-05",
+   "adsh": "0000950170-24-121064",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024121064/brkr-20241105.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-16",
+   "period": "2024-08-15",
+   "adsh": "0001415889-24-021463",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924021463/xslF345X05/form4-08162024_080826.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-13",
+   "period": "2024-08-09",
+   "adsh": "0001415889-24-021188",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924021188/xslF345X05/form4-08132024_080809.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-13",
+   "period": "2024-08-09",
+   "adsh": "0001415889-24-021186",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924021186/xslF345X05/form4-08132024_080834.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-13",
+   "period": "2024-08-09",
+   "adsh": "0001415889-24-021183",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924021183/xslF345X05/form4-08132024_080841.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-13",
+   "period": "2024-08-09",
+   "adsh": "0001415889-24-021180",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924021180/xslF345X05/form4-08132024_080843.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-13",
+   "period": "2024-08-09",
+   "adsh": "0001415889-24-021176",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924021176/xslF345X05/form4-08132024_080847.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-13",
+   "period": "2024-08-09",
+   "adsh": "0001415889-24-021173",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924021173/xslF345X05/form4-08132024_080845.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-08-09",
+   "period": "2024-06-30",
+   "adsh": "0000950170-24-094832",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024094832/brkr-20240630.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-07",
+   "period": "2024-08-05",
+   "adsh": "0001415889-24-020902",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924020902/xslF345X05/form4-08072024_080804.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-07",
+   "period": "2024-08-05",
+   "adsh": "0001415889-24-020896",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924020896/xslF345X05/form4-08072024_080807.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-07",
+   "period": "2024-08-05",
+   "adsh": "0001415889-24-020889",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924020889/xslF345X05/form4-08072024_080834.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-07",
+   "period": "2024-08-05",
+   "adsh": "0001104659-24-086565",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000110465924086565/tm2420985d1_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-06",
+   "period": "2024-08-06",
+   "adsh": "0000950170-24-091188",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024091188/brkr-20240806.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-31",
+   "period": "2024-05-29",
+   "adsh": "0001104659-24-067154",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000110465924067154/tm2416150d1_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-30",
+   "period": "2024-05-30",
+   "adsh": "0000950170-24-066508",
+   "items": "5.03,5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024066508/brkr-20240530.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-05-10",
+   "period": "2024-03-31",
+   "adsh": "0000950170-24-057736",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024057736/brkr-20240331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-02",
+   "period": "2024-05-02",
+   "adsh": "0000950170-24-051560",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024051560/brkr-20240502.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-02",
+   "period": "2024-05-02",
+   "adsh": "0000950170-24-051559",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024051559/brkr-20240502.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-22",
+   "period": "2024-04-17",
+   "adsh": "0001104659-24-049697",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000110465924049697/tm2412339d1_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-02",
+   "period": "2024-04-02",
+   "adsh": "0000950170-24-039776",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024039776/brkr-20240402.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-12",
+   "period": "2023-12-16",
+   "adsh": "0001415889-24-007626",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924007626/xslF345X05/form4-03122024_040301.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-06",
+   "period": "2024-03-04",
+   "adsh": "0001415889-24-006998",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924006998/xslF345X05/form4-03062024_040303.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-01",
+   "period": "2024-02-28",
+   "adsh": "0001415889-24-006070",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924006070/xslF345X05/form4-03012024_040301.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2024-02-29",
+   "period": "2023-12-31",
+   "adsh": "0000950170-24-023038",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024023038/brkr-20231231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-26",
+   "period": "2024-02-22",
+   "adsh": "0001415889-24-005215",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924005215/xslF345X05/form4-02262024_090205.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-02-13",
+   "period": "2024-02-13",
+   "adsh": "0000950170-24-014189",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024014189/brkr-20240213.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-02-12",
+   "period": "2024-02-12",
+   "adsh": "0000950170-24-013561",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024013561/brkr-20240212.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-02-02",
+   "period": "2024-02-02",
+   "adsh": "0000950170-24-010557",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024010557/brkr-20240202.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-01-19",
+   "period": "2024-01-18",
+   "adsh": "0000950170-24-005565",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024005565/brkr-20240118.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-09",
+   "period": "2024-01-05",
+   "adsh": "0001415889-24-000852",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924000852/xslF345X05/form4-01092024_090146.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-09",
+   "period": "2024-01-05",
+   "adsh": "0001415889-24-000851",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924000851/xslF345X05/form4-01092024_090116.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-09",
+   "period": "2024-01-05",
+   "adsh": "0001415889-24-000850",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924000850/xslF345X05/form4-01092024_090147.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-09",
+   "period": "2024-01-05",
+   "adsh": "0001415889-24-000849",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924000849/xslF345X05/form4-01092024_090121.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-09",
+   "period": "2024-01-05",
+   "adsh": "0001415889-24-000848",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924000848/xslF345X05/form4-01092024_090151.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-09",
+   "period": "2024-01-05",
+   "adsh": "0001415889-24-000847",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924000847/xslF345X05/form4-01092024_090117.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-09",
+   "period": "2024-01-05",
+   "adsh": "0001415889-24-000846",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924000846/xslF345X05/form4-01092024_090148.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-09",
+   "period": "2024-01-05",
+   "adsh": "0001415889-24-000845",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924000845/xslF345X05/form4-01092024_090115.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-09",
+   "period": "2024-01-05",
+   "adsh": "0001415889-24-000844",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588924000844/xslF345X05/form4-01092024_090134.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-01-08",
+   "period": "2024-01-08",
+   "adsh": "0000950170-24-002823",
+   "items": "2.02,7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017024002823/brkr-20240108.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-29",
+   "period": "2023-12-27",
+   "adsh": "0001415889-23-017009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923017009/xslF345X05/form4-12292023_091202.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-12-26",
+   "period": "2023-12-26",
+   "adsh": "0000950170-23-072832",
+   "items": "1.01,7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023072832/brkr-20231226.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-07",
+   "period": "2023-12-05",
+   "adsh": "0001415889-23-015972",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923015972/xslF345X05/form4-12072023_091248.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-11-09",
+   "period": "2023-09-30",
+   "adsh": "0000950170-23-062192",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023062192/brkr-20230930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-11-02",
+   "period": "2023-11-02",
+   "adsh": "0000950170-23-057737",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023057737/brkr-20231102.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-30",
+   "period": "2023-10-26",
+   "adsh": "0001415889-23-014591",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923014591/xslF345X05/form4-10302023_081049.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-10-02",
+   "adsh": "0000899243-23-019706",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000089924323019706/xslF345X05/doc4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-14",
+   "period": "2023-08-10",
+   "adsh": "0001415889-23-012217",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012217/xslF345X05/form4-08142023_080843.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-14",
+   "period": "2023-08-10",
+   "adsh": "0001415889-23-012215",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012215/xslF345X05/form4-08142023_080852.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-14",
+   "period": "2023-08-10",
+   "adsh": "0001415889-23-012212",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012212/xslF345X05/form4-08142023_080858.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-14",
+   "period": "2023-08-10",
+   "adsh": "0001415889-23-012208",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012208/xslF345X05/form4-08142023_080848.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-14",
+   "period": "2023-08-10",
+   "adsh": "0001415889-23-012206",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012206/xslF345X05/form4-08142023_080839.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-14",
+   "period": "2023-08-10",
+   "adsh": "0001415889-23-012203",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012203/xslF345X05/form4-08142023_080842.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-10",
+   "period": "2023-08-07",
+   "adsh": "0001415889-23-012063",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012063/xslF345X05/form4-08102023_090835.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-10",
+   "period": "2023-08-07",
+   "adsh": "0001415889-23-012061",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012061/xslF345X05/form4-08102023_090824.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-10",
+   "period": "2023-08-07",
+   "adsh": "0001415889-23-012059",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012059/xslF345X05/form4-08102023_090830.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-10",
+   "period": "2023-08-08",
+   "adsh": "0001415889-23-012057",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923012057/xslF345X05/form4-08102023_090851.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-08-09",
+   "period": "2023-06-30",
+   "adsh": "0000950170-23-040491",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023040491/brkr-20230630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-08-03",
+   "period": "2023-08-03",
+   "adsh": "0000950170-23-037567",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023037567/brkr-20230803.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-31",
+   "period": "2023-07-27",
+   "adsh": "0001415889-23-011598",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923011598/xslF345X05/form4-07312023_080714.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-06-20",
+   "period": "2023-06-16",
+   "adsh": "0001415889-23-010054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923010054/xslF345X04/form4-06202023_080622.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-06-07",
+   "period": "2023-06-07",
+   "adsh": "0000950170-23-026851",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023026851/brkr-20230607.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-22",
+   "period": "2023-05-19",
+   "adsh": "0001415889-23-008489",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923008489/xslF345X04/form4-05222023_080521.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-17",
+   "period": "2023-05-15",
+   "adsh": "0001415889-23-008197",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923008197/xslF345X04/form4-05172023_080501.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-05-15",
+   "period": "2023-05-15",
+   "adsh": "0000950170-23-022180",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023022180/brkr-20230515.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-10",
+   "period": "2023-05-08",
+   "adsh": "0001415889-23-007734",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923007734/xslF345X04/form4-05102023_080539.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-05-10",
+   "period": "2023-03-31",
+   "adsh": "0000950170-23-020404",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023020404/brkr-20230331.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-04",
+   "period": "2023-05-03",
+   "adsh": "0001415889-23-007298",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923007298/xslF345X04/form4-05042023_080551.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-05-04",
+   "period": "2023-05-04",
+   "adsh": "0000950170-23-017460",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023017460/brkr-20230504.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-03",
+   "period": "2023-05-01",
+   "adsh": "0001415889-23-007206",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923007206/xslF345X04/form4-05032023_080522.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-04-26",
+   "period": "2023-04-24",
+   "adsh": "0001415889-23-006920",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923006920/xslF345X04/form4-04262023_080453.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2023-03-01",
+   "period": "2022-12-31",
+   "adsh": "0000950170-23-005251",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023005251/brkr-20221231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-02-21",
+   "period": "2023-02-21",
+   "adsh": "0000950170-23-003292",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023003292/brkr-20230221.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-02-09",
+   "period": "2023-02-09",
+   "adsh": "0000950170-23-002241",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023002241/brkr-20230209.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-19",
+   "period": "2023-01-17",
+   "adsh": "0001415889-23-001202",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923001202/xslF345X03/form4-01192023_040101.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000685",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000685/xslF345X03/form4-01092023_090140.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000684",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000684/xslF345X03/form4-01092023_090157.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000683",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000683/xslF345X03/form4-01092023_090109.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000681",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000681/xslF345X03/form4-01092023_090102.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000680",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000680/xslF345X03/form4-01092023_090105.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000679",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000679/xslF345X03/form4-01092023_090121.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000678",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000678/xslF345X03/form4-01092023_090134.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000677",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000677/xslF345X03/form4-01092023_090153.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000676",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000676/xslF345X03/form4-01092023_090159.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-09",
+   "period": "2023-01-05",
+   "adsh": "0001415889-23-000675",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588923000675/xslF345X03/form4-01092023_090110.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-01-09",
+   "period": "2023-01-09",
+   "adsh": "0000950170-23-000482",
+   "items": "2.02,7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017023000482/brkr-20230109.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2022-12-19",
+   "period": "2022-12-16",
+   "adsh": "0001415889-22-012696",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588922012696/xslF345X03/form4-12192022_091237.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2022-12-07",
+   "period": "2022-12-06",
+   "adsh": "0001415889-22-012171",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588922012171/xslF345X03/form4-12072022_101225.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2022-12-07",
+   "period": "2022-12-06",
+   "adsh": "0001415889-22-012167",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588922012167/xslF345X03/form4-12072022_101206.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2022-11-17",
+   "period": "2022-11-15",
+   "adsh": "0001415889-22-011485",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588922011485/xslF345X03/form4-11172022_091158.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2022-11-04",
+   "period": "2022-09-30",
+   "adsh": "0000950170-22-022163",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017022022163/brkr-20220930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2022-11-03",
+   "period": "2022-11-03",
+   "adsh": "0000950170-22-021537",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000095017022021537/brkr-20221103.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2022-08-15",
+   "period": "2022-08-11",
+   "adsh": "0001415889-22-008621",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588922008621/xslF345X03/form4-08152022_010837.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2022-08-15",
+   "period": "2022-08-11",
+   "adsh": "0001415889-22-008619",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588922008619/xslF345X03/form4-08152022_010858.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2022-08-15",
+   "period": "2022-08-11",
+   "adsh": "0001415889-22-008616",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000141588922008616/xslF345X03/form4-08152022_010847.xml"
+  }
+ ],
+ "financialsUpdated": "2026-12-16",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 554700000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 1125500000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 570800000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 1734400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 608900000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 2417900000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 595000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-10"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 1183400000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 588400000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 1822300000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 638900000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 2530700000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 685300000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1367200000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 681900000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 2110000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 742800000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 2964500000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 721700000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 1522400000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 800700000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 2386800000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 864400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 3366400000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 801400000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 1598800000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 797400000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 2459300000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 860500000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 3436500000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 823400000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 1661900000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 838500000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 2535900000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 874000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 89100000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 174700000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 85600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 287900000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 113200000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 413300000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 96500000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-10"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 170400000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 73900000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 301700000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 131300000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 432700000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 122700000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 208900000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 86200000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 333400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 124500000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 436900000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 64800000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 112900000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 48100000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 181000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 68100000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 253100000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 31800000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 43700000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 11900000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": -8100000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": -51800000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 68200000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 10200000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": -55100000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": -65300000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": -146100000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": -91000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 56700000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 114300000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 57600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 201400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 87100000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 277100000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 61600000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-10"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 111100000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 49500000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 199200000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 88100000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 296600000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 76500000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 133600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 57100000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 221700000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 88100000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 427200000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 50900000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 58500000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 7600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 99400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 40900000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 113100000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 17400000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 25000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 7600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": -34600000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": -59600000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": -8600000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 14400000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": -37600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": -52000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": -149400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": -111800000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 24700000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 47300000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 63600000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 92000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 19000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-10"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 36900000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 94600000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 129200000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 25000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 48500000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 75400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 106900000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 21400000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 46000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 78600000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 115300000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 26000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 47300000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 68200000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 90800000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 24200000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 53000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 74500000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "acquisitions": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 4000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 4000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 45000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 65000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 83800000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-10"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 85400000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 85500000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 182300000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 88100000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 102700000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 222300000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 226600000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 274500000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 1576500000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 1576700000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 1599600000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 1100000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 69500000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 69700000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 73900000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 16000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 16000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 73000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "rnd": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 54800000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 110600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 55800000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 162700000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 52100000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 220800000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 56600000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-10"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 116200000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 59600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 172400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 56200000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 235900000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 69000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 140000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 71000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 211300000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 71300000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 294800000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 81800000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 174000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 92200000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 272100000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 98100000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 376500000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 97100000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 197300000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 100200000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 295600000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 98300000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 395200000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 101300000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 195600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 94300000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 287600000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 92000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "backlog": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": null,
+     "end": "2021-03-31",
+     "val": 1940300000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2021-05-10"
+    },
+    {
+     "start": null,
+     "end": "2021-06-30",
+     "val": 1969900000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2021-08-05"
+    },
+    {
+     "start": null,
+     "end": "2021-09-30",
+     "val": 2035900000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2021-11-05"
+    },
+    {
+     "start": null,
+     "end": "2021-12-31",
+     "val": 2077200000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2022-02-28"
+    },
+    {
+     "start": null,
+     "end": "2022-12-31",
+     "val": 2258800000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-03-01"
+    },
+    {
+     "start": null,
+     "end": "2023-03-31",
+     "val": 2383100000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-10"
+    },
+    {
+     "start": null,
+     "end": "2023-06-30",
+     "val": 2339400000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": null,
+     "end": "2023-09-30",
+     "val": 2189400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": null,
+     "end": "2023-12-31",
+     "val": 2226700000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": null,
+     "end": "2024-03-31",
+     "val": 2306300000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": null,
+     "end": "2024-06-30",
+     "val": 2257700000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": null,
+     "end": "2024-09-30",
+     "val": 2207200000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-07"
+    },
+    {
+     "start": null,
+     "end": "2024-12-31",
+     "val": 2090400000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": null,
+     "end": "2025-03-31",
+     "val": 2072000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-07"
+    },
+    {
+     "start": null,
+     "end": "2025-06-30",
+     "val": 2109100000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-06"
+    },
+    {
+     "start": null,
+     "end": "2025-09-30",
+     "val": 2079200000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-05"
+    },
+    {
+     "start": null,
+     "end": "2025-12-31",
+     "val": 2569400000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": null,
+     "end": "2026-03-31",
+     "val": 2707800000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": null,
+     "end": "2026-06-30",
+     "val": 2775600000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": null,
+     "end": "2026-09-30",
+     "val": 2776200000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-16",
+ "events": [
+  {
+   "adsh": "0001193125-26-461982",
+   "form": "8-K",
+   "filed": "2026-11-16",
+   "items": "5.02,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526461982/brkr-ex99_1.htm",
+   "title": "Bruker Announces that Institute Director, Biopharma Entrepreneur and Immunology Leader Dr. Eicke Latz will join its Board of Directors",
+   "excerpt": "EX-99.1\n2\nbrkr-ex99_1.htm\nEX-99.1\nEX-99.1\nProfessor Eicke Latz has co-founded five biotechnology companies, including IFM Therapeutics, Odyssey Therapeutics, Metaimmune Therapeutics, DiosCure Therapeutics, and Beren Therapeutics. His entrepreneurial efforts have focused on translating cutting-edge discoveries in innate immunity and inflammation into novel therapeutic approaches, with programs advancing into clinical development and leading to successful exits and initial public offerings. Through his biopharma ventures, Dr. Latz is bridging fundamental disease biology insights to therapeutic innovation, unmet medical needs and value creation.\nEicke Latz\nExhibit 99.1\nBruker Announces that Institute Director, Biopharma Entrepreneur and Immunology Leader Dr. Eicke Latz will join its Board of Directors\nBILLERICA, Massachusetts – November 16, 2026 – Bruker Corporation (Nasdaq: BRKR) today announced that its Board of Directors is adding Eicke Latz, MD PhD to serve on its board of directors, effective as of January 1, 2027. Dr. Latz is an internationally recognized medical institute director, physician-scientist, successful biopharma entrepreneur, and innovation leader. His work is transforming the understanding of innate immunity and inflammation, while also advancing numerous therapeutic programs from discovery to clinical development.\nFrank H. Laukien, chairman, president and CEO of Bruker Corporation, stated: “Eicke brings a rare combination of world-class disease biology leadership, remarkable biopharma entrepreneurial success, and medical institute strategic leadership to our board. As Bruker expands its leadership in post-genomic life-science tools for disease biology research, molecular diagnostics, and biopharma drug discovery and development, Eicke’s scientific-medical vision, biopharma insights, strategic and leadership experience will be very valuable to Bruker.”\nDr. Latz is also a highly respected scientific and organizational leader. He is the Scientific Director of the German Rheumatology Research Center (DRFZ) and Professor of Experimental Rheumatology at Charit&eacute; Universit&auml;tsmedizin Berlin, having previously founded and directed the Institute of Innate Immunity at the University of Bonn. His leadership extends across academia medical centers, biopharma industry, and governmental advisory work on venture formation and scaling, to senior advisory roles with major pharmaceutical companies.\n“It’s a great honor to join the Board of Directors at Bruker Corporation, a company at the forefront of AI-accelerated, deep functional proteomics, multiomics and spatial biology research,” said Dr. Latz. “I see Bruker as uniquely positioned to enable significant advancements\nin disease biology research, novel biomarker discovery, and next-generation proteomic molecular diagnostics, and I am very excited to contribute.”\nAbout Bruker Corporation – Leader of the Post-Genomic Era\nBruker is enabling scientists and engineers to make breakthrough post-genomic discoveries and develop new applications that improve the quality of human life. Bruker’s high performance scientific instruments and high value analytical and diagnostic solutions enable scientists to explore life and materials at molecular, cellular, and microscopic levels. In close cooperation with our customers, Bruker is enabling innovation, improved productivity, and customer success in post-genomic life science molecular and cell biology research, in applied and biopharma applications, in microscopy and nanoanalysis, as well as in industrial and cleantech research, and semiconductor metrology in support of AI. Bruker offers differentiated, high value life science and diagnostics systems and solutions in preclinical imaging, clinical phenomics research, proteomics and multiomics, spatial and single-cell biology, functional structural and condensate biology, as well as in clinical microbiology and molecular diagnostics. For more information, please visit www.bruker.com .\nForward-Looking Statements\nAny statements contained in this press release which do not describe historical facts may constitute forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Any forward-looking statements contained herein are based on current expectations, but are subject to risks and uncertainties that could cause actual results to differ materially from those indicated, including, but not limited to, those risk factors discussed from time to time in our filings with the Securities and Exchange Commission, or SEC. These and other factors are identified and described in more detail in our filings with the SEC, including, without limitation, our annual report on Form 10-K for the year ended December 31, 2025, as may be updated by our quarterly reports on Form 10-Q. We expressly disclaim any intent or obligation to update these forward-looking statements other than as required by law.\nInvestor Contact:\nJoe Kostka\nDirector, Investor Relations\nBruker Corporation\nT: +1 (978) 313-5800\nE: Investor.Relations@bruker.com",
+   "signals": {
+    "direction": [
+     "“It’s a great honor to join the Board of Directors at Bruker Corporation, a company at the forefront of AI-accelerated, deep functional proteomics, multiomics and spatial biology research,” said Dr.",
+     "“I see Bruker as uniquely positioned to enable significant advancements in disease biology research, novel biomarker discovery, and next-generation proteomic molecular diagnostics, and I am very excited to contribute.” About Bruker Corporation – Leader of the Post-Genomic Era Bruker is enabling scientists and engineers to make breakthrough post-genomic discoveries and develop new applications that improve the quality of human life.",
+     "In close cooperation with our customers, Bruker is enabling innovation, improved productivity, and customer success in post-genomic life science molecular and cell biology research, in applied and biopharma applications, in microscopy and nanoanalysis, as well as in industrial and cleantech research, and semiconductor metrology in support of AI."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-449782",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526449782/brkr-ex99_1.htm",
+   "title": "Bruker Scientific Instruments (\"BSI\") BioSpin",
+   "excerpt": "EX-99.1\n2\nbrkr-ex99_1.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nAs Reported\nAs Recast\nBruker Scientific Instruments (\"BSI\") BioSpin\nBSI Chemicals, Applied Markets, Life Sciences, In Vitro Diagnostics, Detection (\"BSI CALID\")\nBSI NANO\nBruker Energy & Supercon Technologies (\"BEST\")\nCorporate\nTotal\nBSI Biosystems (\"BIOS\")\nBSI Microbiology and Infection Diagnostics (\"BMID\")\nBSI NANO\nBEST\nCorporate\nTotal\nThree months ended March 31, 2026\nRevenue from external customers\n$\n197.5\n$\n316.3\n$\n246.0\n$\n63.6\n—\n$\n823.4\n$\n381.5\n$\n132.3\n$\n246.0\n$\n63.6\n—\n$\n823.4\nIntersegment revenue\n—\n—\n—\n3.2\n—\n3.2\n—\n—\n—\n$\n3.2\n—\n3.2\nTotal segment revenue\n$\n197.5\n$\n316.3\n$\n246.0\n$\n66.8\n—\n$\n826.6\n$\n381.5\n$\n132.3\n$\n246.0\n$\n66.8\n—\n$\n826.6\nGross profit\n$\n88.9\n$\n167.7\n$\n109.1\n$\n14.1\n—\n$\n379.8\n$\n178.7\n$\n77.9\n$\n109.1\n$\n14.1\n—\n$\n379.8\nGross profit margin\n45.0\n%\n53.0\n%\n44.3\n%\n21.1\n%\n—\n46.1\n%\n46.8\n%\n58.9\n%\n44.3\n%\n21.1\n%\n—\n46.1\n%\nOperating income\n$\n16.0\n$\n40.7\n$\n(21.8\n)\n$\n7.5\n$\n(32.2\n)\n$\n10.2\n$\n27.4\n$\n29.3\n$\n(21.8\n)\n$\n7.5\n$\n(32.2\n)\n$\n10.2\nOperating margin\n8.1\n%\n12.9\n%\n(8.9\n)%\n11.2\n%\n—\n1.2\n%\n7.2\n%\n22.1\n%\n(8.9\n)%\n11.2\n%\n—\n1.2\n%\nAs Reported\nAs Recast\nBSI BioSpin\nBSI CALID\nBSI NANO\nBEST\nCorporate\nTotal\nBSI BIOS\nBSI BMID\nBSI NANO\nBEST\nCorporate\nTotal\nThree months ended June 30, 2026\nRevenue from external customers\n$\n195.7\n$\n310.3\n$\n261.3\n$\n71.2\n—\n$\n838.5\n$\n376.1\n$\n129.9\n$\n261.3\n$\n71.2\n—\n$\n838.5\nIntersegment revenue\n—\n—\n—\n3.0\n—\n3.0\n—\n—\n—\n3.0\n—\n3.0\nTotal segment revenue\n$\n195.7\n$\n310.3\n$\n261.3\n$\n74.2\n—\n$\n841.5\n$\n376.1\n$\n129.9\n$\n261.3\n$\n74.2\n—\n$\n841.5\nGross profit\n$\n98.8\n$\n172.6\n$\n131.4\n$\n13.2\n—\n$\n416.0\n$\n194.8\n$\n76.6\n$\n131.4\n$\n13.2\n—\n$\n416.0\nGross profit margin\n50.5\n%\n55.6\n%\n50.3\n%\n17.8\n%\n—\n49.6\n%\n51.8\n%\n59.0\n%\n50.3\n%\n17.8\n%\n—\n49.6\n%\nOperating income\n$\n(64.6\n)\n$\n48.3\n$\n(20.9\n)\n$\n7.5\n$\n(35.6\n)\n$\n(65.3\n)\n$\n(45.8\n)\n$\n29.5\n$\n(20.9\n)\n$\n7.5\n$\n(35.6\n)\n$\n(65.3\n)\nOperating margin\n(33.0\n)%\n15.6\n%\n(8.0\n)%\n10.1\n%\n—\n(7.8\n)%\n(12.2\n)%\n22.7\n%\n(8.0\n)%\n10.1\n%\n—\n(7.8\n)%\nSix months ended June 30, 2026\nRevenue from external customers\n$\n393.2\n$\n626.6\n$\n507.3\n$\n134.8\n—\n$\n1,661.9\n$\n757.6\n$\n262.2\n$\n507.3\n$\n134.8\n—\n$\n1,661.9\nIntersegment revenue\n—\n—\n—\n6.2\n—\n6.2\n—\n—\n—\n6.2\n—\n6.2\nTotal segment revenue\n$\n393.2\n$\n626.6\n$\n507.3\n$\n141.0\n—\n$\n1,668.1\n$\n757.6\n$\n262.2\n$\n507.3\n$\n141.0\n—\n$\n1,668.1\nGross profit\n$\n187.6\n$\n340.3\n$\n240.5\n$\n27.4\n—\n$\n795.8\n$\n373.4\n$\n154.5\n$\n240.5\n$\n27.4\n—\n$\n795.8\nGross profit margin\n47.7\n%\n54.3\n%\n47.4\n%\n19.4\n%\n—\n47.9\n%\n49.3\n%\n58.9\n%\n47.4\n%\n19.4\n%\n—\n47.9\n%\nOperating income\n$\n(48.6\n)\n$\n89.0\n$\n(42.7\n)\n$\n15.0\n$\n(67.8\n)\n$\n(55.1\n)\n$\n(18.4\n)\n$\n58.8\n$\n(42.7\n)\n$\n15.0\n$\n(67.8\n)\n$\n(55.1\n)\nOperating margin\n(12.4\n)%\n14.2\n%\n(8.4\n)%\n10.6\n%\n—\n(3.3\n)%\n(2.4\n)%\n22.4\n%\n(8.4\n)%\n10.6\n%\n—\n(3.3\n)%\nAs Reported\nAs Recast\nBSI BioSpin\nBSI CALID\nBSI NANO\nBEST\nCorporate\nTotal\nBSI BIOS\nBSI BMID\nBSI NANO\nBEST\nCorporate\nTotal\nThree months ended March 31, 2025\nRevenue from external customers\n$\n207.8\n$\n280.1\n$\n256.6\n$\n56.9\n—\n$\n801.4\n$\n368.9\n$\n119.0\n$\n256.6\n$\n56.9\n—\n$\n801.4\nIntersegment revenue\n—\n—\n—\n2.4\n—\n2.4\n—\n—\n—\n2.4\n—\n2.4\nTotal segment revenue\n$\n207.8\n$\n280.1\n$\n256.6\n$\n59.3\n—\n$\n803.8\n$\n368.9\n$\n119.0\n$\n256.6\n$\n59.3\n—\n$\n803.8\nGross profit\n$\n93.7\n$\n153.3\n$\n131.4\n$\n12.8\n—\n$\n391.2\n$\n178.9\n$\n68.1\n$\n131.4\n$\n12.8\n—\n$\n391.2\nGross profit margin\n45.1\n%\n54.7\n%\n51.2\n%\n21.6\n%\n—\n48.8\n%\n48.5\n%\n57.2\n%\n51.2\n%\n21.6\n%\n—\n48.8\n%\nOperating income\n$\n23.7\n$\n40.2\n$\n(7.0\n)\n$\n6.9\n$\n(32.0\n)\n$\n31.8\n$\n40.5\n$\n23.4\n$\n(7.0\n)\n$\n6.9\n$\n(32.0\n)\n$\n31.8\nOperating margin\n11.4\n%\n14.4\n%\n(2.7\n)%\n11.6\n%\n—\n4.0\n%\n11.0\n%\n19.7\n%\n(2.7\n)%\n11.6\n%\n—\n4.0\n%\nThree months ended June 30, 2025\nRevenue from external customers\n$\n195.3\n$\n285.8\n$\n252.1\n$\n64.2\n—\n$\n797.4\n$\n357.0\n$\n124.1\n$\n252.1\n$\n64.2\n—\n$\n797.4\nIntersegment revenue\n—\n—\n—\n2.1\n—\n2.1\n—\n—\n—\n2.1\n—\n2.1\nTotal segment revenue\n$\n195.3\n$\n285.8\n$\n252.1\n$\n66.3\n—\n$\n799.5\n$\n357.0\n$\n124.1\n$\n252.1\n$\n66.3\n—\n$\n799.5\nGross profit\n$\n83.4\n$\n145.3\n$\n115.9\n$\n13.3\n—\n$\n357.9\n$\n157.6\n$\n71.1\n$\n115.9\n$\n13.3\n—\n$\n357.9\nGross profit margin\n42.7\n%\n50.8\n%\n46.0\n%\n20.1\n%\n—\n44.9\n%\n44.1\n%\n57.3\n%\n46.0\n%\n20.1\n%\n—\n44.9\n%\nOperating income\n$\n18.1\n$\n26.2\n$\n(13.4\n)\n$\n7.2\n$\n(26.2\n)\n$\n11.9\n$\n18.3\n$\n26.0\n$\n(13.4\n)\n$\n7.2\n$\n(26.2\n)\n$\n11.9\nOperating margin\n9.3\n%\n9.2\n%\n(5.3\n)%\n10.9\n%\n—\n1.5\n%\n5.1\n%\n21.0\n%\n(5.3\n)%\n10.9\n%\n—\n1.5\n%\nSix months ended June 30, 2025\nRevenue from external customers\n$\n403.1\n$\n565.9\n$\n508.7\n$\n121.1\n—\n$\n1,598.8\n$\n725.9\n$\n243.1\n$\n508.7\n$\n121.1\n—\n$\n1,598.8\nIntersegment revenue\n—\n—\n—\n4.5\n—\n4.5\n—\n—\n—\n4.5\n—\n4.5\nTotal segment revenue\n$\n403.1\n$\n565.9\n$\n508.7\n$\n125.6\n—\n$\n1,603.3\n$\n725.9\n$\n243.1\n$\n508.7\n$\n125.6\n—\n$\n1,603.3\nGross profit\n$\n177.1\n$\n298.7\n$\n247.3\n$\n26.0\n—\n$\n749.1\n$\n336.6\n$\n139.2\n$\n247.3\n$\n26.0\n—\n$\n749.1\nGross profit margin\n43.9\n%\n52.8\n%\n48.6\n%\n20.7\n%\n—\n46.9\n%\n46.4\n%\n57.3\n%\n48.6\n%\n20.7\n%\n—\n46.9\n%\nOperating income\n$\n41.7\n$\n66.4\n$\n(20.4\n)\n$\n14.1\n$\n(58.1\n)\n$\n43.7\n$\n58.7\n$\n49.4\n$\n(20.4\n)\n$\n14.1\n$\n(58.1\n)\n$\n43.7\nOperating margin\n10.3\n%\n11.7\n%\n(4.0\n)%\n11.2\n%\n—\n2.7\n%\n8.1\n%\n20.3\n%\n(4.0\n)%\n11.2\n%\n—\n2.7\n%\nAs Reported\nAs Recast\nBSI BioSpin\nBSI CALID\nBSI NANO\nBEST\nCorporate\nTotal\nBSI BIOS\nBSI BMID\nBSI NANO\nBEST\nCorporate\nTotal\nThree months ended September 30, 2025\nRevenue from external customers\n$\n208.7\n$\n312.7\n$\n266.5\n$\n72.6\n—\n$\n860.5\n$\n391.2\n$\n130.2\n$\n266.5\n$\n72.6\n—\n$\n860.5\nIntersegment revenue\n—\n—\n—\n1.2\n—\n1.2\n—\n—\n—\n1.2\n—\n1.2\nTotal segment revenue\n$\n208.7\n$\n312.7\n$\n266.5\n$\n73.8\n—\n$\n861.7\n$\n391.2\n$\n130.2\n$\n266.5\n$\n73.8\n—\n$\n861.7\nGross profit\n$\n90.4\n$\n159.0\n$\n118.4\n$\n11.6\n—\n$\n379.4\n$\n172.9\n$\n76.5\n$\n118.4\n$\n11.6\n—\n$\n379.4\nGross profit margin\n43.3\n%\n50.8\n%\n44.4\n%\n15.7\n%\n—\n44.1\n%\n44.2\n%\n58.8\n%\n44.4\n%\n15.7\n%\n—\n44.1\n%\nOperating income\n$\n8.5\n$\n47.4\n$\n(72.2\n)\n$\n4.6\n$\n(40.1\n)\n$\n(51.8\n)\n$\n24.6\n$\n31.3\n$\n(72.2\n)\n$\n4.6\n$\n(40.1\n)\n$\n(51.8\n)\nOperating margin\n4.1\n%\n15.2\n%\n(27.1\n)%\n6.2\n%\n—\n(6.0\n)%\n6.3\n%\n24.0\n%\n(27.1\n)%\n6.2\n%\n—\n(6.0\n)%\nNine months ended September 30, 2025\nRevenue from external customers\n$\n611.8\n$\n878.6\n$\n775.2\n$\n193.7\n—\n$\n2,459.3\n$\n1,117.1\n$\n373.3\n$\n775.2\n$\n193.7\n—\n$\n2,459.3\nIntersegment revenue\n—\n—\n—\n5.7\n—\n5.7\n—\n—\n—\n5.7\n—\n5.7\nTotal segment revenue\n$\n611.8\n$\n878.6\n$\n775.2\n$\n199.4\n—\n$\n2,465.0\n$\n1,117.1\n$\n373.3\n$\n775.2\n$\n199.4\n—\n",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-446176",
+   "form": "8-K",
+   "filed": "2026-11-04",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526446176/brkr-ex99_1.htm",
+   "title": "Bruker Reports Third Quarter 2026 Financial Results",
+   "excerpt": "EX-99.1\n2\nbrkr-ex99_1.htm\nEX-99.1\nEX-99.1\nBruker Reports Third Quarter 2026 Financial Results\n• Q3-26 revenue of $874.0 million, up 1.6% yoy; up 0.7% organically\n• Q3-26 non-GAAP operating margin of 16.3%, up 400 bps yoy\n• Q3-26 GAAP diluted Loss Per Share of $(0.81); non-GAAP diluted EPS of $0.56, up 24.4% yoy\n• Reconfirming prior FY2026 organic revenue growth and non-GAAP EPS guidance\nBILLERICA, Massachusetts – November 4, 2026 – Bruker Corporation (Nasdaq: BRKR) today announced financial results for the three and nine months ended September 30, 2026.\nFrank H. Laukien, Bruker’s President and CEO, commented: “Bruker drives significant advances in post-genomic drug discovery and disease biology research, from proteoforms to glycobiology, and from functional protein interactions to spatial biology. These deeper insights into molecular, cell and tissue biology are foundational for successful drug development and useful AI frontier models. Together with strong growth-drivers in infectious disease diagnostics, and in deep-tech and semiconductor metrology, we are poised for growth acceleration.”\nHe continued: “In the third quarter, we achieved very significant margin expansion and non-GAAP EPS growth, driven by our focus on cost discipline and execution. Bruker’s positive booking trends continued with the fifth consecutive quarter of Bruker Scientific Instruments (BSI) book-to-bill greater than one. We see strengthening demand in most of our end markets, and in Q3 also in the US academic market. With BSI organic bookings and backlog both up mid-single digits % year-to-date, we expect revenue growth acceleration, continued margin expansion and double-digit EPS growth in FY27.”\nThird Quarter 2026 (Q3-26) Financial Results\nBruker’s revenues for the third quarter of 2026 were $874.0 million, an increase of 1.6% compared to $860.5 million in the third quarter of 2025. In Q3-26, revenues increased organically yoy by 0.7%. Growth from acquisitions was 1.7%, with constant exchange rate (CER) growth of 2.4%, while foreign currency translation had an unfavorable impact of -0.8% yoy.\nQ3-26 Bruker Scientific Instruments (BSI) revenues of $793.9 million increased 0.8% yoy, with organic revenue decreasing by 0.4%. Q3-26 Bruker Energy & Supercon Technologies (BEST) revenues of $82.1 million increased 11.2% yoy, with an organic revenue increase of 11.8%, net of intercompany eliminations.\nQ3-26 GAAP operating loss was $(91.0) million, compared to GAAP operating loss of $(51.8) million in the third quarter of 2025. Third quarter 2026 GAAP financial results include non-cash goodwill impairment charges of $174.5 million. Bruker's Q3-26 non-GAAP operating income was $142.6 million, compared to $105.9 million in the third quarter of 2025, and Q3-26 non-GAAP operating margin was 16.3%, compared to 12.3% in the third quarter of 2025.\nQ3-26 GAAP diluted loss per share was $(0.81) compared to diluted loss per share of $(0.41) in the third quarter of 2025. Q3-26 non-GAAP diluted EPS was $0.56, up 24.4% compared to $0.45 in the third quarter of 2025.\nFirst Nine Months of 2026 Financial Results\nFor the first nine months of 2026, Bruker’s revenues were $2.54 billion, an increase of 3.1% compared to $2.46 billion in the first nine months of 2025. In the first nine months of 2026, revenues decreased organically by 0.3% yoy, while growth from acquisitions was 1.9%, CER growth was 1.6%, and foreign currency translation had a favorable impact of 1.5%.\nIn the first nine months of 2026, BSI revenues of $2.32 billion increased 2.4% yoy, with revenue decreasing by 1.0% organically. First nine months 2026 BEST revenues of $223.1 million increased 11.9% yoy, with organic growth of 8.3%, net of intercompany eliminations.\nIn the first nine months of 2026, GAAP operating loss was $(146.1) million, compared to GAAP operating loss of $(8.1) million in the first nine months of 2025. Bruker's non-GAAP operating income in the first nine months of 2026 was $345.3 million, compared to $279.6 million in the first nine months of 2025. Bruker’s non-GAAP operating margin in the first nine months of 2026 improved to 13.6%, compared to 11.4% in the first nine months of 2025.\nFirst nine months 2026 GAAP diluted loss per share was $(1.20) compared to diluted loss per share of $(0.25) in the first nine months of 2025. First nine months 2026 non-GAAP diluted EPS was $1.36, compared to $1.23 in the first nine months of 2025.\nReconfirming FY26 Organic Revenue Growth and Non-GAAP EPS Outlook; Updating for Currency\nBruker now expects FY26 revenues of $3.52 to $3.56 billion, compared to FY25 revenues of $3.44 billion, with 2.5% to 3.5% year-over-year reported revenue growth, including:\n• Organic revenue growth of 1% to 2%,\n• M&A revenue growth of approximately 1.5%,\n• CER revenue growth of 2.5% to 3.5%, and\n• Foreign currency neutral to revenue (previously a tailwind of 0.5%).\nBruker continues to expect FY26 non-GAAP EPS of $2.10 to $2.15 compared to $1.83 in FY25, an increase of 15% to 17% year-over-year. Our FY26 revenue and non-GAAP EPS guidance is based on foreign currency exchange rates as of September 30, 2026.\nFor the Company’s outlook for 2026 organic revenue growth, M&A revenue growth, constant exchange rate revenue growth, and constant exchange rate non-GAAP EPS growth, and non-GAAP EPS, each of which are forward-looking non-GAAP measures, we are not able to provide without unreasonable effort the most directly comparable GAAP financial measures, or reconciliations to such GAAP financial measures on a forward-looking basis. Please see “Use of Non-GAAP Financial Measures” below for a description of items excluded from our expected non-GAAP EPS.\nQuarterly Earnings Call\nBruker will host a conference call and webcast to discuss its financial results, business outlook, and related corporate and financial matters today, November 4, 2026, at 8:30 am Eastern Standard Time. To listen to the webcast, investors can go to https://ir.bruker.com and click on th",
+   "signals": {
+    "direction": [
+     "EX-99.1 2 brkr-ex99_1.htm EX-99.1 EX-99.1 Bruker Reports Third Quarter 2026 Financial Results • Q3-26 revenue of $874.0 million, up 1.6% yoy; up 0.7% organically • Q3-26 non-GAAP operating margin of 16.3%, up 400 bps yoy • Q3-26 GAAP diluted Loss Per Share of $(0.81); non-GAAP diluted EPS of $0.56, up 24.4% yoy • Reconfirming prior FY2026 organic revenue growth and non-GAAP EPS guidance BILLERICA, Massachusetts – November 4, 2026 – Bruker Corporation (Nasdaq: BRKR) today announced financial results for the three and nine months ended September 30, 2026.",
+     "These deeper insights into molecular, cell and tissue biology are foundational for successful drug development and useful AI frontier models.",
+     "With BSI organic bookings and backlog both up mid-single digits % year-to-date, we expect revenue growth acceleration, continued margin expansion and double-digit EPS growth in FY27.” Third Quarter 2026 (Q3-26) Financial Results Bruker’s revenues for the third quarter of 2026 were $874.0 million, an increase of 1.6% compared to $860.5 million in the third quarter of 2025.",
+     "Reconfirming FY26 Organic Revenue Growth and Non-GAAP EPS Outlook; Updating for Currency Bruker now expects FY26 revenues of $3.52 to $3.56 billion, compared to FY25 revenues of $3.44 billion, with 2.5% to 3.5% year-over-year reported revenue growth, including: • Organic revenue growth of 1% to 2%, • M&A revenue growth of approximately 1.5%, • CER revenue growth of 2.5% to 3.5%, and • Foreign currency neutral to revenue (previously a tailwind of 0.5%).",
+     "Our FY26 revenue and non-GAAP EPS guidance is based on foreign currency exchange rates as of September 30, 2026."
+    ],
+    "deal": [
+     "Growth from acquisitions was 1.7%, with constant exchange rate (CER) growth of 2.4%, while foreign currency translation had an unfavorable impact of -0.8% yoy.",
+     "In the first nine months of 2026, revenues decreased organically by 0.3% yoy, while growth from acquisitions was 1.9%, CER growth was 1.6%, and foreign currency translation had a favorable impact of 1.5%.",
+     "These non-GAAP measures exclude costs related to restructuring actions, impairments, acquisition and related integration expenses, amortization of acquired intangible assets, and other non-operational costs.",
+     "Our expected non-GAAP organic revenue and EPS ranges exclude primarily the future impact of restructuring actions, unusual gains and losses, acquisition-related expenses and purchase accounting fair value adjustments.",
+     "See note (a) above in the Revenue by Segment table regarding the Company ’ s segment reorganization effective July 1, 2026 (b) We define the term acquisitions revenue as GAAP revenue from M&A activities excluding the effect of changes in foreign currency translation rates."
+    ],
+    "invest": [
+     "We believe free cash flow is a useful measure to evaluate our business because it indicates the amount of cash generated after additions to property, plant, and equipment that is available for, among other things, acquisitions, investments in our business, repayment of debt and return of capital to shareholders."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-437771",
+   "form": "8-K",
+   "filed": "2026-10-29",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526437771/brkr-20261029.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): October 29, 2026\nBRUKER CORPORATION\n(Exact name of registrant as specified in its charter)\nDelaware\n000-30833\n04-3110160\n(State or other jurisdiction of\n(Commission\n(I.R.S. Employer\nincorporation)\nFile number)\nIdentification No.)\n40 Manning Road\nBillerica , MA 01821\n(Address of principal executive offices) (Zip Code)\n( 978 ) 663-3660\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act :\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon Stock, $0.01 par value per share\nBRKR\nThe Nasdaq Global Select Market\n6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share\nBRKRP\nThe Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 8 - Other Events\nItem 8.01. Other Events.\nThe Board of Directors of Bruker Corporation declared a quarterly cash dividend on the Company's 6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share, of $3.9844 per share. The dividend was declared on October 29, 2026, and is payable December 1, 2026, to shareholders of record at the close of business on November 15, 2026.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nBRUKER CORPORATION\n(Registrant)\nDate: October 29, 2026\nBy:\n/s/ THOMAS M. BURES\nThomas M. Bures\nChief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-352279",
+   "form": "8-K",
+   "filed": "2026-08-14",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526352279/brkr-20260814.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): August 14, 2026\nBRUKER CORPORATION\n(Exact name of registrant as specified in its charter)\nDelaware\n000-30833\n04-3110160\n(State or other jurisdiction of\n(Commission\n(I.R.S. Employer\nincorporation)\nFile number)\nIdentification No.)\n40 Manning Road\nBillerica , MA 01821\n(Address of principal executive offices) (Zip Code)\n( 978 ) 663-3660\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act :\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon Stock, $0.01 par value per share\nBRKR\nThe Nasdaq Global Select Market\n6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share\nBRKRP\nThe Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 8 - Other Events\nItem 8.01. Other Events.\nThe Board of Directors of Bruker Corporation declared a quarterly cash dividend on the Company's common stock, $0.01 par value per share, of $0.05 per share. The dividend was declared on August 14, 2026, and is payable October 7, 2026, to shareholders of record at the close of business on September 21, 2026.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nBRUKER CORPORATION\n(Registrant)\nDate: August 14, 2026\nBy:\n/s/ THOMAS M. BURES\nThomas M. Bures\nChief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-331511",
+   "form": "8-K",
+   "filed": "2026-08-04",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526331511/brkr-ex99_1.htm",
+   "title": "Bruker Reports Second Quarter 2026 Financial Results",
+   "excerpt": "EX-99.1\n2\nbrkr-ex99_1.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nBruker Reports Second Quarter 2026 Financial Results\n• Q2-26 Bruker Scientific Instruments (BSI) bookings up 10% organically year-over-year (yoy), with BSI book-to-bill >1.0x\n• Q2-26 revenue of $838.5 million, up +5.2% yoy; up 2.8% organically, or +3.4% excluding tariff refunds\n• Q2-26 GAAP diluted loss per share of $(0.41); non-GAAP diluted earnings per share (EPS) $0.49\n• Updating FY2026 guidance for currency and tax only:\no Revenues of $3.54 to $3.57 billion, up 3% to 4% yoy, with organic growth of 1% to 2%\no Non-GAAP EPS of $2.10 to $2.15, up 15% to 17% yoy\nBILLERICA, Massachusetts – August 4, 2026 – Bruker Corporation (Nasdaq: BRKR) today announced financial results for the three and six months ended June 30, 2026.\nFrank H. Laukien, Bruker’s President and CEO, commented: “We returned to organic revenue growth in the second quarter and our Scientific Instruments segment achieved 10% organic bookings growth year-over-year. Our focus on cost and profitability resulted in solid margin expansion and non-GAAP EPS growth in the quarter. In particular, we achieved strong order bookings growth for our differentiated products and solutions in the semiconductor tools, energy research and biopharma markets. In our academic and medical research business, US academic demand remained soft in Q2, while aca/gov bookings in Europe and China were up strongly. We are gaining confidence in a gradual market recovery, and we anticipate significant organic margin expansion and non-GAAP EPS growth not only this year, but in 2027 as well.”\nSecond Quarter 2026 (Q2-26) Financial Results\nBruker’s revenues for the second quarter of 2026 were $838.5 million, an increase of 5.2% compared to $797.4 million in the second quarter of 2025. In Q2-26, revenues increased organically yoy by 2.8%, or 3.4% excluding tariff refunds. Growth from acquisitions was 1.5%, with constant-exchange rate (CER) growth of 4.3%, while foreign currency translation had a favorable impact of 0.9% yoy.\nQ2-26 Bruker Scientific Instruments (BSI) revenues of $767.3 million increased 4.7% yoy, with organic revenue increasing by 2.3%. Q2-26 Bruker Energy & Supercon Technologies (BEST) revenues of $74.2 million increased 11.9% yoy, with an organic revenue increase of 8.9%, net of intercompany eliminations.\nQ2-26 GAAP operating loss was $(65.3) million, compared to GAAP operating income of $11.9 million in the second quarter of 2025. Second quarter 2026 GAAP financial results include non-cash goodwill impairment charges of $134.9 million. Bruker's Q2-26 non-GAAP operating income was $118.5 million, compared to $72.0 million in the second quarter of 2025, and Q2-26 non-GAAP operating margin was 14.1%, compared to 9.0% in the second quarter of 2025.\nQ2-26 GAAP diluted loss per share was $(0.41), compared to diluted earnings per share of $0.05 in the second quarter of 2025. Q2-26 non-GAAP diluted EPS was $0.49, compared to $0.32 in the second quarter of 2025.\nFirst Half 2026 Financial Results\nFor the first half of 2026, Bruker’s revenues were $1.7 billion, an increase of 3.9% compared to $1.6 billion in the first half of 2025. In the first half of 2026, revenues decreased organically by 0.8% yoy, while growth from acquisitions was 2.0%, CER growth was 1.2%, and foreign currency translation had a favorable impact of 2.7%.\nIn the first half of 2026, BSI revenues of $1.5 billion increased 3.3% yoy, with revenue decreasing by 1.4% organically. First half 2026 BEST revenues of $141.0 million increased 12.3% yoy, with organic growth of 6.1%, net of intercompany eliminations.\nIn the first half of 2026, GAAP operating loss was $(55.1) million, which includes the impact of impairment charges noted above, compared to GAAP operating income of $43.7 million in the first half of 2025. Bruker's non-GAAP operating income in the first half of 2026 was $202.7 million, compared to $173.7 million in the first half of 2025. Bruker’s non-GAAP operating margin in the first half of 2026 improved to 12.2%, compared to 10.9% in the first half of 2025.\nFirst half 2026 GAAP diluted loss per share was $(0.39), compared to diluted earnings per share of $0.16 in the first half of 2025. First half 2026 non-GAAP diluted EPS was $0.80, compared to $0.78 in the first half of 2025, including a currency headwind of 5 cents.\nUpdating Fiscal Year 2026 (FY26) Financial Outlook for Currency and Tax Only\nBruker now expects FY26 revenues of $3.54 to $3.57 billion, compared to FY25 revenues of $3.44 billion, with 3% to 4% year-over-year reported revenue growth, including:\n• Organic revenue growth of 1% to 2%\n• M&A revenue growth of approximately 1.5%,\n• CER revenue growth of 2.5% to 3.5%, and\n• Foreign currency translation revenue tailwind of approximately 0.5% (previously 1.5%).\nBruker continues to expect FY26 non-GAAP EPS of $2.10 to $2.15 compared to $1.83 in FY25, an increase of 15% to 17% year-over-year, now at an effective non-GAAP tax rate of 27.5%. This includes a currency headwind of approximately $0.10, or 5%. Our FY26 revenue and non-GAAP EPS guidance is based on foreign currency exchange rates as of June 30, 2026.\nFor the Company’s outlook for 2026 organic revenue growth, M&A revenue growth, constant exchange rate revenue growth, and constant exchange rate non-GAAP EPS growth, and non-GAAP EPS, each of which are forward-looking non-GAAP measures, we are not able to provide without unreasonable effort the most directly comparable GAAP financial measures, or reconciliations to such GAAP financial measures on a forward-looking basis. Please see “Use of Non-GAAP Financial Measures” below for a description of items excluded from our expected non-GAAP EPS.\nQuarterly Earnings Call\nBruker will host a conference call and webcast to discuss its financial results, business outlook, and related corporate and financial matters today, August 4, 2026, at 9:00 am Eastern Daylight Time. To listen to the webcast, investors can go to https://ir.b",
+   "signals": {
+    "direction": [
+     "We are gaining confidence in a gradual market recovery, and we anticipate significant organic margin expansion and non-GAAP EPS growth not only this year, but in 2027 as well.” Second Quarter 2026 (Q2-26) Financial Results Bruker’s revenues for the second quarter of 2026 were $838.5 million, an increase of 5.2% compared to $797.4 million in the second quarter of 2025.",
+     "Updating Fiscal Year 2026 (FY26) Financial Outlook for Currency and Tax Only Bruker now expects FY26 revenues of $3.54 to $3.57 billion, compared to FY25 revenues of $3.44 billion, with 3% to 4% year-over-year reported revenue growth, including: • Organic revenue growth of 1% to 2% • M&A revenue growth of approximately 1.5%, • CER revenue growth of 2.5% to 3.5%, and • Foreign currency translation revenue tailwind of approximately 0.5% (previously 1.5%).",
+     "Our FY26 revenue and non-GAAP EPS guidance is based on foreign currency exchange rates as of June 30, 2026.",
+     "For the Company’s outlook for 2026 organic revenue growth, M&A revenue growth, constant exchange rate revenue growth, and constant exchange rate non-GAAP EPS growth, and non-GAAP EPS, each of which are forward-looking non-GAAP measures, we are not able to provide without unreasonable effort the most directly comparable GAAP financial measures, or reconciliations to such GAAP financial measures on a forward-looking basis.",
+     "Quarterly Earnings Call Bruker will host a conference call and webcast to discuss its financial results, business outlook, and related corporate and financial matters today, August 4, 2026, at 9:00 am Eastern Daylight Time."
+    ],
+    "deal": [
+     "Growth from acquisitions was 1.5%, with constant-exchange rate (CER) growth of 4.3%, while foreign currency translation had a favorable impact of 0.9% yoy.",
+     "In the first half of 2026, revenues decreased organically by 0.8% yoy, while growth from acquisitions was 2.0%, CER growth was 1.2%, and foreign currency translation had a favorable impact of 2.7%.",
+     "These non-GAAP measures exclude costs related to restructuring actions, impairments, acquisition and related integration expenses, amortization of acquired intangible assets, and other non-operational costs.",
+     "Our expected non-GAAP organic revenue and EPS ranges exclude primarily the future impact of restructuring actions, unusual gains and losses, acquisition-related expenses and purchase accounting fair value adjustments.",
+     "(b) We define the term acquisitions revenue as GAAP revenue from M&A activities excluding the effect of changes in foreign currency translation rates."
+    ],
+    "invest": [
+     "We believe free cash flow is a useful measure to evaluate our business because it indicates the amount of cash generated after additions to property, plant, and equipment that is available for, among other things, acquisitions, investments in our business, repayment of debt and return of capital to shareholders."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-326150",
+   "form": "8-K",
+   "filed": "2026-07-30",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526326150/brkr-20260730.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): July 30, 2026\nBRUKER CORPORATION\n(Exact name of registrant as specified in its charter)\nDelaware\n000-30833\n04-3110160\n(State or other jurisdiction of\n(Commission\n(I.R.S. Employer\nincorporation)\nFile number)\nIdentification No.)\n40 Manning Road\nBillerica , MA 01821\n(Address of principal executive offices) (Zip Code)\n( 978 ) 663-3660\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act :\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon Stock, $0.01 par value per share\nBRKR\nThe Nasdaq Global Select Market\n6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share\nBRKRP\nThe Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 8 - Other Events\nItem 8.01. Other Events.\nThe Board of Directors of Bruker Corporation declared a quarterly cash dividend on the Company's 6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share, of $3.9844 per share. The dividend was declared on July 30, 2026, and is payable September 1, 2026, to shareholders of record at the close of business on August 15, 2026.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nBRUKER CORPORATION\n(Registrant)\nDate: July 30, 2026\nBy:\n/s/ THOMAS M. BURES\nThomas M. Bures\nChief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-226767",
+   "form": "8-K",
+   "filed": "2026-05-15",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526226767/brkr-20260515.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): May 15, 2026\nBRUKER CORPORATION\n(Exact name of registrant as specified in its charter)\nDelaware\n000-30833\n04-3110160\n(State or other jurisdiction of\n(Commission\n(I.R.S. Employer\nincorporation)\nFile number)\nIdentification No.)\n40 Manning Road\nBillerica , MA 01821\n(Address of principal executive offices) (Zip Code)\n( 978 ) 663-3660\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act :\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon Stock, $0.01 par value per share\nBRKR\nThe Nasdaq Global Select Market\n6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share\nBRKRP\nThe Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 8 - Other Events\nItem 8.01. Other Events.\nThe Board of Directors of Bruker Corporation declared a quarterly cash dividend on the Company's common stock, $0.01 par value per share, of $0.05 per share. The dividend was declared on May 14, 2026, and is payable July 7, 2026, to shareholders of record at the close of business on June 22, 2026.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nBRUKER CORPORATION\n(Registrant)\nDate: May 15, 2026\nBy:\n/s/ THOMAS M. BURES\nThomas M. Bures\nChief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-207498",
+   "form": "8-K",
+   "filed": "2026-05-06",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526207498/brkr-ex99_1.htm",
+   "title": "Bruker Reports First Quarter 2026 Financial Results",
+   "excerpt": "EX-99.1\n2\nbrkr-ex99_1.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nBruker Reports First Quarter 2026 Financial Results\n• Q1 2026 revenues of $823.4 million, up 2.7% year-over-year (yoy), down 4.4% organically\n• Q1-26 GAAP diluted earnings per share (EPS) $0.02; non-GAAP diluted EPS $0.31\n• Q1-26 Bruker Scientific Instruments (BSI) bookings up high-single digits % organically yoy;\nBSI book-to-bill ratio above 1.0x for 3 rd consecutive quarter\n• Reconfirming previous FY2026 guidance:\no Revenues of $3.57 to $3.60 billion, up 4% to 5% yoy, with organic growth of 1% to 2%\no Non-GAAP EPS of $2.10 to $2.15, up 15% to 17% yoy, including an ~8% FX headwind\nBILLERICA, Massachusetts – May 6, 2026 – Bruker Corporation (Nasdaq: BRKR) today announced financial results for the three months ended March 31, 2026.\nFrank H. Laukien, Bruker’s President and CEO, commented: “While US academic demand, tariff and currency headwinds still pressured our first quarter results, our Q1 financial performance came in ahead of expectations. We are encouraged that our first quarter BSI segment bookings grew organically at a high single digit percentage, and our BSI book-to-bill ratio was again greater than 1.0x. Healthy bookings trends included solid academic orders for our post-genomic research solutions from outside the US, strong AI-driven demand in semiconductor metrology and in SciY laboratory software, bookings strength in industrial research tools and security detection systems.”\nHe continued: “Importantly, we have introduced impactful new products and solutions at recent scientific and medical conferences, further strengthening our leadership position in NMR, leading the way in spatial biology, and innovating in microbiology and molecular diagnostics. With increased visibility, we reconfirm our FY26 guidance, and we expect a return to organic revenue growth in Q2. All in, Bruker remains poised to deliver significant operating margin expansion and double-digit EPS growth in FY2026.”\nFirst Quarter 2026 (Q1-26) Financial Results\nBruker’s revenues for the first quarter of 2026 were $823.4 million, an increase of 2.7% compared to $801.4 million in the first quarter of 2025. In Q1-26, revenues decreased organically by 4.4% yoy, while growth from acquisitions was 2.6%, and foreign currency translation had a favorable impact of 4.5% yoy.\nQ1-26 Bruker Scientific Instruments (BSI) revenues of $759.8 million increased 2.1% yoy, with organic revenue decreasing by 5.0%. Q1-26 Bruker Energy & Supercon Technologies (BEST) revenues of $66.9 million increased 12.8% yoy, with an organic revenue increase of 3.0%, net of intercompany eliminations.\nQ1-26 GAAP operating income was $10.2 million, compared to GAAP operating income of $31.8 million in the first quarter of 2025. Bruker's Q1-26 non-GAAP operating income was $84.2 million, compared to $101.7 million in the first quarter of 2025, and Q1-26 non-GAAP operating margin was 10.2%, compared to 12.7% in the first quarter of 2025.\nQ1-26 GAAP diluted earnings per share was $0.02, compared to diluted earnings per share of $0.11 in the first quarter of 2025. Q1-26 non-GAAP diluted EPS was $0.31, compared to $0.47 in the first quarter of 2025.\nReconfirming Previous Fiscal Year 2026 (FY26) Financial Outlook\nBruker continues to expect FY26 revenues of $3.57 to $3.60 billion, compared to FY25 revenues of $3.44 billion, with 4% to 5% year-over-year reported revenue growth, including:\n• Organic revenue growth of 1% to 2%,\n• M&A revenue growth contribution of approximately 1.5%, and\n• Foreign currency translation revenue tailwind of approximately 1.5%\nBruker continues to expect FY26 non-GAAP EPS of $2.10 to $2.15, compared to $1.83 in FY25, an increase of 15% to 17% year-over-year. This includes a currency headwind of approximately $0.15, or 8%, implying constant exchange rate (CER) non-GAAP EPS growth of 23% to 25% yoy.\nOur FY26 revenue and non-GAAP EPS guidance is based on foreign currency exchange rates as of March 31, 2026.\nFor the Company’s outlook for 2026 organic revenue growth, M&A revenue growth, constant exchange rate revenue growth, and constant exchange rate non-GAAP EPS growth, and non-GAAP EPS, each of which are forward-looking non-GAAP measures, we are not able to provide without unreasonable effort the most directly comparable GAAP financial measures, or reconciliations to such GAAP financial measures on a forward-looking basis. Please see “Use of Non-GAAP Financial Measures” below for a description of items excluded from our expected non-GAAP EPS.\nQuarterly Earnings Call\nBruker will host a conference call and webcast to discuss its financial results, business outlook, and related corporate and financial matters today, May 6, 2026, at 8:00 am Eastern Standard Time. To listen to the webcast, investors can go to https://ir.bruker.com and click on the “Q1 2026 Earnings Webcast” hyperlink. A slide presentation will be referenced during the webcast and will be posted to our Investor Relations website shortly before the webcast begins. Investors can also listen to the earnings webcast via telephone by dialing 1-888-437-2685 (U.S. toll free) or +1-412-317-6702 (international) and referencing “Bruker’s First Quarter 2026 Earnings Conference Call”.\nBruker is enabling investors to pre-register for the earnings conference call so that they can expedite their entry into the call and avoid the need to wait for a live operator. In order to pre-register for the call, investors can visit https://dpregister.com/sreg/10208837/103f221d07a and enter their contact information. Investors will then be issued a personalized phone number and PIN to dial into the live conference call. Individuals can pre-register any time prior to the start of the conference call.\nA telephone replay of the conference call will be available by dialing 1-855-669-9658 (U.S. toll free) or +1-412-317-0088 (international) and entering replay access code: 6572958. The replay will be available beginning one hour after the end of the conf",
+   "signals": {
+    "direction": [
+     "Healthy bookings trends included solid academic orders for our post-genomic research solutions from outside the US, strong AI-driven demand in semiconductor metrology and in SciY laboratory software, bookings strength in industrial research tools and security detection systems.” He continued: “Importantly, we have introduced impactful new products and solutions at recent scientific and medical conferences, further strengthening our leadership position in NMR, leading the way in spatial biology, and innovating in microbiology and molecular diagnostics.",
+     "With increased visibility, we reconfirm our FY26 guidance, and we expect a return to organic revenue growth in Q2.",
+     "Reconfirming Previous Fiscal Year 2026 (FY26) Financial Outlook Bruker continues to expect FY26 revenues of $3.57 to $3.60 billion, compared to FY25 revenues of $3.44 billion, with 4% to 5% year-over-year reported revenue growth, including: • Organic revenue growth of 1% to 2%, • M&A revenue growth contribution of approximately 1.5%, and • Foreign currency translation revenue tailwind of approximately 1.5% Bruker continues to expect FY26 non-GAAP EPS of $2.10 to $2.15, compared to $1.83 in FY25, an increase of 15% to 17% year-over-year.",
+     "Our FY26 revenue and non-GAAP EPS guidance is based on foreign currency exchange rates as of March 31, 2026.",
+     "For the Company’s outlook for 2026 organic revenue growth, M&A revenue growth, constant exchange rate revenue growth, and constant exchange rate non-GAAP EPS growth, and non-GAAP EPS, each of which are forward-looking non-GAAP measures, we are not able to provide without unreasonable effort the most directly comparable GAAP financial measures, or reconciliations to such GAAP financial measures on a forward-looking basis."
+    ],
+    "deal": [
+     "In Q1-26, revenues decreased organically by 4.4% yoy, while growth from acquisitions was 2.6%, and foreign currency translation had a favorable impact of 4.5% yoy.",
+     "These non-GAAP measures exclude costs related to restructuring actions, impairments, acquisition and related integration expenses, amortization of acquired intangible assets, and other non-operational costs.",
+     "Our expected non-GAAP organic revenue and EPS ranges exclude primarily the future impact of restructuring actions, unusual gains and losses, acquisition-related expenses and purchase accounting fair value adjustments.",
+     "(b) We define the term acquisitions revenue as GAAP revenue from M&A activities excluding the effect of changes in foreign currency translation rates."
+    ],
+    "invest": [
+     "We believe free cash flow is a useful measure to evaluate our business because it indicates the amount of cash generated after additions to property, plant, and equipment that is available for, among other things, acquisitions, investments in our business, repayment of debt and return of capital to shareholders."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-187102",
+   "form": "8-K",
+   "filed": "2026-04-28",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526187102/brkr-20260428.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): April 28, 2026\nBRUKER CORPORATION\n(Exact name of registrant as specified in its charter)\nDelaware\n000-30833\n04-3110160\n(State or other jurisdiction of\n(Commission\n(I.R.S. Employer\nincorporation)\nFile number)\nIdentification No.)\n40 Manning Road\nBillerica , MA 01821\n(Address of principal executive offices) (Zip Code)\n( 978 ) 663-3660\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act :\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon Stock, $0.01 par value per share\nBRKR\nThe Nasdaq Global Select Market\n6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share\nBRKRP\nThe Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 8 - Other Events\nItem 8.01. Other Events.\nThe Board of Directors of Bruker Corporation declared a quarterly cash dividend on the Company's 6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share, of $3.9844 per share. The dividend was declared on April 28, 2026, and is payable June 1, 2026, to shareholders of record at the close of business on May 15, 2026.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nBRUKER CORPORATION\n(Registrant)\nDate: April 28, 2026\nBy:\n/s/ THOMAS M. BURES\nThomas M. Bures\nChief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-061500",
+   "form": "8-K",
+   "filed": "2026-02-20",
+   "items": "5.02,8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526061500/brkr-20260220.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): February 20, 2026\nBRUKER CORPORATION\n(Exact name of registrant as specified in its charter)\nDelaware\n000-30833\n04-3110160\n(State or other jurisdiction of\n(Commission\n(I.R.S. Employer\nincorporation)\nFile number)\nIdentification No.)\n40 Manning Road\nBillerica , MA 01821\n(Address of principal executive offices) (Zip Code)\n( 978 ) 663-3660\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act :\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon Stock, $0.01 par value per share\nBRKR\nThe Nasdaq Global Select Market\n6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share\nBRKRP\nThe Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 5 – Corporate Governance and Management\nItem 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.\nRetirement of Director\nOn February 16, 2026, Dr. Cynthia M. Friend informed the Board of Directors (“Board”) of Bruker Corporation (the “Company”) of her decision not to stand for re-election as a Class II director when her current term expires at the Company’s 2026 Annual Meeting of Stockholders (“2026 Annual Meeting”). Dr. Friend’s decision is not due to any disagreement with the Company on any matter relating to its operations, policies, or practices and she intends to continue to serve as a director for the remainder of her current term. Dr. Friend has served on the Board since May 2016 and currently serves as a member of the Board’s Compensation Committee.\nOn February 19, 2026, Jack Phillips stepped down as a Class III member of the Board and the Board immediately thereafter re-elected him as a Class II director. For all purposes, Mr. Phillips’ service on the Board is deemed to have continued, uninterrupted and unchanged (including with respect to compensation and benefits), since January 1, 2026, the date that Mr. Phillips first joined the Board. As a newly appointed Class II director, Mr. Phillips will stand for re-election at the 2026 Annual Meeting.\nSection 8 - Other Events\nItem 8.01. Other Events.\nThe Board of Directors of Bruker Corporation declared a quarterly cash dividend on the Company's common stock, $0.01 par value per share, of $0.05 per share. The dividend was declared on February 19, 2026, and is payable April 7, 2026, to shareholders of record at the close of business on March 23, 2026.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nBRUKER CORPORATION\n(Registrant)\nDate: February 20, 2026\nBy:\n/s/ THOMAS M. BURES\nThomas M. Bures\nChief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-047618",
+   "form": "8-K",
+   "filed": "2026-02-12",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526047618/brkr-ex99_1.htm",
+   "title": "Bruker Reports Fourth Quarter and Full Year 2025 Financial Results",
+   "excerpt": "EX-99.1\n2\nbrkr-ex99_1.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nBruker Reports Fourth Quarter and Full Year 2025 Financial Results\n• Q4-25 revenues of $977.2 million, flat year-over-year (yoy), down ~5% organically\n• Q4-25 GAAP diluted earnings per share (EPS) of $0.10; non-GAAP diluted EPS of $0.59\n• FY25 revenues of $3.44 billion, up ~2% yoy, down ~4% organically\n• FY25 GAAP diluted loss per share of $(0.15); non-GAAP diluted EPS of $1.83\n• Bruker initiates FY26 guidance:\no Revenues of $3.57 to $3.60 billion, up 4% to 5% yoy, with organic growth of 1% to 2%\no Non-GAAP EPS of $2.10 to $2.15, up 15% to 17% yoy, including an ~8% FX headwind\nBILLERICA, Massachusetts – February 12, 2026 – Bruker Corporation (Nasdaq: BRKR) today announced financial results for its fourth quarter and for the full year ended December 31, 2025.\nFrank H. Laukien, Bruker’s President and CEO, commented: “At the conclusion of a difficult year 2025, with headwinds from academic funding, tariffs and currencies, we are pleased that in the fourth quarter we delivered revenues ahead of our expectations. A recovery in biopharma and industrial research markets in the second half of the year, as well improvements in semiconductor orders enabled our Scientific Instruments segment to achieve a book-to-bill ratio greater than 1.0x for the second quarter in a row, while our BEST segment booked strong multi-year orders.”\nHe continued: “While our fourth quarter margin recovery progressed well sequentially, it was still lagging our prior guidance. Therefore, we have decided to drive our major cost-savings initiatives beyond the upper end of our previous range, and we are poised to deliver very significant operating margin expansion and double-digit EPS growth in 2026. We expect continued improvements in our markets to drive demand for our differentiated post-genomic discovery, translational and diagnostics solutions. Our FY26 guidance assumes a return to organic revenue growth by the second quarter, with LSD organic growth for the full year.”\nFourth Quarter 2025 (Q4-25) Financial Results\nBruker’s revenues for the fourth quarter of 2025 were $977.2 million, a decrease of 0.2% compared to $979.6 million in the fourth quarter of 2024. In Q4-25, revenues decreased organically by 5.1%, while growth from acquisitions was 0.8%, and foreign currency translation provided a growth tailwind of 4.1%.\nQ4-25 Bruker Scientific Instruments (BSI) revenues of $907.7 million decreased 0.4% yoy, with an organic decrease of 5.1%. Q4-25 Bruker Energy & Supercon Technologies (BEST) revenues of $71.5 million decreased 0.8% yoy, with an organic decrease of 5.1%, net of intercompany eliminations.\nQ4-25 GAAP operating income was $76.3 million, compared to $72.1 million in the fourth quarter of 2024. Bruker ’ s Q4-25 non-GAAP operating income was $153.5 million, compared to $177.5 million Q4-24, and Q4-25 non-GAAP operating margin was 15.7%, compared to 18.1% in Q4-24.\nQ4-25 GAAP diluted EPS was $0.10, compared to diluted EPS of $0.09 in Q4-24. Fourth quarter 2025 non-GAAP diluted EPS was $0.59, compared to $0.76 in Q4-24.\nFiscal Year 2025 (FY25) Financial Results\nFY25 revenues were $3.44 billion, an increase of 2.1% from $3.37 billion in FY24. Our FY25 revenues decreased 3.7% organically yoy, while growth from acquisitions was 3.5%, and foreign currency translation was a 2.3% tailwind.\nFY25 BSI revenues of $3.17 billion increased 2.4% compared to $3.10 billion in FY24, with organic revenue decreasing by 3.5%. FY25 BEST revenues of $270.9 million decreased 4.3%, compared to $283.0 million in FY24, with an organic decrease of 5.4%, net of intercompany eliminations.\nFY25 GAAP operating income was $68.2 million, compared to $253.1 million in FY24. Our FY25 GAAP results reflect the impact of non-cash impairment charges to goodwill and intangible assets totaling $127.2 million and restructuring charges of $77.4 million primarily recorded during Q3-25. Non-GAAP operating income in FY25 was $433.1 million, a decrease of 16.4% compared to $518.0 million in FY24. Bruker’s non-GAAP operating margin in FY25 was 12.6% compared to 15.4% in FY24.\nFY25 GAAP diluted loss per share was $(0.15), compared to EPS of $0.76 in FY24. Our FY25 non-GAAP diluted EPS was $1.83, compared to $2.41 in FY24.\nA reconciliation of non-GAAP to GAAP financial measures is provided in the tables accompanying this press release.\nFiscal Year 2026 (FY26) Financial Outlook\nBruker expects FY26 revenues of $3.57 to $3.60 billion, compared to FY25 revenues of $3.44 billion, with 4% to 5% year-over-year reported revenue growth, including:\n• Organic revenue growth of 1% to 2%, including an expected MSD organic revenue decline in Q1-26\n• M&A revenue growth contribution of approximately 1.5%\n• Foreign currency translation revenue tailwind of approximately 1.5%\nBruker expects FY26 non-GAAP EPS of $2.10 to $2.15, compared to $1.83 in FY25, an increase of 15% to 17% year-over-year. This includes a currency headwind of approximately $0.15, or 8%, implying constant exchange rate (CER) non-GAAP EPS growth of 23% to 25% yoy.\nOur FY26 revenue and non-GAAP EPS guidance is based on foreign currency exchange rates as of December 31, 2025.\nFor the Company’s outlook for 2026 organic revenue growth, M&A revenue growth, constant exchange rate revenue growth, and constant exchange rate non-GAAP EPS growth, and non-GAAP EPS, we are not able to provide without unreasonable effort the most directly comparable GAAP financial measures, or reconciliations to such GAAP financial measures on a forward-looking basis. Please see “Use of Non-GAAP Financial Measures” below for a description of items excluded from our expected non-GAAP EPS.\nQuarterly Earnings Call\nBruker will host a conference call and webcast to discuss its financial results, business outlook, and related corporate and financial matters today, February 12, 2026, at 8:30 am Eastern Standard Time. To listen to the webcast, investors can go to https://ir.bruker.com and click on",
+   "signals": {
+    "direction": [
+     "A recovery in biopharma and industrial research markets in the second half of the year, as well improvements in semiconductor orders enabled our Scientific Instruments segment to achieve a book-to-bill ratio greater than 1.0x for the second quarter in a row, while our BEST segment booked strong multi-year orders.” He continued: “While our fourth quarter margin recovery progressed well sequentially, it was still lagging our prior guidance.",
+     "We expect continued improvements in our markets to drive demand for our differentiated post-genomic discovery, translational and diagnostics solutions.",
+     "Our FY26 guidance assumes a return to organic revenue growth by the second quarter, with LSD organic growth for the full year.” Fourth Quarter 2025 (Q4-25) Financial Results Bruker’s revenues for the fourth quarter of 2025 were $977.2 million, a decrease of 0.2% compared to $979.6 million in the fourth quarter of 2024.",
+     "Fiscal Year 2026 (FY26) Financial Outlook Bruker expects FY26 revenues of $3.57 to $3.60 billion, compared to FY25 revenues of $3.44 billion, with 4% to 5% year-over-year reported revenue growth, including: • Organic revenue growth of 1% to 2%, including an expected MSD organic revenue decline in Q1-26 • M&A revenue growth contribution of approximately 1.5% • Foreign currency translation revenue tailwind of approximately 1.5% Bruker expects FY26 non-GAAP EPS of $2.10 to $2.15, compared to $1.83 in FY25, an increase of 15% to 17% year-over-year.",
+     "Our FY26 revenue and non-GAAP EPS guidance is based on foreign currency exchange rates as of December 31, 2025."
+    ],
+    "deal": [
+     "In Q4-25, revenues decreased organically by 5.1%, while growth from acquisitions was 0.8%, and foreign currency translation provided a growth tailwind of 4.1%.",
+     "Our FY25 revenues decreased 3.7% organically yoy, while growth from acquisitions was 3.5%, and foreign currency translation was a 2.3% tailwind.",
+     "These non-GAAP measures exclude costs related to restructuring actions, impairments, acquisition and related integration expenses, amortization of acquired intangible assets, and other non-operational costs.",
+     "Our expected non-GAAP organic revenue and EPS ranges exclude primarily the future impact of restructuring actions, unusual gains and losses, acquisition-related expenses and purchase accounting fair value adjustments.",
+     "(b) We define the term acquisitions revenue as GAAP revenue from M&A activities excluding the effect of changes in foreign currency translation rates."
+    ],
+    "invest": [
+     "We believe free cash flow is a useful measure to evaluate our business because it indicates the amount of cash generated after additions to property, plant, and equipment that is available for, among other things, acquisitions, investments in our business, repayment of debt and return of capital to shareholders."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-010106",
+   "form": "8-K",
+   "filed": "2026-01-12",
+   "items": "2.02,7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109354/000119312526010106/brkr-20260112.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof The Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): January 12, 2026\nBRUKER CORPORATION\n(Exact name of registrant as specified in its charter)\nDelaware\n000-30833\n04-3110160\n(State or other jurisdiction of\n(Commission\n(I.R.S. Employer\nincorporation)\nFile number)\nIdentification No.)\n40 Manning Road\nBillerica , MA 01821\n(Address of principal executive offices) (Zip Code)\n( 978 ) 663-3660\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act :\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon Stock, $0.01 par value per share\nBRKR\nThe Nasdaq Global Select Market\n6.375% Mandatory Convertible Preferred Stock, Series A, $0.01 par value per share\nBRKRP\nThe Nasdaq Global Select Market\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 2 - Financial Information\nItem 2.02 Results of Operations and Financial Condition.\nOn January 12, 2026, during its scheduled presentation at the 44th Annual J.P. Morgan Healthcare Conference, Bruker Corporation (the “Company”) stated that its current preliminary expectation for revenue for the fourth quarter ended December 31, 2025 is between $965 million and $970 million and that fourth quarter 2025 Bruker Scientific Instruments segments book-to-bill ratio was above 1.0. The Company also provided a preliminary outlook for the full year ending December 31, 2026 of organic revenue growth of flat to up low-single digits, non-GAAP organic operating margins to expand 250 to 300 basis points, and non-GAAP earnings per share to grow in the double-digits, in each case compared to full year 2025. A copy of the Company's presentation is available in the \"Investors\" section of its website at ir.bruker.com. Important information may be disseminated initially or exclusively via the website: investors should consult the site to access this information.\nBecause the Company’s financial statements for the fourth quarter and fiscal year ended December 31, 2025 have not yet been finalized or audited, and the Company’s financial closing procedures and independent audit with respect to the estimated financial information provided herein have not yet been completed, the preliminary statements regarding the Company’s current expectations with respect to its fourth quarter ended December 31, 2025 revenue and other estimates are subject to change, and the Company’s final results for these periods may differ materially from these preliminary estimates. Accordingly, you should not place undue reliance on these preliminary estimates. The Company undertakes no obligation to update or supplement the information provided in this Current Report on Form 8-K until the Company releases its financial statements for the fourth quarter and full year ended December 31, 2025. The preliminary financial information included herein reflects the Company's current estimates based on information available as of the date hereof and has been prepared by Company management. This preliminary financial and operational information should not be viewed as a substitute for full financial statements prepared in accordance with GAAP and is not necessarily indicative of the results to be achieved for any future periods. This preliminary financial and operational information could be impacted by the effects of financial closing procedures, final adjustments, and other developments.\nSection 7 – Regulation FD Disclosure\nItem 7.01 Regulation FD Disclosure.\nThe information set forth in Item 2.02 of this Current Report is incorporated into this Item 7.01 by reference.\nThe information furnished in Item 2.02 and Item 7.01 of this Current Report on Form 8-K shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, and shall not be incorporated by reference into any filing of the Company under the Securities Act of 1933, as amended, except as shall be expressly set forth by specific reference in such filing.\nCautionary Note Regarding Forward-Looking Statements\nAny statements contained in this Current Report on Form 8-K that do not describe historical facts may constitute forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, including statements regarding our preliminary fourth quarter and fiscal year ended December 31, 2025 operational and financial performance, including our revenue growth, non-GAAP operating margin, non-GAAP EPS and non-GAAP tax rate; ROIC; EBITDA; management’s expectations for future financial and operational performance, expected growth, and business outlook including the expected financial contributions of BSI and benefits of Project Accelerate, statements regarding our bus",
+   "signals": {
+    "direction": [
+     "The Company also provided a preliminary outlook for the full year ending December 31, 2026 of organic revenue growth of flat to up low-single digits, non-GAAP organic operating margins to expand 250 to 300 basis points, and non-GAAP earnings per share to grow in the double-digits, in each case compared to full year 2025.",
+     "Forward-Looking Non-GAAP Measures Our preliminary outlook for the full year ending December 31, 2026 includes operating income presented on an adjusted or “non-GAAP” basis, which is a non-GAAP financial measure."
+    ]
+   }
+  }
+ ]
+}

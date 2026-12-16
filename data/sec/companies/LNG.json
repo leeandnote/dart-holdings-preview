@@ -1,0 +1,3124 @@
+{
+ "ticker": "LNG",
+ "cik": 3570,
+ "name": "Cheniere Energy, Inc.",
+ "sic": "Natural Gas Distribution",
+ "country": "TX",
+ "links": [
+  {
+   "code": "329180",
+   "name": "HD현대중공업",
+   "role": "customer"
+  },
+  {
+   "code": "042660",
+   "name": "한화오션",
+   "role": "customer"
+  },
+  {
+   "code": "010140",
+   "name": "삼성중공업",
+   "role": "customer"
+  }
+ ],
+ "filingsUpdated": "2026-12-16",
+ "filings": [
+  {
+   "form": "8-K",
+   "filed": "2026-11-30",
+   "period": "2026-11-23",
+   "adsh": "0001193125-26-482241",
+   "items": "1.01,2.03,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-17",
+   "period": "2026-11-15",
+   "adsh": "0001865774-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000186577426000005/xslF345X06/wk-form4_1794955504.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-17",
+   "period": "2026-11-17",
+   "adsh": "0001193125-26-465510",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526465510/d169303d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-16",
+   "period": "2026-11-11",
+   "adsh": "0001193125-26-463597",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526463597/d158128d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-04",
+   "period": "2026-11-02",
+   "adsh": "0000003570-26-000041",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000041/xslF345X06/wk-form4_1793833158.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-03",
+   "period": "2026-11-02",
+   "adsh": "0001193125-26-444411",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526444411/d119932d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-29",
+   "period": "2026-10-29",
+   "adsh": "0000003570-26-000040",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/lng-20261029.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-10-29",
+   "period": "2026-09-30",
+   "adsh": "0000003570-26-000038",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-18",
+   "period": "2026-08-15",
+   "adsh": "0000003570-26-000032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000032/xslF345X06/wk-form4_1787087057.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-06",
+   "period": "2026-08-06",
+   "adsh": "0000003570-26-000030",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000030/lng-20260806.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-06",
+   "period": "2026-06-30",
+   "adsh": "0000003570-26-000028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000028/lng-20260630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-28",
+   "period": "2026-07-28",
+   "adsh": "0000003570-26-000025",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000025/lng-20260728.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-16",
+   "period": "2026-07-14",
+   "adsh": "0001727010-26-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000172701026000007/xslF345X06/wk-form4_1784239309.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-14",
+   "period": "2026-07-14",
+   "adsh": "0000003570-26-000023",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000023/lng-20260714.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-02",
+   "period": "2026-06-26",
+   "adsh": "0001193125-26-294777",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526294777/d73800d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-06-09",
+   "period": "2026-06-09",
+   "adsh": "0001193125-26-263943",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526263943/d318413d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-27",
+   "period": "2026-05-26",
+   "adsh": "0001193125-26-240568",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526240568/d130605d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-15",
+   "period": "2026-05-14",
+   "adsh": "0001326397-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000132639726000004/xslF345X06/wk-form4_1778882746.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-15",
+   "period": "2026-05-14",
+   "adsh": "0001766607-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000176660726000002/xslF345X06/wk-form4_1778882733.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-15",
+   "period": "2026-05-14",
+   "adsh": "0001948618-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000194861826000002/xslF345X06/wk-form4_1778882720.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-15",
+   "period": "2026-05-13",
+   "adsh": "0001865774-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000186577426000004/xslF345X06/wk-form4_1778882707.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-15",
+   "period": "2026-05-14",
+   "adsh": "0001157962-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000115796226000002/xslF345X06/wk-form4_1778882694.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-15",
+   "period": "2026-05-14",
+   "adsh": "0001543885-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000154388526000004/xslF345X06/wk-form4_1778882678.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-15",
+   "period": "2026-05-14",
+   "adsh": "0001083786-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000108378626000008/xslF345X06/wk-form4_1778882665.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-15",
+   "period": "2026-05-14",
+   "adsh": "0002040019-26-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000204001926000007/xslF345X06/wk-form4_1778882641.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-15",
+   "period": "2026-05-14",
+   "adsh": "0000003570-26-000019",
+   "items": "5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-07",
+   "period": "2026-05-07",
+   "adsh": "0000003570-26-000016",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000016/lng-20260507.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-07",
+   "period": "2026-03-31",
+   "adsh": "0000003570-26-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000014/lng-20260331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-28",
+   "period": "2026-04-28",
+   "adsh": "0000003570-26-000010",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000010/lng-20260428.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-06",
+   "period": "2026-04-02",
+   "adsh": "0000003570-26-000008",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000008/lng-20260402.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-01",
+   "period": "2026-03-30",
+   "adsh": "0001820535-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000182053526000005/xslF345X06/wk-form4_1775084281.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-30",
+   "period": "2026-03-26",
+   "adsh": "0001604384-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000160438426000005/xslF345X06/wk-form4_1774905555.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-30",
+   "period": "2026-03-26",
+   "adsh": "0001556797-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000155679726000005/xslF345X06/wk-form4_1774905535.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-30",
+   "period": "2026-03-27",
+   "adsh": "0001243652-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000124365226000002/xslF345X06/wk-form4_1774905475.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-19",
+   "period": "2026-03-19",
+   "adsh": "0001193125-26-115956",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526115956/d105636d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-06",
+   "period": "2026-03-05",
+   "adsh": "0001193125-26-095013",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526095013/d73076d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-03-02",
+   "adsh": "0001326397-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000132639726000002/xslF345X05/wk-form4_1772578225.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-26",
+   "period": "2026-02-26",
+   "adsh": "0000003570-26-000006",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000006/lng-20260226.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-02-26",
+   "period": "2025-12-31",
+   "adsh": "0000003570-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-18",
+   "period": "2026-02-15",
+   "adsh": "0001865774-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000186577426000002/xslF345X05/wk-form4_1771452412.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-13",
+   "period": "2026-02-11",
+   "adsh": "0001425785-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000142578526000003/xslF345X05/wk-form4_1771017113.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-13",
+   "period": "2026-02-11",
+   "adsh": "0001820535-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000182053526000003/xslF345X05/wk-form4_1771017089.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-13",
+   "period": "2026-02-11",
+   "adsh": "0001556797-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000155679726000003/xslF345X05/wk-form4_1771017064.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-13",
+   "period": "2026-02-11",
+   "adsh": "0001604384-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000160438426000003/xslF345X05/wk-form4_1771017037.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-13",
+   "period": "2026-02-11",
+   "adsh": "0002040019-26-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000204001926000005/xslF345X05/wk-form4_1771017010.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-13",
+   "period": "2026-02-11",
+   "adsh": "0001915382-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000191538226000003/xslF345X05/wk-form4_1771016980.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-08",
+   "adsh": "0001604384-26-000001",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000160438426000001/xslF345X05/wk-form4_1770774072.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-08",
+   "adsh": "0001820535-26-000001",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000182053526000001/xslF345X05/wk-form4_1770773932.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-08",
+   "adsh": "0001556797-26-000001",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000155679726000001/xslF345X05/wk-form4_1770773855.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-08",
+   "adsh": "0001915382-26-000001",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000191538226000001/xslF345X05/wk-form4_1770773688.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-08",
+   "adsh": "0002040019-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000204001926000003/xslF345X05/wk-form4_1770772551.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-10",
+   "period": "2026-02-08",
+   "adsh": "0001425785-26-000001",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000142578526000001/xslF345X05/wk-form4_1770772498.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-27",
+   "period": "2026-01-27",
+   "adsh": "0000003570-26-000002",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000002/lng-20260127.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-02",
+   "period": "2026-01-01",
+   "adsh": "0002040019-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000204001926000002/xslF345X05/wk-form4_1767389944.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-29",
+   "period": "2025-12-26",
+   "adsh": "0001604384-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000160438425000004/xslF345X05/wk-form4_1767045156.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-18",
+   "period": "2025-11-15",
+   "adsh": "0001865774-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000186577425000003/xslF345X05/wk-form4_1763505500.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-05",
+   "period": "2025-11-04",
+   "adsh": "0000003570-25-000112",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000112/xslF345X05/wk-form4_1762379064.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-30",
+   "period": "2025-10-30",
+   "adsh": "0000003570-25-000109",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000109/lng-20251030.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-10-30",
+   "period": "2025-09-30",
+   "adsh": "0000003570-25-000107",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000107/lng-20250930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-28",
+   "period": "2025-10-28",
+   "adsh": "0000003570-25-000105",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000105/lng-20251028.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-19",
+   "period": "2025-08-15",
+   "adsh": "0000003570-25-000098",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000098/xslF345X05/wk-form4_1755640938.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-07",
+   "period": "2025-08-07",
+   "adsh": "0000003570-25-000095",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000095/lng-20250807.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-08-07",
+   "period": "2025-06-30",
+   "adsh": "0000003570-25-000094",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000094/lng-20250630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-10",
+   "period": "2025-07-10",
+   "adsh": "0001193125-25-157642",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312525157642/d91065d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-06-26",
+   "period": "2025-06-25",
+   "adsh": "0001193125-25-147547",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312525147547/d949292d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-06-24",
+   "period": "2025-06-17",
+   "adsh": "0000003570-25-000088",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000088/lng-20250617.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-06-17",
+   "period": "2025-06-17",
+   "adsh": "0000003570-25-000086",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000086/lng-20250617.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-06-06",
+   "period": "2025-06-05",
+   "adsh": "0000003570-25-000084",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000084/xslF345X05/wk-form4_1749246624.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-16",
+   "period": "2025-05-15",
+   "adsh": "0000003570-25-000080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000080/xslF345X05/wk-form4_1747430798.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-16",
+   "period": "2025-05-15",
+   "adsh": "0000003570-25-000079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000079/xslF345X05/wk-form4_1747430769.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-16",
+   "period": "2025-05-15",
+   "adsh": "0000003570-25-000076",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000076/xslF345X05/wk-form4_1747430660.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-16",
+   "period": "2025-05-15",
+   "adsh": "0000003570-25-000074",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000074/xslF345X05/wk-form4_1747430595.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-16",
+   "period": "2025-05-15",
+   "adsh": "0000003570-25-000072",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000072/xslF345X05/wk-form4_1747430522.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-16",
+   "period": "2025-05-14",
+   "adsh": "0000003570-25-000070",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000070/xslF345X05/wk-form4_1747430439.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-16",
+   "period": "2025-05-15",
+   "adsh": "0000003570-25-000068",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000068/xslF345X05/wk-form4_1747430371.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-16",
+   "period": "2025-05-15",
+   "adsh": "0000003570-25-000066",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000066/xslF345X05/wk-form4_1747430312.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-16",
+   "period": "2025-05-15",
+   "adsh": "0000003570-25-000064",
+   "items": "5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000064/lng-20250515.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-08",
+   "period": "2025-05-08",
+   "adsh": "0000003570-25-000053",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000053/lng-20250508.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-05-08",
+   "period": "2025-03-31",
+   "adsh": "0000003570-25-000049",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000049/lng-20250331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-29",
+   "period": "2025-04-29",
+   "adsh": "0000003570-25-000047",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000047/lng-20250429.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-02",
+   "period": "2025-04-01",
+   "adsh": "0000003570-25-000043",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000043/lng-20250401.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-28",
+   "period": "2025-02-27",
+   "adsh": "0000003570-25-000040",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000040/xslF345X05/wk-form4_1740782165.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-26",
+   "period": "2025-02-26",
+   "adsh": "0000003570-25-000038",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000038/xslF345X05/wk-form4_1740617315.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-20",
+   "period": "2025-02-20",
+   "adsh": "0000003570-25-000036",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000036/lng-20250220.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-02-20",
+   "period": "2024-12-31",
+   "adsh": "0000003570-25-000033",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000033/lng-20241231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-18",
+   "period": "2025-02-15",
+   "adsh": "0000003570-25-000030",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000030/xslF345X05/wk-form4_1739919127.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-11",
+   "period": "2025-02-08",
+   "adsh": "0000003570-25-000028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000028/xslF345X05/wk-form4_1739327733.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-11",
+   "period": "2025-02-08",
+   "adsh": "0000003570-25-000027",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000027/xslF345X05/wk-form4_1739327709.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-11",
+   "period": "2025-02-08",
+   "adsh": "0000003570-25-000026",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000026/xslF345X05/wk-form4_1739327686.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-11",
+   "period": "2025-02-08",
+   "adsh": "0000003570-25-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000025/xslF345X05/wk-form4_1739327663.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-11",
+   "period": "2025-02-08",
+   "adsh": "0000003570-25-000024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000024/xslF345X05/wk-form4_1739327634.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-11",
+   "period": "2025-02-08",
+   "adsh": "0000003570-25-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000023/xslF345X05/wk-form4_1739327610.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-28",
+   "period": "2025-01-28",
+   "adsh": "0000003570-25-000010",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000010/lng-20250128.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-23",
+   "period": "2025-01-21",
+   "adsh": "0000003570-25-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000007/xslF345X05/wk-form4_1737673291.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-21",
+   "period": "2025-01-21",
+   "adsh": "0000003570-25-000004",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000004/lng-20250121.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2025-01-01",
+   "adsh": "0000003570-25-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357025000002/xslF345X05/wk-form4_1735943152.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-03",
+   "period": "2024-11-29",
+   "adsh": "0000003570-24-000138",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000138/xslF345X05/wk-form4_1733270185.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-03",
+   "period": "2024-11-29",
+   "adsh": "0000003570-24-000137",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000137/xslF345X05/wk-form4_1733270110.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-03",
+   "period": "2024-11-29",
+   "adsh": "0000003570-24-000136",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000136/xslF345X05/wk-form4_1733270087.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-03",
+   "period": "2024-11-29",
+   "adsh": "0000003570-24-000135",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000135/xslF345X05/wk-form4_1733270061.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-03",
+   "period": "2024-11-29",
+   "adsh": "0000003570-24-000134",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000134/xslF345X05/wk-form4_1733270037.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-19",
+   "period": "2024-11-15",
+   "adsh": "0000003570-24-000128",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000128/xslF345X05/wk-form4_1732062156.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-19",
+   "period": "2024-11-13",
+   "adsh": "0000003570-24-000127",
+   "items": "5.05,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000127/lng-20241113.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-31",
+   "period": "2024-10-31",
+   "adsh": "0000003570-24-000123",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000123/lng-20241031.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-10-31",
+   "period": "2024-09-30",
+   "adsh": "0000003570-24-000120",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000120/lng-20240930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-29",
+   "period": "2024-10-29",
+   "adsh": "0000003570-24-000117",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000117/lng-20241029.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-03",
+   "period": "2024-10-02",
+   "adsh": "0000003570-24-000113",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000113/lng-20241002.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-09-03",
+   "period": "2024-08-30",
+   "adsh": "0000003570-24-000105",
+   "items": "5.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000105/lng-20240830.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-29",
+   "period": "2024-08-27",
+   "adsh": "0000003570-24-000100",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000100/xslF345X05/wk-form4_1724965770.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-19",
+   "period": "2024-08-15",
+   "adsh": "0000003570-24-000098",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000098/xslF345X05/wk-form4_1724101697.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-08",
+   "period": "2024-08-08",
+   "adsh": "0000003570-24-000096",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000096/lng-20240808.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-08-08",
+   "period": "2024-06-30",
+   "adsh": "0000003570-24-000095",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000095/lng-20240630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-06-17",
+   "period": "2024-06-17",
+   "adsh": "0000003570-24-000092",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000092/lng-20240617.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-06-17",
+   "period": "2024-06-17",
+   "adsh": "0000003570-24-000090",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000090/lng-20240617.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-24",
+   "period": "2024-05-23",
+   "adsh": "0000003570-24-000083",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000083/xslF345X05/wk-form4_1716589888.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-24",
+   "period": "2024-05-23",
+   "adsh": "0000003570-24-000081",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000081/xslF345X05/wk-form4_1716589758.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-24",
+   "period": "2024-05-23",
+   "adsh": "0000003570-24-000079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000079/xslF345X05/wk-form4_1716589709.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-24",
+   "period": "2024-05-23",
+   "adsh": "0000003570-24-000077",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000077/xslF345X05/wk-form4_1716589662.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-24",
+   "period": "2024-05-23",
+   "adsh": "0000003570-24-000075",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000075/xslF345X05/wk-form4_1716589611.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-24",
+   "period": "2024-05-23",
+   "adsh": "0000003570-24-000073",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000073/xslF345X05/wk-form4_1716589545.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-24",
+   "period": "2024-05-23",
+   "adsh": "0000003570-24-000071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000071/xslF345X05/wk-form4_1716589482.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-24",
+   "period": "2024-05-23",
+   "adsh": "0000003570-24-000069",
+   "items": "5.02,5.03,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000069/lng-20240523.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-22",
+   "period": "2024-05-22",
+   "adsh": "0001193125-24-144988",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312524144988/d838306d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-14",
+   "period": "2024-05-11",
+   "adsh": "0000003570-24-000059",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000059/xslF345X05/wk-form4_1715719356.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-09",
+   "period": "2024-05-08",
+   "adsh": "0001193125-24-134764",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312524134764/d837179d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-03",
+   "period": "2024-05-03",
+   "adsh": "0000003570-24-000057",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000057/lng-20240503.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-05-03",
+   "period": "2024-03-31",
+   "adsh": "0000003570-24-000055",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000055/lng-20240331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-26",
+   "period": "2024-04-26",
+   "adsh": "0000003570-24-000050",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000050/lng-20240426.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-02",
+   "period": "2024-04-02",
+   "adsh": "0000003570-24-000045",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000045/lng-20240402.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-03-19",
+   "period": "2024-03-19",
+   "adsh": "0001193125-24-071356",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312524071356/d813428d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-03-06",
+   "period": "2024-03-05",
+   "adsh": "0001193125-24-060014",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312524060014/d787780d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-02-22",
+   "period": "2024-02-22",
+   "adsh": "0000003570-24-000043",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000043/lng-20240222.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2024-02-22",
+   "period": "2023-12-31",
+   "adsh": "0000003570-24-000040",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000040/lng-20231231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-20",
+   "period": "2024-02-15",
+   "adsh": "0000003570-24-000036",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000036/xslF345X05/wk-form4_1708467594.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-13",
+   "period": "2024-02-09",
+   "adsh": "0000003570-24-000034",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000034/xslF345X05/wk-form4_1707874861.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-13",
+   "period": "2024-02-09",
+   "adsh": "0000003570-24-000032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000032/xslF345X05/wk-form4_1707874720.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-13",
+   "period": "2024-02-09",
+   "adsh": "0000003570-24-000030",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000030/xslF345X05/wk-form4_1707874537.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-13",
+   "period": "2024-02-09",
+   "adsh": "0000003570-24-000028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000028/xslF345X05/wk-form4_1707874448.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-13",
+   "period": "2024-02-09",
+   "adsh": "0000003570-24-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000025/xslF345X05/wk-form4_1707874299.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-13",
+   "period": "2024-02-09",
+   "adsh": "0000003570-24-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000023/xslF345X05/wk-form4_1707874131.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-09",
+   "period": "2024-02-08",
+   "adsh": "0000003570-24-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000018/xslF345X05/wk-form4_1707518172.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-09",
+   "period": "2024-02-08",
+   "adsh": "0000003570-24-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000017/xslF345X05/wk-form4_1707518119.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-09",
+   "period": "2024-02-08",
+   "adsh": "0000003570-24-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000016/xslF345X05/wk-form4_1707518018.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-09",
+   "period": "2024-02-08",
+   "adsh": "0000003570-24-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000015/xslF345X05/wk-form4_1707517962.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-09",
+   "period": "2024-02-08",
+   "adsh": "0000003570-24-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000014/xslF345X05/wk-form4_1707517851.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-09",
+   "period": "2024-02-08",
+   "adsh": "0000003570-24-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000012/xslF345X05/wk-form4_1707517737.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-01-31",
+   "period": "2024-01-26",
+   "adsh": "0000003570-24-000005",
+   "items": "3.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000005/lng-20240126.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-01-26",
+   "period": "2024-01-26",
+   "adsh": "0000003570-24-000003",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357024000003/lng-20240126.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-01",
+   "period": "2023-11-30",
+   "adsh": "0000003570-23-000111",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000111/xslF345X05/wk-form4_1701470490.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-01",
+   "period": "2023-11-30",
+   "adsh": "0000003570-23-000110",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000110/xslF345X05/wk-form4_1701470426.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-01",
+   "period": "2023-11-30",
+   "adsh": "0000003570-23-000109",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000109/xslF345X05/wk-form4_1701470367.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-01",
+   "period": "2023-11-30",
+   "adsh": "0000003570-23-000108",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000108/xslF345X05/wk-form4_1701470273.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-12-01",
+   "period": "2023-11-30",
+   "adsh": "0000003570-23-000107",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000107/xslF345X05/wk-form4_1701470175.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-11-17",
+   "period": "2023-11-15",
+   "adsh": "0000003570-23-000101",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000101/xslF345X05/wk-form4_1700264372.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-11-02",
+   "period": "2023-11-02",
+   "adsh": "0000003570-23-000098",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000098/lng-20231102.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-11-02",
+   "period": "2023-09-30",
+   "adsh": "0000003570-23-000097",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000097/lng-20230930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-10-30",
+   "period": "2023-10-30",
+   "adsh": "0000003570-23-000093",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000093/lng-20231030.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-09-19",
+   "period": "2023-09-17",
+   "adsh": "0000003570-23-000091",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000091/xslF345X05/wk-form4_1695157898.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-28",
+   "period": "2023-08-27",
+   "adsh": "0000003570-23-000089",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000089/xslF345X05/wk-form4_1693263144.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-17",
+   "period": "2023-08-15",
+   "adsh": "0000003570-23-000088",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000088/xslF345X05/wk-form4_1692306995.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-08-07",
+   "period": "2023-08-04",
+   "adsh": "0000003570-23-000086",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000086/xslF345X05/wk-form4_1691442739.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-08-03",
+   "period": "2023-08-03",
+   "adsh": "0000003570-23-000084",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000084/lng-20230803.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-08-03",
+   "period": "2023-06-30",
+   "adsh": "0000003570-23-000082",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000082/lng-20230630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-07-28",
+   "period": "2023-07-28",
+   "adsh": "0000003570-23-000079",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000079/lng-20230728.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-06-26",
+   "period": "2023-06-23",
+   "adsh": "0001193125-23-175109",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312523175109/d509265d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-06-21",
+   "period": "2023-06-21",
+   "adsh": "0001193125-23-171189",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312523171189/d522451d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-06-07",
+   "period": "2023-06-06",
+   "adsh": "0001193125-23-162053",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312523162053/d677517d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-05-16",
+   "period": "2023-05-11",
+   "adsh": "0000003570-23-000076",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000076/lng-20230511.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-15",
+   "period": "2023-05-11",
+   "adsh": "0000003570-23-000074",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000074/xslF345X04/wk-form4_1684189541.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-15",
+   "period": "2023-05-11",
+   "adsh": "0000003570-23-000071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000071/xslF345X04/wk-form4_1684189279.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-15",
+   "period": "2023-05-11",
+   "adsh": "0000003570-23-000070",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000070/xslF345X04/wk-form4_1684189135.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-15",
+   "period": "2023-05-11",
+   "adsh": "0000003570-23-000069",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000069/xslF345X04/wk-form4_1684189042.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-15",
+   "period": "2023-05-11",
+   "adsh": "0000003570-23-000067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000067/xslF345X04/wk-form4_1684188736.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-15",
+   "period": "2023-05-11",
+   "adsh": "0000003570-23-000066",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000066/xslF345X04/wk-form4_1684184710.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-05-12",
+   "period": "2023-05-10",
+   "adsh": "0000003570-23-000055",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000055/xslF345X04/wk-form4_1683924738.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-05-02",
+   "period": "2023-05-02",
+   "adsh": "0000003570-23-000051",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000051/lng-20230502.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-05-02",
+   "period": "2023-03-31",
+   "adsh": "0000003570-23-000050",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000050/lng-20230331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-04-28",
+   "period": "2023-04-28",
+   "adsh": "0000003570-23-000047",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000047/lng-20230428.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-04-05",
+   "period": "2023-04-04",
+   "adsh": "0000003570-23-000045",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000045/lng-20230404.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-02-23",
+   "period": "2023-02-23",
+   "adsh": "0000003570-23-000043",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000043/lng-20230223.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2023-02-23",
+   "period": "2022-12-31",
+   "adsh": "0000003570-23-000042",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000042/lng-20221231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-17",
+   "period": "2023-02-15",
+   "adsh": "0000003570-23-000037",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000037/xslF345X03/wf-form4_167667175477989.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-02-15",
+   "period": "2023-02-15",
+   "adsh": "0000003570-23-000035",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000035/lng-20230215.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-14",
+   "period": "2023-02-10",
+   "adsh": "0000003570-23-000034",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000034/xslF345X03/wf-form4_167642849048851.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-14",
+   "period": "2023-02-10",
+   "adsh": "0000003570-23-000033",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000033/xslF345X03/wf-form4_167642842930007.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-14",
+   "period": "2023-02-10",
+   "adsh": "0000003570-23-000032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000032/xslF345X03/wf-form4_167642835984767.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-14",
+   "period": "2023-02-10",
+   "adsh": "0000003570-23-000031",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000031/xslF345X03/wf-form4_167642825583860.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-14",
+   "period": "2023-02-10",
+   "adsh": "0000003570-23-000030",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000030/xslF345X03/wf-form4_167642818087434.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-14",
+   "period": "2023-02-10",
+   "adsh": "0000003570-23-000029",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000029/xslF345X03/wf-form4_167642805584009.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-13",
+   "period": "2023-02-09",
+   "adsh": "0000003570-23-000021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000021/xslF345X03/wf-form4_167633807876859.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-13",
+   "period": "2023-02-09",
+   "adsh": "0000003570-23-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000020/xslF345X03/wf-form4_167633801856107.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-13",
+   "period": "2023-02-09",
+   "adsh": "0000003570-23-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000019/xslF345X03/wf-form4_167633794775804.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-13",
+   "period": "2023-02-09",
+   "adsh": "0000003570-23-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000018/xslF345X03/wf-form4_167633786134326.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-13",
+   "period": "2023-02-09",
+   "adsh": "0000003570-23-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000017/xslF345X03/wf-form4_167633778269271.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-13",
+   "period": "2023-02-09",
+   "adsh": "0000003570-23-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000016/xslF345X03/wf-form4_167633773434553.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-02-10",
+   "period": "2023-02-08",
+   "adsh": "0000003570-23-000009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000009/xslF345X03/wf-form4_167606841546775.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-01-27",
+   "period": "2023-01-27",
+   "adsh": "0000003570-23-000007",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000007/lng-20230127.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-01-05",
+   "period": "2023-01-03",
+   "adsh": "0000003570-23-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357023000002/xslF345X03/wf-form4_167295782916190.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2022-12-30",
+   "period": "2022-12-28",
+   "adsh": "0000003570-22-000125",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357022000125/xslF345X03/wf-form4_167243475850615.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2022-12-30",
+   "period": "2022-12-28",
+   "adsh": "0000003570-22-000124",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357022000124/xslF345X03/wf-form4_167243463936835.xml"
+  }
+ ],
+ "financialsUpdated": "2026-12-16",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 3090000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 6107000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 3017000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 9307000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 3200000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 15864000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-22"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 7484000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 15491000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 8007000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 24343000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-02"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 8852000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 33428000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-20"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 7310000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 11412000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-08"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 4102000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 15571000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 4159000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 20394000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 4253000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 7504000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 3251000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 11267000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 3763000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 15703000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 5444000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 10085000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 4641000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 14526000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 4441000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 19976000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 5868000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 11600000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 5732000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 17773000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 6173000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 1064000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 1210000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 146000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -1140000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": -2350000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -701000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-22"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": -613000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 864000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 1477000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -2152000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-02"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": -3016000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 4559000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-20"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 7991000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 10299000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-08"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 2308000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 13054000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 2755000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 15489000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 1154000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 2742000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 1588000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 4389000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 1647000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 6128000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 961000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 3491000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 2530000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 5308000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1817000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 9112000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": -3488000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 802000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 4290000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 2717000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 1915000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 393000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 64000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": -329000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -1020000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": -1084000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -2343000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-22"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": -865000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": -124000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 741000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -2509000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-02"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": -2385000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 1428000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-20"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 5434000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 6803000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-08"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 1369000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 8504000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 1701000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 9881000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 502000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 1382000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 880000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 2275000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 893000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 3252000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 353000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 1979000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 1626000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 3028000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1049000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 5330000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": -3502000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": -434000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 3068000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 736000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 1170000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 190000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 440000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 761000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 966000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-22"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 178000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 1023000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 1339000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 1830000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-20"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 712000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1044000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 1430000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-10-31"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 2121000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 650000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 1153000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 1669000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-10-30"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 2238000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 623000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 1647000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 2334000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 3078000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 736000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 1916000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 2648000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-10-29"
+    }
+   ]
+  },
+  "rnd": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 1000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 3000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 2000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 5000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 2000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 7000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-23"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 5000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 8000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 3000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 12000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 4000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-03"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 16000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-23"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 10000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-02"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-16",
+ "events": [
+  {
+   "adsh": "0001193125-26-482241",
+   "form": "8-K",
+   "filed": "2026-11-30",
+   "items": "1.01,2.03,7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491dex991.htm",
+   "title": "CHENIERE ENERGY, INC. NEWS RELEASE",
+   "excerpt": "EX-99.1\n2\nd149491dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Announces Positive Final Investment Decision on the First Phase of the SPL Expansion Project and Provides Updated Company Outlook\n\nAnnouncing positive Final Investment Decision on Phase 1 of the SPL Expansion Project, adding\n6.5—7.0 million tonnes per annum of LNG production capacity\n\nAccretively growing Cheniere’s brownfield LNG platform by >10% by the early 2030s\n\nForecasting >$30 billion of available cash through 2030 1 to be deployed across accretive growth, share repurchases, balance sheet management and dividends\n\nTargeting >$30 per share of run-rate Distributable Cash Flow 2 by the early 2030s\nHOUSTON—(BUSINESS WIRE)— Cheniere Energy, Inc.\n(“Cheniere”) (NYSE: LNG) announced today that its Board of Directors has made a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project (“Phase 1”) and has issued\nfull notice to proceed to Bechtel Energy Inc. (“Bechtel”) for construction of Phase 1. The lump sum, turnkey, engineering, procurement and construction (EPC) agreement with Bechtel for Phase 1 includes a single train, Train 7, a boil-off gas re-liquefaction unit, along with supporting infrastructure and tie-ins to the existing Sabine Pass LNG Terminal. Inclusive\nof estimated debottlenecking, Phase 1 has an expected total production capacity of approximately 6.5 to 7.0 million tonnes per annum (“mtpa”) of liquefied natural gas (“LNG”) and is commercially underpinned by long-term\nagreements with creditworthy counterparties.\n“We are pleased to announce the FID of the first phase of the SPL Expansion Project, an important\nmilestone and testament to our ability to develop accretive growth projects while leveraging our leading infrastructure platform and long-term contract portfolio” said Jack Fusco, Cheniere’s Chairman and Chief Executive Officer. “I\nwould like to recognize the Cheniere team, our EPC partner Bechtel, our long-term customers, and our financial partners for their demonstrated teamwork, commitment and execution, all of which was critical to the successful development,\ncommercialization and financing of this project. We are proud to be able to further supply the global energy market with our secure and reliable LNG with this expansion of Sabine Pass and look forward to further reinforcing our execution track\nrecord by bringing this project to completion safely, on time and on budget.”\nOn November 24, 2026, Sabine Pass Liquefaction, LLC\n(“SPL”), a wholly-owned subsidiary of Cheniere Energy Partners, L.P. (“Cheniere Partners”) (NYSE: CQP), closed on a $3.25 billion Senior Secured Term Loan (“SPL Term Loan”). Borrowings under the SPL Term Loan\nwill be used to fund approximately half of the total expected cost to develop, construct and place into service Phase 1 of the SPL Expansion Project and for related business purposes. The remaining costs are expected to be funded with cash flows\nfrom Cheniere Partners.\nUpdated Run-Rate Production & Financial Guidance 3\nCheniere also announced today an updated run-rate LNG\nproduction outlook 3 and financial guidance, which reflects Phase 1 of the SPL Expansion Project, an over 10% increase in total combined liquefaction capacity across the Cheniere platform.\n1\nForecast as of November 30, 2026 and subject to change based upon, among other things, changes in\ncommodity prices over time. Reflects available cash from 2Q 2025 through 2030. See “Available Cash” below for further details.\n2\nNon-GAAP financial measure. See “Reconciliation of Non-GAAP Measures” for further details.\n3\nRun-rate capacity based on\n20-year annualized average of LNG produced, accounting for asset availability, reliability and planned maintenance.\nThe SPL Expansion Project has been developed and permitted for up to three large-scale liquefaction trains\nwith an expected total peak production capacity of up to approximately 20 mtpa of LNG, inclusive of estimated debottlenecking opportunities and supporting infrastructure. Upon completion of Phase 1, the Sabine Pass LNG terminal is expected to reach\napproximately 36 to 38 mtpa in total liquefaction capacity, bringing the entire Cheniere platform to approximately 66 to 70 mtpa of total liquefaction capacity, inclusive of capacity currently under construction at Corpus Christi.\nIn addition to the SPL Expansion Project, Cheniere is developing an expansion at Corpus Christi with an expected total peak production capacity of up to\napproximately 24 mtpa of LNG, inclusive of estimated debottlenecking opportunities and supporting infrastructure (the “CCL Expansion Project”), which we expect to execute in a phased approach similar to the SPL Expansion Project to\nmaximize brownfield economics. The first phase of the CCL Expansion Project is expected to add up to approximately 6 to 7 mtpa of liquefaction capacity at the Corpus Christi LNG Terminal. A positive FID is subject to, among other things, receipt of\nnecessary regulatory approvals and acceptable commercial and financing arrangements that align with Cheniere’s financial targets.\nTogether, the\nfirst phases of the expansion projects at Sabine Pass and Corpus Christi are expected to grow Cheniere’s LNG platform over 20% by the early 2030s to approximately 73 to 77 mtpa.\nRun-Rate Metric\n($ in billions unless noted)\n+ CCL Midscale\nTrains 8 & 9\n&\nDebottlenecking\nProject\n+ Phase 1 of SPL\nExpansion Project\n+ Phase 1 of CCL\nExpansion Project\nProduction (mtpa)\n60 - 63\n66 - 70\n73 - 77\nConsolidated Adjusted EBITDA 2\n$7.7 - $8.4\n$8.5 - $9.3\n$9.3 - $10.2\nDistributable Cash Flow 2,4\n$4.2 - $4.7\n$4.7 - $5.3\n$5.2 - $5.9\nDCF 2 / Share ($ / share) 4\n$24 - $27\n$27 - $30\n$30 - $34\nNote: Ranges reflect approximations.\nCapital Allocation Plan Update: >$30 Billion of Available Cash 1\nExpected through 2030 to Achieve >$30 of Run-Rate Distributable Cash Flow 2 per Share 4\nWith today’s FID and earnings achieved to-date, Cheniere has upwardly revised its previ",
+   "signals": {
+    "direction": [
+     "(“Cheniere”) (NYSE: LNG) announced today that its Board of Directors has made a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project (“Phase 1”) and has issued full notice to proceed to Bechtel Energy Inc.",
+     "The lump sum, turnkey, engineering, procurement and construction (EPC) agreement with Bechtel for Phase 1 includes a single train, Train 7, a boil-off gas re-liquefaction unit, along with supporting infrastructure and tie-ins to the existing Sabine Pass LNG Terminal.",
+     "We are proud to be able to further supply the global energy market with our secure and reliable LNG with this expansion of Sabine Pass and look forward to further reinforcing our execution track record by bringing this project to completion safely, on time and on budget.” On November 24, 2026, Sabine Pass Liquefaction, LLC (“SPL”), a wholly-owned subsidiary of Cheniere Energy Partners, L.P.",
+     "Updated Run-Rate Production & Financial Guidance 3 Cheniere also announced today an updated run-rate LNG production outlook 3 and financial guidance, which reflects Phase 1 of the SPL Expansion Project, an over 10% increase in total combined liquefaction capacity across the Cheniere platform. 1 Forecast as of November 30, 2026 and subject to change based upon, among other things, changes in commodity prices over time.",
+     "See “Reconciliation of Non-GAAP Measures” for further details. 3 Run-rate capacity based on 20-year annualized average of LNG produced, accounting for asset availability, reliability and planned maintenance."
+    ],
+    "deal": [
+     "Inclusive of estimated debottlenecking, Phase 1 has an expected total production capacity of approximately 6.5 to 7.0 million tonnes per annum (“mtpa”) of liquefied natural gas (“LNG”) and is commercially underpinned by long-term agreements with creditworthy counterparties."
+    ],
+    "invest": [
+     "The Distributable Cash Flow of Cheniere’s subsidiaries is calculated by taking the subsidiaries’ EBITDA less interest expense, net of capitalized interest, taxes, maintenance capital expenditures and other non-operating income or expense items, and adjusting for the effect of certain non-cash items and other items not otherwise predictive or indicative of ongoing operating performance, including the effects of modification or extinguishment of debt, amortization of debt issue costs, premiums or discounts, impairment of equity method investment and deferred taxes.",
+     "We believe Distributable Cash Flow is a useful performance measure for management, investors and other users of our financial information to evaluate our performance and to measure and estimate the ability of our assets to generate cash earnings after servicing our debt, paying cash taxes and expending sustaining capital, that could be considered for deployment by our Board of Directors pursuant to our capital allocation plan, such as by way of common stock dividends, stock repurchases, retirement of debt, or expansion (growth) capital expenditures .",
+     "Available Cash Available Cash represents Cheniere’s estimate of cumulative cash expected to be available for deployment under its capital allocation plan after consideration of forecast Distributable Cash Flow, other expected sources and uses of cash, financial obligations, capital expenditures and appropriate cash reserves for the conduct of Cheniere’s business."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-465510",
+   "form": "8-K",
+   "filed": "2026-11-17",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526465510/d169303d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): November 17, 2026\nCHENIERE ENERGY, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-16383\n95-4352386\n(State or other jurisdiction\nof incorporation)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n845 Texas Avenue , Suite 1250\nHouston , Texas 77002\n(Address of principal executive offices) (Zip Code)\n(713) 375-5000\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act.\nTitle of each class\nTrading\nSymbol(s)\nName of each exchange\non which registered\nCommon Stock, $0.003 par value\nLNG\nNYSE\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01. Entry into a Material Definitive Agreement.\nOn November 17, 2026 (the “Issue Date”), Cheniere Energy, Inc. (“Cheniere”) closed the sale of its previously announced offering of $1.2 billion aggregate principal amount of 5.800% Senior Notes due 2037 (the “Notes”). The Notes were issued at 99.313% of par. The sale of the Notes was not registered under the Securities Act of 1933, as amended (the “Securities Act”), and the Notes were sold in reliance on Rule 144A and Regulation S thereunder.\nIndenture\nThe Notes were issued on the Issue Date pursuant to an indenture, dated as of March 19, 2026 (the “Base Indenture”), by and between Cheniere and The Bank of New York Mellon, as trustee (the “Trustee”), as supplemented by the third supplemental indenture, dated as of the Issue Date, between Cheniere and the Trustee, relating to the Notes (the “Third Supplemental Indenture”). The Base Indenture as supplemented by the Third Supplemental Indenture is referred to herein as the “Notes Indenture.”\nUnder the terms of the Third Supplemental Indenture, the Notes will mature on March 15, 2037 and will accrue interest at a rate equal to 5.800% per annum on the principal amount from the Issue Date, with such interest payable semi-annually, in cash in arrears, on March 15 and September 15 of each year, beginning on March 15, 2027.\nThe Notes are Cheniere’s senior unsubordinated obligations, ranking equally in right of payment with Cheniere’s other existing and future senior unsubordinated debt and senior in right of payment to any of Cheniere’s future subordinated debt. The Notes are not initially guaranteed by any of Cheniere’s subsidiaries. In the future, any subsidiary that guarantees or becomes a co-obligor with respect to any obligations of Cheniere in respect of Cheniere’s existing 4.625% senior notes due 2028 will also guarantee the Notes.\nAt any time or from time to time prior to September 15, 2036 (the “Par Call Date”), Cheniere may, at its option, redeem all or part of the Notes at a redemption price equal to the greater of (i) 100% of the principal amount of the Notes to be redeemed and (ii) a specified make-whole redemption price set forth in the Third Supplemental Indenture, in either case plus accrued and unpaid interest to the redemption date. On and after the Par Call Date, Cheniere may redeem the Notes at its option, in whole at any time or in part from time to time at a redemption price equal to 100% of the principal amount of the Notes redeemed plus accrued and unpaid interest, if any, to (but not including) the applicable redemption date.\nThe Notes Indenture also contains customary terms and events of default and certain covenants that, among other things, limit Cheniere’s ability to incur liens, enter into sale-leaseback transactions and consolidate, merge or sell, lease or otherwise dispose of all or substantially all of Cheniere’s properties or assets. The Notes Indenture covenants are subject to a number of important limitations and exceptions.\nThe foregoing description of the Base Indenture is qualified in its entirety by reference to the full text of the Base Indenture, a copy of which is filed as Exhibit 4.1 to Cheniere’s Current Report on Form 8-K filed with the U.S. Securities and Exchange Commission (the “SEC”) on March 19, 2026 and is incorporated by reference herein. The foregoing description of the Third Supplemental\nIndenture is qualified in its entirety by reference to the full text of the Third Supplemental Indenture, a copy of which is filed as Exhibit 4.2 hereto and is incorporated by reference herein. Any capitalized terms used herein and not otherwise defined have the meaning ascribed to them in the Notes Indenture.\nRegistration Rights Agreement\nIn connection with the issuance of the Notes, Cheniere and Morgan Stanley & Co. LLC, as representative of the initial purchasers, entered into a Registration Rights Agreement dated as of the Issue Date (the “Registration Rights Agreement”). Under the terms of the Registration Rights Agreement, Cheniere has agreed to use commercially reasonable efforts to file with the SEC",
+   "signals": {
+    "direction": [
+     "Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.003 par value LNG NYSE Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter)."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-463597",
+   "form": "8-K",
+   "filed": "2026-11-16",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526463597/d158128dex991.htm",
+   "title": "Cheniere Announces Promotion of Zach Davis to President and Chief Financial Officer",
+   "excerpt": "EX-99.1\n2\nd158128dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nCheniere Announces Promotion of Zach Davis to President and Chief Financial Officer\nHOUSTON—(BUSINESSWIRE)— Cheniere Energy, Inc. (“Cheniere” or the “Company”) (NYSE: LNG) announced today the promotion of\nZach Davis to President and Chief Financial Officer from Executive Vice President and Chief Financial Officer, effective November 12, 2026. Mr. Davis will continue to report to Jack Fusco, Cheniere’s Chairman and Chief Executive\nOfficer.\n“Zach’s leadership in developing and executing Cheniere’s financial framework has been fundamental to Cheniere’s\ntransformation into a global energy leader,” said Mr. Fusco. “This promotion recognizes Zach’s strategic management and executive leadership and reflects the Board’s confidence in his ability to build on Cheniere’s\nmomentum as we embark on our next chapter of growth.”\nMr. Davis said, “I am grateful to Jack and the Board of Directors for the\nconfidence and trust they have placed in me, and I am excited to take on broader responsibilities as we continue to execute on our long-term strategy at Cheniere.”\nMr. Davis has served as Chief Financial Officer of Cheniere since August 2020 and also serves as a director and Chief Financial Officer of the general\npartner of Cheniere Energy Partners, L.P. (NYSE: CQP). Mr. Davis joined Cheniere in November 2013 and previously served as Senior Vice President, Finance and Vice President, Finance and Planning. Mr. Davis has over 20 years of experience,\nprimarily in energy and infrastructure finance.\nAbout Cheniere\nCheniere Energy, Inc. is the leading producer and exporter of LNG in the United States, reliably providing a clean, secure, and affordable solution to the\ngrowing global need for natural gas. Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery. Cheniere has one of the largest liquefaction\nplatforms in the world, consisting of the Sabine Pass and Corpus Christi liquefaction facilities on the U.S. Gulf Coast, with total production capacity of approximately 56 mtpa of LNG in operation and an additional approximately 5 mtpa of expected\nproduction capacity under construction, inclusive of estimated debottlenecking opportunities. Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain. Cheniere is headquartered in Houston, Texas,\nand has additional offices in London, Singapore, Beijing, Tokyo, Dubai and Washington, D.C.\nFor additional information, please refer to the Cheniere\nwebsite at www.cheniere.com and Quarterly Report on Form 10-Q for the quarter ended September 30, 2026, filed with the Securities and Exchange Commission.\nForward-Looking Statements\nThis press release contains\ncertain statements that may include “forward-looking statements” within the meanings of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. All statements, other than statements of\nhistorical or present facts or conditions, included herein are “forward-looking statements.” Included among “forward-looking statements” are, among other things, (i) statements regarding Cheniere’s financial and\noperational guidance, business strategy, plans and objectives, including the development, construction and operation of liquefaction facilities, (ii) statements regarding regulatory authorization and approval expectations, (iii) statements\nexpressing beliefs and expectations regarding the development of Cheniere’s LNG terminal and pipeline businesses, including liquefaction facilities, (iv) statements regarding the business operations and prospects of third-parties,\n(v) statements regarding potential financing arrangements, (vi) statements regarding future discussions and entry into contracts, (vii) statements relating to Cheniere’s capital deployment, including intent, ability, extent, and\ntiming of capital expenditures, debt repayment, dividends, share repurchases and execution on the capital allocation plan, and (viii) statements relating to our goals, commitments and strategies in relation to environmental matters. Although\nCheniere believes that the expectations reflected in these forward-looking statements are reasonable, they do involve assumptions, risks and uncertainties, and these expectations may prove to be incorrect. Cheniere’s actual results could\ndiffer materially from those anticipated in these forward-looking statements as a result of a variety of factors, including those discussed in Cheniere’s periodic reports that are filed with and available from the Securities and Exchange\nCommission. You should not place undue reliance on these forward-looking statements, which speak only as of the date of this press release. Other than as required under the securities laws, Cheniere does not assume a duty to update these\nforward-looking statements.\nContacts\nCheniere Energy, Inc.\nInvestors\nRandy Bhatia\n713-375-5479\nFrances Smith\n713-375-5753\nMedia Relations\nRandy Bhatia\n713-375-5479\nBernardo Fallas\n713-375-5593",
+   "signals": {
+    "direction": [
+     "(“Cheniere” or the “Company”) (NYSE: LNG) announced today the promotion of Zach Davis to President and Chief Financial Officer from Executive Vice President and Chief Financial Officer, effective November 12, 2026.",
+     "About Cheniere Cheniere Energy, Inc. is the leading producer and exporter of LNG in the United States, reliably providing a clean, secure, and affordable solution to the growing global need for natural gas.",
+     "Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery.",
+     "Gulf Coast, with total production capacity of approximately 56 mtpa of LNG in operation and an additional approximately 5 mtpa of expected production capacity under construction, inclusive of estimated debottlenecking opportunities.",
+     "Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-444411",
+   "form": "8-K",
+   "filed": "2026-11-03",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526444411/d119932dex991.htm",
+   "title": "CHENIERE ENERGY, INC. NEWS RELEASE",
+   "excerpt": "EX-99.1\n3\nd119932dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Announces Offering of Senior Notes due 2037\nHOUSTON—(BUSINESS WIRE)— Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced that it intends to offer, subject to market\nand other conditions, Senior Notes due 2037 (the “Notes”).\nCheniere intends to use the proceeds from the offering for general corporate\npurposes, which may include, among other things, the repayment, refinancing or redemption of our and our subsidiaries’ existing indebtedness (including our subsidiary Cheniere Corpus Christi Holdings, LLC’s outstanding 5.125% Senior\nSecured Notes due 2027 (the “CCH 2027 Notes”)), funding capital expenditures, working capital and other business opportunities. The Notes will rank pari passu in right of payment with existing senior notes at Cheniere.\nThe offer of the Notes has not been registered under the Securities Act of 1933, as amended (the “Securities Act”), and the Notes may not be\noffered or sold in the United States absent registration under the Securities Act or an applicable exemption from the registration requirements of the Securities Act. This news release shall not constitute an offer to sell or a solicitation of an\noffer to buy, nor shall there be any sale of these securities in any jurisdiction in which such offer, solicitation or sale of these securities would be unlawful prior to registration or qualification under the securities laws of any such\njurisdiction.\nThis news release does not constitute a notice to redeem or prepay any of the CCH 2027 Notes or other indebtedness and is not conditioned\non any such redemption or prepayment.\nForward-Looking Statements\nThis news release contains certain statements that may include “forward-looking statements” within the meanings of Section 27A of the\nSecurities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. All statements, other than statements of historical or present facts or conditions, included herein are “forward-looking statements.” Included among\n“forward-looking statements” are, among other things, (i) statements regarding the offering of the Notes and Cheniere’s financial and operational guidance, business strategy, plans and objectives, including the development,\nconstruction and operation of liquefaction facilities, (ii) statements regarding regulatory authorization and approval expectations, (iii) statements expressing beliefs and expectations regarding the development of Cheniere’s LNG\nterminal and pipeline businesses, including liquefaction facilities, (iv) statements regarding the business operations and prospects of third-parties, (v) statements regarding potential financing arrangements, (vi) statements\nregarding future discussions and entry into contracts, (vii) statements relating to Cheniere’s capital deployment, including intent, ability, extent, and timing of capital expenditures, debt repayment, dividends, share repurchases and\nexecution on the capital allocation plan, and (viii) statements relating to our goals, commitments and strategies in relation to environmental matters. Although Cheniere believes that the expectations reflected in these forward-looking\nstatements are reasonable, they do involve assumptions, risks and uncertainties, and these expectations may prove to be incorrect. Cheniere’s actual results could differ materially from those anticipated in these forward-looking statements as\na result of a variety of factors, including those discussed in Cheniere’s periodic reports that are filed with and available from the Securities and Exchange Commission. You should not place undue reliance on these forward-looking statements,\nwhich speak only as of the date of this news release. Other than as required under the securities laws, Cheniere does not assume a duty to update these forward-looking statements.\nContacts\nCheniere Energy, Inc.\nInvestor Relations\nRandy Bhatia\n713-375-5479\nFrances Smith\n713-375-5753",
+   "signals": {
+    "direction": [
+     "(“Cheniere”) (NYSE: LNG) today announced that it intends to offer, subject to market and other conditions, Senior Notes due 2037 (the “Notes”)."
+    ],
+    "invest": [
+     "Cheniere intends to use the proceeds from the offering for general corporate purposes, which may include, among other things, the repayment, refinancing or redemption of our and our subsidiaries’ existing indebtedness (including our subsidiary Cheniere Corpus Christi Holdings, LLC’s outstanding 5.125% Senior Secured Notes due 2027 (the “CCH 2027 Notes”)), funding capital expenditures, working capital and other business opportunities."
+    ]
+   }
+  },
+  {
+   "adsh": "0000003570-26-000040",
+   "form": "8-K",
+   "filed": "2026-10-29",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000040/cei20263rdqtrerex991.htm",
+   "title": "CHENIERE ENERGY, INC. NEWS RELEASE",
+   "excerpt": "EX-99.1\n2\ncei20263rdqtrerex991.htm\nEX-99.1\nDocument\nEXHIBIT 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Reports Third Quarter 2026 Results, Raises Full Year 2026 Financial Guidance, and Increases Quarterly Dividend by Over 12%\nHOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced its financial results for the third quarter 2026.\nTHIRD QUARTER 2026 SUMMARY FINANCIAL RESULTS\n(in billions) Three Months Ended September 30, 2026 Nine Months Ended September 30, 2026\nRevenues $6.17 $17.77\nNet Income 1,2\n$1.17 $0.74\nConsolidated Adjusted EBITDA 3\n$1.90 $6.04\nDistributable Cash Flow 3\n$1.23 $4.07\n2026 FULL YEAR FINANCIAL GUIDANCE\n(in billions) 2026 Previous 2026 Revised\nConsolidated Adjusted EBITDA 3\n$7.90 $8.40 $8.75 - $9.25\nDistributable Cash Flow 3\n$5.30 - $5.80 $6.05 - $6.55\nRECENT HIGHLIGHTS\nFinancial\n• During the three and nine months ended September 30, 2026, Cheniere generated revenues of approximately $6.2 billion and $17.8 billion, Consolidated Adjusted EBITDA 3 of approximately $1.9 billion and $6.0 billion, Distributable Cash Flow 3 of approximately $1.2 billion and $4.1 billion, and net income 1,2 of approximately $1.2 billion and $736 million, respectively.\n• Raising full year 2026 Consolidated Adjusted EBITDA 3 guidance from $7.90 billion - $8.40 billion to $8.75 billion - $9.25 billion and full year 2026 Distributable Cash Flow 3 guidance from $5.30 billion - $5.80 billion to $6.05 billion - $6.55 billion.\nCapital Allocation\n• For the third quarter 2026, Cheniere’s Board of Directors has declared a quarterly cash dividend of $0.625 per common share, an increase of over 12% from the prior quarter, payable on November 17, 2026 to shareholders of record as of the close of business on November 9, 2026.\n• During the three and nine months ended September 30, 2026, Cheniere deployed approximately $1.5 billion and $3.6 billion, respectively, under its comprehensive capital allocation plan by:\n◦ Repurchasing an aggregate of approximately 2.8 million and 7.7 million shares of common stock for approximately $731 million and $1.8 billion, respectively,\n___________________________\n1 Net income as used herein refers to Net income attributable to Cheniere Energy, Inc. on our Consolidated Statements of Operations.\n2 See “Reconciliation of Non-GAAP Measures” for Adjusted Net Income, a non-GAAP financial measure, which excludes non-cash changes in fair value of our derivative instruments and related adjustments to income tax (benefit) and non-controlling interest.\n3 Non-GAAP financial measure. See “Reconciliation of Non-GAAP Measures” for further details.\n◦ Paying quarterly dividends of $0.555 and $1.665 per share of common stock, totaling approximately $114 million and $347 million, respectively,\n◦ Investing approximately $740 million and $2.8 billion of growth capital with approximately $626 million and $1.1 billion funded with equity cash flows, respectively, and\n◦ Repaying approximately $54 million and $307 million of consolidated long-term indebtedness, respectively.\n• In October 2026, S&P Global Ratings upgraded its issuer credit rating of Cheniere Corpus Christi Holdings, LLC (“CCH”) from BBB+ to A- with a stable outlook.\nCommercial\n• In October 2026, Sabine Pass Liquefaction, LLC (“SPL”) and Corpus Christi Liquefaction, LLC (CCL) entered into long-term LNG sale and purchase agreements (“SPA”) with QatarEnergy to supply in aggregate up to 4 million tonnes per annum (“mtpa”) of liquefied natural gas (“LNG”) on a free-on-board (“FOB”) basis beginning in the early 2030s through 2054, with 1 mtpa subject to, among other things, a positive Final Investment Decision (“FID”) with respect to the first phase of the SPL Expansion Project (defined below).\n• In September 2026, Cheniere Marketing, LLC (“Cheniere Marketing”) entered into a long-term LNG SPA with Petrobras to supply 0.8 mtpa of LNG on a FOB basis for 22 years.\nGrowth / Operations\n• In September 2026, the Federal Energy Regulatory Commission (“FERC”) issued the final environmental impact statement (“EIS”) relating to the SPL Expansion Project.\n• In September 2026, the FERC issued a draft EIS relating to the CCL Expansion Project (defined below).\n• In September 2026, Cheniere and its subsidiaries obtained commitments for a term loan to finance the construction costs of the first phase of the SPL Expansion Project that are not expected to be funded with available cash. The term loan is being sized to finance approximately 50% of the total estimated project costs of the first phase. Closing and funding are subject to customary conditions, including the issuance of a positive FID with respect to the first phase of the SPL Expansion Project.\n• In August 2026, Cheniere produced and exported its 5,000th cargo of LNG from its U.S. Gulf Coast operations, achieving this milestone faster than any other LNG producer worldwide.\n• In August 2026, substantial completion of the seventh train (“Midscale Train 7”) of the CCL Stage 3 Project (defined below) was achieved, marking the project complete ahead of the guaranteed completion schedule and within budget, and expanding Cheniere’s LNG production capacity by over 20%.\nCEO COMMENT\n“We achieved key milestones across the Cheniere platform in the third quarter of 2026, highlighted by the substantial completion of the seventh and final train of the CCL Stage 3 Project, the export of our 5,000 th LNG cargo, and our continued commercial success in support of future brownfield growth at Sabine Pass and Corpus Christi,” said Jack Fusco, Cheniere’s Chairman, President and Chief Executive Officer. “Our outstanding results and improved outlook enable us to further raise our guidance ranges for 2026, and the successful completion of CCL Stage 3 and our continued debottlenecking efforts provide increased visibility into our initial production forecast for 2027. Across our business, we continue to reinforce our track record for operational excellence and safety, executing on our ",
+   "signals": {
+    "direction": [
+     "NEWS RELEASE Cheniere Reports Third Quarter 2026 Results, Raises Full Year 2026 Financial Guidance, and Increases Quarterly Dividend by Over 12% HOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc.",
+     "(“Cheniere”) (NYSE: LNG) today announced its financial results for the third quarter 2026.",
+     "Closing and funding are subject to customary conditions, including the issuance of a positive FID with respect to the first phase of the SPL Expansion Project. • In August 2026, Cheniere produced and exported its 5,000th cargo of LNG from its U.S.",
+     "Gulf Coast operations, achieving this milestone faster than any other LNG producer worldwide. • In August 2026, substantial completion of the seventh train (“Midscale Train 7”) of the CCL Stage 3 Project (defined below) was achieved, marking the project complete ahead of the guaranteed completion schedule and within budget, and expanding Cheniere’s LNG production capacity by over 20%.",
+     "CEO COMMENT “We achieved key milestones across the Cheniere platform in the third quarter of 2026, highlighted by the substantial completion of the seventh and final train of the CCL Stage 3 Project, the export of our 5,000 th LNG cargo, and our continued commercial success in support of future brownfield growth at Sabine Pass and Corpus Christi,” said Jack Fusco, Cheniere’s Chairman, President and Chief Executive Officer."
+    ],
+    "invest": [
+     "The Distributable Cash Flow of Cheniere’s subsidiaries is calculated by taking the subsidiaries’ EBITDA less interest expense, net of capitalized interest, taxes, maintenance capital expenditures and other non-operating income or expense items, and adjusting for the effect of certain non-cash items and other items not otherwise predictive or indicative of ongoing operating performance, including the effects of modification or extinguishment of debt, amortization of debt issue costs, premiums or discounts, impairment of equity method investment and deferred taxes.",
+     "We believe Distributable Cash Flow is a useful performance measure for management, investors and other users of our financial information to evaluate our performance and to measure and estimate the ability of our assets to generate cash earnings after servicing our debt, paying cash taxes and expending sustaining capital, that could be considered for deployment by our Board of Directors pursuant to our capital allocation plan, such as by way of common stock dividends, stock repurchases, retirement of debt, or expansion (growth) capital expenditures 1 .",
+     "Investors Randy Bhatia 713-375-5479 Frances Smith 713-375-5753 Media Relations Randy Bhatia 713-375-5479 Bernardo Fallas 713-375-5593 1 Capital spending for our business consists primarily of: • Maintenance capital expenditures.",
+     "These expenditures include costs which qualify for capitalization that are required to sustain property, plant and equipment reliability and safety and to address environmental or other regulatory requirements rather than to generate incremental distributable cash flow; and • Expansion capital expenditures .",
+     "These expenditures are undertaken primarily to generate incremental distributable cash flow and include investment in accretive organic growth, acquisition or construction of additional complementary assets to grow our business, along with expenditures to enhance the productivity and efficiency of our existing facilities."
+    ]
+   }
+  },
+  {
+   "adsh": "0000003570-26-000030",
+   "form": "8-K",
+   "filed": "2026-08-06",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000030/cei20262ndqtrerex991.htm",
+   "title": "CHENIERE ENERGY, INC. NEWS RELEASE",
+   "excerpt": "EX-99.1\n2\ncei20262ndqtrerex991.htm\nEX-99.1\nDocument\nEXHIBIT 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Reports Second Quarter 2026 Results and Raises Full Year 2026 Financial Guidance\nHOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced its financial results for the second quarter 2026.\nSECOND QUARTER 2026 SUMMARY FINANCIAL RESULTS\n(in billions) Three Months Ended June 30, 2026 Six Months Ended June 30, 2026\nRevenues $5.73 $11.60\nNet Income (Loss) 1,2\n$3.07 ($0.43)\nConsolidated Adjusted EBITDA 3\n$1.80 $4.14\nDistributable Cash Flow 3\n$1.17 $2.84\n2026 FULL YEAR FINANCIAL GUIDANCE\n(in billions) 2026 Previous 2026 Revised\nConsolidated Adjusted EBITDA 3\n$7.25 - $7.75 $7.90 - $8.40\nDistributable Cash Flow 3\n$4.75 - $5.25 $5.30 - $5.80\nRECENT HIGHLIGHTS\nFinancial\n• During the three and six months ended June 30, 2026, Cheniere generated revenues of approximately $5.7 billion and $11.6 billion, Consolidated Adjusted EBITDA 3 of approximately $1.8 billion and $4.1 billion, Distributable Cash Flow 3 of approximately $1.2 billion and $2.8 billion, and net income (loss) 1,2 of approximately $3.1 billion and ($434) million, respectively. For the twelve months ended June 30, 2026, Cheniere generated net income of approximately $2.9 billion.\n• Raising full year 2026 Consolidated Adjusted EBITDA 3 guidance from $7.25 billion - $7.75 billion to $7.90 billion - $8.40 billion and full year 2026 Distributable Cash Flow 3 guidance from $4.75 billion - $5.25 billion to $5.30 billion - $5.80 billion.\nCapital Allocation\n• During the three and six months ended June 30, 2026, Cheniere deployed approximately $884 million and $2.1 billion, respectively, under its comprehensive capital allocation plan by:\n◦ Repurchasing an aggregate of approximately 2.2 million and 4.9 million shares of common stock for approximately $550 million and $1.1 billion, respectively,\n◦ Paying quarterly dividends of $0.555 and $1.110 per share of common stock, totaling approximately $116 million and $233 million, respectively,\n___________________________\n1 Net income (loss) as used herein refers to Net income (loss) attributable to Cheniere Energy, Inc. on our Consolidated Statements of Operations.\n2 See “Reconciliation of Non-GAAP Measures” for Adjusted Net Income, a non-GAAP financial measure, which excludes non-cash changes in fair value of our derivative instruments and related adjustments to income tax (benefit) and non-controlling interest.\n3 Non-GAAP financial measure. See “Reconciliation of Non-GAAP Measures” for further details.\n◦ Investing approximately $1.1 billion and $2.1 billion of growth capital with approximately $219 million and $520 million funded with equity, respectively, and\n◦ Repaying approximately $253 million of consolidated long-term indebtedness in the six months ended June 30, 2026\n• In July 2026, Cheniere declared a dividend with respect to the second quarter 2026 of $0.555 per share of common stock, which is payable on August 18, 2026.\nGrowth / Operations\n• During the three and six months ended June 30, 2026, a total of 184 and 371 cargoes of liquefied natural gas (“LNG”) were exported from our facilities, respectively.\n• Tightening the full year 2026 production forecast range upward to 53-54 million tonnes from 52-54 million tonnes.\n• In June 2026, substantial completion of the sixth train (“Midscale Train 6”) of the CCL Stage 3 Project (defined below) was achieved. This follows the previously announced substantial completions of Midscale Trains 1-4 of the CCL Stage 3 Project in 2025 and Midscale Train 5 of the CCL Stage 3 Project in March 2026. First LNG production from the seventh train (“Midscale Train 7”) of the CCL Stage 3 Project is expected imminently.\n• In June 2026, we received authorization from the Federal Energy Regulatory Commission (“FERC”) to increase the LNG production capacity of the previously-authorized CCL Stage 3 Project and CCL Midscale Trains 8 & 9 Project (defined below) by approximately 5 million tonnes per annum (“mtpa”) in aggregate.\n• In May 2026, Sabine Pass Liquefaction Stage V, LLC, a subsidiary of Cheniere Energy Partners, L.P. (“Cheniere Partners”) (NYSE: CQP) entered into a lump sum, turnkey, engineering, procurement and construction (“EPC”) contract with Bechtel Energy, Inc. (“Bechtel”) for the first phase of the SPL Expansion Project (defined below) and has released Bechtel to commence early engineering and procurement under a limited notice to proceed (“LNTP”).\nCEO COMMENT\n“The second quarter of 2026 marked another outstanding quarter for Cheniere, highlighted by the substantial completion of Midscale Train 6 at the CCL Stage 3 Project, and our further progress towards an FID of Phase 1 of the SPL Expansion Project,” said Jack Fusco, Cheniere’s Chairman, President and Chief Executive Officer. “Our strong financial and operational results year-to-date, coupled with our constructive outlook and enhanced visibility for the remainder of the year, have enabled us to once again raise our full year 2026 Consolidated Adjusted EBITDA and Distributable Cash Flow guidance ranges. We look forward to delivering full year financial results within these further improved ranges.”\nSUMMARY AND REVIEW OF FINANCIAL RESULTS\n(in millions, except LNG data) Three Months Ended June 30, Six Months Ended June 30,\n2026 2025 % Change 2026 2025 % Change\nRevenues $ 5,732 $ 4,641 24 % $ 11,600 $ 10,085 15 %\nNet income (loss) 1,2\n$ 3,068 $ 1,626 89 % $ (434) $ 1,979 N/M\nConsolidated Adjusted EBITDA 3\n$ 1,804 $ 1,416 27 % $ 4,137 $ 3,288 26 %\nLNG exported:\nNumber of cargoes 184 154 19 % 371 322 15 %\nVolumes (TBtu) 672 550 22 % 1,360 1,159 17 %\nLNG volumes loaded (TBtu) 672 550 22 % 1,360 1,158 17 %\nNet income (loss) 1,2 was approximately $3.1 billion and $(434) million for the three and six months ended June 30, 2026, respectively, as compared to net income 1,2 of approximately $1.6 billion and $2.0 billion for the corresponding 2025 periods. The changes for the thr",
+   "signals": {
+    "direction": [
+     "NEWS RELEASE Cheniere Reports Second Quarter 2026 Results and Raises Full Year 2026 Financial Guidance HOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc.",
+     "(“Cheniere”) (NYSE: LNG) today announced its financial results for the second quarter 2026.",
+     "For the twelve months ended June 30, 2026, Cheniere generated net income of approximately $2.9 billion. • Raising full year 2026 Consolidated Adjusted EBITDA 3 guidance from $7.25 billion - $7.75 billion to $7.90 billion - $8.40 billion and full year 2026 Distributable Cash Flow 3 guidance from $4.75 billion - $5.25 billion to $5.30 billion - $5.80 billion.",
+     "Growth / Operations • During the three and six months ended June 30, 2026, a total of 184 and 371 cargoes of liquefied natural gas (“LNG”) were exported from our facilities, respectively. • Tightening the full year 2026 production forecast range upward to 53-54 million tonnes from 52-54 million tonnes. • In June 2026, substantial completion of the sixth train (“Midscale Train 6”) of the CCL Stage 3 Project (defined below) was achieved.",
+     "First LNG production from the seventh train (“Midscale Train 7”) of the CCL Stage 3 Project is expected imminently. • In June 2026, we received authorization from the Federal Energy Regulatory Commission (“FERC”) to increase the LNG production capacity of the previously-authorized CCL Stage 3 Project and CCL Midscale Trains 8 & 9 Project (defined below) by approximately 5 million tonnes per annum (“mtpa”) in aggregate. • In May 2026, Sabine Pass Liquefaction Stage V, LLC, a subsidiary of Cheniere Energy Partners, L.P."
+    ],
+    "invest": [
+     "The Distributable Cash Flow of Cheniere’s subsidiaries is calculated by taking the subsidiaries’ EBITDA less interest expense, net of capitalized interest, taxes, maintenance capital expenditures and other non-operating income or expense items, and adjusting for the effect of certain non-cash items and other items not otherwise predictive or indicative of ongoing operating performance, including the effects of modification or extinguishment of debt, amortization of debt issue costs, premiums or discounts, impairment of equity method investment and deferred taxes.",
+     "We believe Distributable Cash Flow is a useful performance measure for management, investors and other users of our financial information to evaluate our performance and to measure and estimate the ability of our assets to generate cash earnings after servicing our debt, paying cash taxes and expending sustaining capital, that could be considered for deployment by our Board of Directors pursuant to our capital allocation plan, such as by way of common stock dividends, stock repurchases, retirement of debt, or expansion (growth) capital expenditures 1 .",
+     "Investors Randy Bhatia 713-375-5479 Frances Smith 713-375-5753 Media Relations Randy Bhatia 713-375-5479 Bernardo Fallas 713-375-5593 1 Capital spending for our business consists primarily of: • Maintenance capital expenditures.",
+     "These expenditures include costs which qualify for capitalization that are required to sustain property, plant and equipment reliability and safety and to address environmental or other regulatory requirements rather than to generate incremental distributable cash flow; and • Expansion capital expenditures .",
+     "These expenditures are undertaken primarily to generate incremental distributable cash flow and include investment in accretive organic growth, acquisition or construction of additional complementary assets to grow our business, along with expenditures to enhance the productivity and efficiency of our existing facilities."
+    ]
+   }
+  },
+  {
+   "adsh": "0000003570-26-000025",
+   "form": "8-K",
+   "filed": "2026-07-28",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000025/cei2026ex991dividendjuly.htm",
+   "title": "cei2026ex991dividendjuly.htm",
+   "excerpt": "EX-99.1\n2\ncei2026ex991dividendjuly.htm\nEX-99.1\nDocument\nExhibit 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Declares Quarterly Dividend\nHOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced that its Board of Directors has declared a quarterly cash dividend of $0.555 per common share payable on August 18, 2026 to shareholders of record as of the close of business on August 10, 2026.\nAbout Cheniere\nCheniere Energy, Inc. is the leading producer and exporter of liquefied natural gas (“LNG”) in the United States, reliably providing a clean, secure, and affordable solution to the growing global need for natural gas. Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery. Cheniere has one of the largest liquefaction platforms in the world, consisting of the Sabine Pass and Corpus Christi liquefaction facilities on the U.S. Gulf Coast, with total production capacity of approximately 55 million tonnes per annum (“mtpa”) of LNG in operation and an additional over 6 mtpa of expected production capacity under construction or in commissioning. Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain. Cheniere is headquartered in Houston, Texas, and has additional offices in London, Singapore, Beijing, Tokyo, Dubai and Washington, D.C.\nFor additional information, please refer to the Cheniere website at www.cheniere.com and Quarterly Report on Form 10-Q for the quarter ended March 31, 2026, filed with the Securities and Exchange Commission.\nForward-Looking Statements\nThis press release contains certain statements that may include “forward-looking statements” within the meanings of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. All statements, other than statements of historical or present facts or conditions, included herein are “forward-looking statements.” Included among “forward-looking statements” are, among other things, (i) statements regarding Cheniere’s financial and operational guidance, business strategy, plans and objectives, including the development, construction and operation of liquefaction facilities, (ii) statements regarding regulatory authorization and approval expectations, (iii) statements expressing beliefs and expectations regarding the development of Cheniere’s LNG terminal and pipeline businesses, including liquefaction facilities, (iv) statements regarding the business operations and prospects of third-parties, (v) statements regarding potential financing arrangements, (vi) statements regarding future discussions and entry into contracts, (vii) statements relating to Cheniere’s capital deployment, including intent, ability, extent, and timing of capital expenditures, debt repayment, dividends, share repurchases and execution on the capital allocation plan, and (viii) statements relating to our goals, commitments and strategies in relation to environmental matters. Although Cheniere believes that the expectations reflected in these forward-looking statements are reasonable, they do involve assumptions, risks and uncertainties, and these expectations may prove to be incorrect. Cheniere’s actual results could differ materially from those anticipated in these forward-looking statements as a result of a variety of factors, including those discussed in Cheniere’s periodic reports that are filed with and available from the Securities and Exchange Commission. You should not place undue reliance on these forward-looking statements, which speak only as of the date of this press release. Other than as required under the securities laws, Cheniere does not assume a duty to update these forward-looking statements.\nContacts\nCheniere Energy, Inc.\nInvestors\nRandy Bhatia 713-375-5479\nFrances Smith 713-375-5753\nMedia Relations\nRandy Bhatia 713-375-5479\nBernardo Fallas 713-375-5593",
+   "signals": {
+    "direction": [
+     "(“Cheniere”) (NYSE: LNG) today announced that its Board of Directors has declared a quarterly cash dividend of $0.555 per common share payable on August 18, 2026 to shareholders of record as of the close of business on August 10, 2026.",
+     "About Cheniere Cheniere Energy, Inc. is the leading producer and exporter of liquefied natural gas (“LNG”) in the United States, reliably providing a clean, secure, and affordable solution to the growing global need for natural gas.",
+     "Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery.",
+     "Gulf Coast, with total production capacity of approximately 55 million tonnes per annum (“mtpa”) of LNG in operation and an additional over 6 mtpa of expected production capacity under construction or in commissioning.",
+     "Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain."
+    ]
+   }
+  },
+  {
+   "adsh": "0000003570-26-000023",
+   "form": "8-K",
+   "filed": "2026-07-14",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000023/ceiex991-ceipressreleasevi.htm",
+   "title": "ceiex991-ceipressreleasevi.htm",
+   "excerpt": "EX-99.1\n2\nceiex991-ceipressreleasevi.htm\nEX-99.1\nDocument\nExhibit 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Appoints Britt Vitalone to Board of Directors\nHOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced that its Board of Directors (“Board”) has appointed Britt Vitalone to serve as a member of the Board, effective July 14, 2026. Mr. Vitalone is considered an independent director and has been appointed to the Audit and Compensation Committees.\nMr. Vitalone brings over 30 years of executive leadership experience to the Board. In 2026, he retired from McKesson Corporation, a leading diversified healthcare services company, where he was Executive Vice President and Chief Financial Officer. As Chief Financial Officer, Mr. Vitalone was responsible for ensuring the company’s strategy created and was aligned to shareholder value. Mr. Vitalone had responsibility for the accounting, financial planning and analysis, treasury, real estate, investor relations, internal audit, merger & acquisition and tax functions at McKesson. In addition to leading McKesson’s Enterprise Finance organization, he also had responsibility for the company’s global procurement and sourcing, corporate security, and McKesson Technology organizations. Mr. Vitalone served in a variety of strategic and financial executive leadership roles across multiple segments at McKesson since joining the company in 2006. Prior to McKesson, Mr. Vitalone held financial leadership roles at companies across various industries. Mr. Vitalone is a board member and member of the audit committee of Align Technology, Inc., a leading global medical device company. Mr. Vitalone holds a B.S. degree in Accounting from St. John Fisher University. He earned his Certified Public Accountant (CPA) approval from the State of New York and is a member of the American Institute of Certified Public Accountants.\n“We are pleased to welcome Britt to our Board of Directors today,” said Jack Fusco, Cheniere’s Chairman, President and Chief Executive Officer. “Britt’s decades of executive leadership experience and financial expertise will complement and enhance the perspectives of our Board for the benefit of our stakeholders. We look forward to Britt’s insight and contributions to help support and guide Cheniere’s success into the future.”\nAbout Cheniere\nCheniere Energy, Inc. is the leading producer and exporter of liquefied natural gas (“LNG”) in the United States, reliably providing a clean, secure, and affordable solution to the growing global need for natural gas. Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery. Cheniere has one of the largest liquefaction platforms in the world, consisting of the Sabine Pass and Corpus Christi liquefaction facilities on the U.S. Gulf Coast, with a total combined production capacity of approximately 55 million tonnes per annum (“mtpa”) of LNG in operation and an additional over 6 mtpa of expected production capacity under construction. Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain. Cheniere is headquartered in Houston, Texas, and has additional offices in London, Singapore, Beijing, Tokyo, Dubai and Washington, D.C.\nFor additional information, please refer to the Cheniere website at www.cheniere.com and Quarterly Report on Form 10-Q for the quarter ended March 31, 2026, filed with the Securities and Exchange Commission.\nContacts\nCheniere Energy, Inc.\nInvestors\nRandy Bhatia\n713-375-5479\nFrances Smith\n713-375-5753\nMedia Relations\nRandy Bhatia\n713-375-5479\nBernardo Fallas\n713-375-5593",
+   "signals": {
+    "direction": [
+     "(“Cheniere”) (NYSE: LNG) today announced that its Board of Directors (“Board”) has appointed Britt Vitalone to serve as a member of the Board, effective July 14, 2026.",
+     "We look forward to Britt’s insight and contributions to help support and guide Cheniere’s success into the future.” About Cheniere Cheniere Energy, Inc. is the leading producer and exporter of liquefied natural gas (“LNG”) in the United States, reliably providing a clean, secure, and affordable solution to the growing global need for natural gas.",
+     "Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery.",
+     "Gulf Coast, with a total combined production capacity of approximately 55 million tonnes per annum (“mtpa”) of LNG in operation and an additional over 6 mtpa of expected production capacity under construction.",
+     "Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain."
+    ],
+    "deal": [
+     "Vitalone had responsibility for the accounting, financial planning and analysis, treasury, real estate, investor relations, internal audit, merger & acquisition and tax functions at McKesson."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-294777",
+   "form": "8-K",
+   "filed": "2026-07-02",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526294777/d73800d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): June 26, 2026\nCHENIERE ENERGY, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-16383\n95-4352386\n(State or other jurisdiction\nof incorporation)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n845 Texas Avenue , Suite 1250\nHouston , Texas 77002\n(Address of principal executive offices) (Zip Code)\n(713) 375-5000\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act.\nTitle of each class\nTrading\nSymbol(s)\nName of each exchange\non which registered\nCommon Stock, $0.003 par value\nLNG\nNYSE American\nIndicate by check mark whether the registrant is an emerging growth company as defined in as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter).\nEmerging growth company  ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01\nEntry into a Material Definitive Agreement.\nCommitment Increase and Maturity Extension Agreement\nOn June 26, 2026, Cheniere Energy, Inc. (“ CEI ”) entered into a Commitment Increase and Maturity Extension Agreement (the “ CEI Agreement ”) by and among CEI, as borrower (the “ Borrower ”), Société Générale, as administrative agent (the “ Administrative Agent ”) and the lenders party thereto, with respect to the Third Amended and Restated Revolving Credit Agreement, dated as of August 1, 2025 (as may be amended, restated, amended and restated, extended, supplemented or otherwise modified from time to time, the “ CEI Revolving Credit Facility ”), by and among the Borrower, the lenders and issuing banks party thereto from time to time, the Administrative Agent and the other agents and arrangers party thereto from time to time. The CEI Agreement increases the aggregate commitments under the CEI Revolving Credit Facility by $500 million to $1.75 billion and extends the maturity date thereof by one year, from August 1, 2030 to August 1, 2031. All other terms and conditions of the CEI Revolving Credit Facility remain unchanged and in full force and effect.\nCCH Revolving Credit Agreement and Related Finance Documents\nOn June 26, 2026, Cheniere Corpus Christi Holdings, LLC (“ CCH ”), Cheniere Corpus Christi Pipeline, L.P. (“ CCP ”), Corpus Christi Pipeline GP, LLC (“ CCP GP ”) and Corpus Christi Liquefaction, LLC (“ CCL ”) (CCP, CCP GP and CCL, collectively, the “ Guarantors ” and, CCH and the Guarantors, collectively, the “ Loan Parties ”), each indirectly wholly owned by CEI, entered into the Revolving Credit Agreement (the “ CCH Revolving Credit Agreement ”) with the lenders party thereto from time to time, the issuing banks party thereto from time to time, the swing line lenders party thereto from time to time, The Bank of Nova Scotia, as revolving facility agent (the “ CCH Revolving Facility Agent ”) and, solely for purposes of Section 3.07, Société Générale, as Security Trustee. The CCH Revolving Credit Agreement amends and restates CCH’s existing working capital facility agreement to decrease the total committed amount under the CCH Revolving Credit Agreement by $500 million to $1.0 billion. The CCH Revolving Credit Agreement is intended to be used for loans (“ Revolving Loans ”) to, and the issuance of letters of credit (“ Letters of Credit ”) on behalf of, CCH, for general corporate purposes related to the operation of CCH’s Corpus Christi natural gas liquefaction facilities and Corpus Christi natural gas pipeline and related facilities near Corpus Christi, Texas, including to refinance outstanding loans or letters of credit under the existing working capital facility agreement. The entire amount of the CCH Revolving Credit Agreement will be available for the issuance of Letters of Credit.\nThe Loan Parties operate as legal entities separate and distinct from CEI and its other affiliates, and with capital structures independent from CEI and its other affiliates.\nConditions Precedent to Disbursements, Advances and Issuances of Letters of Credit\nAdvances and issuances of letters of credit under the CCH Revolving Credit Agreement are subject to customary conditions precedent, including the absence of defaults, bring-down of certain representations and warranties, and the payment of applicable fees and expenses.\nInterest and Fees\nLoans under the CCH Revolving Credit Agreement, including Revolving Loans and any loans deemed made in connection with a draw upon any Letters of Credit (“LC Loans” and, collectively, the “Loans”), will bear interest at a variable rate per annum equal to (a) Term SOFR, plus an applicable margin ranging from 0.75% to 1.5%, or (b) the base rate, plus an applicable margin, in each case, with the applicable margin based on the Company’s debt credit ratings then in effect. Interest on Revolving Loans is due and payable on the date such loans become due. Interest on Term SOFR Revolving Loans is due and payable at the end of each Term SOFR period and, if applic",
+   "signals": {
+    "direction": [
+     "Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.003 par value LNG NYSE American Indicate by check mark whether the registrant is an emerging growth company as defined in as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter)."
+    ],
+    "deal": [
+     "Emerging growth company  ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-263943",
+   "form": "8-K",
+   "filed": "2026-06-09",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526263943/d318413d8k.htm",
+   "title": "PURSUANT TO SECTION 13 OR 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(d)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): June 9, 2026\nCHENIERE ENERGY, INC.\n(EXACT NAME OF REGISTRANT AS SPECIFIED IN ITS CHARTER)\nDelaware\n001-16383\n95-4352386\n(State or other jurisdiction\nof incorporation)\n(Commission\nFile Number)\n(IRS Employer\nIdentification No.)\n845 Texas Avenue , Suite 1250\nHouston , Texas 77002\n(Address of principal executive offices) (Zip Code)\n(713) 375-5000\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading\nSymbol\nName of each exchange\non which registered\nCommon Stock, $0.003 par value\nLNG\nNYSE\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01\nEntry into a Material Definitive Agreement.\nOn June 9, 2026 (the “Issue Date”), Cheniere Energy Partners, L.P. (“Cheniere Partners”), a subsidiary of Cheniere Energy, Inc. (“Cheniere”), closed the sale of its previously announced offering of $1 billion aggregate principal amount of 5.350% Senior Notes due 2036 (the “2036 Notes”) and $750 million aggregate principal amount of 6.050% Senior Notes due 2056 (the “2056 Notes” and, together with the 2036 Notes, the “Notes”). The sale of the Notes was not registered under the Securities Act of 1933, as amended (the “Securities Act”), and the Notes were sold on a private placement basis in reliance on Section 4(a)(2) of the Securities Act and Rule 144A and Regulation S thereunder.\nSupplemental Indentures\nThe Notes were issued on the Issue Date pursuant to the indenture, dated as of September 18, 2017 (the “Base Indenture”), by and among Cheniere Partners, the guarantors party thereto (the “Guarantors”) and The Bank of New York Mellon, as trustee (the “Trustee”), as supplemented by the eleventh supplemental indenture, dated as of the Issue Date, among Cheniere Partners, the Guarantors and the Trustee, relating to the 2036 Notes (the “Eleventh Supplemental Indenture”) and the twelfth supplemental indenture, dated as of the Issue Date, among Cheniere Partners, the Guarantors and the Trustee, relating to the 2056 Notes (the “Twelfth Supplemental Indenture”). The Base Indenture as supplemented by the Eleventh Supplemental Indenture and the Twelfth Supplemental Indenture is referred to herein as the “Notes Indenture.”\nUnder the terms of the Eleventh Supplemental Indenture, the 2036 Notes will mature on November 30, 2036 and will accrue interest at a rate equal to 5.350% per annum on the principal amount from the Issue Date, with such interest payable semi-annually, in cash in arrears, on May 30 and November 30 of each year, beginning on November 30, 2026.\nUnder the terms of the Twelfth Supplemental Indenture, the 2056 Notes will mature on November 30, 2056 and will accrue interest at a rate equal to 6.050% per annum on the principal amount from the Issue Date, with such interest payable semi-annually, in cash in arrears, on May 30 and November 30 of each year, beginning on November 30, 2026.\nThe Notes are Cheniere Partners’ senior unsecured obligations, ranking equally in right of payment with Cheniere Partners’ other existing and future unsubordinated debt and senior in right of payment to any of its future subordinated debt. The Notes are unconditionally guaranteed by each of Cheniere Partners’ current and future subsidiaries that guarantee Cheniere Partners’ revolving credit facility from time to time.\nAt any time or from time to time prior to May 30, 2036 with respect to the 2036 Notes and at any time or from time to time prior to May 30, 2056 with respect to the 2056 Notes (each applicable date, the “Applicable Par Call Date”), Cheniere Partners may, at its option, redeem all or part of the Notes at a redemption price equal to the greater of (i) 100% of the principal amount of the Notes to be redeemed and (ii) a specified make-whole redemption price set forth in the Eleventh Supplemental Indenture with respect to the 2036 Notes and set forth in the Twelfth Supplemental Indenture with respect to the 2056 Notes, in either case plus accrued and unpaid interest to the redemption date. On and after the Applicable Par Call Date, Cheniere Partners may redeem the Notes at its option, in whole at any time or in part from time to time at a redemption price equal to 100% of the principal amount of the Notes redeemed plus accrued and unpaid interest, if any, to (but not including) the applicable redemption date.\nThe Notes Indenture also contains customary terms and events of default and certain covenants that, among other things, limit the ability of Cheniere Partners and the Guarantors to incur liens, enter into sale-leaseback transactions and consolidate, merge or sell, lease or otherwise dispose of all or substantially all of the applicable entity’s properties or assets. T",
+   "signals": {
+    "deal": [
+     "Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-240568",
+   "form": "8-K",
+   "filed": "2026-05-27",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526240568/d130605d8k.htm",
+   "title": "PURSUANT TO SECTION 13 OR 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(d)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): May 26, 2026\nCHENIERE ENERGY, INC.\n(EXACT NAME OF REGISTRANT AS SPECIFIED IN ITS CHARTER)\nDelaware\n001-16383\n95-4352386\n(State or other jurisdiction\nof incorporation)\n(Commission\nFile Number)\n(IRS Employer\nIdentification No.)\n845 Texas Avenue , Suite 1250\nHouston , Texas 77002\n(Address of principal executive offices) (Zip Code)\n(713) 375-5000\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading\nSymbol\nName of each exchange\non which registered\nCommon Stock, $0.003 par value\nLNG\nNYSE\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company  ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01\nEntry into a Material Definitive Agreement.\nPurchase Agreement\nOn May 26, 2026, Cheniere Energy Partners, L.P. (“Cheniere Partners”), a subsidiary of Cheniere Energy, Inc. (“Cheniere”), and each of Cheniere Energy Investments, LLC, Sabine Pass LNG-GP, LLC, Sabine Pass LNG, L.P., Sabine Pass Tug Services, LLC, Cheniere Creole Trail Pipeline, L.P. and Cheniere Pipeline GP Interests, LLC, as guarantors, entered into a Purchase Agreement (the “Purchase Agreement”) with BofA Securities, Inc., as representative of the initial purchasers named therein (the “Initial Purchasers”), to issue and sell to the Initial Purchasers $1 billion aggregate principal amount of its 5.350% Senior Notes due 2036 (the “2036 Notes”) and $750 million aggregate principal amount of its 6.050% Senior Notes due 2056 (the “2056 Notes”, and, together with the 2036 Notes, the “Notes”). The 2036 Notes will be issued at a price equal to 99.511% of par, and the 2056 Notes will be issued at a price equal to 99.698% of par.\nThe Purchase Agreement contains customary representations, warranties and agreements by Cheniere Partners and customary conditions to closing and indemnification obligations of Cheniere Partners and the Initial Purchasers. The foregoing description of the Purchase Agreement is not complete and is qualified in its entirety by reference to the full text of the Purchase Agreement, which is filed as Exhibit 1.1 hereto and incorporated by reference herein.\nCertain Initial Purchasers and their affiliates have provided from time to time, and may provide in the future, certain investment and commercial banking and financial advisory services to Cheniere Partners and Cheniere in the ordinary course of business, for which they have received and may continue to receive customary fees and commissions.\nItem 7.01\nRegulation FD Disclosure.\nOn May 26, 2026, Cheniere Partners issued a press release announcing that it intended to offer, subject to market and other conditions, the Notes. A copy of the press release is attached as Exhibit 99.1 to this report and incorporated herein by reference.\nOn May 26, 2026, Cheniere Partners issued a press release announcing that it had priced its previously announced offering of the Notes. A copy of the press release is attached as Exhibit 99.2 to this report and incorporated herein by reference.\nSabine Pass Liquefaction, LLC (“SPL”), a wholly owned subsidiary of Cheniere Partners, issued an irrevocable notice of full redemption on May 26, 2026 for $1,500,000,000 in aggregate principal amount of its outstanding 5.00% Senior Secured Notes due 2027 (the “2027 SPL Notes”) in accordance with the terms of the indenture governing the 2027 SPL Notes, which provides for a redemption price equal to the greater of (i) 100% of the principal amount of such 2027 SPL Notes and (ii) the sum of the present values of the remaining scheduled payments of principal and interest on such 2027 SPL Notes from the redemption date to September 15, 2026 (not including any portion of such payments of interest accrued as of the redemption date), discounted back to the redemption date on a semi-annual basis (assuming a 360-day year consisting of twelve 30-day months) at the Treasury Rate (as such term is defined in the indenture governing the 2027 SPL Notes) plus 50 basis points; plus, in each case, accrued and unpaid interest on such 2027 SPL Notes, if any, to the redemption date. SPL intends to fund the redemption with the gross proceeds from the sale of the Notes and cash on hand.\nThis Current Report on Form 8-K does not constitute an offer to sell, or a solicitation of an offer to buy, the Notes. It does not constitute an offer to purchase, or a solicitation of an offer to sell the 2027 SPL Notes, and it does not constitute an offer, solicitation or sale in any jurisdiction in which such offering would be unlawful. The foregoing does not constitute a notice of redemption with respect to the 2027 SPL Notes.\nThe information contained in this Item 7.01 of this Current Report on Form 8-K is being furnished and shall not be deemed “fi",
+   "signals": {
+    "deal": [
+     "Emerging growth company  ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement.",
+     "Purchase Agreement On May 26, 2026, Cheniere Energy Partners, L.P.",
+     "The Purchase Agreement contains customary representations, warranties and agreements by Cheniere Partners and customary conditions to closing and indemnification obligations of Cheniere Partners and the Initial Purchasers.",
+     "The foregoing description of the Purchase Agreement is not complete and is qualified in its entirety by reference to the full text of the Purchase Agreement, which is filed as Exhibit 1.1 hereto and incorporated by reference herein.",
+     "(d) Exhibits Exhibit Number Description 1.1 Purchase Agreement, dated as of May 26, 2026, among Cheniere Energy Partners, L.P., the guarantors party thereto and BofA Securities, Inc."
+    ]
+   }
+  },
+  {
+   "adsh": "0000003570-26-000016",
+   "form": "8-K",
+   "filed": "2026-05-07",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000016/cei20261stqtrerex991.htm",
+   "title": "CHENIERE ENERGY, INC. NEWS RELEASE",
+   "excerpt": "EX-99.1\n2\ncei20261stqtrerex991.htm\nEX-99.1\nDocument\nEXHIBIT 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Reports First Quarter 2026 Results and Raises Full Year 2026 Financial Guidance\nHOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced its financial results for the first quarter 2026.\nFIRST QUARTER 2026 SUMMARY FINANCIAL RESULTS\n(in billions) Three Months Ended March 31, 2026\nRevenues $5.87\nNet Income (Loss) 1,2\n($3.50)\nConsolidated Adjusted EBITDA 3\n$2.33\nDistributable Cash Flow 3\n$1.67\n2026 FULL YEAR FINANCIAL GUIDANCE\n(in billions) 2026 Previous 2026 Revised\nConsolidated Adjusted EBITDA 3\n$6.75 - $7.25 $7.25 - $7.75\nDistributable Cash Flow 3\n$4.35 - $4.85 $4.75 - $5.25\nRECENT HIGHLIGHTS\nFinancial\n• During the three months ended March 31, 2026, Cheniere generated revenues of approximately $5.9 billion, Consolidated Adjusted EBITDA 3 of approximately $2.3 billion, Distributable Cash Flow 3 of approximately $1.7 billion, and net loss 1,2 of approximately $3.5 billion.\n• Raising full year 2026 Consolidated Adjusted EBITDA 3 guidance from $6.75 billion - $7.25 billion to $7.25 billion - $7.75 billion and full year 2026 Distributable Cash Flow 3 guidance from $4.35 billion - $4.85 billion to $4.75 billion - $5.25 billion.\nCapital Allocation\n• Pursuant to Cheniere’s comprehensive capital allocation plan, Cheniere deployed approximately $1.2 billion towards accretive growth, balance sheet management, share repurchases and dividends in the three months ended March 31, 2026. During the three months ended March 31, 2026, Cheniere repurchased an aggregate of approximately 2.7 million shares of common stock for approximately $537 million, paid a quarterly dividend of $0.555 per share of common stock, totaling approximately $117 million, repaid approximately $253 million of consolidated long-term indebtedness and invested approximately $1 billion of growth capital with approximately $301 million funded with equity.\n• In February 2026, Moody’s Ratings upgraded its ratings of the senior unsecured notes of Cheniere and senior secured notes of Cheniere Corpus Christi Holdings, LLC (“CCH”) from Baa3 and Baa2, respectively, to Baa2 and Baa1, respectively, each with a stable outlook.\n___________________________\n1 Net income (loss) as used herein refers to Net income (loss) attributable to Cheniere Energy, Inc. on our Consolidated Statements of Operations.\n2 See “Reconciliation of Non-GAAP Measures” for new non-GAAP financial measure, Adjusted Net Income, which excludes non-cash changes in fair value of our derivative instruments and related adjustments to income tax (benefit) and non-controlling interest.\n3 Non-GAAP financial measure. See “Reconciliation of Non-GAAP Measures” for further details.\n• In April 2026, Cheniere declared a dividend with respect to the first quarter 2026 of $0.555 per share of common stock, which is payable on May 19, 2026.\nGrowth / Operations\n• During the three months ended March 31, 2026, a total of 187 cargoes of liquefied natural gas (“LNG”) were exported from our facilities, a quarterly record.\n• In March 2026, substantial completion of the fifth train (“Train 5”) of the CCL Stage 3 Project (defined below) was achieved. This follows the previously announced substantial completions of Trains 1-4 of the CCL Stage 3 Project in March, August, October and December 2025, respectively.\n• First LNG production from the sixth train (“Train 6”) of the CCL Stage 3 Project is expected imminently.\nCEO COMMENT\n“2026 is off to an excellent start, thanks to the Cheniere team’s commitment to safety, operational excellence and seamless execution. We are raising our 2026 financial guidance as a result of an increase in our LNG production forecast and higher market margins for the year, as well as the contribution from optimization activities achieved year-to-date,” said Jack Fusco, Cheniere’s President and Chief Executive Officer. “The elevated volatility in global energy markets today further signals the need for additional investment in reliable, secure LNG capacity. We look forward to advancing accretive, brownfield growth at Sabine Pass and Corpus Christi, as we continue to create long-term sustainable value for shareholders.”\nSUMMARY AND REVIEW OF FINANCIAL RESULTS\n(in millions, except LNG data) Three Months Ended March 31,\n2026 2025 % Change\nRevenues $ 5,868 $ 5,444 8 %\nNet income (loss) 1,2\n$ (3,502) $ 353 N/M\nConsolidated Adjusted EBITDA 3\n$ 2,333 $ 1,872 25 %\nLNG exported:\nNumber of cargoes 187 168 11 %\nVolumes (TBtu) 688 609 13 %\nLNG volumes loaded (TBtu) 688 608 13 %\nNet loss 1,2 was approximately $3.5 billion for the three months ended March 31, 2026 as compared to net income 1,2 of approximately $353 million for the corresponding 2025 period. The unfavorable change was attributable to approximately $4.8 billion of unfavorable variances related to changes in the fair value of our derivative instruments, predominantly related to our long-term Integrated Production Marketing (“IPM”) agreements (before tax and non-controlling interests). The unfavorable change for the period was partially offset by favorable variances related to income tax provision (benefit) and net income attributable to non-controlling interests.\nConsolidated Adjusted EBITDA 3 increased approximately $461 million between the comparable three month periods, due to higher total margins on LNG delivered, primarily driven by higher volumes and contributions from optimization activities, in addition to the recognition of a nonrecurring tax credit during the 2026 period.\nSubstantially all of the derivative gains (losses) relate to the use of commodity derivative instruments indexed to international gas and LNG prices, primarily related to our long-term IPM agreements. Our IPM agreements are designed to provide stable margins on purchases of natural gas and sales of LNG over the life of the agreements and have a fixed fee component, similar to that of LNG sold under our long-term,",
+   "signals": {
+    "direction": [
+     "NEWS RELEASE Cheniere Reports First Quarter 2026 Results and Raises Full Year 2026 Financial Guidance HOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc.",
+     "(“Cheniere”) (NYSE: LNG) today announced its financial results for the first quarter 2026.",
+     "Growth / Operations • During the three months ended March 31, 2026, a total of 187 cargoes of liquefied natural gas (“LNG”) were exported from our facilities, a quarterly record. • In March 2026, substantial completion of the fifth train (“Train 5”) of the CCL Stage 3 Project (defined below) was achieved.",
+     "This follows the previously announced substantial completions of Trains 1-4 of the CCL Stage 3 Project in March, August, October and December 2025, respectively. • First LNG production from the sixth train (“Train 6”) of the CCL Stage 3 Project is expected imminently.",
+     "We are raising our 2026 financial guidance as a result of an increase in our LNG production forecast and higher market margins for the year, as well as the contribution from optimization activities achieved year-to-date,” said Jack Fusco, Cheniere’s President and Chief Executive Officer."
+    ],
+    "invest": [
+     "“The elevated volatility in global energy markets today further signals the need for additional investment in reliable, secure LNG capacity.",
+     "The Distributable Cash Flow of Cheniere’s subsidiaries is calculated by taking the subsidiaries’ EBITDA less interest expense, net of capitalized interest, taxes, maintenance capital expenditures and other non-operating income or expense items, and adjusting for the effect of certain non-cash items and other items not otherwise predictive or indicative of ongoing operating performance, including the effects of modification or extinguishment of debt, amortization of debt issue costs, premiums or discounts, impairment of equity method investment and deferred taxes.",
+     "We believe Distributable Cash Flow is a useful performance measure for management, investors and other users of our financial information to evaluate our performance and to measure and estimate the ability of our assets to generate cash earnings after servicing our debt, paying cash taxes and expending sustaining capital, that could be considered for deployment by our Board of Directors pursuant to our capital allocation plan, such as by way of common stock dividends, stock repurchases, retirement of debt, or expansion capital expenditures 1 .",
+     "Investors Randy Bhatia 713-375-5479 Frances Smith 713-375-5753 Media Relations Randy Bhatia 713-375-5479 Bernardo Fallas 713-375-5593 1 Capital spending for our business consists primarily of: • Maintenance capital expenditures.",
+     "These expenditures include costs which qualify for capitalization that are required to sustain property, plant and equipment reliability and safety and to address environmental or other regulatory requirements rather than to generate incremental distributable cash flow; and • Expansion capital expenditures ."
+    ],
+    "deal": [
+     "Our IPM agreements are designed to provide stable margins on purchases of natural gas and sales of LNG over the life of the agreements and have a fixed fee component, similar to that of LNG sold under our long-term, fixed fee LNG sale and purchase agreements.",
+     "In addition, accounting requirements prescribe recognition of these long-term gas supply agreements at the fair value each reporting period on a mark-to-market basis, but do not currently permit mark-to-market recognition of the corresponding sale of LNG, resulting in a mismatch of accounting recognition for the purchase of natural gas and sale of LNG.",
+     "These expenditures are undertaken primarily to generate incremental distributable cash flow and include investment in accretive organic growth, acquisition or construction of additional complementary assets to grow our business, along with expenditures to enhance the productivity and efficiency of our existing facilities."
+    ]
+   }
+  },
+  {
+   "adsh": "0000003570-26-000010",
+   "form": "8-K",
+   "filed": "2026-04-28",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000010/cei2026ex991dividendapril.htm",
+   "title": "cei2026ex991dividendapril.htm",
+   "excerpt": "EX-99.1\n2\ncei2026ex991dividendapril.htm\nEX-99.1\nDocument\nExhibit 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Declares Quarterly Dividend\nHOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced that its Board of Directors has declared a quarterly cash dividend of $0.555 per common share payable on May 19, 2026 to shareholders of record as of the close of business on May 11, 2026.\nAbout Cheniere\nCheniere Energy, Inc. is the leading producer and exporter of liquefied natural gas (“LNG”) in the United States, reliably providing a clean, secure, and affordable solution to the growing global need for natural gas. Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery. Cheniere has one of the largest liquefaction platforms in the world, consisting of the Sabine Pass and Corpus Christi liquefaction facilities on the U.S. Gulf Coast, with total production capacity of over 53 million tonnes per annum (“mtpa”) of LNG in operation and an additional approximately 8 mtpa of expected production capacity under construction. Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain. Cheniere is headquartered in Houston, Texas, and has additional offices in London, Singapore, Beijing, Tokyo, Dubai and Washington, D.C.\nFor additional information, please refer to the Cheniere website at www.cheniere.com and Annual Report on Form 10-K for the year ended December 31, 2025, filed with the Securities and Exchange Commission.\nForward-Looking Statements\nThis press release contains certain statements that may include “forward-looking statements” within the meanings of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. All statements, other than statements of historical or present facts or conditions, included herein are “forward-looking statements.” Included among “forward-looking statements” are, among other things, (i) statements regarding Cheniere’s financial and operational guidance, business strategy, plans and objectives, including the development, construction and operation of liquefaction facilities, (ii) statements regarding regulatory authorization and approval expectations, (iii) statements expressing beliefs and expectations regarding the development of Cheniere’s LNG terminal and pipeline businesses, including liquefaction facilities, (iv) statements regarding the business operations and prospects of third-parties, (v) statements regarding potential financing arrangements, (vi) statements regarding future discussions and entry into contracts, (vii) statements relating to Cheniere’s capital deployment, including intent, ability, extent, and timing of capital expenditures, debt repayment, dividends, share repurchases and execution on the capital allocation plan, and (viii) statements relating to our goals, commitments and strategies in relation to environmental matters. Although Cheniere believes that the expectations reflected in these forward-looking statements are reasonable, they do involve assumptions, risks and uncertainties, and these expectations may prove to be incorrect. Cheniere’s actual results could differ materially from those anticipated in these forward-looking statements as a result of a variety of factors, including those discussed in Cheniere’s periodic reports that are filed with and available from the Securities and Exchange Commission. You should not place undue reliance on these forward-looking statements, which speak only as of the date of this press release. Other than as required under the securities laws, Cheniere does not assume a duty to update these forward-looking statements.\nContacts\nCheniere Energy, Inc.\nInvestors\nRandy Bhatia 713-375-5479\nFrances Smith 713-375-5753\nMedia Relations\nRandy Bhatia 713-375-5479\nBernardo Fallas 713-375-5593",
+   "signals": {
+    "direction": [
+     "(“Cheniere”) (NYSE: LNG) today announced that its Board of Directors has declared a quarterly cash dividend of $0.555 per common share payable on May 19, 2026 to shareholders of record as of the close of business on May 11, 2026.",
+     "About Cheniere Cheniere Energy, Inc. is the leading producer and exporter of liquefied natural gas (“LNG”) in the United States, reliably providing a clean, secure, and affordable solution to the growing global need for natural gas.",
+     "Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery.",
+     "Gulf Coast, with total production capacity of over 53 million tonnes per annum (“mtpa”) of LNG in operation and an additional approximately 8 mtpa of expected production capacity under construction.",
+     "Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-115956",
+   "form": "8-K",
+   "filed": "2026-03-19",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526115956/d105636d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWASHINGTON, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): March 19, 2026\nCHENIERE ENERGY, INC.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-16383\n95-4352386\n(State or other jurisdiction\nof incorporation)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n845 Texas Avenue , Suite 1250\nHouston , Texas 77002\n(Address of principal executive offices) (Zip Code)\n(713) 375-5000\n(Registrant’s telephone number, including area code)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act.\nTitle of each class\nTrading\nSymbol(s)\nName of each exchange\non which registered\nCommon Stock, $0.003 par value\nLNG\nNYSE\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01. Entry into a Material Definitive Agreement.\nOn March 19, 2026 (the “Issue Date”), Cheniere Energy, Inc. (“Cheniere”) closed the sale of its previously announced offering of $1 billion aggregate principal amount of 5.200% Senior Notes due 2036 (the “2036 Notes”) and $750 million aggregate principal amount of its 6.000% Senior Notes due 2056 (the “2056 Notes” and, together with the 2036 Notes, the “Notes”). The 2036 Notes were issued at 99.658% of par. The 2056 Notes were issued at 99.524% of par. The sale of the Notes was not registered under the Securities Act of 1933, as amended (the “Securities Act”), and the Notes were sold in reliance on Rule 144A and Regulation S thereunder.\nIndenture\nThe Notes were issued on the Issue Date pursuant to an indenture, dated as of the Issue Date (the “Base Indenture”), by and between Cheniere and The Bank of New York Mellon, as trustee (the “Trustee”), as supplemented by the first supplemental indenture, dated as of the Issue Date, between Cheniere and the Trustee, relating to the 2036 Notes (the “First Supplemental Indenture”), and the second supplemental indenture, dated as of the Issue Date, between Cheniere and the Trustee, relating to the 2056 Notes (the “Second Supplemental Indenture”). The Base Indenture as supplemented by the First Supplemental Indenture and the Second Supplemental Indenture is referred to herein as the “Notes Indenture.”\nUnder the terms of the First Supplemental Indenture, the 2036 Notes will mature on July 30, 2036 and will accrue interest at a rate equal to 5.200% per annum on the principal amount from the Issue Date, with such interest payable semi-annually, in cash in arrears, on January 30 and July 30 of each year, beginning on July 30, 2026.\nUnder the terms of the Second Supplemental Indenture, the 2056 Notes will mature on July 30, 2056 and will accrue interest at a rate equal to 6.000% per annum on the principal amount from the Issue Date, with such interest payable semi-annually, in cash in arrears, on January 30 and July 30 of each year, beginning on July 30, 2026.\nThe Notes are Cheniere’s senior unsubordinated obligations, ranking equally in right of payment with Cheniere’s other existing and future senior unsubordinated debt and senior in right of payment to any of Cheniere’s future subordinated debt. The Notes are not initially guaranteed by any of Cheniere’s subsidiaries. In the future, any subsidiary that guarantees or becomes a co-obligor with respect to any obligations of Cheniere in respect of Cheniere’s existing 4.625% senior notes due 2028 will also guarantee the Notes.\nAt any time or from time to time prior to January 30, 2036 with respect to the 2036 Notes and at any time or from time to time prior to January 30, 2056 with respect to the 2056 Notes (each applicable date, the “Applicable Par Call Date”), Cheniere may, at its option, redeem all or part of the Notes at a redemption price equal to the greater of (i) 100% of the principal amount of the Notes to be redeemed and (ii) a specified make-whole redemption price set forth in the First Supplemental Indenture with respect to the 2036 Notes and set forth in the Second Supplemental Indenture with respect to the 2056 Notes, in either case plus accrued and unpaid interest to the redemption date. On and after the Applicable Par Call Date, Cheniere may redeem the Notes at its option, in whole at any time or in part from time to time at a redemption price equal to 100% of the principal amount of the Notes redeemed plus accrued and unpaid interest, if any, to (but not including) the applicable redemption date.\nThe Notes Indenture also contains customary terms and events of default and certain covenants that, among other things, limit Cheniere’s ability to incur liens, enter into sale-leaseback transactions and consolidate, merge or sell, lease or otherwise dispose of all or substantially all of Cheniere’s properties or assets. The Notes Indenture covenants are subject to a number of important limitations and exceptions.\nThe foregoing description of the Base Indenture is qualified in its entirety by referen",
+   "signals": {
+    "direction": [
+     "Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.003 par value LNG NYSE Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter)."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-095013",
+   "form": "8-K",
+   "filed": "2026-03-06",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526095013/d73076dex991.htm",
+   "title": "CHENIERE ENERGY, INC. NEWS RELEASE",
+   "excerpt": "EX-99.1\n3\nd73076dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Announces Offering of Senior Notes due 2036 and Senior Notes due 2056\nHOUSTON—(BUSINESS WIRE)— Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced that it intends to offer, subject to market\nand other conditions, Senior Notes due 2036 (the “2036 Notes”) and Senior Notes due 2056 (the “2056 Notes” and, together with the 2036 Notes, the “Notes”).\nCheniere intends to use the proceeds from the offering for general corporate purposes, which may include, among other things, the repayment, refinancing or\nredemption of our and our subsidiaries’ existing indebtedness (including currently outstanding amounts under our subsidiary Cheniere Corpus Christi Holdings, LLC’s term loan facility), funding capital expenditures, working capital and\nother business opportunities. The Notes will rank pari passu in right of payment with existing senior notes at Cheniere, including the senior notes due 2028 and the senior notes due 2034.\nThe offer of the Notes has not been registered under the Securities Act of 1933, as amended (the “Securities Act”), and the Notes may not be\noffered or sold in the United States absent registration under the Securities Act or an applicable exemption from the registration requirements of the Securities Act. This press release shall not constitute an offer to sell or a solicitation of an\noffer to buy, nor shall there be any sale of these securities in any jurisdiction in which such offer, solicitation or sale of these securities would be unlawful prior to registration or qualification under the securities laws of any such\njurisdiction.\nForward-Looking Statements\nThis press\nrelease contains certain statements that may include “forward-looking statements” within the meanings of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. All statements, other\nthan statements of historical or present facts or conditions, included herein are “forward-looking statements.” Included among “forward-looking statements” are, among other things, (i) statements regarding\nCheniere’s financial and operational guidance, business strategy, plans and objectives, including the development, construction and operation of liquefaction facilities, (ii) statements regarding regulatory authorization and approval\nexpectations, (iii) statements expressing beliefs and expectations regarding the development of Cheniere’s LNG terminal and pipeline businesses, including liquefaction facilities, (iv) statements regarding the business operations and\nprospects of third-parties, (v) statements regarding potential financing arrangements, (vi) statements regarding future discussions and entry into contracts, (vii) statements relating to Cheniere’s capital deployment, including\nintent, ability, extent, and timing of capital expenditures, debt repayment, dividends, share repurchases and execution on the capital allocation plan, and (viii) statements relating to our goals, commitments and strategies in relation to\nenvironmental matters. Although Cheniere believes that the expectations reflected in these forward-looking statements are reasonable, they do involve assumptions, risks and uncertainties, and these expectations may prove to be incorrect.\nCheniere’s actual results could differ materially from those anticipated in these forward-looking statements as a result of a variety of factors, including those discussed in Cheniere’s periodic reports that are filed with and available\nfrom the Securities and Exchange Commission. You should not place undue reliance on these forward-looking statements, which speak only as of the date of this press release. Other than as required under the securities laws, Cheniere does not assume a\nduty to update these forward-looking statements.\nContacts\nCheniere Energy, Inc.\nInvestor Relations\nRandy Bhatia\n713-375-5479\nFrances Smith\n713-375-5753",
+   "signals": {
+    "direction": [
+     "(“Cheniere”) (NYSE: LNG) today announced that it intends to offer, subject to market and other conditions, Senior Notes due 2036 (the “2036 Notes”) and Senior Notes due 2056 (the “2056 Notes” and, together with the 2036 Notes, the “Notes”)."
+    ],
+    "invest": [
+     "Cheniere intends to use the proceeds from the offering for general corporate purposes, which may include, among other things, the repayment, refinancing or redemption of our and our subsidiaries’ existing indebtedness (including currently outstanding amounts under our subsidiary Cheniere Corpus Christi Holdings, LLC’s term loan facility), funding capital expenditures, working capital and other business opportunities."
+    ]
+   }
+  },
+  {
+   "adsh": "0000003570-26-000006",
+   "form": "8-K",
+   "filed": "2026-02-26",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000006/cei20254thqtrerex991.htm",
+   "title": "CHENIERE ENERGY, INC. NEWS RELEASE",
+   "excerpt": "EX-99.1\n2\ncei20254thqtrerex991.htm\nEX-99.1\nDocument\nEXHIBIT 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Reports Fourth Quarter and Full Year 2025 Results, Introduces Full Year 2026 Financial Guidance, and Announces Completion of ‘20/20 Vision’ Capital Allocation Plan and New Share Repurchase Authorization\n• Cheniere produced record amount of LNG in 2025, with 670 cargoes exported and the first 4 Trains of the CCL Stage 3 Project reaching Substantial Completion\n• Cheniere celebrates the 10th anniversary of its first cargo of LNG , which was exported on February 24, 2016, with over 4,610 cargoes exported to-date\n• ‘20/20 Vision’ capital allocation plan completed ahead of schedule with over $20 billion deployed since announced in 2022 and over $20 per common share of run-rate Distributable Cash Flow 1 achieved\n• Upsized share repurchase authorization to over $10 billion through 2030 with a $9 billion increase to the authorization today after deploying over $1 billion in the fourth quarter 2025\n• Forecasting ~ $30 per common share of run-rate Distributable Cash Flow 1 upon completion of new share repurchase authorization and initial phases of the SPL Expansion and CCL Expansion Projects\n• New long-term SPA signed with CPC Corporation, Taiwan, for delivery of up to 1.2 MTPA of LNG through 2050\nHOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced its financial results for the fourth quarter and full year 2025.\nYEAR END 2025 SUMMARY FINANCIAL RESULTS\n(in billions) Three Months Ended December 31, 2025 Twelve Months Ended December 31, 2025\nRevenues $5.45 $19.98\nNet Income 2\n$2.30 $5.33\nConsolidated Adjusted EBITDA 1\n$2.05 $6.94\nDistributable Cash Flow 1\n$1.49 $5.29\n2026 FULL YEAR FINANCIAL GUIDANCE\n(in billions) 2026\nConsolidated Adjusted EBITDA 1\n$6.75 - $7.25\nDistributable Cash Flow 1\n$4.35 - $4.85\n___________________________\n1 Non-GAAP financial measure. See “Reconciliation of Non-GAAP Measures” for further details.\n2 Net income as used herein refers to Net income attributable to Cheniere Energy, Inc. on our Consolidated Statements of Operations.\nRECENT HIGHLIGHTS\nFinancial\n• During the three and twelve months ended December 31, 2025, Cheniere generated revenues of approximately $5.5 billion and $20.0 billion, net income 2 of approximately $2.3 billion and $5.3 billion, Consolidated Adjusted EBITDA 1 of approximately $2.0 billion and $6.9 billion, and Distributable Cash Flow 1 of approximately $1.5 billion and $5.3 billion, respectively.\n• Introducing full year 2026 Consolidated Adjusted EBITDA 1 guidance of $6.75 billion - $7.25 billion and full year 2026 Distributable Cash Flow 1 guidance of $4.35 billion - $4.85 billion.\nCapital Allocation\n• Pursuant to Cheniere’s comprehensive capital allocation plan, Cheniere deployed approximately $1.7 billion and $6.1 billion towards accretive growth, balance sheet management and shareholder returns in the three and twelve months ended December 31, 2025, respectively. During the three and twelve months ended December 31, 2025, Cheniere repurchased an aggregate of approximately 4.8 million and 12.1 million shares of common stock for approximately $1.0 billion and $2.7 billion, respectively, paid quarterly dividends of $0.555 and $2.055 per share of common stock, totaling approximately $119 million and $451 million, respectively, repaid approximately $300 million and $652 million of consolidated long-term indebtedness, respectively, and invested approximately $600 million and $2.6 billion of growth capital with approximately $260 million and $2.3 billion funded with equity, respectively.\n• In November 2025, S&P Global Ratings upgraded its issuer credit ratings of Cheniere and Cheniere Energy Partners, L.P. (“Cheniere Partners”) (NYSE: CQP) from BBB to BBB+ with stable outlooks for both entities. In October 2025, S&P Global Ratings upgraded its issuer credit rating of Cheniere Corpus Christi Holdings, LLC (“CCH”) from BBB to BBB+ with a positive outlook.\n• In January 2026, Cheniere declared a dividend with respect to the fourth quarter 2025 of $0.555 per share of common stock, which is payable on February 27, 2026.\n• In February 2026, Cheniere’s Board of Directors approved an increase in its share repurchase authorization to over $10 billion from 2026 through 2030 with a $9 billion increase to the $1.2 billion remaining under the previous authorization as of December 31, 2025. With this upsized authorization, the Company expects to generate run-rate Distributable Cash Flow 1 of $30 per common share after deploying the full share repurchase authorization through 2030 and achieving a positive Final Investment Decision (“FID”) on the first phases of both the SPL Expansion Project (defined below) and the CCL Expansion Project (defined below).\nGrowth / Commercial\n• In December 2025, substantial completion of Train 4 of the CCL Stage 3 Project (defined below) was achieved. This follows the previously announced substantial completions of Trains 1, 2 and 3 of the CCL Stage 3 Project in March, August and October 2025, respectively.\n• In December 2025, certain subsidiaries of Cheniere filed an application with the Federal Energy Regulatory Commission (“FERC”) to increase the liquefied natural gas (“LNG”) production capacity of the previously-authorized CCL Stage 3 Project and CCL Midscale Trains 8 & 9 Project (defined below) by approximately 5 million tonnes per annum (“mtpa”), which remains pending at the FERC.\n• In February 2026, certain subsidiaries of Cheniere submitted an application to the FERC for authorization to site, construct and operate the CCL Expansion Project.\n• In February 2026, Cheniere Marketing International LLP (“Cheniere Marketing”) entered into a long-term LNG sale and purchase agreement (“SPA”) with CPC Corporation, Taiwan (“CPC”), under which CPC has agreed to purchase up to approximately 1.2 mtpa of LNG from Cheniere Marketing on a delivered basis from 2026 through 2050.\n• In February 2026, LNG was p",
+   "signals": {
+    "direction": [
+     "(“Cheniere”) (NYSE: LNG) today announced its financial results for the fourth quarter and full year 2025.",
+     "YEAR END 2025 SUMMARY FINANCIAL RESULTS (in billions) Three Months Ended December 31, 2025 Twelve Months Ended December 31, 2025 Revenues $5.45 $19.98 Net Income 2 $2.30 $5.33 Consolidated Adjusted EBITDA 1 $2.05 $6.94 Distributable Cash Flow 1 $1.49 $5.29 2026 FULL YEAR FINANCIAL GUIDANCE (in billions) 2026 Consolidated Adjusted EBITDA 1 $6.75 - $7.25 Distributable Cash Flow 1 $4.35 - $4.85 ___________________________ 1 Non-GAAP financial measure.",
+     "RECENT HIGHLIGHTS Financial • During the three and twelve months ended December 31, 2025, Cheniere generated revenues of approximately $5.5 billion and $20.0 billion, net income 2 of approximately $2.3 billion and $5.3 billion, Consolidated Adjusted EBITDA 1 of approximately $2.0 billion and $6.9 billion, and Distributable Cash Flow 1 of approximately $1.5 billion and $5.3 billion, respectively. • Introducing full year 2026 Consolidated Adjusted EBITDA 1 guidance of $6.75 billion - $7.25 billion and full year 2026 Distributable Cash Flow 1 guidance of $4.35 billion - $4.85 billion.",
+     "(“Cheniere Partners”) (NYSE: CQP) from BBB to BBB+ with stable outlooks for both entities.",
+     "In October 2025, S&P Global Ratings upgraded its issuer credit rating of Cheniere Corpus Christi Holdings, LLC (“CCH”) from BBB to BBB+ with a positive outlook. • In January 2026, Cheniere declared a dividend with respect to the fourth quarter 2025 of $0.555 per share of common stock, which is payable on February 27, 2026. • In February 2026, Cheniere’s Board of Directors approved an increase in its share repurchase authorization to over $10 billion from 2026 through 2030 with a $9 billion increase to the $1.2 billion remaining under the previous authorization as of December 31, 2025."
+    ],
+    "deal": [
+     "The share repurchase authorization does not obligate Cheniere to acquire any particular amount of common stock, and may be modified, suspended or discontinued at any time or from time to time at Cheniere’s discretion."
+    ],
+    "invest": [
+     "The Distributable Cash Flow of Cheniere’s subsidiaries is calculated by taking the subsidiaries’ EBITDA less interest expense, net of capitalized interest, taxes, maintenance capital expenditures and other non-operating income or expense items, and adjusting for the effect of certain non-cash items and other items not otherwise predictive or indicative of ongoing operating performance, including the effects of modification or extinguishment of debt, amortization of debt issue costs, premiums or discounts, impairment of equity method investment and deferred taxes.",
+     "We believe Distributable Cash Flow is a useful performance measure for management, investors and other users of our financial information to evaluate our performance and to measure and estimate the ability of our assets to generate cash earnings after servicing our debt, paying cash taxes and expending sustaining capital, that could be considered for deployment by our Board of Directors pursuant to our capital allocation plan, such as by way of common stock dividends, stock repurchases, retirement of debt, or expansion capital expenditures 1 .",
+     "Investors Randy Bhatia 713-375-5479 Frances Smith 713-375-5753 Media Relations Randy Bhatia 713-375-5479 Bernardo Fallas 713-375-5593 1 Capital spending for our business consists primarily of: • Maintenance capital expenditures.",
+     "These expenditures include costs which qualify for capitalization that are required to sustain property, plant and equipment reliability and safety and to address environmental or other regulatory requirements rather than to generate incremental distributable cash flow; and • Expansion capital expenditures .",
+     "These expenditures are undertaken primarily to generate incremental distributable cash flow and include investment in accretive organic growth, acquisition or construction of additional complementary assets to grow our business, along with expenditures to enhance the productivity and efficiency of our existing facilities."
+    ]
+   }
+  },
+  {
+   "adsh": "0000003570-26-000002",
+   "form": "8-K",
+   "filed": "2026-01-27",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000002/cei2026ex991dividendjanuary.htm",
+   "title": "cei2026ex991dividendjanuary.htm",
+   "excerpt": "EX-99.1\n2\ncei2026ex991dividendjanuary.htm\nEX-99.1\nDocument\nExhibit 99.1\nCHENIERE ENERGY, INC. NEWS RELEASE\nCheniere Declares Quarterly Dividend\nHOUSTON--(BUSINESS WIRE)-- Cheniere Energy, Inc. (“Cheniere”) (NYSE: LNG) today announced that its Board of Directors has declared a quarterly cash dividend of $0.555 per common share payable on February 27, 2026 to shareholders of record as of the close of business on February 6, 2026.\nAbout Cheniere\nCheniere Energy, Inc. is the leading producer and exporter of liquefied natural gas (“LNG”) in the United States, reliably providing a clean, secure, and affordable solution to the growing global need for natural gas. Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery. Cheniere has one of the largest liquefaction platforms in the world, consisting of the Sabine Pass and Corpus Christi liquefaction facilities on the U.S. Gulf Coast, with total production capacity of approximately 52 million tonnes per annum (“mtpa”) of LNG in operation and an additional over 9 mtpa of expected production capacity under construction. Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain. Cheniere is headquartered in Houston, Texas, and has additional offices in London, Singapore, Beijing, Tokyo, Dubai and Washington, D.C.\nFor additional information, please refer to the Cheniere website at www.cheniere.com and Quarterly Report on Form 10-Q for the quarter ended September 30, 2025, filed with the Securities and Exchange Commission.\nForward-Looking Statements\nThis press release contains certain statements that may include “forward-looking statements” within the meanings of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. All statements, other than statements of historical or present facts or conditions, included herein are “forward-looking statements.” Included among “forward-looking statements” are, among other things, (i) statements regarding Cheniere’s financial and operational guidance, business strategy, plans and objectives, including the development, construction and operation of liquefaction facilities, (ii) statements regarding regulatory authorization and approval expectations, (iii) statements expressing beliefs and expectations regarding the development of Cheniere’s LNG terminal and pipeline businesses, including liquefaction facilities, (iv) statements regarding the business operations and prospects of third-parties, (v) statements regarding potential financing arrangements, (vi) statements regarding future discussions and entry into contracts, (vii) statements relating to Cheniere’s capital deployment, including intent, ability, extent, and timing of capital expenditures, debt repayment, dividends, share repurchases and execution on the capital allocation plan, and (viii) statements relating to our goals, commitments and strategies in relation to environmental matters. Although Cheniere believes that the expectations reflected in these forward-looking statements are reasonable, they do involve assumptions, risks and uncertainties, and these expectations may prove to be incorrect. Cheniere’s actual results could differ materially from those anticipated in these forward-looking statements as a result of a variety of factors, including those discussed in Cheniere’s periodic reports that are filed with and available from the Securities and Exchange Commission. You should not place undue reliance on these forward-looking statements, which speak only as of the date of this press release. Other than as required under the securities laws, Cheniere does not assume a duty to update these forward-looking statements.\nContacts\nCheniere Energy, Inc.\nInvestors\nRandy Bhatia 713-375-5479\nFrances Smith 713-375-5753\nMedia Relations\nRandy Bhatia 713-375-5479\nBernardo Fallas 713-375-5593",
+   "signals": {
+    "direction": [
+     "(“Cheniere”) (NYSE: LNG) today announced that its Board of Directors has declared a quarterly cash dividend of $0.555 per common share payable on February 27, 2026 to shareholders of record as of the close of business on February 6, 2026.",
+     "About Cheniere Cheniere Energy, Inc. is the leading producer and exporter of liquefied natural gas (“LNG”) in the United States, reliably providing a clean, secure, and affordable solution to the growing global need for natural gas.",
+     "Cheniere is a full-service LNG provider, with capabilities that include gas procurement and transportation, liquefaction, vessel chartering, and LNG delivery.",
+     "Gulf Coast, with total production capacity of approximately 52 million tonnes per annum (“mtpa”) of LNG in operation and an additional over 9 mtpa of expected production capacity under construction.",
+     "Cheniere is also pursuing liquefaction expansion opportunities and other projects along the LNG value chain."
+    ]
+   }
+  }
+ ]
+}
