@@ -1,11 +1,67 @@
 {
  "updated": "2026-12-16",
  "map": {
+  "4502": {
+   "edinetCode": "E00919",
+   "secCode": "4502",
+   "name": "武田薬品工業株式会社",
+   "nameEn": "Takeda Pharmaceutical Company Limited",
+   "industry": "医薬品",
+   "fiscalYearEnd": "3月31日"
+  },
+  "4519": {
+   "edinetCode": "E00932",
+   "secCode": "4519",
+   "name": "中外製薬株式会社",
+   "nameEn": "CHUGAI PHARMACEUTICAL CO., LTD.",
+   "industry": "医薬品",
+   "fiscalYearEnd": "12月31日"
+  },
+  "4568": {
+   "edinetCode": "E00984",
+   "secCode": "4568",
+   "name": "第一三共株式会社",
+   "nameEn": "DAIICHI SANKYO COMPANY, LIMITED",
+   "industry": "医薬品",
+   "fiscalYearEnd": "3月31日"
+  },
+  "6501": {
+   "edinetCode": "E01737",
+   "secCode": "6501",
+   "name": "株式会社日立製作所",
+   "nameEn": "Hitachi, Ltd.",
+   "industry": "電気機器",
+   "fiscalYearEnd": "3月末日"
+  },
+  "6503": {
+   "edinetCode": "E01739",
+   "secCode": "6503",
+   "name": "三菱電機株式会社",
+   "nameEn": "Mitsubishi Electric Corporation",
+   "industry": "電気機器",
+   "fiscalYearEnd": "3月31日"
+  },
   "6645": {
    "edinetCode": "E01755",
    "secCode": "6645",
    "name": "オムロン株式会社",
    "nameEn": "OMRON CORPORATION",
+   "industry": "電気機器",
+   "fiscalYearEnd": "3月31日"
+  },
+  "6674": {
+   "edinetCode": "E02089",
+   "secCode": "6674",
+   "name": "株式会社　ジーエス・ユアサ　コーポレーション",
+   "nameEn": "GS Yuasa Corporation",
+   "industry": "電気機器",
+   "fiscalYearEnd": "3月31日"
+  },
+  "6752": {
+   "edinetCode": "E01772",
+   "secCode": "6752",
+   "name": "パナソニックホールディングス株式会社",
+   "nameEn": "Panasonic Holdings Corporation",
    "industry": "電気機器",
    "fiscalYearEnd": "3月31日"
   },
@@ -39,6 +95,14 @@
    "name": "川崎重工業株式会社",
    "nameEn": "Kawasaki Heavy Industries,Ltd.",
    "industry": "輸送用機器",
+   "fiscalYearEnd": "3月31日"
+  },
+  "7013": {
+   "edinetCode": "E02128",
+   "secCode": "7013",
+   "name": "株式会社ＩＨＩ",
+   "nameEn": "IHI Corporation",
+   "industry": "機械",
    "fiscalYearEnd": "3月31日"
   },
   "7729": {

@@ -1,0 +1,999 @@
+{
+ "key": "6503",
+ "edinetCode": "E01739",
+ "secCode": "6503",
+ "name": "三菱電機株式会社",
+ "nameEn": "Mitsubishi Electric Corporation",
+ "industry": "電気機器",
+ "fiscalYearEnd": "3月31日",
+ "links": [
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭"
+  },
+  {
+   "code": "272210",
+   "name": "한화시스템"
+  },
+  {
+   "code": "079550",
+   "name": "LIG넥스원"
+  },
+  {
+   "code": "010120",
+   "name": "LS ELECTRIC"
+  }
+ ],
+ "filingsUpdated": "2026-12-16",
+ "filings": [
+  {
+   "docID": "S100ZM54",
+   "docTypeCode": "220",
+   "docDescription": "自己株券買付状況報告書（法２４条の６第１項に基づくもの）",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-12-08 12:48",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "자기주식 매입 현황",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZM54.pdf"
+  },
+  {
+   "docID": "S100ZCTF",
+   "docTypeCode": "220",
+   "docDescription": "自己株券買付状況報告書（法２４条の６第１項に基づくもの）",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-11-10 13:00",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "자기주식 매입 현황",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZCTF.pdf"
+  },
+  {
+   "docID": "S100ZCC9",
+   "docTypeCode": "135",
+   "docDescription": "確認書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-11-10 12:55",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "0",
+   "csvFlag": "0",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "확인서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZCC9.pdf"
+  },
+  {
+   "docID": "S100ZCC7",
+   "docTypeCode": "160",
+   "docDescription": "半期報告書－第156期(2026/04/01－2027/03/31)",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": "2026-04-01",
+   "periodEnd": "2027-03-31",
+   "submitDateTime": "2026-11-10 12:53",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "반기보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZCC7.pdf"
+  },
+  {
+   "docID": "S100Z8ZU",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書（特例対象株券等）",
+   "filerName": "ブラックロック・ジャパン株式会社",
+   "edinetCode": "E09096",
+   "secCode": null,
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-10-21 16:08",
+   "issuerEdinetCode": "E01739",
+   "parentDocID": "S1009X3G",
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "about",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z8ZU.pdf"
+  },
+  {
+   "docID": "S100Z7OJ",
+   "docTypeCode": "090",
+   "docDescription": "訂正発行登録書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-10-19 10:01",
+   "issuerEdinetCode": null,
+   "parentDocID": "S100W75L",
+   "xbrlFlag": "0",
+   "csvFlag": "0",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "090",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z7OJ.pdf"
+  },
+  {
+   "docID": "S100Z7OF",
+   "docTypeCode": "180",
+   "docDescription": "臨時報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-10-19 09:56",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "임시보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z7OF.pdf"
+  },
+  {
+   "docID": "S100YXWR",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書（短期大量譲渡）",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-08-25 12:49",
+   "issuerEdinetCode": "E01859",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YXWR.pdf"
+  },
+  {
+   "docID": "S100YPOF",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-07-10 15:04",
+   "issuerEdinetCode": "E02569",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YPOF.pdf"
+  },
+  {
+   "docID": "S100YLJ9",
+   "docTypeCode": "090",
+   "docDescription": "訂正発行登録書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-06-26 16:07",
+   "issuerEdinetCode": null,
+   "parentDocID": "S100W75L",
+   "xbrlFlag": "0",
+   "csvFlag": "0",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "090",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YLJ9.pdf"
+  },
+  {
+   "docID": "S100YLJ6",
+   "docTypeCode": "180",
+   "docDescription": "臨時報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-06-26 16:04",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "임시보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YLJ6.pdf"
+  },
+  {
+   "docID": "S100YDL8",
+   "docTypeCode": "235",
+   "docDescription": "内部統制報告書－第155期(2025/04/01－2026/03/31)",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-06-19 16:48",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "내부통제보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDL8.pdf"
+  },
+  {
+   "docID": "S100YDKT",
+   "docTypeCode": "135",
+   "docDescription": "確認書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-06-19 16:48",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "0",
+   "csvFlag": "0",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "확인서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YDKT.pdf"
+  },
+  {
+   "docID": "S100YD3V",
+   "docTypeCode": "120",
+   "docDescription": "有価証券報告書－第155期(2025/04/01－2026/03/31)",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": "2025-04-01",
+   "periodEnd": "2026-03-31",
+   "submitDateTime": "2026-06-19 16:47",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "유가증권보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YD3V.pdf"
+  },
+  {
+   "docID": "S100Y7TP",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-06-03 12:48",
+   "issuerEdinetCode": "E01899",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y7TP.pdf"
+  },
+  {
+   "docID": "S100Y6RK",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-05-29 12:50",
+   "issuerEdinetCode": "E02569",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y6RK.pdf"
+  },
+  {
+   "docID": "S100Y60Q",
+   "docTypeCode": "090",
+   "docDescription": "訂正発行登録書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-05-25 15:41",
+   "issuerEdinetCode": null,
+   "parentDocID": "S100W75L",
+   "xbrlFlag": "0",
+   "csvFlag": "0",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "090",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y60Q.pdf"
+  },
+  {
+   "docID": "S100Y5K9",
+   "docTypeCode": "180",
+   "docDescription": "臨時報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-05-25 15:37",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "임시보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y5K9.pdf"
+  },
+  {
+   "docID": "S100Y5YP",
+   "docTypeCode": "180",
+   "docDescription": "臨時報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-05-25 15:34",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "임시보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y5YP.pdf"
+  },
+  {
+   "docID": "S100Y54T",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-05-25 12:37",
+   "issuerEdinetCode": "E01899",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y54T.pdf"
+  },
+  {
+   "docID": "S100XRB8",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-03-23 12:48",
+   "issuerEdinetCode": "E01899",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XRB8.pdf"
+  },
+  {
+   "docID": "S100XOFO",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-03-04 12:52",
+   "issuerEdinetCode": "E01899",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XOFO.pdf"
+  },
+  {
+   "docID": "S100XHLY",
+   "docTypeCode": "090",
+   "docDescription": "訂正発行登録書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-02-03 15:56",
+   "issuerEdinetCode": null,
+   "parentDocID": "S100W75L",
+   "xbrlFlag": "0",
+   "csvFlag": "0",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "090",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XHLY.pdf"
+  },
+  {
+   "docID": "S100XHLX",
+   "docTypeCode": "180",
+   "docDescription": "臨時報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2026-02-03 15:53",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "임시보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XHLX.pdf"
+  },
+  {
+   "docID": "S100X8W8",
+   "docTypeCode": "350",
+   "docDescription": "変更報告書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2025-12-09 12:52",
+   "issuerEdinetCode": "E40432",
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "대량보유보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100X8W8.pdf"
+  },
+  {
+   "docID": "S100WZH9",
+   "docTypeCode": "135",
+   "docDescription": "確認書",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": null,
+   "periodEnd": null,
+   "submitDateTime": "2025-11-11 12:56",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "0",
+   "csvFlag": "0",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "확인서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WZH9.pdf"
+  },
+  {
+   "docID": "S100WZH2",
+   "docTypeCode": "160",
+   "docDescription": "半期報告書－第155期(2025/04/01－2026/03/31)",
+   "filerName": "三菱電機株式会社",
+   "edinetCode": "E01739",
+   "secCode": "65030",
+   "periodStart": "2025-04-01",
+   "periodEnd": "2026-03-31",
+   "submitDateTime": "2025-11-11 12:55",
+   "issuerEdinetCode": null,
+   "parentDocID": null,
+   "xbrlFlag": "1",
+   "csvFlag": "1",
+   "pdfFlag": "1",
+   "englishDocFlag": "0",
+   "role": "self",
+   "type": "반기보고서",
+   "pdf": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100WZH2.pdf"
+  }
+ ],
+ "reportsUpdated": "2026-12-16",
+ "reports": [
+  {
+   "docID": "S100ZCC7",
+   "docTypeCode": "160",
+   "type": "반기보고서",
+   "periodStart": "2026-04-01",
+   "periodEnd": "2027-03-31",
+   "submitted": "2026-11-10 12:53",
+   "financials": {
+    "revenue": {
+     "Prior1InterimDuration": {
+      "consolidated": 2732504000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 3125147000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 5894747000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "pretaxIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 253975000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 403553000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 526077000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "netIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 189397000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 297025000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 407758000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "operatingIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 224366000000,
+      "element": "OperatingProfitLossIFRS",
+      "label": "営業利益（△損失）（IFRS）",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 358112000000,
+      "element": "OperatingProfitLossIFRS",
+      "label": "営業利益（△損失）（IFRS）",
+      "rel": "当中間期",
+      "unit": "円"
+     }
+    }
+   }
+  },
+  {
+   "docID": "S100YD3V",
+   "docTypeCode": "120",
+   "type": "유가증권보고서",
+   "periodStart": "2025-04-01",
+   "periodEnd": "2026-03-31",
+   "submitted": "2026-06-19 16:47",
+   "financials": {
+    "revenue": {
+     "Prior4YearDuration": {
+      "consolidated": 4476758000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "四期前",
+      "unit": "円"
+     },
+     "Prior3YearDuration": {
+      "consolidated": 5003694000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "三期前",
+      "unit": "円"
+     },
+     "Prior2YearDuration": {
+      "consolidated": 5257914000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "前々期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 5521711000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     },
+     "CurrentYearDuration": {
+      "consolidated": 5894747000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "pretaxIncome": {
+     "Prior4YearDuration": {
+      "consolidated": 279693000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "四期前",
+      "unit": "円"
+     },
+     "Prior3YearDuration": {
+      "consolidated": 292179000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "三期前",
+      "unit": "円"
+     },
+     "Prior2YearDuration": {
+      "consolidated": 365853000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "前々期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 437265000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     },
+     "CurrentYearDuration": {
+      "consolidated": 526077000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "netIncome": {
+     "Prior4YearDuration": {
+      "consolidated": 203482000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "四期前",
+      "unit": "円"
+     },
+     "Prior3YearDuration": {
+      "consolidated": 213908000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "三期前",
+      "unit": "円"
+     },
+     "Prior2YearDuration": {
+      "consolidated": 284949000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "前々期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 324084000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     },
+     "CurrentYearDuration": {
+      "consolidated": 407758000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "employees": {
+     "Prior4YearInstant": {
+      "consolidated": 145696,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "四期前時点",
+      "unit": ""
+     },
+     "Prior3YearInstant": {
+      "consolidated": 149655,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "三期前時点",
+      "unit": ""
+     },
+     "Prior2YearInstant": {
+      "consolidated": 149134,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "前々期末",
+      "unit": ""
+     },
+     "Prior1YearInstant": {
+      "consolidated": 149914,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "前期末",
+      "unit": ""
+     },
+     "CurrentYearInstant": {
+      "consolidated": 150386,
+      "element": "NumberOfEmployees",
+      "label": "従業員数",
+      "rel": "当期末",
+      "unit": ""
+     }
+    },
+    "ordinaryIncome": {
+     "Prior4YearDuration": {
+      "nonConsolidated": 172920000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "四期前",
+      "unit": "円"
+     },
+     "Prior3YearDuration": {
+      "nonConsolidated": 163372000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "三期前",
+      "unit": "円"
+     },
+     "Prior2YearDuration": {
+      "nonConsolidated": 225149000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "前々期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "nonConsolidated": 279433000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     },
+     "CurrentYearDuration": {
+      "nonConsolidated": 461031000000,
+      "element": "OrdinaryIncomeLossSummaryOfBusinessResults",
+      "label": "経常利益又は経常損失（△）、経営指標等",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "rnd": {
+     "CurrentYearDuration": {
+      "consolidated": 235900000000,
+      "element": "ResearchAndDevelopmentExpensesResearchAndDevelopmentActivities",
+      "label": "研究開発費、研究開発活動",
+      "rel": "当期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "nonConsolidated": 139836000000,
+      "element": "ResearchAndDevelopmentExpensesSGA",
+      "label": "研究開発費、販売費及び一般管理費",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "capex": {
+     "CurrentYearDuration": {
+      "consolidated": 310746000000,
+      "element": "CapitalExpendituresOverviewOfCapitalExpendituresEtc",
+      "label": "設備投資額、設備投資等の概要",
+      "rel": "当期",
+      "unit": "円"
+     }
+    },
+    "operatingIncome": {
+     "Prior1YearDuration": {
+      "consolidated": 391850000000,
+      "element": "OperatingProfitLossIFRS",
+      "label": "営業利益（△損失）（IFRS）",
+      "rel": "前期",
+      "unit": "円"
+     },
+     "CurrentYearDuration": {
+      "consolidated": 433095000000,
+      "element": "OperatingProfitLossIFRS",
+      "label": "営業利益（△損失）（IFRS）",
+      "rel": "当期",
+      "unit": "円"
+     }
+    }
+   }
+  },
+  {
+   "docID": "S100WZH2",
+   "docTypeCode": "160",
+   "type": "반기보고서",
+   "periodStart": "2025-04-01",
+   "periodEnd": "2026-03-31",
+   "submitted": "2025-11-11 12:55",
+   "financials": {
+    "revenue": {
+     "Prior1InterimDuration": {
+      "consolidated": 2643597000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 2732504000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 5521711000000,
+      "element": "RevenueIFRSSummaryOfBusinessResults",
+      "label": "売上収益（IFRS）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "pretaxIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 176744000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 253975000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 437265000000,
+      "element": "ProfitLossBeforeTaxIFRSSummaryOfBusinessResults",
+      "label": "税引前利益又は税引前損失（△）（IFRS）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "netIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 118640000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 189397000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "当中間期",
+      "unit": "円"
+     },
+     "Prior1YearDuration": {
+      "consolidated": 324084000000,
+      "element": "ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults",
+      "label": "当期利益又は当期損失（△）：親会社の所有者に帰属（IFRS）、経営指標等",
+      "rel": "前期",
+      "unit": "円"
+     }
+    },
+    "operatingIncome": {
+     "Prior1InterimDuration": {
+      "consolidated": 176682000000,
+      "element": "OperatingProfitLossIFRS",
+      "label": "営業利益（△損失）（IFRS）",
+      "rel": "前中間期",
+      "unit": "円"
+     },
+     "InterimDuration": {
+      "consolidated": 224366000000,
+      "element": "OperatingProfitLossIFRS",
+      "label": "営業利益（△損失）（IFRS）",
+      "rel": "当中間期",
+      "unit": "円"
+     }
+    }
+   }
+  }
+ ]
+}
