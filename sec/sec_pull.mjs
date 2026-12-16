@@ -26,15 +26,18 @@ if (!UA || !/@/.test(UA)) { console.error('SEC_USER_AGENT 환경변수가 필요
 // ---------- 공통 ----------
 let last = 0, calls = 0;
 async function get(url, type = 'json') {
+  let status = 0;
   for (let attempt = 0; attempt < 4; attempt++) {
     const wait = Math.max(0, last + 130 - Date.now()); if (wait) await new Promise(r => setTimeout(r, wait)); // 초당 8건 이하
     last = Date.now(); calls++;
     const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60000) }).catch(() => ({ ok: false, status: 0 }));
     if (r.ok) return type === 'json' ? r.json() : r.text();
     if (r.status === 404) return null;
+    status = r.status;
     await new Promise(res => setTimeout(res, 2000 * (attempt + 1)));
   }
-  throw new Error(`요청 실패: ${url}`);
+  const hint = status === 403 ? ' — SEC가 거부함. SEC_USER_AGENT가 "이름 이메일" 형식인지 확인' : '';
+  throw new Error(`요청 실패(HTTP ${status}): ${url}${hint} [UA 길이 ${UA.length}, 이메일 형식 ${/\S+@\S+\.\S+/.test(UA)}]`);
 }
 const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const writeJSON = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o, null, 1) + '\n'); };
