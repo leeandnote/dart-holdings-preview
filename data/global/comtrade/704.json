@@ -7,6 +7,627 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "3002",
+   "usd": 1858900363.857,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "3002",
+   "usd": 388372672.885,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "3002",
+   "usd": 351767077.355,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "3002",
+   "usd": 289614956.346,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "3002",
+   "usd": 234921649.597,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "3002",
+   "usd": 117957857.942,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "3002",
+   "usd": 91646931.872,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "3002",
+   "usd": 62181335.768,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "3002",
+   "usd": 59275876.034,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "3002",
+   "usd": 39104004.014,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "3002",
+   "usd": 31121623.472,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "3002",
+   "usd": 28658949.086,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "3002",
+   "usd": 25684192.642,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "3002",
+   "usd": 21693356.647,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "3002",
+   "usd": 18514254,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "3002",
+   "usd": 11552469.24,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "3002",
+   "usd": 11359192.959,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 32,
+   "partnerName": "Argentina",
+   "cmd": "3002",
+   "usd": 11199593.5,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "3002",
+   "usd": 10191990.901,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "3002",
+   "usd": 8477396.543,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "3002",
+   "usd": 8066753.499,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "3002",
+   "usd": 6024607.161,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "3002",
+   "usd": 5723690,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "3002",
+   "usd": 5668100.4,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "3002",
+   "usd": 5336494.094,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "3002",
+   "usd": 5237452.829,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "3002",
+   "usd": 4498369.291,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "3002",
+   "usd": 3371802.846,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "3002",
+   "usd": 3128757.387,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "3002",
+   "usd": 3128428.793,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "3002",
+   "usd": 2059621.1,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "3002",
+   "usd": 1528453.451,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 12,
+   "partnerName": "Algeria",
+   "cmd": "3002",
+   "usd": 1244160,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "3002",
+   "usd": 817283.8,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "3002",
+   "usd": 812873.951,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "3002",
+   "usd": 804337.748,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "3002",
+   "usd": 677053.08,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "3002",
+   "usd": 627903.211,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "3002",
+   "usd": 524831.708,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "3002",
+   "usd": 478340.284,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "3002",
+   "usd": 471701,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "3002",
+   "usd": 443524.274,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "3002",
+   "usd": 240312.818,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "3002",
+   "usd": 177032.46,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "3002",
+   "usd": 166086.56,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "3002",
+   "usd": 147357.052,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "3002",
+   "usd": 135000,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "3002",
+   "usd": 127550,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "3002",
+   "usd": 127390,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "3002",
+   "usd": 122855.61,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "3002",
+   "usd": 121166.7,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "3002",
+   "usd": 117365.8,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "3002",
+   "usd": 60760,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "3002",
+   "usd": 53800,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "3002",
+   "usd": 52980.96,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "3002",
+   "usd": 51594,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "3002",
+   "usd": 39505,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "3002",
+   "usd": 39136,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 586,
+   "partnerName": "Pakistan",
+   "cmd": "3002",
+   "usd": 31440.48,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 858,
+   "partnerName": "Uruguay",
+   "cmd": "3002",
+   "usd": 28280,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "3002",
+   "usd": 19536,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "3002",
+   "usd": 11920.59,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "3002",
+   "usd": 3244.85,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "3002",
+   "usd": 3227.64,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "3002",
+   "usd": 2563.51,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "3002",
+   "usd": 2420,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "3002",
+   "usd": 1410,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "3002",
+   "usd": 796.201,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "3002",
+   "usd": 504,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 456223589.572,
    "kg": 2604744.472
@@ -433,6 +1054,2571 @@
    "cmd": "8486",
    "usd": 1008.6,
    "kg": 2.44
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8504",
+   "usd": 4181820268.602,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8504",
+   "usd": 2379907822.485,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8504",
+   "usd": 2239257902.464,
+   "kg": 45785926.627
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8504",
+   "usd": 1676123714.668,
+   "kg": 51488449.712
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8504",
+   "usd": 265915859.81,
+   "kg": 6465714.482
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8504",
+   "usd": 230028341.318,
+   "kg": 4705558.909
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8504",
+   "usd": 216241993.299,
+   "kg": 6227644.969
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8504",
+   "usd": 208272440.588,
+   "kg": 4693039.953
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8504",
+   "usd": 148672477.222,
+   "kg": 2569313.178
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8504",
+   "usd": 131393425.298,
+   "kg": 2454214.283
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8504",
+   "usd": 124231133.452,
+   "kg": 2707650.372
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8504",
+   "usd": 106632291.089,
+   "kg": 3600428.996
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8504",
+   "usd": 84771232.743,
+   "kg": 3128967.155
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8504",
+   "usd": 79434963.499,
+   "kg": 1826826.242
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8504",
+   "usd": 79282018.619,
+   "kg": 2361529.399
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8504",
+   "usd": 70583230.251,
+   "kg": 1441087.756
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8504",
+   "usd": 69405145.48,
+   "kg": 1490716.5
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8504",
+   "usd": 62637971.566,
+   "kg": 1518147.414
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8504",
+   "usd": 55163217.519,
+   "kg": 1677555.514
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8504",
+   "usd": 47846595.698,
+   "kg": 973780.994
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8504",
+   "usd": 47620063.27,
+   "kg": 957306.011
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8504",
+   "usd": 33737309.915,
+   "kg": 1055570.873
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8504",
+   "usd": 31981153.074,
+   "kg": 886895.468
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8504",
+   "usd": 30043967.061,
+   "kg": 2277887.993
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8504",
+   "usd": 28013618.473,
+   "kg": 1246797.158
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8504",
+   "usd": 25850907.401,
+   "kg": 519764.654
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8504",
+   "usd": 25366935.54,
+   "kg": 1225244.698
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8504",
+   "usd": 25126441.026,
+   "kg": 1836748.394
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8504",
+   "usd": 23414307.325,
+   "kg": 467959.174
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8504",
+   "usd": 22466874.613,
+   "kg": 666799.919
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8504",
+   "usd": 21634858.558,
+   "kg": 437109.749
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8504",
+   "usd": 21104581.91,
+   "kg": 431250.009
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8504",
+   "usd": 20079993.619,
+   "kg": 404519.934
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8504",
+   "usd": 16266031.332,
+   "kg": 290299.994
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8504",
+   "usd": 15369126.939,
+   "kg": 2324327.963
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8504",
+   "usd": 15344980.582,
+   "kg": 527513.116
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8504",
+   "usd": 13770311.711,
+   "kg": 276825.599
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8504",
+   "usd": 13441305.768,
+   "kg": 273380.864
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8504",
+   "usd": 13063392.518,
+   "kg": 262676.657
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8504",
+   "usd": 12907679.832,
+   "kg": 280994.899
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8504",
+   "usd": 12741838.76,
+   "kg": 1671604.93
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8504",
+   "usd": 12453318.519,
+   "kg": 250349.031
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8504",
+   "usd": 11431612.86,
+   "kg": 229885.639
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8504",
+   "usd": 10742196.948,
+   "kg": 190093.619
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8504",
+   "usd": 10317850.247,
+   "kg": 209784.357
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8504",
+   "usd": 10117897.857,
+   "kg": 203661.336
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8504",
+   "usd": 9747374.013,
+   "kg": 177065.045
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "8504",
+   "usd": 9422822.4,
+   "kg": 275845.188
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8504",
+   "usd": 9143926.068,
+   "kg": 193062.029
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8504",
+   "usd": 7719943.632,
+   "kg": 155580.121
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8504",
+   "usd": 7671389.584,
+   "kg": 247639.824
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8504",
+   "usd": 6658791.989,
+   "kg": 134320.267
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8504",
+   "usd": 5914092.273,
+   "kg": 848752.161
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8504",
+   "usd": 5287197.451,
+   "kg": 94320.827
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8504",
+   "usd": 5269558.715,
+   "kg": 135860.275
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8504",
+   "usd": 5020000.763,
+   "kg": 89438.756
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8504",
+   "usd": 4436271.307,
+   "kg": 90248.834
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8504",
+   "usd": 3950812.415,
+   "kg": 79709.776
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8504",
+   "usd": 3873717.382,
+   "kg": 211545.776
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8504",
+   "usd": 3199125.007,
+   "kg": 58985.111
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8504",
+   "usd": 3111425.124,
+   "kg": 171754.868
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8504",
+   "usd": 2811473.006,
+   "kg": 57722.084
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8504",
+   "usd": 2787501.096,
+   "kg": 123884.47
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8504",
+   "usd": 2760075.168,
+   "kg": 103084.748
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8504",
+   "usd": 2653475.796,
+   "kg": 69601.947
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8504",
+   "usd": 2625921.132,
+   "kg": 89001.755
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8504",
+   "usd": 2291146.196,
+   "kg": 45908.16
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8504",
+   "usd": 2085867.889,
+   "kg": 40694.332
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8504",
+   "usd": 2011924.295,
+   "kg": 49487.463
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8504",
+   "usd": 1900085.102,
+   "kg": 38214.661
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 32,
+   "partnerName": "Argentina",
+   "cmd": "8504",
+   "usd": 1845107.939,
+   "kg": 37114.645
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8504",
+   "usd": 1398252.699,
+   "kg": 35731.891
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8504",
+   "usd": 1336450.171,
+   "kg": 31090.009
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 188,
+   "partnerName": "Costa Rica",
+   "cmd": "8504",
+   "usd": 1242668.954,
+   "kg": 20832.212
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8504",
+   "usd": 1233265.846,
+   "kg": 60267.578
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8504",
+   "usd": 1140577.54,
+   "kg": 26602.933
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "8504",
+   "usd": 1125762.19,
+   "kg": 22631.194
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8504",
+   "usd": 1061434.756,
+   "kg": 184758.765
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "8504",
+   "usd": 948525.6,
+   "kg": 26777.165
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8504",
+   "usd": 935377.42,
+   "kg": 17908.153
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8504",
+   "usd": 934688.62,
+   "kg": 27207.877
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8504",
+   "usd": 918704.038,
+   "kg": 19222.771
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8504",
+   "usd": 836592.704,
+   "kg": 34808.815
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 604,
+   "partnerName": "Peru",
+   "cmd": "8504",
+   "usd": 799838.72,
+   "kg": 16079.156
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 504,
+   "partnerName": "Morocco",
+   "cmd": "8504",
+   "usd": 778371.225,
+   "kg": 15649.816
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 591,
+   "partnerName": "Panama",
+   "cmd": "8504",
+   "usd": 774438.92,
+   "kg": 15568.544
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8504",
+   "usd": 721343.28,
+   "kg": 14501.162
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8504",
+   "usd": 717926.209,
+   "kg": 50353.571
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8504",
+   "usd": 674851.997,
+   "kg": 11352.179
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 398,
+   "partnerName": "Kazakhstan",
+   "cmd": "8504",
+   "usd": 621375.48,
+   "kg": 12491.51
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8504",
+   "usd": 587952.013,
+   "kg": 13046.447
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8504",
+   "usd": 576731.689,
+   "kg": 12134.369
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 300,
+   "partnerName": "Greece",
+   "cmd": "8504",
+   "usd": 557898.74,
+   "kg": 11215.437
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 586,
+   "partnerName": "Pakistan",
+   "cmd": "8504",
+   "usd": 532544.46,
+   "kg": 18769.256
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8504",
+   "usd": 514752.751,
+   "kg": 10755.679
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8504",
+   "usd": 513623.046,
+   "kg": 10325.363
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8504",
+   "usd": 508931.31,
+   "kg": 12776.743
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8504",
+   "usd": 437344.713,
+   "kg": 8745.388
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8504",
+   "usd": 426309.023,
+   "kg": 7757.083
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "8504",
+   "usd": 383107.96,
+   "kg": 7701.618
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8504",
+   "usd": 368872.488,
+   "kg": 33875.064
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "8504",
+   "usd": 359818.58,
+   "kg": 14363.278
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 682,
+   "partnerName": "Saudi Arabia",
+   "cmd": "8504",
+   "usd": 306027.25,
+   "kg": 37138.057
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8504",
+   "usd": 295350.11,
+   "kg": 5937.423
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8504",
+   "usd": 253008.047,
+   "kg": 5008.844
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 233,
+   "partnerName": "Estonia",
+   "cmd": "8504",
+   "usd": 224661.427,
+   "kg": 5315.996
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8504",
+   "usd": 220153.05,
+   "kg": 3974.818
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 600,
+   "partnerName": "Paraguay",
+   "cmd": "8504",
+   "usd": 210897.14,
+   "kg": 4239.665
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 788,
+   "partnerName": "Tunisia",
+   "cmd": "8504",
+   "usd": 177924.214,
+   "kg": 3677.553
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8504",
+   "usd": 164335.875,
+   "kg": 3704.232
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8504",
+   "usd": 155331.45,
+   "kg": 3122.628
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 858,
+   "partnerName": "Uruguay",
+   "cmd": "8504",
+   "usd": 146287.46,
+   "kg": 2940.816
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 508,
+   "partnerName": "Mozambique",
+   "cmd": "8504",
+   "usd": 144013.51,
+   "kg": 8597.437
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8504",
+   "usd": 131836.52,
+   "kg": 3384.969
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 368,
+   "partnerName": "Iraq",
+   "cmd": "8504",
+   "usd": 113311.1,
+   "kg": 21513.384
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 414,
+   "partnerName": "Kuwait",
+   "cmd": "8504",
+   "usd": 111314.03,
+   "kg": 2237.746
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 442,
+   "partnerName": "Luxembourg",
+   "cmd": "8504",
+   "usd": 86078.74,
+   "kg": 1730.441
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 834,
+   "partnerName": "United Rep. of Tanzania",
+   "cmd": "8504",
+   "usd": 84554,
+   "kg": 1699.789
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 634,
+   "partnerName": "Qatar",
+   "cmd": "8504",
+   "usd": 66013,
+   "kg": 7476.416
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 188,
+   "partnerName": "Costa Rica",
+   "cmd": "8504",
+   "usd": 57519.51,
+   "kg": 1255.146
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8504",
+   "usd": 53840.784,
+   "kg": 974.814
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8504",
+   "usd": 50087.2,
+   "kg": 4395.849
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8504",
+   "usd": 37950.49,
+   "kg": 1147.166
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "8504",
+   "usd": 32647.93,
+   "kg": 577.125
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 218,
+   "partnerName": "Ecuador",
+   "cmd": "8504",
+   "usd": 19645.5,
+   "kg": 394.933
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 566,
+   "partnerName": "Nigeria",
+   "cmd": "8504",
+   "usd": 15785.15,
+   "kg": 317.329
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 504,
+   "partnerName": "Morocco",
+   "cmd": "8504",
+   "usd": 15186.504,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 214,
+   "partnerName": "Dominican Rep.",
+   "cmd": "8504",
+   "usd": 10695.45,
+   "kg": 215.011
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8504",
+   "usd": 8169.07,
+   "kg": 163.073
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "8504",
+   "usd": 8010.94,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 428,
+   "partnerName": "Latvia",
+   "cmd": "8504",
+   "usd": 6600,
+   "kg": 132.68
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 352,
+   "partnerName": "Iceland",
+   "cmd": "8504",
+   "usd": 4853.454,
+   "kg": 85.796
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 120,
+   "partnerName": "Cameroon",
+   "cmd": "8504",
+   "usd": 4664.8,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8504",
+   "usd": 4392.974,
+   "kg": 111.603
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "8504",
+   "usd": 4071.307,
+   "kg": 69.939
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 191,
+   "partnerName": "Croatia",
+   "cmd": "8504",
+   "usd": 3949.209,
+   "kg": 69.811
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 120,
+   "partnerName": "Cameroon",
+   "cmd": "8504",
+   "usd": 3793.018,
+   "kg": 76.251
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 862,
+   "partnerName": "Venezuela",
+   "cmd": "8504",
+   "usd": 3622,
+   "kg": 72.813
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 470,
+   "partnerName": "Malta",
+   "cmd": "8504",
+   "usd": 3584.9,
+   "kg": 97.67
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8504",
+   "usd": 3560.2,
+   "kg": 71.571
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 634,
+   "partnerName": "Qatar",
+   "cmd": "8504",
+   "usd": 2546.54,
+   "kg": 76.366
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 24,
+   "partnerName": "Angola",
+   "cmd": "8504",
+   "usd": 2444.673,
+   "kg": 193.678
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 178,
+   "partnerName": "Congo",
+   "cmd": "8504",
+   "usd": 2131,
+   "kg": 213.956
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 404,
+   "partnerName": "Kenya",
+   "cmd": "8504",
+   "usd": 1896.13,
+   "kg": 38.118
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 858,
+   "partnerName": "Uruguay",
+   "cmd": "8504",
+   "usd": 1840.39,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 96,
+   "partnerName": "Brunei Darussalam",
+   "cmd": "8504",
+   "usd": 776.3,
+   "kg": 13.723
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 384,
+   "partnerName": "Côte d'Ivoire",
+   "cmd": "8504",
+   "usd": 695,
+   "kg": 13.972
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 214,
+   "partnerName": "Dominican Rep.",
+   "cmd": "8504",
+   "usd": 640.55,
+   "kg": 19.209
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8504",
+   "usd": 520.797,
+   "kg": 9.206
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 414,
+   "partnerName": "Kuwait",
+   "cmd": "8504",
+   "usd": 503.265,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 233,
+   "partnerName": "Estonia",
+   "cmd": "8504",
+   "usd": 500,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8507",
+   "usd": 3971607090.848,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8507",
+   "usd": 2933365031.935,
+   "kg": 62500565.116
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8507",
+   "usd": 1653146748.73,
+   "kg": 242751220.39
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8507",
+   "usd": 429233799.279,
+   "kg": 78128322.423
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8507",
+   "usd": 351726026.228,
+   "kg": 13939591.542
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8507",
+   "usd": 246486779.693,
+   "kg": 4051216.775
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8507",
+   "usd": 235947814.711,
+   "kg": 4042947.883
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8507",
+   "usd": 210649480.871,
+   "kg": 10192592.358
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8507",
+   "usd": 143928686.476,
+   "kg": 2672801.565
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8507",
+   "usd": 104050148.935,
+   "kg": 7804849.79
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8507",
+   "usd": 78013731.745,
+   "kg": 17659502.595
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8507",
+   "usd": 70182616.548,
+   "kg": 4510945.024
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8507",
+   "usd": 68244630.334,
+   "kg": 4810566.45
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8507",
+   "usd": 63566643.972,
+   "kg": 13929721.825
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8507",
+   "usd": 57778452.25,
+   "kg": 1006852.671
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8507",
+   "usd": 38740805.43,
+   "kg": 9291109.413
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8507",
+   "usd": 38651945.975,
+   "kg": 6801701.842
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8507",
+   "usd": 36373228.07,
+   "kg": 9316682.335
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8507",
+   "usd": 34191094.412,
+   "kg": 1841143.62
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8507",
+   "usd": 32408564.889,
+   "kg": 7875244.569
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8507",
+   "usd": 28453754.334,
+   "kg": 2563731.238
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8507",
+   "usd": 28402236.062,
+   "kg": 3413582.277
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8507",
+   "usd": 23012063.906,
+   "kg": 3485503.972
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8507",
+   "usd": 21149961.534,
+   "kg": 4113178.369
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8507",
+   "usd": 20456045.296,
+   "kg": 4228387.847
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8507",
+   "usd": 20282719.684,
+   "kg": 4586414.909
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8507",
+   "usd": 20018835.458,
+   "kg": 4642523.264
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8507",
+   "usd": 19776079.607,
+   "kg": 1104346.138
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8507",
+   "usd": 19092207.604,
+   "kg": 1210813.851
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 682,
+   "partnerName": "Saudi Arabia",
+   "cmd": "8507",
+   "usd": 17853944.684,
+   "kg": 5397137.274
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8507",
+   "usd": 16627861.981,
+   "kg": 2456911.142
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 404,
+   "partnerName": "Kenya",
+   "cmd": "8507",
+   "usd": 15904293.21,
+   "kg": 709598.326
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 566,
+   "partnerName": "Nigeria",
+   "cmd": "8507",
+   "usd": 13762914.01,
+   "kg": 2075399.329
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8507",
+   "usd": 13555467.721,
+   "kg": 3847453.521
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8507",
+   "usd": 12244962.89,
+   "kg": 2147579.385
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8507",
+   "usd": 11962994.379,
+   "kg": 2481394.692
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8507",
+   "usd": 9010442.41,
+   "kg": 2304610.289
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8507",
+   "usd": 9005533.08,
+   "kg": 1877102.54
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8507",
+   "usd": 8392884.112,
+   "kg": 1890995.115
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8507",
+   "usd": 8346875.024,
+   "kg": 737489.653
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8507",
+   "usd": 7744624.831,
+   "kg": 1826643.751
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8507",
+   "usd": 7558926.864,
+   "kg": 2020952.443
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8507",
+   "usd": 6986926.447,
+   "kg": 426673.759
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8507",
+   "usd": 5169237.623,
+   "kg": 908149.797
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8507",
+   "usd": 4948580.319,
+   "kg": 175871.224
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8507",
+   "usd": 4843493.846,
+   "kg": 1524986.815
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8507",
+   "usd": 4641749.831,
+   "kg": 1215071.996
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8507",
+   "usd": 4411997.184,
+   "kg": 258444.844
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8507",
+   "usd": 4155288.66,
+   "kg": 1003061.732
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 834,
+   "partnerName": "United Rep. of Tanzania",
+   "cmd": "8507",
+   "usd": 4010988.78,
+   "kg": 968228.607
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8507",
+   "usd": 3989533.78,
+   "kg": 1206321.578
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 586,
+   "partnerName": "Pakistan",
+   "cmd": "8507",
+   "usd": 3648543.63,
+   "kg": 722135.201
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 368,
+   "partnerName": "Iraq",
+   "cmd": "8507",
+   "usd": 3557291.48,
+   "kg": 1034816.911
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8507",
+   "usd": 3024421.37,
+   "kg": 513049.749
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "8507",
+   "usd": 2180919.38,
+   "kg": 585061.329
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 591,
+   "partnerName": "Panama",
+   "cmd": "8507",
+   "usd": 1960200.105,
+   "kg": 165815.887
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8507",
+   "usd": 1932118.81,
+   "kg": 497545.541
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 32,
+   "partnerName": "Argentina",
+   "cmd": "8507",
+   "usd": 1860067.29,
+   "kg": 414270.163
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8507",
+   "usd": 1611245.71,
+   "kg": 234241.949
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "8507",
+   "usd": 1609871.21,
+   "kg": 387469.951
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8507",
+   "usd": 1601121.2,
+   "kg": 386501.044
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "8507",
+   "usd": 1519434.75,
+   "kg": 241045.244
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8507",
+   "usd": 1514125.65,
+   "kg": 151031.24
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8507",
+   "usd": 1397163.655,
+   "kg": 164284.155
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8507",
+   "usd": 1382607.139,
+   "kg": 237537.056
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 288,
+   "partnerName": "Ghana",
+   "cmd": "8507",
+   "usd": 1291109.32,
+   "kg": 111026.125
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 384,
+   "partnerName": "Côte d'Ivoire",
+   "cmd": "8507",
+   "usd": 1269449,
+   "kg": 141751.034
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8507",
+   "usd": 1237465.05,
+   "kg": 45376.206
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8507",
+   "usd": 1229887.24,
+   "kg": 114953.501
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8507",
+   "usd": 1107168.94,
+   "kg": 160541.25
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8507",
+   "usd": 1058715.82,
+   "kg": 174307.92
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 300,
+   "partnerName": "Greece",
+   "cmd": "8507",
+   "usd": 1057583.802,
+   "kg": 255134.632
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8507",
+   "usd": 1051315.6,
+   "kg": 215833.992
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8507",
+   "usd": 1027663.086,
+   "kg": 136010.682
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8507",
+   "usd": 994325.072,
+   "kg": 264409.419
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 800,
+   "partnerName": "Uganda",
+   "cmd": "8507",
+   "usd": 971952.3,
+   "kg": 234623.449
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8507",
+   "usd": 963467.842,
+   "kg": 228087.845
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 188,
+   "partnerName": "Costa Rica",
+   "cmd": "8507",
+   "usd": 899775.84,
+   "kg": 301217.406
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8507",
+   "usd": 879297.92,
+   "kg": 172399.237
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 398,
+   "partnerName": "Kazakhstan",
+   "cmd": "8507",
+   "usd": 837452.15,
+   "kg": 193977.883
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8507",
+   "usd": 712703.597,
+   "kg": 12272.06
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8507",
+   "usd": 711241.6,
+   "kg": 171689.452
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 414,
+   "partnerName": "Kuwait",
+   "cmd": "8507",
+   "usd": 660271.4,
+   "kg": 159826.643
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 191,
+   "partnerName": "Croatia",
+   "cmd": "8507",
+   "usd": 569609.74,
+   "kg": 137500.371
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8507",
+   "usd": 553861.16,
+   "kg": 133992.646
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8507",
+   "usd": 548376.28,
+   "kg": 21359.556
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8507",
+   "usd": 545304.839,
+   "kg": 8961.123
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 112,
+   "partnerName": "Belarus",
+   "cmd": "8507",
+   "usd": 537877.97,
+   "kg": 129840.512
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 120,
+   "partnerName": "Cameroon",
+   "cmd": "8507",
+   "usd": 530910,
+   "kg": 128158.486
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 860,
+   "partnerName": "Uzbekistan",
+   "cmd": "8507",
+   "usd": 481703.21,
+   "kg": 116280.262
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 686,
+   "partnerName": "Senegal",
+   "cmd": "8507",
+   "usd": 458621.8,
+   "kg": 110708.549
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "8507",
+   "usd": 445981.62,
+   "kg": 107657.285
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8507",
+   "usd": 408970.732,
+   "kg": 10205.254
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 12,
+   "partnerName": "Algeria",
+   "cmd": "8507",
+   "usd": 271401.02,
+   "kg": 65514.577
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8507",
+   "usd": 231352.12,
+   "kg": 61548.609
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8507",
+   "usd": 205464.996,
+   "kg": 51005.736
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 604,
+   "partnerName": "Peru",
+   "cmd": "8507",
+   "usd": 201295.07,
+   "kg": 43892.25
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8507",
+   "usd": 186395.478,
+   "kg": 57825.365
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 600,
+   "partnerName": "Paraguay",
+   "cmd": "8507",
+   "usd": 175988.66,
+   "kg": 42482.606
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 862,
+   "partnerName": "Venezuela",
+   "cmd": "8507",
+   "usd": 161371.757,
+   "kg": 38954.173
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8507",
+   "usd": 150080.97,
+   "kg": 36228.645
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8507",
+   "usd": 141028.014,
+   "kg": 45310.915
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8507",
+   "usd": 139226.14,
+   "kg": 33541.568
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8507",
+   "usd": 136615.31,
+   "kg": 15875.585
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8507",
+   "usd": 126263.24,
+   "kg": 5159.958
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8507",
+   "usd": 99707.418,
+   "kg": 24793.969
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8507",
+   "usd": 98722.169,
+   "kg": 24504.121
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8507",
+   "usd": 96463.86,
+   "kg": 1717.147
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 233,
+   "partnerName": "Estonia",
+   "cmd": "8507",
+   "usd": 95490.7,
+   "kg": 23050.882
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 768,
+   "partnerName": "Togo",
+   "cmd": "8507",
+   "usd": 91186.57,
+   "kg": 31719.578
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 442,
+   "partnerName": "Luxembourg",
+   "cmd": "8507",
+   "usd": 83168.265,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8507",
+   "usd": 82677.385,
+   "kg": 14061.881
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8507",
+   "usd": 81263.2,
+   "kg": 1335.417
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 214,
+   "partnerName": "Dominican Rep.",
+   "cmd": "8507",
+   "usd": 76168.45,
+   "kg": 18386.606
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8507",
+   "usd": 74062,
+   "kg": 18385.549
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 96,
+   "partnerName": "Brunei Darussalam",
+   "cmd": "8507",
+   "usd": 74022.9,
+   "kg": 25357.384
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 218,
+   "partnerName": "Ecuador",
+   "cmd": "8507",
+   "usd": 68819.26,
+   "kg": 16612.556
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8507",
+   "usd": 68178.862,
+   "kg": 1120.399
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 634,
+   "partnerName": "Qatar",
+   "cmd": "8507",
+   "usd": 56772,
+   "kg": 13704.42
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8507",
+   "usd": 50199.286,
+   "kg": 2761.128
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 504,
+   "partnerName": "Morocco",
+   "cmd": "8507",
+   "usd": 49603.1,
+   "kg": 11973.89
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8507",
+   "usd": 45150.672,
+   "kg": 5871.624
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8507",
+   "usd": 38219.097,
+   "kg": 4404.25
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8507",
+   "usd": 35600,
+   "kg": 585.023
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8507",
+   "usd": 32574.225,
+   "kg": 1509.033
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8507",
+   "usd": 19466.1,
+   "kg": 4021.495
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8507",
+   "usd": 12236.499,
+   "kg": 1926.432
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 428,
+   "partnerName": "Latvia",
+   "cmd": "8507",
+   "usd": 11372.64,
+   "kg": 195.826
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8507",
+   "usd": 8215.68,
+   "kg": 160.687
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 508,
+   "partnerName": "Mozambique",
+   "cmd": "8507",
+   "usd": 7408,
+   "kg": 1857.949
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8507",
+   "usd": 5735.28,
+   "kg": 94.249
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8507",
+   "usd": 5046.935,
+   "kg": 1333.53
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8507",
+   "usd": 4446.596,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8507",
+   "usd": 1278.442,
+   "kg": 317.367
   },
   {
    "period": "2021",
@@ -2775,6 +5961,654 @@
    "kg": null
   },
   {
+   "period": "2021",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "9306",
+   "usd": 430175.577,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "9306",
+   "usd": 377172.3,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "9306",
+   "usd": 30413.278,
+   "kg": 1159.536
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "9306",
+   "usd": 20200,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "9306",
+   "usd": 1250,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "9306",
+   "usd": 1140,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "3002",
+   "usd": 1136087985.244,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "3002",
+   "usd": 315512874.325,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "3002",
+   "usd": 235325495.412,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "3002",
+   "usd": 140418793.652,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "3002",
+   "usd": 106745285.614,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "3002",
+   "usd": 65832341.473,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "3002",
+   "usd": 33850557.938,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "3002",
+   "usd": 30981062.003,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "3002",
+   "usd": 28303766.868,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "3002",
+   "usd": 24813261.9,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "3002",
+   "usd": 22472085.365,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "3002",
+   "usd": 17931073.914,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "3002",
+   "usd": 14518738.427,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "3002",
+   "usd": 14465265.524,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "3002",
+   "usd": 13659016.861,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 32,
+   "partnerName": "Argentina",
+   "cmd": "3002",
+   "usd": 12571982.584,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "3002",
+   "usd": 11415623.604,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "3002",
+   "usd": 8996449.471,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "3002",
+   "usd": 8799947.886,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "3002",
+   "usd": 7510017.236,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "3002",
+   "usd": 7319869.379,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "3002",
+   "usd": 6407131.555,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "3002",
+   "usd": 6087043,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "3002",
+   "usd": 5949165.748,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "3002",
+   "usd": 2898646.68,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "3002",
+   "usd": 2231992.749,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "3002",
+   "usd": 2150004.2,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "3002",
+   "usd": 1952063.2,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "3002",
+   "usd": 1932465.614,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "3002",
+   "usd": 1812071.36,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "3002",
+   "usd": 1766519.943,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "3002",
+   "usd": 1629838.622,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "3002",
+   "usd": 1351334.23,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "3002",
+   "usd": 1224391.56,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "3002",
+   "usd": 844465.16,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "3002",
+   "usd": 841384.58,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "3002",
+   "usd": 759417,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "3002",
+   "usd": 710451.798,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "3002",
+   "usd": 672461.475,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "3002",
+   "usd": 314071.73,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "3002",
+   "usd": 249973.265,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "3002",
+   "usd": 244867.942,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "3002",
+   "usd": 243705.24,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "3002",
+   "usd": 233518.631,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "3002",
+   "usd": 179112.8,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "3002",
+   "usd": 163021,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "3002",
+   "usd": 111634.969,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "3002",
+   "usd": 87934.088,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "3002",
+   "usd": 85200,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "3002",
+   "usd": 79680.399,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "3002",
+   "usd": 61439.038,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "3002",
+   "usd": 51558,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 586,
+   "partnerName": "Pakistan",
+   "cmd": "3002",
+   "usd": 50484,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "3002",
+   "usd": 48877.18,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "3002",
+   "usd": 47675.583,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "3002",
+   "usd": 29188.204,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "3002",
+   "usd": 24846.4,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 191,
+   "partnerName": "Croatia",
+   "cmd": "3002",
+   "usd": 17909.071,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "3002",
+   "usd": 8796.71,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "3002",
+   "usd": 8266.269,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "3002",
+   "usd": 7721.04,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 600,
+   "partnerName": "Paraguay",
+   "cmd": "3002",
+   "usd": 1860.2,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "3002",
+   "usd": 930.1,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 858,
+   "partnerName": "Uruguay",
+   "cmd": "3002",
+   "usd": 822.02,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "3002",
+   "usd": 560.503,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "3002",
+   "usd": 504,
+   "kg": null
+  },
+  {
    "period": "2022",
    "flow": "M",
    "partner": 0,
@@ -3205,6 +7039,2571 @@
    "cmd": "8486",
    "usd": 665,
    "kg": 2.181
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8504",
+   "usd": 4019657177.433,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8504",
+   "usd": 2521220300.43,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8504",
+   "usd": 1808006891.252,
+   "kg": 39410574.485
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8504",
+   "usd": 1548197573.735,
+   "kg": 32544216.077
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8504",
+   "usd": 289064757.261,
+   "kg": 7026952.553
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8504",
+   "usd": 264175926.863,
+   "kg": 5366512.856
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8504",
+   "usd": 249239679.315,
+   "kg": 7443384.134
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8504",
+   "usd": 181459657.764,
+   "kg": 4614861.604
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8504",
+   "usd": 159501076.984,
+   "kg": 3920968.456
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8504",
+   "usd": 149746597.164,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8504",
+   "usd": 140533103.915,
+   "kg": 2234188.633
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8504",
+   "usd": 126334396.944,
+   "kg": 2244323.313
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8504",
+   "usd": 116528056.168,
+   "kg": 3089211.184
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8504",
+   "usd": 107235650.882,
+   "kg": 2584847.656
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8504",
+   "usd": 100804141.431,
+   "kg": 2123897.061
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8504",
+   "usd": 83971296.238,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8504",
+   "usd": 81791757.256,
+   "kg": 2429557.711
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8504",
+   "usd": 79218112.218,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8504",
+   "usd": 72006225.544,
+   "kg": 1604394.156
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8504",
+   "usd": 68639526.53,
+   "kg": 1454441.034
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8504",
+   "usd": 67861175.662,
+   "kg": 1177284.02
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8504",
+   "usd": 66938894.914,
+   "kg": 1751743.048
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8504",
+   "usd": 54003568.386,
+   "kg": 1138264.828
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8504",
+   "usd": 53787009.978,
+   "kg": 1601807.974
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8504",
+   "usd": 40239034.868,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8504",
+   "usd": 37993639.898,
+   "kg": 1386381.355
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8504",
+   "usd": 37301449.96,
+   "kg": 1683435.495
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8504",
+   "usd": 36185121.31,
+   "kg": 732537.271
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8504",
+   "usd": 36029192.186,
+   "kg": 1277509.497
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8504",
+   "usd": 35477752.474,
+   "kg": 732401.521
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8504",
+   "usd": 33143480.885,
+   "kg": 787784.485
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8504",
+   "usd": 32814336.24,
+   "kg": 664792.407
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8504",
+   "usd": 30160949.65,
+   "kg": 615597.247
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8504",
+   "usd": 28778399.701,
+   "kg": 602672.673
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8504",
+   "usd": 21268781.016,
+   "kg": 424164.551
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8504",
+   "usd": 18989525.135,
+   "kg": 2578462.051
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8504",
+   "usd": 18684226.373,
+   "kg": 620330.971
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8504",
+   "usd": 17909139.659,
+   "kg": 345831.815
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8504",
+   "usd": 16916665.706,
+   "kg": 352800.947
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8504",
+   "usd": 16617813.056,
+   "kg": 1883402.78
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8504",
+   "usd": 15156410.635,
+   "kg": 291901.728
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "8504",
+   "usd": 13561516.702,
+   "kg": 282055.45
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8504",
+   "usd": 11031763.712,
+   "kg": 277859.282
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8504",
+   "usd": 10352522.022,
+   "kg": 167731.54
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8504",
+   "usd": 10175418.481,
+   "kg": 205992.768
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8504",
+   "usd": 9809750.97,
+   "kg": 213439.459
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8504",
+   "usd": 8154356.206,
+   "kg": 146145.815
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8504",
+   "usd": 7988169.706,
+   "kg": 182026.476
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8504",
+   "usd": 6919144.817,
+   "kg": 140839.264
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8504",
+   "usd": 6279267.101,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8504",
+   "usd": 5780681.436,
+   "kg": 765061.75
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8504",
+   "usd": 5666019.219,
+   "kg": 138861.493
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 682,
+   "partnerName": "Saudi Arabia",
+   "cmd": "8504",
+   "usd": 5248121.107,
+   "kg": 496079.571
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8504",
+   "usd": 4918363.745,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 32,
+   "partnerName": "Argentina",
+   "cmd": "8504",
+   "usd": 4798914.66,
+   "kg": 97170.933
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8504",
+   "usd": 3873118.03,
+   "kg": 163754.076
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8504",
+   "usd": 3792783.207,
+   "kg": 71918.768
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8504",
+   "usd": 3695630.945,
+   "kg": 75186.082
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8504",
+   "usd": 3574820.036,
+   "kg": 72648.428
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8504",
+   "usd": 3401268.256,
+   "kg": 56208.269
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8504",
+   "usd": 2905610.553,
+   "kg": 79654.997
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8504",
+   "usd": 2858765.511,
+   "kg": 46594.19
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8504",
+   "usd": 2801533.62,
+   "kg": 57026.872
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8504",
+   "usd": 2784308.488,
+   "kg": 49893.432
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8504",
+   "usd": 2682418.049,
+   "kg": 45575.347
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8504",
+   "usd": 2552659.598,
+   "kg": 367311.507
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8504",
+   "usd": 2489665.154,
+   "kg": 54163.463
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8504",
+   "usd": 2486399.017,
+   "kg": 152061.913
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8504",
+   "usd": 2383258.802,
+   "kg": 40889.7
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8504",
+   "usd": 2172069.985,
+   "kg": 77295.783
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8504",
+   "usd": 2136444.588,
+   "kg": 43257.831
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 398,
+   "partnerName": "Kazakhstan",
+   "cmd": "8504",
+   "usd": 2115752.69,
+   "kg": 42831.629
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8504",
+   "usd": 2100399.324,
+   "kg": 57212.558
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8504",
+   "usd": 2075106.155,
+   "kg": 43765.42
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8504",
+   "usd": 2064812.772,
+   "kg": 161424.907
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 233,
+   "partnerName": "Estonia",
+   "cmd": "8504",
+   "usd": 1918535.096,
+   "kg": 32293.465
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8504",
+   "usd": 1902922.327,
+   "kg": 30143.523
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "8504",
+   "usd": 1740060.11,
+   "kg": 35226.05
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 504,
+   "partnerName": "Morocco",
+   "cmd": "8504",
+   "usd": 1691354.707,
+   "kg": 34240.05
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8504",
+   "usd": 1623508.185,
+   "kg": 39284.553
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 604,
+   "partnerName": "Peru",
+   "cmd": "8504",
+   "usd": 1616934.23,
+   "kg": 32733.47
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 96,
+   "partnerName": "Brunei Darussalam",
+   "cmd": "8504",
+   "usd": 1546392.5,
+   "kg": 172606.843
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 834,
+   "partnerName": "United Rep. of Tanzania",
+   "cmd": "8504",
+   "usd": 1376597.16,
+   "kg": 137704.484
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "8504",
+   "usd": 1247070,
+   "kg": 31648.708
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8504",
+   "usd": 1232544.488,
+   "kg": 21119.314
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8504",
+   "usd": 1193388.158,
+   "kg": 21141.476
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8504",
+   "usd": 993837.03,
+   "kg": 26695.425
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 591,
+   "partnerName": "Panama",
+   "cmd": "8504",
+   "usd": 992240.581,
+   "kg": 20111.101
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 404,
+   "partnerName": "Kenya",
+   "cmd": "8504",
+   "usd": 938550,
+   "kg": 107337.083
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8504",
+   "usd": 901074.27,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8504",
+   "usd": 888813.591,
+   "kg": 17717.116
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8504",
+   "usd": 826593.062,
+   "kg": 15986.481
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 188,
+   "partnerName": "Costa Rica",
+   "cmd": "8504",
+   "usd": 803091.2,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8504",
+   "usd": 786968.472,
+   "kg": 33374.714
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8504",
+   "usd": 715651.255,
+   "kg": 11718.988
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 586,
+   "partnerName": "Pakistan",
+   "cmd": "8504",
+   "usd": 703667.54,
+   "kg": 14245.156
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 508,
+   "partnerName": "Mozambique",
+   "cmd": "8504",
+   "usd": 617914.83,
+   "kg": 57754.495
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8504",
+   "usd": 547373.375,
+   "kg": 12029.585
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8504",
+   "usd": 522595.227,
+   "kg": 8613.431
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "8504",
+   "usd": 513263.99,
+   "kg": 10390.597
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8504",
+   "usd": 423975.76,
+   "kg": 8583.032
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8504",
+   "usd": 419636.286,
+   "kg": 9815.175
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 686,
+   "partnerName": "Senegal",
+   "cmd": "8504",
+   "usd": 362366.99,
+   "kg": 41442.028
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8504",
+   "usd": 310068.833,
+   "kg": 43099.225
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8504",
+   "usd": 275572.421,
+   "kg": 5963.865
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8504",
+   "usd": 267612.237,
+   "kg": 6347.332
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "8504",
+   "usd": 256475.82,
+   "kg": 5192.137
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 600,
+   "partnerName": "Paraguay",
+   "cmd": "8504",
+   "usd": 249241.43,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8504",
+   "usd": 231564.406,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 31,
+   "partnerName": "Azerbaijan",
+   "cmd": "8504",
+   "usd": 210648.56,
+   "kg": 4264.402
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8504",
+   "usd": 179791.868,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 858,
+   "partnerName": "Uruguay",
+   "cmd": "8504",
+   "usd": 144786,
+   "kg": 2931.07
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 788,
+   "partnerName": "Tunisia",
+   "cmd": "8504",
+   "usd": 139826.369,
+   "kg": 2426.707
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8504",
+   "usd": 123514.746,
+   "kg": 2655.204
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 414,
+   "partnerName": "Kuwait",
+   "cmd": "8504",
+   "usd": 108716,
+   "kg": 2254.999
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "8504",
+   "usd": 106001.128,
+   "kg": 1778.838
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 188,
+   "partnerName": "Costa Rica",
+   "cmd": "8504",
+   "usd": 97542.91,
+   "kg": 1974.674
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8504",
+   "usd": 91606.396,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 191,
+   "partnerName": "Croatia",
+   "cmd": "8504",
+   "usd": 74287.51,
+   "kg": 2367.123
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "8504",
+   "usd": 66206.727,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8504",
+   "usd": 63326.7,
+   "kg": 1317.373
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 218,
+   "partnerName": "Ecuador",
+   "cmd": "8504",
+   "usd": 63279.6,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8504",
+   "usd": 57902.925,
+   "kg": 1228.172
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8504",
+   "usd": 54615.364,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 634,
+   "partnerName": "Qatar",
+   "cmd": "8504",
+   "usd": 48718.88,
+   "kg": 995.272
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8504",
+   "usd": 42088.743,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8504",
+   "usd": 34944.156,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 566,
+   "partnerName": "Nigeria",
+   "cmd": "8504",
+   "usd": 33880.74,
+   "kg": 685.887
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8504",
+   "usd": 30170.25,
+   "kg": 487.722
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 214,
+   "partnerName": "Dominican Rep.",
+   "cmd": "8504",
+   "usd": 28093.52,
+   "kg": 568.73
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 442,
+   "partnerName": "Luxembourg",
+   "cmd": "8504",
+   "usd": 19584,
+   "kg": 396.462
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 442,
+   "partnerName": "Luxembourg",
+   "cmd": "8504",
+   "usd": 14238.822,
+   "kg": 230.18
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8504",
+   "usd": 11912.956,
+   "kg": 204.032
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8504",
+   "usd": 11667.552,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 384,
+   "partnerName": "Côte d'Ivoire",
+   "cmd": "8504",
+   "usd": 6973,
+   "kg": 141.163
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 24,
+   "partnerName": "Angola",
+   "cmd": "8504",
+   "usd": 4506.95,
+   "kg": 146.142
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 300,
+   "partnerName": "Greece",
+   "cmd": "8504",
+   "usd": 4032.033,
+   "kg": 322.513
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 800,
+   "partnerName": "Uganda",
+   "cmd": "8504",
+   "usd": 3931.06,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 504,
+   "partnerName": "Morocco",
+   "cmd": "8504",
+   "usd": 3292.1,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 860,
+   "partnerName": "Uzbekistan",
+   "cmd": "8504",
+   "usd": 3152.83,
+   "kg": 63.826
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 428,
+   "partnerName": "Latvia",
+   "cmd": "8504",
+   "usd": 2784.656,
+   "kg": 45.016
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 112,
+   "partnerName": "Belarus",
+   "cmd": "8504",
+   "usd": 2365.74,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8504",
+   "usd": 2190.6,
+   "kg": 44.347
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 414,
+   "partnerName": "Kuwait",
+   "cmd": "8504",
+   "usd": 2181.055,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 214,
+   "partnerName": "Dominican Rep.",
+   "cmd": "8504",
+   "usd": 1725,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 352,
+   "partnerName": "Iceland",
+   "cmd": "8504",
+   "usd": 1323.49,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 288,
+   "partnerName": "Ghana",
+   "cmd": "8504",
+   "usd": 1294.04,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 300,
+   "partnerName": "Greece",
+   "cmd": "8504",
+   "usd": 547.5,
+   "kg": 11.084
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 604,
+   "partnerName": "Peru",
+   "cmd": "8504",
+   "usd": 540,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8507",
+   "usd": 4074638103.218,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8507",
+   "usd": 2878178608.127,
+   "kg": 62056868.768
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8507",
+   "usd": 2158005746.55,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8507",
+   "usd": 701719798.619,
+   "kg": 107257141.377
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8507",
+   "usd": 483912111.104,
+   "kg": 17075615.048
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8507",
+   "usd": 303768092.826,
+   "kg": 5110490.124
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8507",
+   "usd": 225528523.213,
+   "kg": 4118715.134
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8507",
+   "usd": 143898671.668,
+   "kg": 7985725.456
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8507",
+   "usd": 105154623.98,
+   "kg": 2151752.968
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8507",
+   "usd": 93666058.672,
+   "kg": 2008663.249
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8507",
+   "usd": 91334619.544,
+   "kg": 21493409.545
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8507",
+   "usd": 87416602.773,
+   "kg": 18425122.26
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8507",
+   "usd": 85518658.585,
+   "kg": 6680353.048
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8507",
+   "usd": 80193511.594,
+   "kg": 3522638.025
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8507",
+   "usd": 77441311.306,
+   "kg": 9063196.244
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8507",
+   "usd": 71223704.237,
+   "kg": 5258144.474
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8507",
+   "usd": 54758614.179,
+   "kg": 8024204.541
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8507",
+   "usd": 53510233.987,
+   "kg": 13024368.967
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8507",
+   "usd": 52199788.812,
+   "kg": 8513206.469
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8507",
+   "usd": 45108611.931,
+   "kg": 3251182.322
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8507",
+   "usd": 36151668.001,
+   "kg": 8643060.578
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8507",
+   "usd": 35292238.19,
+   "kg": 1280936.744
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8507",
+   "usd": 26263098.426,
+   "kg": 4691412.213
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8507",
+   "usd": 25321745.367,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8507",
+   "usd": 24699237.04,
+   "kg": 5511761.599
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8507",
+   "usd": 24635873.02,
+   "kg": 4529936.002
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8507",
+   "usd": 23071972.655,
+   "kg": 1709749.012
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8507",
+   "usd": 22658057.334,
+   "kg": 4774384.895
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8507",
+   "usd": 22399438.291,
+   "kg": 3250241.258
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8507",
+   "usd": 21843018.455,
+   "kg": 3050022.921
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 566,
+   "partnerName": "Nigeria",
+   "cmd": "8507",
+   "usd": 21322388.2,
+   "kg": 1912323.268
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8507",
+   "usd": 19270179.4,
+   "kg": 407180.754
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8507",
+   "usd": 18899034.72,
+   "kg": 1503682.028
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8507",
+   "usd": 18673982.39,
+   "kg": 2534106.763
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 404,
+   "partnerName": "Kenya",
+   "cmd": "8507",
+   "usd": 18515726.28,
+   "kg": 731213.686
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 682,
+   "partnerName": "Saudi Arabia",
+   "cmd": "8507",
+   "usd": 17140625.245,
+   "kg": 4812540.323
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8507",
+   "usd": 16615098.308,
+   "kg": 4322569.258
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8507",
+   "usd": 15146374.883,
+   "kg": 579644.482
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8507",
+   "usd": 13647911.63,
+   "kg": 4000166.161
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8507",
+   "usd": 12446510.821,
+   "kg": 3063828.043
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8507",
+   "usd": 12260093.157,
+   "kg": 483605.133
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8507",
+   "usd": 9915453.3,
+   "kg": 781595.594
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8507",
+   "usd": 9316402.005,
+   "kg": 323146.129
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8507",
+   "usd": 9270927.128,
+   "kg": 2020742.19
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8507",
+   "usd": 9022735.052,
+   "kg": 679274.092
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8507",
+   "usd": 8528524.458,
+   "kg": 1998244.197
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8507",
+   "usd": 7699691.24,
+   "kg": 2097709.835
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8507",
+   "usd": 7636589.42,
+   "kg": 154348.064
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8507",
+   "usd": 6920928.97,
+   "kg": 1757772.759
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8507",
+   "usd": 6581245.97,
+   "kg": 1947127.79
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8507",
+   "usd": 5404321.453,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 586,
+   "partnerName": "Pakistan",
+   "cmd": "8507",
+   "usd": 4903403.031,
+   "kg": 959835.788
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8507",
+   "usd": 4828347.55,
+   "kg": 1221639.932
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 368,
+   "partnerName": "Iraq",
+   "cmd": "8507",
+   "usd": 4337886.17,
+   "kg": 1248500.693
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "8507",
+   "usd": 4045348.37,
+   "kg": 1061801.224
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8507",
+   "usd": 3955980.659,
+   "kg": 615475.021
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 834,
+   "partnerName": "United Rep. of Tanzania",
+   "cmd": "8507",
+   "usd": 3865418.22,
+   "kg": 921341.163
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8507",
+   "usd": 3775726.78,
+   "kg": 905826.395
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 191,
+   "partnerName": "Croatia",
+   "cmd": "8507",
+   "usd": 3585447.417,
+   "kg": 378330.823
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 591,
+   "partnerName": "Panama",
+   "cmd": "8507",
+   "usd": 3413443.741,
+   "kg": 315496.649
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8507",
+   "usd": 2483184.386,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 288,
+   "partnerName": "Ghana",
+   "cmd": "8507",
+   "usd": 2280007.2,
+   "kg": 70352.206
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 32,
+   "partnerName": "Argentina",
+   "cmd": "8507",
+   "usd": 1720075.75,
+   "kg": 392749.753
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8507",
+   "usd": 1543953.013,
+   "kg": 71898.755
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8507",
+   "usd": 1444101.98,
+   "kg": 374842.848
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8507",
+   "usd": 1320905.371,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 24,
+   "partnerName": "Angola",
+   "cmd": "8507",
+   "usd": 1304073.6,
+   "kg": 39382.749
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8507",
+   "usd": 1274779.019,
+   "kg": 122768.531
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 188,
+   "partnerName": "Costa Rica",
+   "cmd": "8507",
+   "usd": 1247448.94,
+   "kg": 360601.725
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 112,
+   "partnerName": "Belarus",
+   "cmd": "8507",
+   "usd": 1237889,
+   "kg": 295220.342
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8507",
+   "usd": 1180884.999,
+   "kg": 21537.683
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 300,
+   "partnerName": "Greece",
+   "cmd": "8507",
+   "usd": 1165096.55,
+   "kg": 277860.295
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8507",
+   "usd": 1139954.449,
+   "kg": 30701.073
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "8507",
+   "usd": 1093988.62,
+   "kg": 260901.983
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8507",
+   "usd": 1002913.737,
+   "kg": 259553.414
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8507",
+   "usd": 942924.474,
+   "kg": 250903.531
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8507",
+   "usd": 846963.328,
+   "kg": 188862.413
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8507",
+   "usd": 839566.45,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "8507",
+   "usd": 823961.63,
+   "kg": 93814.212
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8507",
+   "usd": 792738.127,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8507",
+   "usd": 792216.554,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8507",
+   "usd": 778552.621,
+   "kg": 183872.917
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8507",
+   "usd": 682958.889,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8507",
+   "usd": 581939.88,
+   "kg": 9786.692
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 12,
+   "partnerName": "Algeria",
+   "cmd": "8507",
+   "usd": 551381.81,
+   "kg": 131497.353
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8507",
+   "usd": 528502.687,
+   "kg": 123252.577
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 414,
+   "partnerName": "Kuwait",
+   "cmd": "8507",
+   "usd": 387801.26,
+   "kg": 92485.53
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8507",
+   "usd": 359780.14,
+   "kg": 85802.86
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 686,
+   "partnerName": "Senegal",
+   "cmd": "8507",
+   "usd": 330663.2,
+   "kg": 78858.85
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8507",
+   "usd": 320322.38,
+   "kg": 76392.7
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8507",
+   "usd": 264006.56,
+   "kg": 62322.42
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8507",
+   "usd": 261420,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "8507",
+   "usd": 258809.17,
+   "kg": 61722.603
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 214,
+   "partnerName": "Dominican Rep.",
+   "cmd": "8507",
+   "usd": 238325.9,
+   "kg": 56837.611
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8507",
+   "usd": 233647.09,
+   "kg": 38311.304
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8507",
+   "usd": 216743.592,
+   "kg": 45014.791
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 604,
+   "partnerName": "Peru",
+   "cmd": "8507",
+   "usd": 203724.15,
+   "kg": 46619.945
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 398,
+   "partnerName": "Kazakhstan",
+   "cmd": "8507",
+   "usd": 194046.89,
+   "kg": 45479.702
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 442,
+   "partnerName": "Luxembourg",
+   "cmd": "8507",
+   "usd": 187820.407,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8507",
+   "usd": 181042.594,
+   "kg": 3659.169
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 600,
+   "partnerName": "Paraguay",
+   "cmd": "8507",
+   "usd": 167598.06,
+   "kg": 39969.946
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 233,
+   "partnerName": "Estonia",
+   "cmd": "8507",
+   "usd": 137999.86,
+   "kg": 32911.162
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 634,
+   "partnerName": "Qatar",
+   "cmd": "8507",
+   "usd": 134405,
+   "kg": 32053.835
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8507",
+   "usd": 128203.558,
+   "kg": 29937.805
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8507",
+   "usd": 119395.63,
+   "kg": 2007.919
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 768,
+   "partnerName": "Togo",
+   "cmd": "8507",
+   "usd": 103518.24,
+   "kg": 35003.321
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8507",
+   "usd": 93233.77,
+   "kg": 1567.946
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8507",
+   "usd": 88718.237,
+   "kg": 16245.91
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 800,
+   "partnerName": "Uganda",
+   "cmd": "8507",
+   "usd": 82993.84,
+   "kg": 19792.946
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8507",
+   "usd": 81045.85,
+   "kg": 3193.027
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8507",
+   "usd": 60999.244,
+   "kg": 13091.086
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 504,
+   "partnerName": "Morocco",
+   "cmd": "8507",
+   "usd": 56970.52,
+   "kg": 13586.724
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8507",
+   "usd": 42121.061,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 858,
+   "partnerName": "Uruguay",
+   "cmd": "8507",
+   "usd": 32179.6,
+   "kg": 7674.414
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8507",
+   "usd": 30465.431,
+   "kg": 2432.747
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8507",
+   "usd": 28559.998,
+   "kg": 6811.186
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8507",
+   "usd": 24962.5,
+   "kg": 504.533
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8507",
+   "usd": 24231.97,
+   "kg": 407.518
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8507",
+   "usd": 20156.309,
+   "kg": 334.972
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8507",
+   "usd": 18745.273,
+   "kg": 4910.254
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 218,
+   "partnerName": "Ecuador",
+   "cmd": "8507",
+   "usd": 17202.9,
+   "kg": 4102.667
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8507",
+   "usd": 16696.563,
+   "kg": 511.3
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8507",
+   "usd": 16426.992,
+   "kg": 3835.994
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 428,
+   "partnerName": "Latvia",
+   "cmd": "8507",
+   "usd": 10034.76,
+   "kg": 202.819
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8507",
+   "usd": 8941.072,
+   "kg": 1820.104
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8507",
+   "usd": 8008.673,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8507",
+   "usd": 7174.802,
+   "kg": 120.661
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 508,
+   "partnerName": "Mozambique",
+   "cmd": "8507",
+   "usd": 6224,
+   "kg": 1484.343
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 191,
+   "partnerName": "Croatia",
+   "cmd": "8507",
+   "usd": 5334.699,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 428,
+   "partnerName": "Latvia",
+   "cmd": "8507",
+   "usd": 4637.368,
+   "kg": 77.988
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8507",
+   "usd": 3112.24,
+   "kg": 726.763
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 96,
+   "partnerName": "Brunei Darussalam",
+   "cmd": "8507",
+   "usd": 2545.644,
+   "kg": 890.313
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8507",
+   "usd": 2443.438,
+   "kg": 570.586
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 120,
+   "partnerName": "Cameroon",
+   "cmd": "8507",
+   "usd": 2314.815,
+   "kg": 46.786
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 682,
+   "partnerName": "Saudi Arabia",
+   "cmd": "8507",
+   "usd": 1702.86,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8507",
+   "usd": 1190.69,
+   "kg": null
   },
   {
    "period": "2022",
@@ -5655,6 +12054,663 @@
    "kg": 1.758
   },
   {
+   "period": "2022",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "9306",
+   "usd": 136860.234,
+   "kg": 5118.775
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "9306",
+   "usd": 110144.478,
+   "kg": 4119.566
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "9306",
+   "usd": 23376,
+   "kg": 874.297
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "9306",
+   "usd": 3339.755,
+   "kg": 124.912
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "3002",
+   "usd": 898237934.853,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "3002",
+   "usd": 320368334.848,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "3002",
+   "usd": 130559470.151,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "3002",
+   "usd": 101960700.165,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "3002",
+   "usd": 54497853.976,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "3002",
+   "usd": 50199748.203,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "3002",
+   "usd": 29365803.734,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "3002",
+   "usd": 24704835,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "3002",
+   "usd": 23518907.188,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "3002",
+   "usd": 23266974.738,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "3002",
+   "usd": 18080682.648,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "3002",
+   "usd": 15322055.02,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "3002",
+   "usd": 14204755.305,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 32,
+   "partnerName": "Argentina",
+   "cmd": "3002",
+   "usd": 13745333.025,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "3002",
+   "usd": 13570124.252,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "3002",
+   "usd": 11295396.241,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "3002",
+   "usd": 10403684.703,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "3002",
+   "usd": 10224357.763,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "3002",
+   "usd": 7693361.041,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "3002",
+   "usd": 6305123.63,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "3002",
+   "usd": 6118908.332,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "3002",
+   "usd": 3929835.22,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "3002",
+   "usd": 3008547.457,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "3002",
+   "usd": 2758610.185,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "3002",
+   "usd": 2679369.98,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "3002",
+   "usd": 2632641.24,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "3002",
+   "usd": 2046225.772,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "3002",
+   "usd": 1842492.575,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "3002",
+   "usd": 1245862.025,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "3002",
+   "usd": 1178915.99,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "3002",
+   "usd": 1176122.4,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "3002",
+   "usd": 1167591.982,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "3002",
+   "usd": 1063642.33,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "3002",
+   "usd": 1061199.274,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "3002",
+   "usd": 918097.02,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "3002",
+   "usd": 874729.257,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "3002",
+   "usd": 809744.5,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "3002",
+   "usd": 798741.945,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "3002",
+   "usd": 734695.4,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "3002",
+   "usd": 707566.606,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "3002",
+   "usd": 659006.7,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "3002",
+   "usd": 453454.62,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "3002",
+   "usd": 309120.95,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "3002",
+   "usd": 238845.32,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "3002",
+   "usd": 178384.37,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "3002",
+   "usd": 134512.677,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "3002",
+   "usd": 127460.75,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "3002",
+   "usd": 126676.08,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "3002",
+   "usd": 107023.558,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "3002",
+   "usd": 83527.6,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "3002",
+   "usd": 69209,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "3002",
+   "usd": 64815,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "3002",
+   "usd": 63109.14,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "3002",
+   "usd": 56544,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "3002",
+   "usd": 55886.601,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "3002",
+   "usd": 54883.12,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "3002",
+   "usd": 48952,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "3002",
+   "usd": 42916.5,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 191,
+   "partnerName": "Croatia",
+   "cmd": "3002",
+   "usd": 35618.005,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "3002",
+   "usd": 26495.83,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "3002",
+   "usd": 19724.55,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "3002",
+   "usd": 15691.5,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "3002",
+   "usd": 14137.2,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "3002",
+   "usd": 9068.34,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 300,
+   "partnerName": "Greece",
+   "cmd": "3002",
+   "usd": 3778.768,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 600,
+   "partnerName": "Paraguay",
+   "cmd": "3002",
+   "usd": 2020.353,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "3002",
+   "usd": 1550,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "3002",
+   "usd": 1188,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "3002",
+   "usd": 662.604,
+   "kg": null
+  },
+  {
    "period": "2023",
    "flow": "M",
    "partner": 0,
@@ -6112,6 +13168,2544 @@
    "cmd": "8486",
    "usd": 525,
    "kg": 3.118
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8504",
+   "usd": 3462766273.129,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8504",
+   "usd": 2516329522.987,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8504",
+   "usd": 1734012118.997,
+   "kg": 37077626.526
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8504",
+   "usd": 1302371765.208,
+   "kg": 24017733.252
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8504",
+   "usd": 322546485.027,
+   "kg": 6740193.811
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8504",
+   "usd": 235218542.931,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8504",
+   "usd": 185371065.937,
+   "kg": 4046584.085
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8504",
+   "usd": 183616787.699,
+   "kg": 3915407.413
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8504",
+   "usd": 172058210.093,
+   "kg": 3075011.331
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8504",
+   "usd": 165049776.973,
+   "kg": 2626215.378
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8504",
+   "usd": 135571215.806,
+   "kg": 2277427.446
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8504",
+   "usd": 119994408.521,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8504",
+   "usd": 113232045.1,
+   "kg": 2271779.241
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8504",
+   "usd": 105086158.757,
+   "kg": 2598396.605
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8504",
+   "usd": 101671249.146,
+   "kg": 2106588.676
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8504",
+   "usd": 97442471.364,
+   "kg": 3283751.566
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8504",
+   "usd": 86845943.819,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8504",
+   "usd": 81258919.42,
+   "kg": 1581067.281
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8504",
+   "usd": 66721659.3,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8504",
+   "usd": 39769385.113,
+   "kg": 1027294.291
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8504",
+   "usd": 39447519.168,
+   "kg": 1011663.506
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8504",
+   "usd": 38247765.263,
+   "kg": 823648.525
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8504",
+   "usd": 37629870.646,
+   "kg": 1115462.281
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8504",
+   "usd": 34454007.37,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8504",
+   "usd": 34384684.688,
+   "kg": 1305541.156
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8504",
+   "usd": 31947558.095,
+   "kg": 567806.652
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8504",
+   "usd": 28826042.381,
+   "kg": 512353.639
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8504",
+   "usd": 28363727.988,
+   "kg": 505078.83
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8504",
+   "usd": 25219052.23,
+   "kg": 462104.632
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8504",
+   "usd": 25198181.352,
+   "kg": 461616.711
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8504",
+   "usd": 23278832.31,
+   "kg": 415873.743
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8504",
+   "usd": 23014045.98,
+   "kg": 1930316.782
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8504",
+   "usd": 20025483.738,
+   "kg": 1020106.572
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8504",
+   "usd": 20020180.389,
+   "kg": 395278.602
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8504",
+   "usd": 19294290.183,
+   "kg": 361184.946
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8504",
+   "usd": 18830608.078,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8504",
+   "usd": 18553174.696,
+   "kg": 334240.035
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8504",
+   "usd": 18213925.505,
+   "kg": 2029373.101
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "8504",
+   "usd": 17043485.638,
+   "kg": 321719.073
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8504",
+   "usd": 16921356.614,
+   "kg": 312357.889
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8504",
+   "usd": 14722309.828,
+   "kg": 1640027.467
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8504",
+   "usd": 13857547.525,
+   "kg": 247247.175
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8504",
+   "usd": 12051157.396,
+   "kg": 214233.301
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8504",
+   "usd": 9306332.691,
+   "kg": 777297.142
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8504",
+   "usd": 8962040.351,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8504",
+   "usd": 7919464.535,
+   "kg": 169268.456
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8504",
+   "usd": 7719798.504,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 682,
+   "partnerName": "Saudi Arabia",
+   "cmd": "8504",
+   "usd": 7216230.99,
+   "kg": 588636.32
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8504",
+   "usd": 7211995.922,
+   "kg": 187445.491
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8504",
+   "usd": 7191707.946,
+   "kg": 109965.353
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8504",
+   "usd": 7091692.407,
+   "kg": 111943.414
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8504",
+   "usd": 6788990.003,
+   "kg": 124440.791
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8504",
+   "usd": 6071782.336,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8504",
+   "usd": 5684684.113,
+   "kg": 116023.207
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8504",
+   "usd": 4985665.39,
+   "kg": 531288.775
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 32,
+   "partnerName": "Argentina",
+   "cmd": "8504",
+   "usd": 4679026.46,
+   "kg": 83354.937
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 634,
+   "partnerName": "Qatar",
+   "cmd": "8504",
+   "usd": 4406618.845,
+   "kg": 461307.185
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8504",
+   "usd": 4060756.634,
+   "kg": 65091.352
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8504",
+   "usd": 3865019.384,
+   "kg": 377556.544
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8504",
+   "usd": 3764756.953,
+   "kg": 106681.404
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8504",
+   "usd": 3715994.576,
+   "kg": 66450.738
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 604,
+   "partnerName": "Peru",
+   "cmd": "8504",
+   "usd": 3304727.42,
+   "kg": 58735.2
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8504",
+   "usd": 2940800.798,
+   "kg": 49616.662
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8504",
+   "usd": 2609874.279,
+   "kg": 69207.125
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8504",
+   "usd": 2518603.069,
+   "kg": 38204.219
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "8504",
+   "usd": 2480274.83,
+   "kg": 44082.134
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8504",
+   "usd": 2456604.183,
+   "kg": 292000.879
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8504",
+   "usd": 2448119.592,
+   "kg": 56717.306
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 398,
+   "partnerName": "Kazakhstan",
+   "cmd": "8504",
+   "usd": 2304451.35,
+   "kg": 40957.209
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8504",
+   "usd": 2234346.71,
+   "kg": 46498.595
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8504",
+   "usd": 2199044.26,
+   "kg": 39136.501
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8504",
+   "usd": 2165563.04,
+   "kg": 74267.512
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8504",
+   "usd": 2063231.266,
+   "kg": 44532.028
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8504",
+   "usd": 2014858.899,
+   "kg": 32444.823
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8504",
+   "usd": 1910402.279,
+   "kg": 51433.111
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8504",
+   "usd": 1687466.556,
+   "kg": 30026.236
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 591,
+   "partnerName": "Panama",
+   "cmd": "8504",
+   "usd": 1685281.69,
+   "kg": 29952.654
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8504",
+   "usd": 1582434.869,
+   "kg": 27812.272
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 300,
+   "partnerName": "Greece",
+   "cmd": "8504",
+   "usd": 1573008.794,
+   "kg": 105704.081
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8504",
+   "usd": 1464784.85,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8504",
+   "usd": 1342506.455,
+   "kg": 35380.086
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8504",
+   "usd": 1310262.423,
+   "kg": 23331.946
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8504",
+   "usd": 1275637.649,
+   "kg": 24009.264
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8504",
+   "usd": 1055735.412,
+   "kg": 16874.746
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 233,
+   "partnerName": "Estonia",
+   "cmd": "8504",
+   "usd": 981559.605,
+   "kg": 20381.68
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8504",
+   "usd": 974021.138,
+   "kg": 24353.678
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8504",
+   "usd": 906029.074,
+   "kg": 16365.099
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8504",
+   "usd": 905915.858,
+   "kg": 14232.628
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8504",
+   "usd": 885079.261,
+   "kg": 16039.86
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 31,
+   "partnerName": "Azerbaijan",
+   "cmd": "8504",
+   "usd": 865711.2,
+   "kg": 15386.358
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8504",
+   "usd": 759486.39,
+   "kg": 14014.236
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 504,
+   "partnerName": "Morocco",
+   "cmd": "8504",
+   "usd": 729544,
+   "kg": 12966.247
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8504",
+   "usd": 616182.344,
+   "kg": 10489.866
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8504",
+   "usd": 518433.22,
+   "kg": 9780.458
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 508,
+   "partnerName": "Mozambique",
+   "cmd": "8504",
+   "usd": 512333.9,
+   "kg": 39598.466
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "8504",
+   "usd": 462818.4,
+   "kg": 11370.053
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 188,
+   "partnerName": "Costa Rica",
+   "cmd": "8504",
+   "usd": 396788,
+   "kg": 7052.147
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 600,
+   "partnerName": "Paraguay",
+   "cmd": "8504",
+   "usd": 396637.6,
+   "kg": 7049.474
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8504",
+   "usd": 356945.716,
+   "kg": 5928.933
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 188,
+   "partnerName": "Costa Rica",
+   "cmd": "8504",
+   "usd": 356617.36,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8504",
+   "usd": 350082.666,
+   "kg": 5521.786
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8504",
+   "usd": 279532.101,
+   "kg": 5600.205
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8504",
+   "usd": 239964.42,
+   "kg": 3664.362
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 834,
+   "partnerName": "United Rep. of Tanzania",
+   "cmd": "8504",
+   "usd": 226559.95,
+   "kg": 9692.762
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 858,
+   "partnerName": "Uruguay",
+   "cmd": "8504",
+   "usd": 210297,
+   "kg": 3737.626
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 218,
+   "partnerName": "Ecuador",
+   "cmd": "8504",
+   "usd": 201787.24,
+   "kg": 3586.382
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8504",
+   "usd": 201161.982,
+   "kg": 3681.688
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 404,
+   "partnerName": "Kenya",
+   "cmd": "8504",
+   "usd": 193711.6,
+   "kg": 23726.07
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 788,
+   "partnerName": "Tunisia",
+   "cmd": "8504",
+   "usd": 160851.297,
+   "kg": 3391.147
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 788,
+   "partnerName": "Tunisia",
+   "cmd": "8504",
+   "usd": 144058.94,
+   "kg": 4018.317
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8504",
+   "usd": 138973.34,
+   "kg": 2469.985
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 586,
+   "partnerName": "Pakistan",
+   "cmd": "8504",
+   "usd": 137207.09,
+   "kg": 2489.218
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8504",
+   "usd": 123605.453,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8504",
+   "usd": 115333.17,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8504",
+   "usd": 104437.464,
+   "kg": 1710.579
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8504",
+   "usd": 98973.798,
+   "kg": 1866.344
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 414,
+   "partnerName": "Kuwait",
+   "cmd": "8504",
+   "usd": 95073.04,
+   "kg": 1689.741
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "8504",
+   "usd": 89116.94,
+   "kg": 1556.88
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8504",
+   "usd": 86227,
+   "kg": 1350.407
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "8504",
+   "usd": 81789.64,
+   "kg": 1476.693
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8504",
+   "usd": 75035.35,
+   "kg": 1364.589
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 24,
+   "partnerName": "Angola",
+   "cmd": "8504",
+   "usd": 67891.82,
+   "kg": 7990.833
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8504",
+   "usd": 63986.14,
+   "kg": 1187.689
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8504",
+   "usd": 42539.863,
+   "kg": 646.005
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8504",
+   "usd": 40065.331,
+   "kg": 616.27
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 214,
+   "partnerName": "Dominican Rep.",
+   "cmd": "8504",
+   "usd": 39370.1,
+   "kg": 699.728
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 860,
+   "partnerName": "Uzbekistan",
+   "cmd": "8504",
+   "usd": 32439,
+   "kg": 576.541
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 191,
+   "partnerName": "Croatia",
+   "cmd": "8504",
+   "usd": 27692.8,
+   "kg": 516.136
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 834,
+   "partnerName": "United Rep. of Tanzania",
+   "cmd": "8504",
+   "usd": 25762.5,
+   "kg": 389.282
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 368,
+   "partnerName": "Iraq",
+   "cmd": "8504",
+   "usd": 21331.62,
+   "kg": 379.129
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8504",
+   "usd": 14244.188,
+   "kg": 265.975
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8504",
+   "usd": 13022,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "8504",
+   "usd": 11481.369,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 112,
+   "partnerName": "Belarus",
+   "cmd": "8504",
+   "usd": 8433.049,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 96,
+   "partnerName": "Brunei Darussalam",
+   "cmd": "8504",
+   "usd": 7980,
+   "kg": 151.006
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 12,
+   "partnerName": "Algeria",
+   "cmd": "8504",
+   "usd": 7050,
+   "kg": 125.3
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 768,
+   "partnerName": "Togo",
+   "cmd": "8504",
+   "usd": 7020.15,
+   "kg": 159.765
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8504",
+   "usd": 6382.826,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 428,
+   "partnerName": "Latvia",
+   "cmd": "8504",
+   "usd": 5239.14,
+   "kg": 79.166
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 566,
+   "partnerName": "Nigeria",
+   "cmd": "8504",
+   "usd": 5200.92,
+   "kg": 92.436
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 442,
+   "partnerName": "Luxembourg",
+   "cmd": "8504",
+   "usd": 3000,
+   "kg": 53.319
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 470,
+   "partnerName": "Malta",
+   "cmd": "8504",
+   "usd": 2416.25,
+   "kg": 36.511
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 504,
+   "partnerName": "Morocco",
+   "cmd": "8504",
+   "usd": 2278.575,
+   "kg": 42.159
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 414,
+   "partnerName": "Kuwait",
+   "cmd": "8504",
+   "usd": 2147.74,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 384,
+   "partnerName": "Côte d'Ivoire",
+   "cmd": "8504",
+   "usd": 2040,
+   "kg": 36.257
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 428,
+   "partnerName": "Latvia",
+   "cmd": "8504",
+   "usd": 1951.08,
+   "kg": 34.677
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "8504",
+   "usd": 1448.7,
+   "kg": 21.89
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 300,
+   "partnerName": "Greece",
+   "cmd": "8504",
+   "usd": 1211.423,
+   "kg": 24.039
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 862,
+   "partnerName": "Venezuela",
+   "cmd": "8504",
+   "usd": 692,
+   "kg": 12.299
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8507",
+   "usd": 3481526860.404,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8507",
+   "usd": 2670613632.182,
+   "kg": 57562808.619
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8507",
+   "usd": 2253050281.995,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8507",
+   "usd": 691272083.094,
+   "kg": 83112425.242
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8507",
+   "usd": 357760350.911,
+   "kg": 6287358.143
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8507",
+   "usd": 268774938.775,
+   "kg": 12852976.863
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8507",
+   "usd": 132364858.033,
+   "kg": 6749521.439
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8507",
+   "usd": 131322079.557,
+   "kg": 12259980.698
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8507",
+   "usd": 106355328.59,
+   "kg": 5372148.059
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 372,
+   "partnerName": "Ireland",
+   "cmd": "8507",
+   "usd": 94240325.2,
+   "kg": 1776352.109
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8507",
+   "usd": 91038967.114,
+   "kg": 5906455.494
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8507",
+   "usd": 80209415.588,
+   "kg": 14276381.447
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8507",
+   "usd": 75503568.621,
+   "kg": 13233172.389
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8507",
+   "usd": 70035088.266,
+   "kg": 4316429.543
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8507",
+   "usd": 62810620.164,
+   "kg": 2499859.951
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8507",
+   "usd": 61076144.726,
+   "kg": 1513193.006
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 152,
+   "partnerName": "Chile",
+   "cmd": "8507",
+   "usd": 56690147.94,
+   "kg": 1468349.845
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8507",
+   "usd": 53018098.434,
+   "kg": 3220668.936
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8507",
+   "usd": 48709559.544,
+   "kg": 10767632.94
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8507",
+   "usd": 47506173.983,
+   "kg": 5068127.721
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8507",
+   "usd": 47217299.728,
+   "kg": 10104460.197
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8507",
+   "usd": 41271445.436,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8507",
+   "usd": 40521556.12,
+   "kg": 9256452.643
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8507",
+   "usd": 35291674.722,
+   "kg": 925720.091
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8507",
+   "usd": 31824339.95,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8507",
+   "usd": 31560135.12,
+   "kg": 3394084.602
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8507",
+   "usd": 28058812.396,
+   "kg": 4277577.902
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8507",
+   "usd": 24265979.44,
+   "kg": 504622.16
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8507",
+   "usd": 22388984.79,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8507",
+   "usd": 20598160.164,
+   "kg": 1301319.744
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 682,
+   "partnerName": "Saudi Arabia",
+   "cmd": "8507",
+   "usd": 18306517.75,
+   "kg": 4994851.045
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8507",
+   "usd": 17352647.078,
+   "kg": 793963.79
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8507",
+   "usd": 17140732.475,
+   "kg": 2911598.194
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8507",
+   "usd": 16988166.358,
+   "kg": 3082296.711
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8507",
+   "usd": 16788259.074,
+   "kg": 1857170.28
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8507",
+   "usd": 14609986.349,
+   "kg": 1201334.459
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8507",
+   "usd": 14232646.273,
+   "kg": 3273418.265
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8507",
+   "usd": 13677077.161,
+   "kg": 2841149.836
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 710,
+   "partnerName": "South Africa",
+   "cmd": "8507",
+   "usd": 11664712.79,
+   "kg": 2213638.684
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8507",
+   "usd": 11313539.703,
+   "kg": 2887618.283
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8507",
+   "usd": 11220561.822,
+   "kg": 3258904.47
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 566,
+   "partnerName": "Nigeria",
+   "cmd": "8507",
+   "usd": 10484602.61,
+   "kg": 2993429.835
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8507",
+   "usd": 10076016.156,
+   "kg": 2261010.667
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8507",
+   "usd": 8847511.716,
+   "kg": 1927300.202
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8507",
+   "usd": 8230799.636,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 348,
+   "partnerName": "Hungary",
+   "cmd": "8507",
+   "usd": 8074747.317,
+   "kg": 141904.233
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8507",
+   "usd": 7564033.84,
+   "kg": 528708.233
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8507",
+   "usd": 7501125.218,
+   "kg": 1506780.727
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8507",
+   "usd": 6482061.425,
+   "kg": 161237.323
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 586,
+   "partnerName": "Pakistan",
+   "cmd": "8507",
+   "usd": 5802764.527,
+   "kg": 1256034.712
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8507",
+   "usd": 5728512.287,
+   "kg": 298177.287
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 834,
+   "partnerName": "United Rep. of Tanzania",
+   "cmd": "8507",
+   "usd": 5572345.391,
+   "kg": 1064089.667
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 616,
+   "partnerName": "Poland",
+   "cmd": "8507",
+   "usd": 5568515.046,
+   "kg": 357355.263
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8507",
+   "usd": 4472944.878,
+   "kg": 871028.972
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8507",
+   "usd": 4110461.87,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8507",
+   "usd": 4062316.05,
+   "kg": 959084.678
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 368,
+   "partnerName": "Iraq",
+   "cmd": "8507",
+   "usd": 3867936.71,
+   "kg": 974498.071
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 32,
+   "partnerName": "Argentina",
+   "cmd": "8507",
+   "usd": 3857272.755,
+   "kg": 848068.858
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 404,
+   "partnerName": "Kenya",
+   "cmd": "8507",
+   "usd": 3613819.06,
+   "kg": 674693.273
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 591,
+   "partnerName": "Panama",
+   "cmd": "8507",
+   "usd": 3280236.7,
+   "kg": 234531.004
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 818,
+   "partnerName": "Egypt",
+   "cmd": "8507",
+   "usd": 2170376.888,
+   "kg": 437158.831
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 170,
+   "partnerName": "Colombia",
+   "cmd": "8507",
+   "usd": 2114516.311,
+   "kg": 541351.017
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8507",
+   "usd": 1991434.49,
+   "kg": 271763.743
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 188,
+   "partnerName": "Costa Rica",
+   "cmd": "8507",
+   "usd": 1775401.54,
+   "kg": 469354.396
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 554,
+   "partnerName": "New Zealand",
+   "cmd": "8507",
+   "usd": 1739723.957,
+   "kg": 189752.081
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8507",
+   "usd": 1450446.171,
+   "kg": 232627.39
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8507",
+   "usd": 1400709.036,
+   "kg": 213254.833
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8507",
+   "usd": 1280242.316,
+   "kg": 290981.863
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 300,
+   "partnerName": "Greece",
+   "cmd": "8507",
+   "usd": 1148174.392,
+   "kg": 270899.929
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 398,
+   "partnerName": "Kazakhstan",
+   "cmd": "8507",
+   "usd": 1039583.71,
+   "kg": 219453.25
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8507",
+   "usd": 1013166.066,
+   "kg": 142194.653
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 686,
+   "partnerName": "Senegal",
+   "cmd": "8507",
+   "usd": 959170.97,
+   "kg": 146873.213
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 288,
+   "partnerName": "Ghana",
+   "cmd": "8507",
+   "usd": 878528.47,
+   "kg": 47529.927
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 634,
+   "partnerName": "Qatar",
+   "cmd": "8507",
+   "usd": 864075.14,
+   "kg": 208712.883
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8507",
+   "usd": 851700.43,
+   "kg": 187707.488
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 414,
+   "partnerName": "Kuwait",
+   "cmd": "8507",
+   "usd": 792392.988,
+   "kg": 188630.484
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 191,
+   "partnerName": "Croatia",
+   "cmd": "8507",
+   "usd": 607375.315,
+   "kg": 134876.729
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 508,
+   "partnerName": "Mozambique",
+   "cmd": "8507",
+   "usd": 600898.5,
+   "kg": 14933.362
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 218,
+   "partnerName": "Ecuador",
+   "cmd": "8507",
+   "usd": 544587.73,
+   "kg": 120372.741
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 246,
+   "partnerName": "Finland",
+   "cmd": "8507",
+   "usd": 534854.961,
+   "kg": 9334.613
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 12,
+   "partnerName": "Algeria",
+   "cmd": "8507",
+   "usd": 505656.7,
+   "kg": 111767.636
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8507",
+   "usd": 489861.557,
+   "kg": 88888.825
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 50,
+   "partnerName": "Bangladesh",
+   "cmd": "8507",
+   "usd": 442222.92,
+   "kg": 97746.574
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 705,
+   "partnerName": "Slovenia",
+   "cmd": "8507",
+   "usd": 433181.455,
+   "kg": 97051.407
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8507",
+   "usd": 419520.28,
+   "kg": 92728.505
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 643,
+   "partnerName": "Russian Federation",
+   "cmd": "8507",
+   "usd": 388194.604,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 440,
+   "partnerName": "Lithuania",
+   "cmd": "8507",
+   "usd": 377614.7,
+   "kg": 83465.921
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8507",
+   "usd": 368236.762,
+   "kg": 36820.392
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 804,
+   "partnerName": "Ukraine",
+   "cmd": "8507",
+   "usd": 362408.76,
+   "kg": 80104.882
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 112,
+   "partnerName": "Belarus",
+   "cmd": "8507",
+   "usd": 352603.18,
+   "kg": 77937.509
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8507",
+   "usd": 315526.736,
+   "kg": 70229.269
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8507",
+   "usd": 312528.772,
+   "kg": 78371.411
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 600,
+   "partnerName": "Paraguay",
+   "cmd": "8507",
+   "usd": 302511.18,
+   "kg": 66865.443
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8507",
+   "usd": 244197.02,
+   "kg": 4261.874
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 504,
+   "partnerName": "Morocco",
+   "cmd": "8507",
+   "usd": 237333.734,
+   "kg": 59547.858
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 768,
+   "partnerName": "Togo",
+   "cmd": "8507",
+   "usd": 208210.49,
+   "kg": 47841.681
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 214,
+   "partnerName": "Dominican Rep.",
+   "cmd": "8507",
+   "usd": 185357.81,
+   "kg": 46523.808
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8507",
+   "usd": 163078.069,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 800,
+   "partnerName": "Uganda",
+   "cmd": "8507",
+   "usd": 158947.3,
+   "kg": 35132.856
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 100,
+   "partnerName": "Bulgaria",
+   "cmd": "8507",
+   "usd": 140047.794,
+   "kg": 38368.409
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 233,
+   "partnerName": "Estonia",
+   "cmd": "8507",
+   "usd": 137332.2,
+   "kg": 30355.17
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 144,
+   "partnerName": "Sri Lanka",
+   "cmd": "8507",
+   "usd": 135754.48,
+   "kg": 30006.44
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8507",
+   "usd": 134463.02,
+   "kg": 29720.982
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 528,
+   "partnerName": "Netherlands",
+   "cmd": "8507",
+   "usd": 121310.139,
+   "kg": 9632.116
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8507",
+   "usd": 117645.307,
+   "kg": 11174.435
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 579,
+   "partnerName": "Norway",
+   "cmd": "8507",
+   "usd": 88776.54,
+   "kg": 19622.689
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 40,
+   "partnerName": "Austria",
+   "cmd": "8507",
+   "usd": 87756.87,
+   "kg": 26362.851
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8507",
+   "usd": 83608.888,
+   "kg": 20158.133
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 724,
+   "partnerName": "Spain",
+   "cmd": "8507",
+   "usd": 79859.382,
+   "kg": 4870.067
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 96,
+   "partnerName": "Brunei Darussalam",
+   "cmd": "8507",
+   "usd": 77801.684,
+   "kg": 23788.776
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8507",
+   "usd": 74740.066,
+   "kg": 22633.787
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8507",
+   "usd": 70193,
+   "kg": 15697.249
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 120,
+   "partnerName": "Cameroon",
+   "cmd": "8507",
+   "usd": 67952.16,
+   "kg": 15019.78
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "8507",
+   "usd": 65702.776,
+   "kg": 9453.981
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8507",
+   "usd": 55258.72,
+   "kg": 9780.201
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 604,
+   "partnerName": "Peru",
+   "cmd": "8507",
+   "usd": 42910.12,
+   "kg": 7832.681
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8507",
+   "usd": 32916.38,
+   "kg": 574.477
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 703,
+   "partnerName": "Slovakia",
+   "cmd": "8507",
+   "usd": 32619.281,
+   "kg": 600.492
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 208,
+   "partnerName": "Denmark",
+   "cmd": "8507",
+   "usd": 24450.413,
+   "kg": 4964.979
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 442,
+   "partnerName": "Luxembourg",
+   "cmd": "8507",
+   "usd": 19980.593,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 757,
+   "partnerName": "Switzerland",
+   "cmd": "8507",
+   "usd": 18281.33,
+   "kg": 336.543
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 642,
+   "partnerName": "Romania",
+   "cmd": "8507",
+   "usd": 17028.849,
+   "kg": 340.999
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 858,
+   "partnerName": "Uruguay",
+   "cmd": "8507",
+   "usd": 11851.2,
+   "kg": 2619.525
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 428,
+   "partnerName": "Latvia",
+   "cmd": "8507",
+   "usd": 5629,
+   "kg": 103.625
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 792,
+   "partnerName": "Türkiye",
+   "cmd": "8507",
+   "usd": 2959.974,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8507",
+   "usd": 2436.044,
+   "kg": 42.515
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 428,
+   "partnerName": "Latvia",
+   "cmd": "8507",
+   "usd": 2404.421,
+   "kg": 41.963
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 36,
+   "partnerName": "Australia",
+   "cmd": "8507",
+   "usd": 2209.444,
+   "kg": 494.098
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8507",
+   "usd": 2110.35,
+   "kg": 36.831
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 376,
+   "partnerName": "Israel",
+   "cmd": "8507",
+   "usd": 1599,
+   "kg": 27.907
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8507",
+   "usd": 1326.35,
+   "kg": 401.933
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 24,
+   "partnerName": "Angola",
+   "cmd": "8507",
+   "usd": 520,
+   "kg": 9.573
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 620,
+   "partnerName": "Portugal",
+   "cmd": "8507",
+   "usd": 516.6,
+   "kg": 114.186
   },
   {
    "period": "2023",
@@ -8677,14 +18271,109 @@
    "cmd": "9031",
    "usd": 525,
    "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "9306",
+   "usd": 2587827.795,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 203,
+   "partnerName": "Czechia",
+   "cmd": "9306",
+   "usd": 1609985.334,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "9306",
+   "usd": 348376.345,
+   "kg": 10482.438
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "9306",
+   "usd": 338346.769,
+   "kg": 10180.654
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "9306",
+   "usd": 275253,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "9306",
+   "usd": 275253,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "9306",
+   "usd": 158700,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "9306",
+   "usd": 109283.348,
+   "kg": 3288.271
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "9306",
+   "usd": 13200,
+   "kg": null
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "9306",
+   "usd": 9936,
+   "kg": 298.968
   }
  ],
  "monthly": [],
  "cmd": {
+  "3002": "바이오의약품",
   "8486": "반도체·디스플레이 제조장비",
+  "8504": "변압기·전력변환기",
+  "8507": "축전지(2차전지)",
   "8542": "집적회로",
+  "8710": "전차·장갑차",
   "8901": "화물선·탱커·LNG선",
-  "9031": "측정·검사기기"
+  "9031": "측정·검사기기",
+  "9306": "탄약·미사일"
  },
  "updated": "2026-12-16",
  "unit": "USD",
