@@ -116,7 +116,7 @@ async function codes() {
 const KEEP_FIELDS = ['docID', 'docTypeCode', 'docDescription', 'filerName', 'edinetCode', 'secCode', 'periodStart', 'periodEnd',
   'submitDateTime', 'issuerEdinetCode', 'parentDocID', 'xbrlFlag', 'csvFlag', 'pdfFlag', 'englishDocFlag'];
 const DOC_TYPE = { '120': '유가증권보고서', '130': '유가증권보고서 정정', '160': '반기보고서', '170': '반기보고서 정정', '180': '임시보고서',
-  '190': '임시보고서 정정', '220': '자기주식 매입 현황', '350': '대량보유보고서', '360': '대량보유 변경보고서', '030': '유가증권신고서', '235': '내부통제보고서' };
+  '190': '임시보고서 정정', '220': '자기주식 매입 현황', '350': '대량보유보고서', '360': '대량보유 변경보고서', '030': '유가증권신고서', '235': '내부통제보고서', '135': '확인서' };
 async function scan() {
   if (!KEY) throw new Error('EDINET_API_KEY 환경변수가 필요합니다');
   const map = await codes(), byEdinet = {};
@@ -183,7 +183,7 @@ const clean = s => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').rep
 function signals(text, perKind = 10) {
   const out = {};
   for (const raw of text.replace(/\n/g, '').split(/(?<=。)/)) {
-    const s = raw.trim(); if (s.length < 25 || s.length > 400) continue;
+    const s = raw.trim(); if (s.length < 25 || s.length > 400 || /【|文中の将来|将来に関する事項/.test(s)) continue;
     for (const [k, re] of Object.entries(SIGNALS)) if (re.test(s) && (out[k] ||= []).length < perKind) { out[k].push(s); break; }
   }
   return out;
