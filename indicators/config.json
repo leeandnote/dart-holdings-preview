@@ -32,7 +32,25 @@
     "PET.RWTC.M": "WTI 유가(월)",
     "ELEC.GEN.NUC-US-99.M": "미국 원자력 발전량"
   },
-  "ecos": [],
+  "ecos": [
+    { "id": "kr_base_rate", "label": "한국은행 기준금리", "stat": "722Y001", "items": ["0101000"] },
+    { "id": "kr_ktb3y", "label": "국고채 3년 금리", "stat": "721Y001", "items": ["5020000"] },
+    { "id": "kr_ktb10y", "label": "국고채 10년 금리", "stat": "721Y001", "items": ["5050000"] },
+    { "id": "kr_usdkrw", "label": "원/달러 환율(월평균)", "stat": "731Y004", "items": ["0000001", "0000100"] },
+    { "id": "kr_cnykrw", "label": "원/위안 환율(월평균)", "stat": "731Y004", "items": ["0000053", "0000100"] },
+    { "id": "kr_jpykrw", "label": "원/100엔 환율(월평균)", "stat": "731Y004", "items": ["0000002", "0000100"] },
+    { "id": "kr_eurkrw", "label": "원/유로 환율(월평균)", "stat": "731Y004", "items": ["0000003", "0000100"] },
+    { "id": "kr_current_account", "label": "경상수지", "stat": "301Y013", "items": ["000000"] },
+    { "id": "kr_goods_exports_bop", "label": "상품수출(국제수지)", "stat": "301Y013", "items": ["110000"] },
+    { "id": "kr_xpi_total", "label": "수출물가지수: 총지수", "stat": "402Y014", "items": ["*AA", "W"] },
+    { "id": "kr_xpi_semis", "label": "수출물가지수: 반도체", "stat": "402Y014", "items": ["3091AA", "W"] },
+    { "id": "kr_xpi_semi_equip", "label": "수출물가지수: 반도체·디스플레이 제조용 기계", "stat": "402Y014", "items": ["31124AA", "W"] },
+    { "id": "kr_xpi_transformer", "label": "수출물가지수: 변압기", "stat": "402Y014", "items": ["310121AA", "W"] },
+    { "id": "kr_xpi_battery", "label": "수출물가지수: 전지", "stat": "402Y014", "items": ["31013AA", "W"] },
+    { "id": "kr_xpi_pharma", "label": "수출물가지수: 의약품", "stat": "402Y014", "items": ["3054AA", "W"] },
+    { "id": "kr_xpi_cosmetics", "label": "수출물가지수: 화장품", "stat": "402Y014", "items": ["305622AA", "W"] },
+    { "id": "kr_mpi_total", "label": "수입물가지수: 총지수", "stat": "401Y015", "items": ["*AA", "W"] }
+  ],
   "kosisSearch": ["반도체 생산지수", "광업제조업동향 생산지수", "선박 수주", "설비투자지수", "반도체 출하"],
   "kosis": [
     { "id": "kr_ip_semis", "label": "한국 광공업생산·수출출하지수(계절조정): 전체·반도체", "orgId": "101", "tblId": "DT_1F02011", "prdSe": "M",
