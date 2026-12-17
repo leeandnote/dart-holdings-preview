@@ -148,13 +148,15 @@ async function krProbe() {
   if (!GOKR) throw new Error('DATA_GO_KR_KEY 필요');
   const d = daysAgo(7).replace(/-/g, ''), t = today().replace(/-/g, '');
   const P = 'https://apis.data.go.kr/1230000/ao/CntrctInfoService/', q = `serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&inqryDiv=1`;
+  const y = daysAgo(1).replace(/-/g, ''), m = daysAgo(30).replace(/-/g, '');
+  const M = 'https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService08/', mq = `serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`;
   const urls = [
-    `${P}getCntrctInfoListThng?${q}&inqryBgnDt=${d}0000&inqryEndDt=${t}2359`,
-    `${P}getCntrctInfoListCnstwk?${q}&inqryBgnDt=${d}0000&inqryEndDt=${t}2359`,
-    `${P}getCntrctInfoListThngPPSSrch?${q}&inqryBgnDt=${d}0000&inqryEndDt=${t}2359&corpNm=${encodeURIComponent('한화')}`,
-    `${P}getCntrctInfoListThngPPSSrch?${q}&inqryBgnDate=${d}&inqryEndDate=${t}&cntrctNm=${encodeURIComponent('변압기')}`,
-    `https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService07/getDrugPrdtPrmsnInq07?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`,
-    `https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService07/getDrugPrdtPrmsnDtlInq06?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`,
+    `${P}getCntrctInfoListThng?${q}&inqryBgnDt=${y}0000&inqryEndDt=${y}2359`,
+    `${P}getCntrctInfoListThng?${q}&inqryBgnDate=${y}&inqryEndDate=${y}`,
+    `${P}getCntrctInfoListThng?${q}&inqryBgnDt=${m}0000&inqryEndDt=${t}2359`,
+    `${P}getCntrctInfoListThngPPSSrch?${q}&inqryBgnDate=${y}&inqryEndDate=${t}&cntrctNm=${encodeURIComponent('변압기')}`,
+    `${P}getCntrctInfoListThngPPSSrch?${q}&inqryBgnDt=${m}0000&inqryEndDt=${t}2359&corpNm=${encodeURIComponent('효성')}`,
+    ...['getDrugPrdtPrmsnInq08', 'getDrugPrdtPrmsnInq07', 'getDrugPrdtPrmsnDtlInq07', 'getDrugPrdtPrmsnDtlInq08'].map(o => `${M}${o}?${mq}`),
   ];
   for (const u of urls) { const r = await gokr(u); console.log('probe', r.status, u.split('?')[0].split('/').slice(-2).join('/'), hideKey(r.body.replace(/\s+/g, ' ').slice(0, 700))); }
 }
