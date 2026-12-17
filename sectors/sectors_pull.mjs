@@ -135,7 +135,30 @@ async function openfda() {
 }
 function num(k, d) { return flag(k) !== undefined ? Number(flag(k)) : d; }
 
-const run = { usaspending, ted, ctgov, openfda };
+// ---------- 공공데이터포털(나라장터·식약처) ----------
+const GOKR = process.env.DATA_GO_KR_KEY || '';
+const hideKey = s => (GOKR ? String(s).split(GOKR).join('***').split(encodeURIComponent(GOKR)).join('***') : String(s));
+async function gokr(url) {
+  const wait = Math.max(0, last + 300 - Date.now()); if (wait) await new Promise(r => setTimeout(r, wait));
+  last = Date.now(); calls++;
+  const r = await fetch(url.replace('{KEY}', encodeURIComponent(GOKR)), { signal: AbortSignal.timeout(60000) }).catch(e => ({ ok: false, status: 0, text: async () => e.message }));
+  return { status: r.status, body: await r.text() };
+}
+async function krProbe() {
+  if (!GOKR) throw new Error('DATA_GO_KR_KEY 필요');
+  const d = daysAgo(7).replace(/-/g, ''), t = today().replace(/-/g, '');
+  const urls = [
+    `https://apis.data.go.kr/1230000/ao/CntrctInfoService/getCntrctInfoListThng?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&inqryDiv=1&inqryBgnDate=${d}&inqryEndDate=${t}`,
+    `https://apis.data.go.kr/1230000/ao/CntrctInfoService/getCntrctInfoListThngPPSSrch?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&inqryDiv=1&inqryBgnDate=${d}&inqryEndDate=${t}&corpNm=${encodeURIComponent('한화')}`,
+    `https://apis.data.go.kr/1230000/CntrctInfoService/getCntrctInfoListThng?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&inqryDiv=1&inqryBgnDate=${d}&inqryEndDate=${t}`,
+    `https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService07/getDrugPrdtPrmsnInq07?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`,
+    `https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService06/getDrugPrdtPrmsnInq06?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`,
+    `https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService05/getDrugPrdtPrmsnInq05?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`,
+  ];
+  for (const u of urls) { const r = await gokr(u); console.log('probe', r.status, u.split('?')[0].split('/').slice(-2).join('/'), hideKey(r.body.replace(/\s+/g, ' ').slice(0, 700))); }
+}
+
+const run = { usaspending, ted, ctgov, openfda, 'kr-probe': krProbe };
 if (!modules.length) { console.error('모듈을 지정하세요:', Object.keys(run).join(' ')); process.exit(1); }
 for (const m of modules) {
   try { if (!run[m]) throw new Error(`알 수 없는 모듈 ${m}`); await run[m](); state.lastRun[m] = today(); }

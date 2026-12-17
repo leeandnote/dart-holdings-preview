@@ -35,6 +35,7 @@ jobs:
           node-version: 22
       - name: Pull
         env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           MODULES: ${{ inputs.modules || 'usaspending ted ctgov openfda' }}
           EXTRA: ${{ inputs.extra }}
         run: node sectors/sectors_pull.mjs $MODULES $EXTRA
