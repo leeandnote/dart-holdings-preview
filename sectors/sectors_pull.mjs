@@ -177,7 +177,8 @@ async function pps() {
   const to = today(), docs = {};
   for (const sector of Object.keys(c.keywords)) docs[sector] = readJSON(path.join(OUT, 'pps', `${sector}.json`), { sector, keywords: c.keywords[sector], contracts: [] });
   const maps = Object.fromEntries(Object.entries(docs).map(([s, d]) => [s, new Map(d.contracts.map(x => [x.id, x]))]));
-  let win = st.window || 6, start = calls, added = 0, sample = null;
+  let win = st.window || 6, start = calls, added = 0;
+  const seenKeys = {}, excl = Object.fromEntries(Object.entries(c.exclude || {}).map(([s, re]) => [s, new RegExp(re)]));
   async function one(op, kw, b, e, page) {
     const u = `https://apis.data.go.kr/1230000/ao/CntrctInfoService/getCntrctInfoList${op}PPSSrch?serviceKey={KEY}&pageNo=${page}&numOfRows=100&type=json&inqryDiv=1&inqryBgnDate=${ymd(b)}&inqryEndDate=${ymd(e)}&cntrctNm=${encodeURIComponent(kw)}`;
     const r = await gokr(u); let j; try { j = JSON.parse(r.body); } catch { throw new Error(`HTTP ${r.status} ${hideKey(r.body.slice(0, 200))}`); }
@@ -194,9 +195,11 @@ async function pps() {
         if (r.code === '07' && win > 1) { win = Math.max(1, Math.floor(win / 2)); console.log('pps 조회기간 축소 →', win, '일'); continue outer; }
         if (r.code !== '00') { if (r.code !== '03') console.log('pps', kw, op, from, r.code, r.msg); break; }
         for (const x of r.items) {
-          sample ||= x;
-          const id = x.untyCntrctNo || x.dcsnCntrctNo || x.cntrctRefNo; if (!id || maps[sector].has(id)) continue;
-          maps[sector].set(id, { id, name: x.cntrctNm, date: x.cntrctCnclsDate || x.cntrctDate || from, kind: opName, keyword: kw, amount: +x.thtmCntrctAmt || null, total: +x.totCntrctAmt || null,
+          if (!seenKeys[op]) { seenKeys[op] = 1; console.log('pps 필드', op, Object.keys(x).join(',').slice(0, 900)); }
+          const name = x.cntrctNm || x.cnstwkNm || x.bsnsNm || x.cntrctCnstwkNm || null;
+          if (name && excl[sector]?.test(name)) continue;
+          const id = x.untyCntrctNo || x.dcsnCntrctNo || x.cntrctRefNo; if (!id || maps[sector].get(id)?.name) continue;
+          maps[sector].set(id, { id, name, date: x.cntrctCnclsDate || x.cntrctDate || from, kind: opName, keyword: kw, amount: +x.thtmCntrctAmt || null, total: +x.totCntrctAmt || null,
             buyer: x.cntrctInsttNm, buyerType: x.cntrctInsttJrsdctnDivNm, demand: x.dminsttList || null, corp: x.corpList || null, period: x.cntrctPrd || null, law: x.baseLawNm || null });
           added++;
         }
@@ -209,14 +212,16 @@ async function pps() {
   const cutoff = daysAgo(730);
   for (const [sector, d] of Object.entries(docs)) {
     // corpList 형식: [순번^주계약업체^단독^업체명^대표자^국적^지분^...] 여러 개면 "],[" 로 이어짐
-    for (const x of maps[sector].values()) x.corps = [...String(x.corp || '').matchAll(/\[([^\]]*)\]/g)].map(m => m[1].split('^')[3]).filter(Boolean);
-    d.contracts = [...maps[sector].values()].filter(x => (x.date || '') >= cutoff).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+    for (const x of maps[sector].values()) {
+      x.corps = [...String(x.corp || '').matchAll(/\[([^\]]*)\]/g)].map(m => m[1].split('^')[3]).filter(Boolean);
+      x.unitPrice = /단가\s*계약/.test(x.name || ''); // 조달청 단가계약: 실제 주문이 아니라 단가만 정한 계약
+    }
+    d.contracts = [...maps[sector].values()].filter(x => !(x.name && excl[sector]?.test(x.name))).filter(x => (x.date || '') >= cutoff).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
     d.updated = today(); d.scannedTo = st.scannedTo; d.note = '조달청 나라장터 계약정보(계약명 키워드 일치). 금액은 이번 계약금액(원)';
     writeJSON(path.join(OUT, 'pps', `${sector}.json`), d);
     console.log('pps', sector, d.contracts.length, '최대', d.contracts.reduce((m, x) => Math.max(m, x.amount || 0), 0).toLocaleString());
   }
   console.log('pps 추가', added, '조회기간', win, '일, 스캔 완료일', st.scannedTo, '요청', calls - start);
-  if (sample) console.log('pps 업체필드 예시', JSON.stringify({ corpList: sample.corpList, dminsttList: sample.dminsttList }).slice(0, 400));
 }
 
 // 식약처 의약품 제품 허가정보
