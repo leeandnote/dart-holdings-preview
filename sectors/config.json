@@ -19,17 +19,22 @@
       "L3Harris": { "sector": "방산", "peer": true },
       "Huntington Ingalls": { "sector": "조선", "peer": true },
       "BAE Systems": { "sector": "방산", "peer": true },
-      "Rheinmetall": { "sector": "방산", "peer": true }
+      "Rheinmetall": { "sector": "방산", "peer": true },
+      "Doosan": { "sector": "원전", "kr": "두산에너빌리티" },
+      "Westinghouse Electric": { "sector": "원전", "peer": true },
+      "BWX Technologies": { "sector": "원전", "peer": true },
+      "Centrus": { "sector": "원전", "peer": true }
     }
   },
   "ted": {
     "lookbackDays": 365,
     "minValueEur": 5000000,
-    "watchWinners": "\\b(Hanwha|Hyundai|Korea Aerospace|LIG Nex ?1|Samsung|Hyosung|LS Electric|Doosan|Poongsan|LS Cable|Ecopro|LG Energy|SK On)\\b",
+    "watchWinners": "\\b(Hanwha|Hyundai|Korea Aerospace|LIG Nex ?1|Samsung|Hyosung|LS Electric|Doosan|Poongsan|LS Cable|Ecopro|LG Energy|SK On|KEPCO|Korea Hydro|KHNP)\\b",
     "queries": {
       "defense": { "label": "방산·보안 장비 낙찰", "cpv": "35000000" },
       "transformers": { "label": "변압기·전력설비 낙찰", "cpv": "31170000 31200000 31600000" },
-      "ships": { "label": "선박 낙찰", "cpv": "34500000" }
+      "ships": { "label": "선박 낙찰", "cpv": "34500000" },
+      "nuclear": { "label": "원전 건설·핵연료·원자로 설비 낙찰", "cpv": "45251110 09340000 42160000" }
     }
   },
   "ctgov": {

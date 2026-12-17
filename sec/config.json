@@ -31,7 +31,11 @@
 
     "267260": { "sector": "전력기기", "name": "HD현대일렉트릭", "en": ["HD Hyundai Electric"], "peers": ["ETN", "GEV", "HUBB"], "customers": [], "jp": ["6501", "6503"] },
     "010120": { "sector": "전력기기", "name": "LS ELECTRIC", "en": ["LS Electric"], "peers": ["ETN", "HUBB"], "customers": [], "jp": ["6503"] },
-    "298040": { "sector": "전력기기", "name": "효성중공업", "en": ["Hyosung Heavy Industries"], "peers": ["GEV"], "customers": [], "jp": ["6501"] }
+    "298040": { "sector": "전력기기", "name": "효성중공업", "en": ["Hyosung Heavy Industries"], "peers": ["GEV"], "customers": [], "jp": ["6501"] },
+    "034020": { "sector": "원전", "name": "두산에너빌리티", "en": ["Doosan Enerbility"], "peers": ["BWXT", "SMR", "CCJ"], "customers": [], "jp": ["7011", "6501"] },
+    "052690": { "sector": "원전", "name": "한전기술", "en": ["KEPCO Engineering", "KEPCO E&C"], "peers": ["BWXT"], "customers": [], "jp": [] },
+    "051600": { "sector": "원전", "name": "한전KPS", "en": ["KEPCO KPS", "KEPCO Plant Service"], "peers": ["CEG", "VST"], "customers": [], "jp": [] },
+    "000720": { "sector": "원전", "name": "현대건설", "en": ["Hyundai Engineering & Construction", "Hyundai E&C"], "peers": ["SMR", "OKLO", "LEU"], "customers": [], "jp": [] }
   },
   "financials": {
     "_note": "항목별로 미국 기준(us-gaap)·국제 기준(ifrs-full) 계정을 순서대로 합친다",

@@ -18,7 +18,8 @@
     "PNICKUSDM": "니켈 국제가격(월)",
     "PCOPPUSDM": "구리 국제가격(월)",
     "PALUMUSDM": "알루미늄 국제가격(월)",
-    "PIORECRUSDM": "철광석 국제가격(월)"
+    "PIORECRUSDM": "철광석 국제가격(월)",
+    "PURANUSDM": "우라늄 국제가격(월)"
   },
   "eia": {
     "_note": "미국 에너지정보청(EIA) 시리즈 ID. 리포트 표기 시 출처는 'EIA'로, 로고 사용 금지",
@@ -28,7 +29,8 @@
     "NG.RNGWHHD.M": "헨리허브 가스 가격(월)",
     "ELEC.SALES.US-ALL.M": "미국 전력 판매량",
     "ELEC.GEN.ALL-US-99.M": "미국 총 발전량",
-    "PET.RWTC.M": "WTI 유가(월)"
+    "PET.RWTC.M": "WTI 유가(월)",
+    "ELEC.GEN.NUC-US-99.M": "미국 원자력 발전량"
   },
   "kosisSearch": ["반도체 생산지수", "광업제조업동향 생산지수", "선박 수주", "설비투자지수", "반도체 출하"],
   "kosis": [
