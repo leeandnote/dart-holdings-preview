@@ -18,7 +18,7 @@ const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'indicators', 'config.jso
 const args = process.argv.slice(2);
 const flag = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
 const modules = args.filter((a, i) => !a.startsWith('--') && !(i > 0 && args[i - 1].startsWith('--')));
-const KEYS = [process.env.FRED_API_KEY, process.env.KOSIS_API_KEY, process.env.EIA_API_KEY].filter(Boolean);
+const KEYS = [process.env.FRED_API_KEY, process.env.KOSIS_API_KEY, process.env.EIA_API_KEY, process.env.ECOS_API_KEY].filter(Boolean);
 const hide = s => KEYS.reduce((t, k) => t.split(k).join('***').split(encodeURIComponent(k)).join('***'), String(s));
 const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const writeJSON = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(o, null, 1) + '\n'); };
@@ -124,7 +124,35 @@ async function kosis() {
   }
 }
 
-const run = { fred, eia, 'kosis-search': kosisSearch, 'kosis-meta': kosisMeta, kosis };
+// ---------- ECOS (한국은행) ----------
+// 키가 URL 경로에 들어가므로 오류 메시지는 반드시 hide()를 거친다.
+const ECOS = 'https://ecos.bok.or.kr/api';
+const ecosRows = (j, svc) => { if (j?.RESULT) throw new Error(`ECOS ${j.RESULT.CODE}: ${j.RESULT.MESSAGE}`); return j?.[svc]?.row || []; };
+async function ecosItems() {
+  const key = need('ECOS_API_KEY');
+  for (const stat of (flag('--stat') || '').split(',').filter(Boolean)) {
+    try {
+      const rows = ecosRows(await getJSON(`${ECOS}/StatisticItemList/${key}/json/kr/1/2000/${stat}`), 'StatisticItemList');
+      console.log('ecos-items', stat, rows[0]?.STAT_NAME, rows.length);
+      for (const r of rows.slice(0, 60)) console.log('  ', r.GRP_NAME, '|', r.ITEM_CODE, r.ITEM_NAME, '|', r.CYCLE, r.START_TIME, '~', r.END_TIME);
+    } catch (e) { console.error('ecos-items', stat, '실패', hide(e.message)); process.exitCode = 1; }
+  }
+}
+// ecos 항목: { id, label, stat, cycle: "M", items: ["코드1", "코드2"] }
+async function ecos() {
+  const key = need('ECOS_API_KEY'), from = cfg.from.replace('-', ''), now = new Date().toISOString().slice(0, 7).replace('-', '');
+  for (const s of cfg.ecos) {
+    try {
+      const rows = ecosRows(await getJSON(`${ECOS}/StatisticSearch/${key}/json/kr/1/10000/${s.stat}/${s.cycle || 'M'}/${from}/${now}/${s.items.join('/')}`), 'StatisticSearch');
+      const values = rows.map(r => ({ date: `${r.TIME.slice(0, 4)}-${r.TIME.slice(4, 6)}`, value: r.DATA_VALUE === '' ? null : +r.DATA_VALUE }));
+      writeJSON(path.join(OUT, 'ecos', `${s.id}.json`), { ...s, table: rows[0]?.STAT_NAME, item: [rows[0]?.ITEM_NAME1, rows[0]?.ITEM_NAME2].filter(Boolean).join(' · '),
+        units: rows[0]?.UNIT_NAME, source: '한국은행 경제통계시스템(ECOS)', updated: today(), values });
+      console.log('ecos', s.id, s.label, values.length, values.at(-1)?.date, values.at(-1)?.value);
+    } catch (e) { console.error('ecos', s.id, '실패', hide(e.message)); process.exitCode = 1; }
+  }
+}
+
+const run = { fred, eia, 'kosis-search': kosisSearch, 'kosis-meta': kosisMeta, kosis, 'ecos-items': ecosItems, ecos };
 if (!modules.length) { console.error('모듈을 지정하세요:', Object.keys(run).join(' ')); process.exit(1); }
 for (const m of modules) {
   try { if (!run[m]) throw new Error(`알 수 없는 모듈 ${m}`); await run[m](); }

@@ -9,7 +9,7 @@ on:
       modules:
         description: "fred eia kosis kosis-search kosis-meta 중 선택"
         type: string
-        default: "fred eia kosis"
+        default: "fred eia kosis ecos"
       extra:
         description: "추가 옵션 (예: --word 반도체 / --tbl 101/DT_1F31501)"
         type: string
@@ -30,6 +30,7 @@ jobs:
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       KOSIS_API_KEY: ${{ secrets.KOSIS_API_KEY }}
       EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+      ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,7 +40,7 @@ jobs:
           node-version: 22
       - name: Pull
         env:
-          MODULES: ${{ inputs.modules || 'fred eia kosis' }}
+          MODULES: ${{ inputs.modules || 'fred eia kosis ecos' }}
           EXTRA: ${{ inputs.extra }}
         run: node indicators/indicators_pull.mjs $MODULES $EXTRA
       - name: Commit data

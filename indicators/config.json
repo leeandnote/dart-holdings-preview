@@ -32,6 +32,7 @@
     "PET.RWTC.M": "WTI 유가(월)",
     "ELEC.GEN.NUC-US-99.M": "미국 원자력 발전량"
   },
+  "ecos": [],
   "kosisSearch": ["반도체 생산지수", "광업제조업동향 생산지수", "선박 수주", "설비투자지수", "반도체 출하"],
   "kosis": [
     { "id": "kr_ip_semis", "label": "한국 광공업생산·수출출하지수(계절조정): 전체·반도체", "orgId": "101", "tblId": "DT_1F02011", "prdSe": "M",
