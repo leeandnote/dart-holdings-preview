@@ -1,0 +1,29 @@
+name: Trends pull
+
+# 네이버 데이터랩 검색어트렌드. 내부 분석용이라 커밋하지 않고 3일 보관 아티팩트로만 남긴다.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull
+        env:
+          NAVER_DATALAB_ID: ${{ secrets.NAVER_DATALAB_ID }}
+          NAVER_DATALAB_SECRET: ${{ secrets.NAVER_DATALAB_SECRET }}
+        run: node trends/trends_pull.mjs trends-out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trends
+          path: trends-out
+          retention-days: 3
