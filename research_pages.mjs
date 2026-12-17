@@ -45,7 +45,7 @@ if(!a.company.trim()||!a.name.trim()||!a.message.trim()||!/^[^\\s@]+@[^\\s@]+\\.
 if(!a.consent){m.textContent='개인정보 수집·이용에 동의해 주세요.';return}
 const b=f.querySelector('button');b.disabled=true;m.textContent='보내는 중…';
 try{const r=await fetch('${CONVEX_URL}/api/mutation',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({path:'inquiries:submit',args:a,format:'json'})});const j=await r.json();
-if(j.status==='success'){f.reset();m.textContent='접수됐습니다. 입력하신 이메일로 회신드리겠습니다.'}else{m.textContent=(j.errorMessage||'').replace(/^.*Uncaught Error: /,'').split('\\n')[0]||'전송에 실패했습니다. 카카오톡으로 문의해 주세요.';b.disabled=false}}
+if(j.status==='success'){f.reset();m.textContent='접수됐습니다. 입력하신 이메일로 회신드리겠습니다.'}else{m.textContent=(typeof j.errorData==='string'&&j.errorData)||'전송에 실패했습니다. 카카오톡으로 문의해 주세요.';b.disabled=false}}
 catch(e){m.textContent='전송에 실패했습니다. 카카오톡으로 문의해 주세요.';b.disabled=false}})})();</script>`;
 }
 const GRADES = { deep: '심층 리포트', tracker: '트래커', brief: '데이터 브리프' };

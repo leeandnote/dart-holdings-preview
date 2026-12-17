@@ -1,6 +1,6 @@
 // 기업 맞춤 리포트 문의: 사이트 폼(/research/enterprise/)에서 저장하고, 운영자 개인 텔레그램으로 알린다.
 // 알림 대상은 TELEGRAM_ADMIN_CHAT_ID(개인 채팅)만 쓴다. 공개 채널(TELEGRAM_CHAT_ID)로는 절대 보내지 않는다.
-import { v } from "convex/values";
+import { v, ConvexError } from "convex/values";
 import { makeFunctionReference } from "convex/server";
 import { mutation, internalAction, internalMutation } from "./_generated/server";
 
@@ -27,12 +27,12 @@ export const submit = mutation({
   handler: async (ctx, a) => {
     if (a.website) return { ok: true };
     const company = clip(a.company, 80), name = clip(a.name, 60), email = clip(a.email, 120).toLowerCase(), message = clip(a.message, 2000);
-    if (!a.consent) throw new Error("개인정보 수집·이용에 동의해 주세요.");
-    if (!company || !name || !message) throw new Error("회사명, 담당자, 요청 내용을 입력해 주세요.");
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error("이메일 주소를 확인해 주세요.");
+    if (!a.consent) throw new ConvexError("개인정보 수집·이용에 동의해 주세요.");
+    if (!company || !name || !message) throw new ConvexError("회사명, 담당자, 요청 내용을 입력해 주세요.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new ConvexError("이메일 주소를 확인해 주세요.");
     const now = Date.now();
     const today = await ctx.db.query("researchInquiries").withIndex("by_createdAt", (q) => q.gt("createdAt", now - 86400000)).take(DAILY_LIMIT);
-    if (today.length >= DAILY_LIMIT) throw new Error("오늘 접수가 많아 잠시 후 다시 시도해 주세요.");
+    if (today.length >= DAILY_LIMIT) throw new ConvexError("오늘 접수가 많아 잠시 후 다시 시도해 주세요.");
     const recent = await ctx.db.query("researchInquiries").withIndex("by_email", (q) => q.eq("email", email)).order("desc").first();
     if (recent && now - recent.createdAt < 10 * 60000) return { ok: true };
     const id = await ctx.db.insert("researchInquiries", {
