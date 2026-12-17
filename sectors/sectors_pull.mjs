@@ -216,7 +216,7 @@ async function pps() {
       x.corps = [...String(x.corp || '').matchAll(/\[([^\]]*)\]/g)].map(m => m[1].split('^')[3]).filter(Boolean);
       x.unitPrice = /단가\s*계약/.test(x.name || ''); // 조달청 단가계약: 실제 주문이 아니라 단가만 정한 계약
     }
-    d.contracts = [...maps[sector].values()].filter(x => !(x.name && excl[sector]?.test(x.name))).filter(x => (x.date || '') >= cutoff).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+    d.contracts = [...maps[sector].values()].filter(x => x.name && !excl[sector]?.test(x.name)).filter(x => (x.date || '') >= cutoff).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
     d.updated = today(); d.scannedTo = st.scannedTo; d.note = '조달청 나라장터 계약정보(계약명 키워드 일치). 금액은 이번 계약금액(원)';
     writeJSON(path.join(OUT, 'pps', `${sector}.json`), d);
     console.log('pps', sector, d.contracts.length, '최대', d.contracts.reduce((m, x) => Math.max(m, x.amount || 0), 0).toLocaleString());
