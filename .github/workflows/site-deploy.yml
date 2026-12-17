@@ -24,6 +24,9 @@ on:
     paths:
       - "site/**"
       - "prepare_cloudflare_pages.mjs"
+      - "research_pages.mjs"
+      - "sector_reports*.mjs"
+      - "home_research.mjs"
       - "channel_menu.mjs"
       - "renewal_layout.mjs"
       - "renewal_article.mjs"

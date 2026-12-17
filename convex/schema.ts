@@ -200,6 +200,20 @@ export default defineSchema({
     .index("by_status", ["status"])
     .index("by_reportDate", ["reportDate"]),
 
+  researchInquiries: defineTable({
+    company: v.string(),
+    name: v.string(),
+    email: v.string(),
+    sectors: v.array(v.string()),
+    message: v.string(),
+    rivals: v.optional(v.string()),
+    report: v.optional(v.string()),
+    createdAt: v.number(),
+    notified: v.boolean(),
+  })
+    .index("by_createdAt", ["createdAt"])
+    .index("by_email", ["email"]),
+
   shortformDrafts: defineTable({
     draftKey: v.string(),
     reportDate: v.string(),
