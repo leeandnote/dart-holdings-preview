@@ -1,0 +1,33 @@
+{
+ "query": "BWX Technologies",
+ "sector": "원전",
+ "peer": true,
+ "from": "2024-12-17",
+ "to": "2026-12-17",
+ "note": "기간 내 시작된 계약 중 금액 상위 60건",
+ "updated": "2026-12-17",
+ "awards": [
+  {
+   "id": "89243226CNE000049",
+   "recipient": "BWXT NOG TECHNOLOGIES, INC.",
+   "usd": 966358.32,
+   "agency": "Department of Energy",
+   "subAgency": "Department of Energy",
+   "start": "2025-09-01",
+   "end": "2027-08-31",
+   "description": "5-YEAR CONTINUED STORAGE OF RADIOACTIVE WASTE AND SPENT NUCLEAR FUEL (SNF) LOCATED AT BWXT NOG TECHNOLOGIES, INC (BWXT)",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89243226CNE000049_8900_-NONE-_-NONE-"
+  },
+  {
+   "id": "HQ085926FF258",
+   "recipient": "BWXT TECHNICAL SERVICES GROUP INC",
+   "usd": 500,
+   "agency": "Department of Defense",
+   "subAgency": "Missile Defense Agency",
+   "start": "2026-01-21",
+   "end": "2035-12-28",
+   "description": "SCALABLE HOMELAND INNOVATIVE ENTERPRISE LAYERED DEFENSE (SHIELD) INITIAL ORDER.",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF258_9700_HQ085926DF017_9700"
+  }
+ ]
+}

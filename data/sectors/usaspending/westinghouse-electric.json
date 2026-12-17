@@ -1,0 +1,44 @@
+{
+ "query": "Westinghouse Electric",
+ "sector": "원전",
+ "peer": true,
+ "from": "2024-12-17",
+ "to": "2026-12-17",
+ "note": "기간 내 시작된 계약 중 금액 상위 60건",
+ "updated": "2026-12-17",
+ "awards": [
+  {
+   "id": "31310022C0025",
+   "recipient": "WESTINGHOUSE ELECTRIC COMPANY LLC",
+   "usd": 369000,
+   "agency": "Nuclear Regulatory Commission",
+   "subAgency": "Nuclear Regulatory Commission",
+   "start": "2022-08-31",
+   "end": "2027-08-31",
+   "description": "BOILING WATER REACTOR MAINTENANCE TRAINING OVERVIEW COURSE",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_31310022C0025_3100_-NONE-_-NONE-"
+  },
+  {
+   "id": "W91ZLK26PA009",
+   "recipient": "WESTINGHOUSE ELECTRIC COMPANY LLC",
+   "usd": 177900,
+   "agency": "Department of Defense",
+   "subAgency": "Department of the Army",
+   "start": "2026-05-07",
+   "end": "2027-09-30",
+   "description": "PROCUREMENT OF NUCLEAR REACTOR TRAINING.",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W91ZLK26PA009_9700_-NONE-_-NONE-"
+  },
+  {
+   "id": "SPE7M226P3005",
+   "recipient": "WESTINGHOUSE ELECTRIC COMPANY LLC",
+   "usd": 12929.76,
+   "agency": "Department of Defense",
+   "subAgency": "Defense Logistics Agency",
+   "start": "2026-06-16",
+   "end": "2026-12-03",
+   "description": "8512183834!BRUSH,ELECTRICAL CONTACT",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P3005_9700_-NONE-_-NONE-"
+  }
+ ]
+}

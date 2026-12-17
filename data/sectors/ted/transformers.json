@@ -4,6 +4,152 @@
  "cpv": "31170000 31200000 31600000",
  "notices": [
   {
+   "id": "875338-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Austria – Parts of electricity distribution or control apparatus – Abrufbestellung LTG-Schutz",
+   "buyer": "Austrian Power Grid AG",
+   "country": "AUT",
+   "winners": [
+    "Schneider Electric Austria"
+   ],
+   "value": 21771299.79,
+   "currency": "EUR",
+   "cpv": [
+    "31230000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/875338-2026"
+  },
+  {
+   "id": "875437-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Germany – Construction work – DSP - Pumpenhaus Scharnhorststraße Dezentral",
+   "buyer": "BEW Berliner Energie und Wärme GmbH",
+   "country": "DEU",
+   "winners": [],
+   "value": 9100000,
+   "currency": "EUR",
+   "cpv": [
+    "45000000",
+    "09323000",
+    "31110000",
+    "31213000",
+    "31214000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/875437-2026"
+  },
+  {
+   "id": "875646-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Austria – Electricity distribution and control apparatus – Abruf zu RV 31005428 Lieferung und Aufstellung von 10kV, 20kV und 30/0,4kV fabrikfertig begehbaren B",
+   "buyer": "TIWAG-Tiroler Wasserkraft AG vertreten durch TINETZ-Tiroler Netze GmbH",
+   "country": "AUT",
+   "winners": [
+    "GRITEC GmbH"
+   ],
+   "value": 7300000,
+   "currency": "EUR",
+   "cpv": [
+    "31200000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/875646-2026"
+  },
+  {
+   "id": "875965-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Austria – Burglar and fire alarms – Abrufbestellung Neubau Brandmeldeanlage",
+   "buyer": "Austrian Power Grid AG",
+   "country": "AUT",
+   "winners": [
+    "Labor Strauss"
+   ],
+   "value": 23585413,
+   "currency": "EUR",
+   "cpv": [
+    "31625000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/875965-2026"
+  },
+  {
+   "id": "876136-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Czechia – Electricity distribution and control apparatus – 8525_Rozšíření měření hydrazinu v dochlazování a umožnění měření kyslíku v dochlazování",
+   "buyer": "ČEZ, a. s.",
+   "country": "CZE",
+   "winners": [
+    "NUVIA a.s."
+   ],
+   "value": 18006308,
+   "currency": "CZK",
+   "cpv": [
+    "31200000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/876136-2026"
+  },
+  {
+   "id": "877081-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Austria – Electricity distribution and control apparatus – Abruf zu RV 31005428 Lieferung und Aufstellung von 10kV, 20kV und 30/0,4kV fabrikfertig begehbaren B",
+   "buyer": "TIWAG-Tiroler Wasserkraft AG vertreten durch TINETZ-Tiroler Netze GmbH",
+   "country": "AUT",
+   "winners": [
+    "GRITEC GmbH"
+   ],
+   "value": 7300000,
+   "currency": "EUR",
+   "cpv": [
+    "31200000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/877081-2026"
+  },
+  {
+   "id": "879255-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Austria – Burglar and fire alarms – Abrufbestellung Neubau Brandmeldeanlage",
+   "buyer": "Austrian Power Grid AG",
+   "country": "AUT",
+   "winners": [
+    "Labor Strauss"
+   ],
+   "value": 23585413,
+   "currency": "EUR",
+   "cpv": [
+    "31625000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/879255-2026"
+  },
+  {
+   "id": "879769-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Austria – Burglar and fire alarms – Abrufbestellung Wartungen Brandmeldeanlage",
+   "buyer": "Austrian Power Grid AG",
+   "country": "AUT",
+   "winners": [
+    "Labor Strauss"
+   ],
+   "value": 23585413,
+   "currency": "EUR",
+   "cpv": [
+    "31625000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/879769-2026"
+  },
+  {
    "id": "871488-2026",
    "date": "2026-12-16",
    "type": "can-standard",
@@ -25712,5 +25858,5 @@
   }
  ],
  "rule": "낙찰 공고 중 5,000,000 이상 또는 한국 기업 낙찰",
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

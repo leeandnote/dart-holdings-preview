@@ -4,6 +4,43 @@
  "cpv": "34500000",
  "notices": [
   {
+   "id": "875691-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Sweden – Marker buoys – Prickar och tillbehör för farledsutmärkning",
+   "buyer": "Sjöfartsverket",
+   "country": "SWE",
+   "winners": [
+    "OVUN AS"
+   ],
+   "value": 25000000,
+   "currency": "SEK",
+   "cpv": [
+    "34515100",
+    "34515000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/875691-2026"
+  },
+  {
+   "id": "879662-2026",
+   "date": "2026-12-17",
+   "type": "can-standard",
+   "title": "Poland – Ships – Dostawa jednostki do obsługi oznakowania nawigacyjnego dla Urzędu Morskiego w Gdyni",
+   "buyer": "Dyrektor Urzędu Morskiego w Gdyni",
+   "country": "POL",
+   "winners": [
+    "Stocznia Szczecińska WULKAN Sp. z o.o."
+   ],
+   "value": 57945974,
+   "currency": "PLN",
+   "cpv": [
+    "34510000"
+   ],
+   "korean": false,
+   "url": "https://ted.europa.eu/en/notice/-/detail/879662-2026"
+  },
+  {
    "id": "870917-2026",
    "date": "2026-12-16",
    "type": "can-standard",
@@ -2036,5 +2073,5 @@
   }
  ],
  "rule": "낙찰 공고 중 5,000,000 이상 또는 한국 기업 낙찰",
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

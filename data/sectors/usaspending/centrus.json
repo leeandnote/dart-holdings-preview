@@ -1,0 +1,55 @@
+{
+ "query": "Centrus",
+ "sector": "원전",
+ "peer": true,
+ "from": "2024-12-17",
+ "to": "2026-12-17",
+ "note": "기간 내 시작된 계약 중 금액 상위 60건",
+ "updated": "2026-12-17",
+ "awards": [
+  {
+   "id": "89243226FNE400212",
+   "recipient": "AMERICAN CENTRIFUGE OPERATING, LLC",
+   "usd": 900000000,
+   "agency": "Department of Energy",
+   "subAgency": "Department of Energy",
+   "start": "2026-07-06",
+   "end": "2036-07-05",
+   "description": "THE PURPOSE OF THIS TASK ORDER (TO) IS TO ESTABLISH NEW ANNUAL DOMESTIC COMMERCIAL HIGH-ASSAY LOW-ENRICHED URANIUM (HALEU) CAPACITY AND BEGIN PRODUCTION OF HALEU UF6 FOR PURCHASE BY DOE.",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89243226FNE400212_8900_89243225DNE000022_8900"
+  },
+  {
+   "id": "89243223CNE000030",
+   "recipient": "AMERICAN CENTRIFUGE OPERATING, LLC",
+   "usd": 332041412.48,
+   "agency": "Department of Energy",
+   "subAgency": "Department of Energy",
+   "start": "2022-11-30",
+   "end": "2026-10-23",
+   "description": "HIGH ASSAY LOW ENRICHED URANIUM (HALEU) CASCADE DEMO COMPLETION AND EXTENDED PRODUCTION",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89243223CNE000030_8900_-NONE-_-NONE-"
+  },
+  {
+   "id": "89243225FNE400178",
+   "recipient": "AMERICAN CENTRIFUGE OPERATING, LLC",
+   "usd": 500000,
+   "agency": "Department of Energy",
+   "subAgency": "Department of Energy",
+   "start": "2025-04-11",
+   "end": "2026-04-10",
+   "description": "NEW TASK ORDER AWARD UNDER THE LOW-ENRICHED URANIUM (LEU) - ENRICHMENT ACQUISITION IDIQ FOR AMERICAN CENTRIFUGE LLC FOR THE DEVELOPMENT OF A REPORT FOR THE DEPLOYMENT OF NEW ENRICHMENT CAPACITY AND POSSIBLE FOLLOW-ON TASKS.",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89243225FNE400178_8900_89243225DNE000026_8900"
+  },
+  {
+   "id": "15JCRT24P00000195",
+   "recipient": "CENTRUS PERSONNEL SOLUTIONS LLC",
+   "usd": 8125,
+   "agency": "Department of Justice",
+   "subAgency": "Offices, Boards and Divisions",
+   "start": "2024-05-06",
+   "end": "2025-05-31",
+   "description": "EXPERT WITNESS SERVICES IN ACCORDANCE WITH THE STATEMENT OF WORK IN REGARD TO U.S. V. CITY OF NORFOLK POLICE AND FIRE DJ 170-79-77",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_15JCRT24P00000195_1501_-NONE-_-NONE-"
+  }
+ ]
+}
