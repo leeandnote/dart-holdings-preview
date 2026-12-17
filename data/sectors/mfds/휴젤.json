@@ -1,0 +1,80 @@
+{
+ "query": "휴젤",
+ "kr": "휴젤",
+ "updated": "2026-12-17",
+ "source": "식품의약품안전처 의약품 제품 허가정보",
+ "byYear": {
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2016": 1,
+  "2021": 1
+ },
+ "items": [
+  {
+   "seq": "202100911",
+   "name": "보툴렉스주300단위(클로스트리디움보툴리눔독소A형)",
+   "eng": "Botulax®300 unit",
+   "company": "휴젤주식회사",
+   "date": "20210128",
+   "kind": "전문의약품",
+   "type": "[06320]독소류 및 톡소이드류",
+   "ingredient": "Clostridium Botulinum Toxin Type A (Strain: CBFC26)",
+   "permit": "허가",
+   "status": "정상",
+   "cancelDate": null
+  },
+  {
+   "seq": "201602416",
+   "name": "보툴렉스주150단위(클로스트리디움보툴리눔독소A형)",
+   "eng": "Botulax®150 unit",
+   "company": "휴젤주식회사",
+   "date": "20160429",
+   "kind": "전문의약품",
+   "type": "[06320]독소류 및 톡소이드류",
+   "ingredient": "Clostridium Botulinum Toxin Type A (Strain: CBFC26)",
+   "permit": "허가",
+   "status": "정상",
+   "cancelDate": null
+  },
+  {
+   "seq": "201108443",
+   "name": "보툴렉스주50단위(클로스트리디움보툴리눔독소A형)",
+   "eng": "Botulax®50 unit",
+   "company": "휴젤주식회사",
+   "date": "20111012",
+   "kind": "전문의약품",
+   "type": "[06320]독소류 및 톡소이드류",
+   "ingredient": "Clostridium Botulinum Toxin Type A (Strain: CBFC26)",
+   "permit": "허가",
+   "status": "정상",
+   "cancelDate": null
+  },
+  {
+   "seq": "201001176",
+   "name": "보툴렉스주200단위(클로스트리디움보툴리눔독소A형)",
+   "eng": "Botulax®200 unit",
+   "company": "휴젤주식회사",
+   "date": "20100203",
+   "kind": "전문의약품",
+   "type": "[06320]독소류 및 톡소이드류",
+   "ingredient": "Clostridium Botulinum Toxin Type A (Strain: CBFC26)",
+   "permit": "허가",
+   "status": "정상",
+   "cancelDate": null
+  },
+  {
+   "seq": "200901953",
+   "name": "보툴렉스주(클로스트리디움보툴리눔독소A형)",
+   "eng": "Botulax® (Clostridium Botulinum Toxin A type)",
+   "company": "휴젤주식회사",
+   "date": "20090313",
+   "kind": "전문의약품",
+   "type": "[06320]독소류 및 톡소이드류",
+   "ingredient": "Clostridium Botulinum Toxin Type A (Strain: CBFC26)",
+   "permit": "허가",
+   "status": "정상",
+   "cancelDate": null
+  }
+ ]
+}
