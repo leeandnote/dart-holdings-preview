@@ -8,7 +8,7 @@ const OUT = process.argv[2] || 'trends-out';
 const { NAVER_DATALAB_ID: ID, NAVER_DATALAB_SECRET: SECRET } = process.env;
 if (!ID || !SECRET) throw new Error('Missing NAVER_DATALAB_ID / NAVER_DATALAB_SECRET');
 const hide = s => String(s).split(ID).join('***').split(SECRET).join('***');
-const URLS = ['https://naverapihub.apigw.ntruss.com/datalab/v1/search', 'https://naverapihub.apigw.ntruss.com/v1/datalab/search'];
+const URLS = ['https://naverapihub.apigw.ntruss.com/search-trend/v1/search'];
 let url = null;
 
 const end = new Date(); end.setUTCDate(0); // 지난달 말일
