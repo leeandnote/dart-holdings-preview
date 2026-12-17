@@ -138,11 +138,18 @@ function num(k, d) { return flag(k) !== undefined ? Number(flag(k)) : d; }
 // ---------- 공공데이터포털(나라장터·식약처) ----------
 const GOKR = process.env.DATA_GO_KR_KEY || '';
 const hideKey = s => (GOKR ? String(s).split(GOKR).join('***').split(encodeURIComponent(GOKR)).join('***') : String(s));
+// 공공데이터포털은 해외(GitHub 러너) 접속이 간헐적으로 끊겨 연결 실패 시 길게 재시도한다.
 async function gokr(url) {
-  const wait = Math.max(0, last + 300 - Date.now()); if (wait) await new Promise(r => setTimeout(r, wait));
-  last = Date.now(); calls++;
-  const r = await fetch(url.replace('{KEY}', encodeURIComponent(GOKR)), { signal: AbortSignal.timeout(60000) }).catch(e => ({ ok: false, status: 0, text: async () => `${e.message} ${e.cause?.code || ''} ${e.cause?.message || ''}` }));
-  return { status: r.status, body: await r.text() };
+  let out;
+  for (let attempt = 0; attempt < 6; attempt++) {
+    const wait = Math.max(0, last + 300 - Date.now()); if (wait) await new Promise(r => setTimeout(r, wait));
+    last = Date.now(); calls++;
+    const r = await fetch(url.replace('{KEY}', encodeURIComponent(GOKR)), { signal: AbortSignal.timeout(60000) }).catch(e => ({ ok: false, status: 0, text: async () => `${e.message} ${e.cause?.code || ''} ${e.cause?.message || ''}` }));
+    out = { status: r.status, body: await r.text() };
+    if (r.status !== 0 && r.status < 500) return out;
+    await new Promise(res => setTimeout(res, 15000 * (attempt + 1)));
+  }
+  return out;
 }
 async function krProbe() {
   if (!GOKR) throw new Error('DATA_GO_KR_KEY 필요');
