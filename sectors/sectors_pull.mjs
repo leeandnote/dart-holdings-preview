@@ -161,7 +161,78 @@ async function krProbe() {
   for (const u of urls) { const r = await gokr(u); console.log('probe', r.status, u.split('?')[0].split('/').slice(-2).join('/'), hideKey(r.body.replace(/\s+/g, ' ').slice(0, 700))); }
 }
 
-const run = { usaspending, ted, ctgov, openfda, 'kr-probe': krProbe };
+// 나라장터 계약: 계약명 키워드 × 업무구분(물품·공사), 조회기간을 짧게 나눠 조회
+async function pps() {
+  if (!GOKR) throw new Error('DATA_GO_KR_KEY 필요');
+  const c = cfg.pps, st = (state.pps ||= {}), budget = num('--budget', 900);
+  const ymd = s => s.replace(/-/g, ''), addDays = (s, n) => day(new Date(Date.parse(s) + n * 864e5));
+  let from = st.scannedTo && !flag('--days') ? addDays(st.scannedTo, -3) : daysAgo(num('--days', c.backfillDays));
+  const to = today(), docs = {};
+  for (const sector of Object.keys(c.keywords)) docs[sector] = readJSON(path.join(OUT, 'pps', `${sector}.json`), { sector, keywords: c.keywords[sector], contracts: [] });
+  const maps = Object.fromEntries(Object.entries(docs).map(([s, d]) => [s, new Map(d.contracts.map(x => [x.id, x]))]));
+  let win = st.window || 6, start = calls, added = 0, sample = null;
+  async function one(op, kw, b, e, page) {
+    const u = `https://apis.data.go.kr/1230000/ao/CntrctInfoService/getCntrctInfoList${op}PPSSrch?serviceKey={KEY}&pageNo=${page}&numOfRows=100&type=json&inqryDiv=1&inqryBgnDate=${ymd(b)}&inqryEndDate=${ymd(e)}&cntrctNm=${encodeURIComponent(kw)}`;
+    const r = await gokr(u); let j; try { j = JSON.parse(r.body); } catch { throw new Error(`HTTP ${r.status} ${hideKey(r.body.slice(0, 200))}`); }
+    const err = j['nkoneps.com.response.ResponseError']?.header; if (err) return { code: err.resultCode, msg: err.resultMsg };
+    const body = j.response?.body || {}, items = Array.isArray(body.items) ? body.items : body.items?.item ? [].concat(body.items.item) : [];
+    return { code: '00', total: +body.totalCount || 0, items };
+  }
+  outer: while (from <= to) {
+    const end = addDays(from, win - 1) > to ? to : addDays(from, win - 1);
+    for (const [sector, kws] of Object.entries(c.keywords)) for (const kw of kws) for (const [op, opName] of Object.entries(c.ops)) {
+      for (let page = 1; ; page++) {
+        if (calls - start >= budget) { console.log('pps 예산 소진, 다음 실행에서 이어감'); break outer; }
+        const r = await one(op, kw, from, end, page);
+        if (r.code === '07' && win > 1) { win = Math.max(1, Math.floor(win / 2)); console.log('pps 조회기간 축소 →', win, '일'); continue outer; }
+        if (r.code !== '00') { if (r.code !== '03') console.log('pps', kw, op, from, r.code, r.msg); break; }
+        for (const x of r.items) {
+          sample ||= x;
+          const id = x.untyCntrctNo || x.dcsnCntrctNo || x.cntrctRefNo; if (!id || maps[sector].has(id)) continue;
+          maps[sector].set(id, { id, name: x.cntrctNm, date: x.cntrctCnclsDate || x.cntrctDate || from, kind: opName, keyword: kw, amount: +x.thtmCntrctAmt || null, total: +x.totCntrctAmt || null,
+            buyer: x.cntrctInsttNm, buyerType: x.cntrctInsttJrsdctnDivNm, demand: x.dminsttList || null, corp: x.corpList || null, period: x.cntrctPrd || null, law: x.baseLawNm || null });
+          added++;
+        }
+        if (page * 100 >= r.total) break;
+      }
+    }
+    st.scannedTo = end; from = addDays(end, 1);
+  }
+  st.window = win;
+  const cutoff = daysAgo(730);
+  for (const [sector, d] of Object.entries(docs)) {
+    d.contracts = [...maps[sector].values()].filter(x => (x.date || '') >= cutoff).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+    d.updated = today(); d.scannedTo = st.scannedTo; d.note = '조달청 나라장터 계약정보(계약명 키워드 일치). 금액은 이번 계약금액(원)';
+    writeJSON(path.join(OUT, 'pps', `${sector}.json`), d);
+    console.log('pps', sector, d.contracts.length, '최대', d.contracts.reduce((m, x) => Math.max(m, x.amount || 0), 0).toLocaleString());
+  }
+  console.log('pps 추가', added, '조회기간', win, '일, 스캔 완료일', st.scannedTo, '요청', calls - start);
+  if (sample) console.log('pps 업체필드 예시', JSON.stringify({ corpList: sample.corpList, dminsttList: sample.dminsttList }).slice(0, 400));
+}
+
+// 식약처 의약품 제품 허가정보
+async function mfds() {
+  if (!GOKR) throw new Error('DATA_GO_KR_KEY 필요');
+  for (const [entp, kr] of Object.entries(cfg.mfds.companies)) {
+    try {
+      const items = [];
+      for (let page = 1; page <= 30; page++) {
+        const r = await gokr(`https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService08/getDrugPrdtPrmsnInq08?serviceKey={KEY}&pageNo=${page}&numOfRows=100&type=json&entp_name=${encodeURIComponent(entp)}`);
+        let j; try { j = JSON.parse(r.body); } catch { throw new Error(`HTTP ${r.status} ${hideKey(r.body.slice(0, 200))}`); }
+        if (j.header?.resultCode !== '00') throw new Error(`${j.header?.resultCode} ${j.header?.resultMsg}`);
+        const b = j.body || {}; items.push(...(b.items || []));
+        if (page * 100 >= (b.totalCount || 0)) break;
+      }
+      const list = items.map(x => ({ seq: x.ITEM_SEQ, name: x.ITEM_NAME, eng: x.ITEM_ENG_NAME, company: x.ENTP_NAME, date: x.ITEM_PERMIT_DATE, kind: x.SPCLTY_PBLC, type: x.PRDUCT_TYPE,
+        ingredient: x.ITEM_INGR_NAME, permit: x.PERMIT_KIND_CODE, status: x.CANCEL_NAME, cancelDate: x.CANCEL_DATE })).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+      const byYear = {}; for (const x of list) if (x.date && x.status === '정상') byYear[x.date.slice(0, 4)] = (byYear[x.date.slice(0, 4)] || 0) + 1;
+      writeJSON(path.join(OUT, 'mfds', `${entp}.json`), { query: entp, kr, updated: today(), source: '식품의약품안전처 의약품 제품 허가정보', byYear, items: list });
+      console.log('mfds', entp, list.length, '최근', list[0]?.date, list[0]?.name);
+    } catch (e) { console.error('mfds', entp, '실패', hideKey(e.message)); process.exitCode = 1; }
+  }
+}
+
+const run = { usaspending, ted, ctgov, openfda, pps, mfds, 'kr-probe': krProbe };
 if (!modules.length) { console.error('모듈을 지정하세요:', Object.keys(run).join(' ')); process.exit(1); }
 for (const m of modules) {
   try { if (!run[m]) throw new Error(`알 수 없는 모듈 ${m}`); await run[m](); state.lastRun[m] = today(); }

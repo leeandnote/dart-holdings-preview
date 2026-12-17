@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       modules:
-        description: "usaspending ted ctgov openfda 중 선택"
+        description: "usaspending ted ctgov openfda pps mfds 중 선택"
         type: string
-        default: "usaspending ted ctgov openfda"
+        default: "usaspending ted ctgov openfda pps mfds"
       extra:
         description: "추가 옵션 (예: --days 365)"
         type: string
@@ -36,7 +36,7 @@ jobs:
       - name: Pull
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-          MODULES: ${{ inputs.modules || 'usaspending ted ctgov openfda' }}
+          MODULES: ${{ inputs.modules || 'usaspending ted ctgov openfda pps mfds' }}
           EXTRA: ${{ inputs.extra }}
         run: node sectors/sectors_pull.mjs $MODULES $EXTRA
       - name: Commit data
@@ -46,7 +46,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/sectors
           if ! git diff --cached --quiet; then
-            git commit -m "Sectors data: ${{ inputs.modules || 'usaspending ted ctgov openfda' }}"
+            git commit -m "Sectors data: ${{ inputs.modules || 'usaspending ted ctgov openfda pps mfds' }}"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
