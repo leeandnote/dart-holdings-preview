@@ -1,0 +1,6353 @@
+{
+ "hs": "8401",
+ "flow": "imports",
+ "label": "원자로·핵연료요소",
+ "source": "US Census imports (GEN_VAL_MO)",
+ "unit": "USD",
+ "rows": [
+  {
+   "ym": "202101",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 2370550
+  },
+  {
+   "ym": "202101",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 608939
+  },
+  {
+   "ym": "202101",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1582400
+  },
+  {
+   "ym": "202101",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 659241
+  },
+  {
+   "ym": "202101",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 142027
+  },
+  {
+   "ym": "202101",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 6978118
+  },
+  {
+   "ym": "202101",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1773068
+  },
+  {
+   "ym": "202102",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 14389
+  },
+  {
+   "ym": "202102",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202102",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 11789
+  },
+  {
+   "ym": "202102",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 35106
+  },
+  {
+   "ym": "202102",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1900152
+  },
+  {
+   "ym": "202102",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 286243
+  },
+  {
+   "ym": "202102",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202102",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202102",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 817595
+  },
+  {
+   "ym": "202103",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 8235
+  },
+  {
+   "ym": "202103",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 2469478
+  },
+  {
+   "ym": "202103",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 2347
+  },
+  {
+   "ym": "202103",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 842519
+  },
+  {
+   "ym": "202103",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 657968
+  },
+  {
+   "ym": "202103",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 568978
+  },
+  {
+   "ym": "202103",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 8534
+  },
+  {
+   "ym": "202103",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 5128
+  },
+  {
+   "ym": "202103",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202103",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 791722
+  },
+  {
+   "ym": "202104",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 14476
+  },
+  {
+   "ym": "202104",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202104",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202104",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 594061
+  },
+  {
+   "ym": "202104",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 0
+  },
+  {
+   "ym": "202104",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 499165
+  },
+  {
+   "ym": "202104",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202104",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202104",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202104",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 677115
+  },
+  {
+   "ym": "202105",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 47730
+  },
+  {
+   "ym": "202105",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 841849
+  },
+  {
+   "ym": "202105",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202105",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 48350
+  },
+  {
+   "ym": "202105",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 11600
+  },
+  {
+   "ym": "202105",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 34064
+  },
+  {
+   "ym": "202105",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 11318
+  },
+  {
+   "ym": "202105",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 627981
+  },
+  {
+   "ym": "202105",
+   "country": "4792",
+   "countryName": "SLOVENIA",
+   "usd": 78763
+  },
+  {
+   "ym": "202105",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202105",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 8186
+  },
+  {
+   "ym": "202105",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202105",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1197966
+  },
+  {
+   "ym": "202106",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 0
+  },
+  {
+   "ym": "202106",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202106",
+   "country": "4039",
+   "countryName": "NORWAY",
+   "usd": 61849
+  },
+  {
+   "ym": "202106",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202106",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 64088
+  },
+  {
+   "ym": "202106",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 299668
+  },
+  {
+   "ym": "202106",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1311227
+  },
+  {
+   "ym": "202106",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202106",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202106",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 458696
+  },
+  {
+   "ym": "202106",
+   "country": "4792",
+   "countryName": "SLOVENIA",
+   "usd": 0
+  },
+  {
+   "ym": "202106",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202106",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202106",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 6967019
+  },
+  {
+   "ym": "202106",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1005352
+  },
+  {
+   "ym": "202107",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 3061
+  },
+  {
+   "ym": "202107",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 40501
+  },
+  {
+   "ym": "202107",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202107",
+   "country": "4039",
+   "countryName": "NORWAY",
+   "usd": 0
+  },
+  {
+   "ym": "202107",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202107",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 6800
+  },
+  {
+   "ym": "202107",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 213369
+  },
+  {
+   "ym": "202107",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 5162079
+  },
+  {
+   "ym": "202107",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202107",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202107",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 330441
+  },
+  {
+   "ym": "202107",
+   "country": "4792",
+   "countryName": "SLOVENIA",
+   "usd": 0
+  },
+  {
+   "ym": "202107",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202107",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202107",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202107",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2597398
+  },
+  {
+   "ym": "202108",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 4846
+  },
+  {
+   "ym": "202108",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 5978
+  },
+  {
+   "ym": "202108",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 23510
+  },
+  {
+   "ym": "202108",
+   "country": "4039",
+   "countryName": "NORWAY",
+   "usd": 0
+  },
+  {
+   "ym": "202108",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 5124
+  },
+  {
+   "ym": "202108",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202108",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 325657
+  },
+  {
+   "ym": "202108",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2743162
+  },
+  {
+   "ym": "202108",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202108",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 9410
+  },
+  {
+   "ym": "202108",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 895594
+  },
+  {
+   "ym": "202108",
+   "country": "4792",
+   "countryName": "SLOVENIA",
+   "usd": 0
+  },
+  {
+   "ym": "202108",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202108",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 3562
+  },
+  {
+   "ym": "202108",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202108",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2069791
+  },
+  {
+   "ym": "202109",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 0
+  },
+  {
+   "ym": "202109",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202109",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 11662
+  },
+  {
+   "ym": "202109",
+   "country": "4039",
+   "countryName": "NORWAY",
+   "usd": 0
+  },
+  {
+   "ym": "202109",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202109",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 9582
+  },
+  {
+   "ym": "202109",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 224691
+  },
+  {
+   "ym": "202109",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 3316314
+  },
+  {
+   "ym": "202109",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202109",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202109",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 612915
+  },
+  {
+   "ym": "202109",
+   "country": "4792",
+   "countryName": "SLOVENIA",
+   "usd": 0
+  },
+  {
+   "ym": "202109",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202109",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 49017
+  },
+  {
+   "ym": "202109",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202109",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 872778
+  },
+  {
+   "ym": "202110",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 0
+  },
+  {
+   "ym": "202110",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202110",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 1920715
+  },
+  {
+   "ym": "202110",
+   "country": "4039",
+   "countryName": "NORWAY",
+   "usd": 0
+  },
+  {
+   "ym": "202110",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202110",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 3968
+  },
+  {
+   "ym": "202110",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 5276
+  },
+  {
+   "ym": "202110",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 875697
+  },
+  {
+   "ym": "202110",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 38869
+  },
+  {
+   "ym": "202110",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202110",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 638954
+  },
+  {
+   "ym": "202110",
+   "country": "4792",
+   "countryName": "SLOVENIA",
+   "usd": 0
+  },
+  {
+   "ym": "202110",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202110",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 15521
+  },
+  {
+   "ym": "202110",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 5471
+  },
+  {
+   "ym": "202110",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3119775
+  },
+  {
+   "ym": "202111",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 2673
+  },
+  {
+   "ym": "202111",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202111",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 285635
+  },
+  {
+   "ym": "202111",
+   "country": "4039",
+   "countryName": "NORWAY",
+   "usd": 0
+  },
+  {
+   "ym": "202111",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202111",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 6891
+  },
+  {
+   "ym": "202111",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 348935
+  },
+  {
+   "ym": "202111",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 3412254
+  },
+  {
+   "ym": "202111",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202111",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 5812
+  },
+  {
+   "ym": "202111",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 680762
+  },
+  {
+   "ym": "202111",
+   "country": "4792",
+   "countryName": "SLOVENIA",
+   "usd": 0
+  },
+  {
+   "ym": "202111",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202111",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 469000
+  },
+  {
+   "ym": "202111",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 3864
+  },
+  {
+   "ym": "202111",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 3400
+  },
+  {
+   "ym": "202111",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 280939
+  },
+  {
+   "ym": "202111",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 5045
+  },
+  {
+   "ym": "202112",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 414783
+  },
+  {
+   "ym": "202112",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202112",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 547277
+  },
+  {
+   "ym": "202112",
+   "country": "4039",
+   "countryName": "NORWAY",
+   "usd": 0
+  },
+  {
+   "ym": "202112",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202112",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202112",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 4498
+  },
+  {
+   "ym": "202112",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2447464
+  },
+  {
+   "ym": "202112",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202112",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 4000
+  },
+  {
+   "ym": "202112",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202112",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 421063
+  },
+  {
+   "ym": "202112",
+   "country": "4792",
+   "countryName": "SLOVENIA",
+   "usd": 0
+  },
+  {
+   "ym": "202112",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202112",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202112",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 7425
+  },
+  {
+   "ym": "202112",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 67415
+  },
+  {
+   "ym": "202112",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2528305
+  },
+  {
+   "ym": "202112",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202201",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 60502
+  },
+  {
+   "ym": "202201",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 68129
+  },
+  {
+   "ym": "202201",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 1939896
+  },
+  {
+   "ym": "202201",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 221400
+  },
+  {
+   "ym": "202201",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2186061
+  },
+  {
+   "ym": "202201",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 594834
+  },
+  {
+   "ym": "202201",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3567712
+  },
+  {
+   "ym": "202202",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 19500
+  },
+  {
+   "ym": "202202",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202202",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202202",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 2999
+  },
+  {
+   "ym": "202202",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 0
+  },
+  {
+   "ym": "202202",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 627541
+  },
+  {
+   "ym": "202202",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 42810
+  },
+  {
+   "ym": "202202",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 614155
+  },
+  {
+   "ym": "202202",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 3352
+  },
+  {
+   "ym": "202202",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 18950
+  },
+  {
+   "ym": "202202",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 755446
+  },
+  {
+   "ym": "202203",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 451737
+  },
+  {
+   "ym": "202203",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202203",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202203",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 2829
+  },
+  {
+   "ym": "202203",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 163310
+  },
+  {
+   "ym": "202203",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 5172467
+  },
+  {
+   "ym": "202203",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 14270
+  },
+  {
+   "ym": "202203",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 2014
+  },
+  {
+   "ym": "202203",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 570853
+  },
+  {
+   "ym": "202203",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202203",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202203",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1506932
+  },
+  {
+   "ym": "202204",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 610076
+  },
+  {
+   "ym": "202204",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 11207
+  },
+  {
+   "ym": "202204",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202204",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202204",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 1095378
+  },
+  {
+   "ym": "202204",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 3066330
+  },
+  {
+   "ym": "202204",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202204",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202204",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 511741
+  },
+  {
+   "ym": "202204",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 3267
+  },
+  {
+   "ym": "202204",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 2765
+  },
+  {
+   "ym": "202204",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202204",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202204",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 985511
+  },
+  {
+   "ym": "202205",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 0
+  },
+  {
+   "ym": "202205",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 114614
+  },
+  {
+   "ym": "202205",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 5000
+  },
+  {
+   "ym": "202205",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 412878
+  },
+  {
+   "ym": "202205",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 2622
+  },
+  {
+   "ym": "202205",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 3855
+  },
+  {
+   "ym": "202205",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 35881
+  },
+  {
+   "ym": "202205",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2225212
+  },
+  {
+   "ym": "202205",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202205",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 6836
+  },
+  {
+   "ym": "202205",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 368900
+  },
+  {
+   "ym": "202205",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202205",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 3609
+  },
+  {
+   "ym": "202205",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202205",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202205",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 872910
+  },
+  {
+   "ym": "202206",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 126427
+  },
+  {
+   "ym": "202206",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202206",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202206",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 958759
+  },
+  {
+   "ym": "202206",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202206",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 11772
+  },
+  {
+   "ym": "202206",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 2074428
+  },
+  {
+   "ym": "202206",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2247544
+  },
+  {
+   "ym": "202206",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202206",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202206",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 621039
+  },
+  {
+   "ym": "202206",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202206",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202206",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202206",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202206",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 4820382
+  },
+  {
+   "ym": "202207",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 209804
+  },
+  {
+   "ym": "202207",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 203162
+  },
+  {
+   "ym": "202207",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 198476
+  },
+  {
+   "ym": "202207",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2779783
+  },
+  {
+   "ym": "202207",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 24415
+  },
+  {
+   "ym": "202207",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 410386
+  },
+  {
+   "ym": "202207",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202207",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3236923
+  },
+  {
+   "ym": "202208",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 2512
+  },
+  {
+   "ym": "202208",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 159500
+  },
+  {
+   "ym": "202208",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 9704
+  },
+  {
+   "ym": "202208",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2242488
+  },
+  {
+   "ym": "202208",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 401682
+  },
+  {
+   "ym": "202208",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "5650",
+   "countryName": "PHILIPPINES",
+   "usd": 47250
+  },
+  {
+   "ym": "202208",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 98691
+  },
+  {
+   "ym": "202208",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202208",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1382978
+  },
+  {
+   "ym": "202209",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 47530
+  },
+  {
+   "ym": "202209",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 266272
+  },
+  {
+   "ym": "202209",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 928835
+  },
+  {
+   "ym": "202209",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 767011
+  },
+  {
+   "ym": "202209",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 3564
+  },
+  {
+   "ym": "202209",
+   "country": "5650",
+   "countryName": "PHILIPPINES",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 7282
+  },
+  {
+   "ym": "202209",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 129955
+  },
+  {
+   "ym": "202209",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202209",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2840639
+  },
+  {
+   "ym": "202209",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 3249
+  },
+  {
+   "ym": "202210",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 438441
+  },
+  {
+   "ym": "202210",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 1109836
+  },
+  {
+   "ym": "202210",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 424581
+  },
+  {
+   "ym": "202210",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1473211
+  },
+  {
+   "ym": "202210",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 759015
+  },
+  {
+   "ym": "202210",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "5650",
+   "countryName": "PHILIPPINES",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 52271
+  },
+  {
+   "ym": "202210",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202210",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2952115
+  },
+  {
+   "ym": "202210",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 48067
+  },
+  {
+   "ym": "202211",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 16048
+  },
+  {
+   "ym": "202211",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "4231",
+   "countryName": "BELGIUM",
+   "usd": 33539
+  },
+  {
+   "ym": "202211",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 220756
+  },
+  {
+   "ym": "202211",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2737434
+  },
+  {
+   "ym": "202211",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 602886
+  },
+  {
+   "ym": "202211",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "5650",
+   "countryName": "PHILIPPINES",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 27122
+  },
+  {
+   "ym": "202211",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202211",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1939574
+  },
+  {
+   "ym": "202211",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 194935
+  },
+  {
+   "ym": "202212",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 32962
+  },
+  {
+   "ym": "202212",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 193015
+  },
+  {
+   "ym": "202212",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "4231",
+   "countryName": "BELGIUM",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 404053
+  },
+  {
+   "ym": "202212",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 584713
+  },
+  {
+   "ym": "202212",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 4772
+  },
+  {
+   "ym": "202212",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 912651
+  },
+  {
+   "ym": "202212",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "5650",
+   "countryName": "PHILIPPINES",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202212",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 414041
+  },
+  {
+   "ym": "202212",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202301",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 138497
+  },
+  {
+   "ym": "202301",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 21493
+  },
+  {
+   "ym": "202301",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 4285588
+  },
+  {
+   "ym": "202301",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 280179
+  },
+  {
+   "ym": "202301",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 924924
+  },
+  {
+   "ym": "202301",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 557157
+  },
+  {
+   "ym": "202301",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 53904
+  },
+  {
+   "ym": "202301",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 952114
+  },
+  {
+   "ym": "202302",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 2598
+  },
+  {
+   "ym": "202302",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 42763
+  },
+  {
+   "ym": "202302",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 50399
+  },
+  {
+   "ym": "202302",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 238852
+  },
+  {
+   "ym": "202302",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 326936
+  },
+  {
+   "ym": "202302",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 596348
+  },
+  {
+   "ym": "202302",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202302",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3087331
+  },
+  {
+   "ym": "202302",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 3654
+  },
+  {
+   "ym": "202303",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 170457
+  },
+  {
+   "ym": "202303",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 128775
+  },
+  {
+   "ym": "202303",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202303",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 7568
+  },
+  {
+   "ym": "202303",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1299663
+  },
+  {
+   "ym": "202303",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 734925
+  },
+  {
+   "ym": "202303",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 3564
+  },
+  {
+   "ym": "202303",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202303",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2129641
+  },
+  {
+   "ym": "202303",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202304",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 475581
+  },
+  {
+   "ym": "202304",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 58227
+  },
+  {
+   "ym": "202304",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202304",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 5611
+  },
+  {
+   "ym": "202304",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 44948
+  },
+  {
+   "ym": "202304",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 12714
+  },
+  {
+   "ym": "202304",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 5559
+  },
+  {
+   "ym": "202304",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 561541
+  },
+  {
+   "ym": "202304",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202304",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 27080
+  },
+  {
+   "ym": "202304",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 726968
+  },
+  {
+   "ym": "202304",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202305",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 26284
+  },
+  {
+   "ym": "202305",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 21417
+  },
+  {
+   "ym": "202305",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202305",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202305",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 18416
+  },
+  {
+   "ym": "202305",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 4418127
+  },
+  {
+   "ym": "202305",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202305",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 514052
+  },
+  {
+   "ym": "202305",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202305",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202305",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1233175
+  },
+  {
+   "ym": "202305",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202306",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 65480
+  },
+  {
+   "ym": "202306",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202306",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 1245325
+  },
+  {
+   "ym": "202306",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 4800
+  },
+  {
+   "ym": "202306",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 661878
+  },
+  {
+   "ym": "202306",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2023257
+  },
+  {
+   "ym": "202306",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202306",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 854059
+  },
+  {
+   "ym": "202306",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202306",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 8078
+  },
+  {
+   "ym": "202306",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 1456520
+  },
+  {
+   "ym": "202306",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2560518
+  },
+  {
+   "ym": "202306",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202307",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 4000
+  },
+  {
+   "ym": "202307",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 27336
+  },
+  {
+   "ym": "202307",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 15000
+  },
+  {
+   "ym": "202307",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202307",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 0
+  },
+  {
+   "ym": "202307",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1342289
+  },
+  {
+   "ym": "202307",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202307",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 901935
+  },
+  {
+   "ym": "202307",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202307",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202307",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 159410
+  },
+  {
+   "ym": "202307",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2966648
+  },
+  {
+   "ym": "202307",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202308",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 0
+  },
+  {
+   "ym": "202308",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 6940
+  },
+  {
+   "ym": "202308",
+   "country": "3330",
+   "countryName": "PERU",
+   "usd": 19970
+  },
+  {
+   "ym": "202308",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202308",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 1423840
+  },
+  {
+   "ym": "202308",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202308",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 1311855
+  },
+  {
+   "ym": "202308",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 252462
+  },
+  {
+   "ym": "202308",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 5655
+  },
+  {
+   "ym": "202308",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202308",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 347227
+  },
+  {
+   "ym": "202308",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202308",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 15698
+  },
+  {
+   "ym": "202308",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 3205
+  },
+  {
+   "ym": "202308",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1002021
+  },
+  {
+   "ym": "202308",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 3927
+  },
+  {
+   "ym": "202309",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "3330",
+   "countryName": "PERU",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 5170
+  },
+  {
+   "ym": "202309",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 48275
+  },
+  {
+   "ym": "202309",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 267921
+  },
+  {
+   "ym": "202309",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 85020
+  },
+  {
+   "ym": "202309",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 308897
+  },
+  {
+   "ym": "202309",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202309",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1275576
+  },
+  {
+   "ym": "202309",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202310",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 51129
+  },
+  {
+   "ym": "202310",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202310",
+   "country": "3330",
+   "countryName": "PERU",
+   "usd": 0
+  },
+  {
+   "ym": "202310",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 1285454
+  },
+  {
+   "ym": "202310",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 0
+  },
+  {
+   "ym": "202310",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 3694
+  },
+  {
+   "ym": "202310",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202310",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 4553
+  },
+  {
+   "ym": "202310",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 559675
+  },
+  {
+   "ym": "202310",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202310",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202310",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 1250132
+  },
+  {
+   "ym": "202310",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 7410
+  },
+  {
+   "ym": "202310",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202310",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 12068
+  },
+  {
+   "ym": "202310",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202310",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1492615
+  },
+  {
+   "ym": "202310",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 7961
+  },
+  {
+   "ym": "202311",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 3000
+  },
+  {
+   "ym": "202311",
+   "country": "3330",
+   "countryName": "PERU",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 1287555
+  },
+  {
+   "ym": "202311",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 203752
+  },
+  {
+   "ym": "202311",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 3554188
+  },
+  {
+   "ym": "202311",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 7954
+  },
+  {
+   "ym": "202311",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 209535
+  },
+  {
+   "ym": "202311",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202311",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1507167
+  },
+  {
+   "ym": "202311",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 127307
+  },
+  {
+   "ym": "202312",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "3330",
+   "countryName": "PERU",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 1569387
+  },
+  {
+   "ym": "202312",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "4190",
+   "countryName": "IRELAND",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 300392
+  },
+  {
+   "ym": "202312",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 65320
+  },
+  {
+   "ym": "202312",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 5181
+  },
+  {
+   "ym": "202312",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 516445
+  },
+  {
+   "ym": "202312",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "5600",
+   "countryName": "INDONESIA",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202312",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 112742
+  },
+  {
+   "ym": "202312",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202401",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 186442
+  },
+  {
+   "ym": "202401",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 389121
+  },
+  {
+   "ym": "202401",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 250443
+  },
+  {
+   "ym": "202401",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2356361
+  },
+  {
+   "ym": "202401",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 623594
+  },
+  {
+   "ym": "202401",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 3500
+  },
+  {
+   "ym": "202401",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 2241
+  },
+  {
+   "ym": "202401",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1657179
+  },
+  {
+   "ym": "202402",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 186443
+  },
+  {
+   "ym": "202402",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 320054
+  },
+  {
+   "ym": "202402",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202402",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 1870621
+  },
+  {
+   "ym": "202402",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 6070
+  },
+  {
+   "ym": "202402",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1516677
+  },
+  {
+   "ym": "202402",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 10138
+  },
+  {
+   "ym": "202402",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 801494
+  },
+  {
+   "ym": "202402",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 6748
+  },
+  {
+   "ym": "202402",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 39040
+  },
+  {
+   "ym": "202402",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202402",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1270801
+  },
+  {
+   "ym": "202403",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 179683
+  },
+  {
+   "ym": "202403",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 160327
+  },
+  {
+   "ym": "202403",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202403",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 950709
+  },
+  {
+   "ym": "202403",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 4340
+  },
+  {
+   "ym": "202403",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 824328
+  },
+  {
+   "ym": "202403",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 9769
+  },
+  {
+   "ym": "202403",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202403",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 703950
+  },
+  {
+   "ym": "202403",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202403",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202403",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202403",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3035227
+  },
+  {
+   "ym": "202403",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 20313
+  },
+  {
+   "ym": "202404",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 829953
+  },
+  {
+   "ym": "202404",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202404",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202404",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 714788
+  },
+  {
+   "ym": "202404",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 225760
+  },
+  {
+   "ym": "202404",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1888821
+  },
+  {
+   "ym": "202404",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 0
+  },
+  {
+   "ym": "202404",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 51105
+  },
+  {
+   "ym": "202404",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202404",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 499537
+  },
+  {
+   "ym": "202404",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202404",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 2977
+  },
+  {
+   "ym": "202404",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202404",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1371613
+  },
+  {
+   "ym": "202404",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202405",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 911507
+  },
+  {
+   "ym": "202405",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202405",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 1303550
+  },
+  {
+   "ym": "202405",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 1757716
+  },
+  {
+   "ym": "202405",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 157478
+  },
+  {
+   "ym": "202405",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 6098375
+  },
+  {
+   "ym": "202405",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 0
+  },
+  {
+   "ym": "202405",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202405",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 11050
+  },
+  {
+   "ym": "202405",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 962407
+  },
+  {
+   "ym": "202405",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202405",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202405",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202405",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1481540
+  },
+  {
+   "ym": "202405",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202406",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 30933
+  },
+  {
+   "ym": "202406",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202406",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202406",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 588589
+  },
+  {
+   "ym": "202406",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 532711
+  },
+  {
+   "ym": "202406",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 957403
+  },
+  {
+   "ym": "202406",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 0
+  },
+  {
+   "ym": "202406",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202406",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202406",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 975744
+  },
+  {
+   "ym": "202406",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202406",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202406",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202406",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3883118
+  },
+  {
+   "ym": "202406",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202407",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 680155
+  },
+  {
+   "ym": "202407",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 12306
+  },
+  {
+   "ym": "202407",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 101299
+  },
+  {
+   "ym": "202407",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 13814
+  },
+  {
+   "ym": "202407",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 1359807
+  },
+  {
+   "ym": "202407",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 572963
+  },
+  {
+   "ym": "202407",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2166877
+  },
+  {
+   "ym": "202407",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 0
+  },
+  {
+   "ym": "202407",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202407",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202407",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 1284273
+  },
+  {
+   "ym": "202407",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 11000
+  },
+  {
+   "ym": "202407",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202407",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202407",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3641584
+  },
+  {
+   "ym": "202407",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202408",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 310069
+  },
+  {
+   "ym": "202408",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 100077
+  },
+  {
+   "ym": "202408",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202408",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202408",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 1263605
+  },
+  {
+   "ym": "202408",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 26281
+  },
+  {
+   "ym": "202408",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 3610839
+  },
+  {
+   "ym": "202408",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 0
+  },
+  {
+   "ym": "202408",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202408",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202408",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 433179
+  },
+  {
+   "ym": "202408",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202408",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202408",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202408",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 906259
+  },
+  {
+   "ym": "202408",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 2121047
+  },
+  {
+   "ym": "202409",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 416040
+  },
+  {
+   "ym": "202409",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 5791382
+  },
+  {
+   "ym": "202409",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 60729
+  },
+  {
+   "ym": "202409",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 1421333
+  },
+  {
+   "ym": "202409",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202409",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3515133
+  },
+  {
+   "ym": "202409",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 680460
+  },
+  {
+   "ym": "202410",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 11411
+  },
+  {
+   "ym": "202410",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 1502963
+  },
+  {
+   "ym": "202410",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2697001
+  },
+  {
+   "ym": "202410",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 1046101
+  },
+  {
+   "ym": "202410",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202410",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3084761
+  },
+  {
+   "ym": "202410",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202411",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 730973
+  },
+  {
+   "ym": "202411",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202411",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 7126258
+  },
+  {
+   "ym": "202411",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 3900
+  },
+  {
+   "ym": "202411",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202411",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 2434735
+  },
+  {
+   "ym": "202411",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 43884
+  },
+  {
+   "ym": "202411",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2139692
+  },
+  {
+   "ym": "202411",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 0
+  },
+  {
+   "ym": "202411",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202411",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 11160
+  },
+  {
+   "ym": "202411",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 620744
+  },
+  {
+   "ym": "202411",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202411",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202411",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 1296880
+  },
+  {
+   "ym": "202411",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 2956
+  },
+  {
+   "ym": "202411",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1706959
+  },
+  {
+   "ym": "202411",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 291976
+  },
+  {
+   "ym": "202412",
+   "country": "4099",
+   "countryName": "DENMARK",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 1995618
+  },
+  {
+   "ym": "202412",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 13103
+  },
+  {
+   "ym": "202412",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 4314549
+  },
+  {
+   "ym": "202412",
+   "country": "4370",
+   "countryName": "HUNGARY",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 5000
+  },
+  {
+   "ym": "202412",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 1317575
+  },
+  {
+   "ym": "202412",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202412",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 271547
+  },
+  {
+   "ym": "202412",
+   "country": "6021",
+   "countryName": "AUSTRALIA",
+   "usd": 0
+  },
+  {
+   "ym": "202501",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 258428
+  },
+  {
+   "ym": "202501",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 964295
+  },
+  {
+   "ym": "202501",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 3759
+  },
+  {
+   "ym": "202501",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 36061
+  },
+  {
+   "ym": "202501",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 46250
+  },
+  {
+   "ym": "202501",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1607771
+  },
+  {
+   "ym": "202501",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 673878
+  },
+  {
+   "ym": "202501",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1590954
+  },
+  {
+   "ym": "202502",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 525581
+  },
+  {
+   "ym": "202502",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 89869
+  },
+  {
+   "ym": "202502",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 291037
+  },
+  {
+   "ym": "202502",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202502",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 2576295
+  },
+  {
+   "ym": "202502",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 672906
+  },
+  {
+   "ym": "202502",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2914675
+  },
+  {
+   "ym": "202502",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 664130
+  },
+  {
+   "ym": "202502",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1712273
+  },
+  {
+   "ym": "202503",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 365187
+  },
+  {
+   "ym": "202503",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 145645
+  },
+  {
+   "ym": "202503",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202503",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 7000
+  },
+  {
+   "ym": "202503",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 0
+  },
+  {
+   "ym": "202503",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 1600080
+  },
+  {
+   "ym": "202503",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 724195
+  },
+  {
+   "ym": "202503",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 1374694
+  },
+  {
+   "ym": "202503",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 931535
+  },
+  {
+   "ym": "202503",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 5450
+  },
+  {
+   "ym": "202503",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1083430
+  },
+  {
+   "ym": "202504",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 1287148
+  },
+  {
+   "ym": "202504",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 288919
+  },
+  {
+   "ym": "202504",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 15010
+  },
+  {
+   "ym": "202504",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202504",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 2153501
+  },
+  {
+   "ym": "202504",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 70245
+  },
+  {
+   "ym": "202504",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2856407
+  },
+  {
+   "ym": "202504",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 5361267
+  },
+  {
+   "ym": "202504",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 2088604
+  },
+  {
+   "ym": "202504",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 9068
+  },
+  {
+   "ym": "202504",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202504",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 5738862
+  },
+  {
+   "ym": "202505",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 926767
+  },
+  {
+   "ym": "202505",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 36691
+  },
+  {
+   "ym": "202505",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 10247
+  },
+  {
+   "ym": "202505",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202505",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 5053307
+  },
+  {
+   "ym": "202505",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 180747
+  },
+  {
+   "ym": "202505",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 9963479
+  },
+  {
+   "ym": "202505",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 3470360
+  },
+  {
+   "ym": "202505",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 908624
+  },
+  {
+   "ym": "202505",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 7860
+  },
+  {
+   "ym": "202505",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202505",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202505",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 12240
+  },
+  {
+   "ym": "202505",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 339708
+  },
+  {
+   "ym": "202506",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 505830
+  },
+  {
+   "ym": "202506",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 3372
+  },
+  {
+   "ym": "202506",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202506",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 11429
+  },
+  {
+   "ym": "202506",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 2338958
+  },
+  {
+   "ym": "202506",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 36983
+  },
+  {
+   "ym": "202506",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2243499
+  },
+  {
+   "ym": "202506",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 10030524
+  },
+  {
+   "ym": "202506",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 876070
+  },
+  {
+   "ym": "202506",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202506",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202506",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 2500
+  },
+  {
+   "ym": "202506",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202506",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3918703
+  },
+  {
+   "ym": "202507",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 373033
+  },
+  {
+   "ym": "202507",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202507",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 8037801
+  },
+  {
+   "ym": "202507",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202507",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 4527249
+  },
+  {
+   "ym": "202507",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 176311
+  },
+  {
+   "ym": "202507",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 3502419
+  },
+  {
+   "ym": "202507",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 3839193
+  },
+  {
+   "ym": "202507",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 1063128
+  },
+  {
+   "ym": "202507",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202507",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202507",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202507",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 3040537
+  },
+  {
+   "ym": "202507",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202507",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2538368
+  },
+  {
+   "ym": "202508",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 2027512
+  },
+  {
+   "ym": "202508",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202508",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202508",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 16661
+  },
+  {
+   "ym": "202508",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 3960009
+  },
+  {
+   "ym": "202508",
+   "country": "4231",
+   "countryName": "BELGIUM",
+   "usd": 22546
+  },
+  {
+   "ym": "202508",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 253062
+  },
+  {
+   "ym": "202508",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2516533
+  },
+  {
+   "ym": "202508",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 4365051
+  },
+  {
+   "ym": "202508",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 0
+  },
+  {
+   "ym": "202508",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202508",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202508",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202508",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202508",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202508",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1861655
+  },
+  {
+   "ym": "202509",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 982877
+  },
+  {
+   "ym": "202509",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 5745
+  },
+  {
+   "ym": "202509",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202509",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 39086
+  },
+  {
+   "ym": "202509",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 0
+  },
+  {
+   "ym": "202509",
+   "country": "4231",
+   "countryName": "BELGIUM",
+   "usd": 0
+  },
+  {
+   "ym": "202509",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 1081130
+  },
+  {
+   "ym": "202509",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 5396791
+  },
+  {
+   "ym": "202509",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 8538778
+  },
+  {
+   "ym": "202509",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 1048311
+  },
+  {
+   "ym": "202509",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202509",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202509",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 14196
+  },
+  {
+   "ym": "202509",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202509",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202509",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1401527
+  },
+  {
+   "ym": "202510",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 1262640
+  },
+  {
+   "ym": "202510",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202510",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 5029385
+  },
+  {
+   "ym": "202510",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202510",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 2190276
+  },
+  {
+   "ym": "202510",
+   "country": "4231",
+   "countryName": "BELGIUM",
+   "usd": 0
+  },
+  {
+   "ym": "202510",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 247686
+  },
+  {
+   "ym": "202510",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 4895422
+  },
+  {
+   "ym": "202510",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 11453199
+  },
+  {
+   "ym": "202510",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 0
+  },
+  {
+   "ym": "202510",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202510",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202510",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202510",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 2617617
+  },
+  {
+   "ym": "202510",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202510",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2819737
+  },
+  {
+   "ym": "202511",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 677029
+  },
+  {
+   "ym": "202511",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 35348
+  },
+  {
+   "ym": "202511",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202511",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202511",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 5255471
+  },
+  {
+   "ym": "202511",
+   "country": "4231",
+   "countryName": "BELGIUM",
+   "usd": 0
+  },
+  {
+   "ym": "202511",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 1208105
+  },
+  {
+   "ym": "202511",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2025121
+  },
+  {
+   "ym": "202511",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 409950
+  },
+  {
+   "ym": "202511",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 831120
+  },
+  {
+   "ym": "202511",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202511",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202511",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202511",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202511",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 20064
+  },
+  {
+   "ym": "202511",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2488125
+  },
+  {
+   "ym": "202512",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 1976782
+  },
+  {
+   "ym": "202512",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 42871
+  },
+  {
+   "ym": "202512",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 3289251
+  },
+  {
+   "ym": "202512",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202512",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 0
+  },
+  {
+   "ym": "202512",
+   "country": "4231",
+   "countryName": "BELGIUM",
+   "usd": 0
+  },
+  {
+   "ym": "202512",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 187995
+  },
+  {
+   "ym": "202512",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1275436
+  },
+  {
+   "ym": "202512",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 307758
+  },
+  {
+   "ym": "202512",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 104565
+  },
+  {
+   "ym": "202512",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202512",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 1716168
+  },
+  {
+   "ym": "202512",
+   "country": "4890",
+   "countryName": "TURKEY",
+   "usd": 0
+  },
+  {
+   "ym": "202512",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202512",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202512",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 1078993
+  },
+  {
+   "ym": "202512",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202512",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1561557
+  },
+  {
+   "ym": "202512",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 9480
+  },
+  {
+   "ym": "202601",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 65800
+  },
+  {
+   "ym": "202601",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 38355
+  },
+  {
+   "ym": "202601",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 0
+  },
+  {
+   "ym": "202601",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 875869
+  },
+  {
+   "ym": "202601",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 354346
+  },
+  {
+   "ym": "202601",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 1757415
+  },
+  {
+   "ym": "202601",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202601",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 63796
+  },
+  {
+   "ym": "202601",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 5176935
+  },
+  {
+   "ym": "202601",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 28440
+  },
+  {
+   "ym": "202602",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 55147
+  },
+  {
+   "ym": "202602",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 119521
+  },
+  {
+   "ym": "202602",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 4974215
+  },
+  {
+   "ym": "202602",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 95813
+  },
+  {
+   "ym": "202602",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 4185784
+  },
+  {
+   "ym": "202602",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 352748
+  },
+  {
+   "ym": "202602",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 105712
+  },
+  {
+   "ym": "202602",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202602",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 883628
+  },
+  {
+   "ym": "202602",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202602",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3590062
+  },
+  {
+   "ym": "202602",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 28440
+  },
+  {
+   "ym": "202603",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 946405
+  },
+  {
+   "ym": "202603",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 53427
+  },
+  {
+   "ym": "202603",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 53330
+  },
+  {
+   "ym": "202603",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 5788492
+  },
+  {
+   "ym": "202603",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 1809392
+  },
+  {
+   "ym": "202603",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2225509
+  },
+  {
+   "ym": "202603",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 19659
+  },
+  {
+   "ym": "202603",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 279833
+  },
+  {
+   "ym": "202603",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202603",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 1302658
+  },
+  {
+   "ym": "202603",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 776329
+  },
+  {
+   "ym": "202603",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 9197
+  },
+  {
+   "ym": "202603",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202603",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 28300
+  },
+  {
+   "ym": "202603",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1506128
+  },
+  {
+   "ym": "202603",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 53380
+  },
+  {
+   "ym": "202604",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 16129
+  },
+  {
+   "ym": "202604",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202604",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 273491
+  },
+  {
+   "ym": "202604",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 4769300
+  },
+  {
+   "ym": "202604",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 1737773
+  },
+  {
+   "ym": "202604",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 3092157
+  },
+  {
+   "ym": "202604",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 41483
+  },
+  {
+   "ym": "202604",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 892330
+  },
+  {
+   "ym": "202604",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202604",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 23571
+  },
+  {
+   "ym": "202604",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 842319
+  },
+  {
+   "ym": "202604",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202604",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202604",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202604",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 2763603
+  },
+  {
+   "ym": "202604",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 64956
+  },
+  {
+   "ym": "202605",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 21913
+  },
+  {
+   "ym": "202605",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 3840
+  },
+  {
+   "ym": "202605",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 266530
+  },
+  {
+   "ym": "202605",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202605",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 4549
+  },
+  {
+   "ym": "202605",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 3508995
+  },
+  {
+   "ym": "202605",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 0
+  },
+  {
+   "ym": "202605",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 7009194
+  },
+  {
+   "ym": "202605",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202605",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 544868
+  },
+  {
+   "ym": "202605",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 184300
+  },
+  {
+   "ym": "202605",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202605",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 866675
+  },
+  {
+   "ym": "202605",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 30660
+  },
+  {
+   "ym": "202605",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 2160
+  },
+  {
+   "ym": "202605",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 7450016
+  },
+  {
+   "ym": "202605",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 2207
+  },
+  {
+   "ym": "202605",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 878264
+  },
+  {
+   "ym": "202605",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 30283
+  },
+  {
+   "ym": "202606",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 180609
+  },
+  {
+   "ym": "202606",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 7347
+  },
+  {
+   "ym": "202606",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202606",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 2261802
+  },
+  {
+   "ym": "202606",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202606",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 4185083
+  },
+  {
+   "ym": "202606",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 26852
+  },
+  {
+   "ym": "202606",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 1506022
+  },
+  {
+   "ym": "202606",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202606",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 0
+  },
+  {
+   "ym": "202606",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202606",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202606",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 759927
+  },
+  {
+   "ym": "202606",
+   "country": "5330",
+   "countryName": "INDIA",
+   "usd": 11244
+  },
+  {
+   "ym": "202606",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202606",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 13950
+  },
+  {
+   "ym": "202606",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 6000
+  },
+  {
+   "ym": "202606",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202606",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 4050
+  },
+  {
+   "ym": "202606",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1853086
+  },
+  {
+   "ym": "202606",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 115751
+  },
+  {
+   "ym": "202607",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 437875
+  },
+  {
+   "ym": "202607",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 0
+  },
+  {
+   "ym": "202607",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202607",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 458431
+  },
+  {
+   "ym": "202607",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 55845
+  },
+  {
+   "ym": "202607",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 2052146
+  },
+  {
+   "ym": "202607",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 10973
+  },
+  {
+   "ym": "202607",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2701926
+  },
+  {
+   "ym": "202607",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202607",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 1055197
+  },
+  {
+   "ym": "202607",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 3614
+  },
+  {
+   "ym": "202607",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202607",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 880847
+  },
+  {
+   "ym": "202607",
+   "country": "5330",
+   "countryName": "INDIA",
+   "usd": 0
+  },
+  {
+   "ym": "202607",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202607",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202607",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 7575
+  },
+  {
+   "ym": "202607",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 3163
+  },
+  {
+   "ym": "202607",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202607",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 4305120
+  },
+  {
+   "ym": "202607",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 43880
+  },
+  {
+   "ym": "202608",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 579444
+  },
+  {
+   "ym": "202608",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 6071
+  },
+  {
+   "ym": "202608",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 5479643
+  },
+  {
+   "ym": "202608",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 4239798
+  },
+  {
+   "ym": "202608",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 39127
+  },
+  {
+   "ym": "202608",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 2986236
+  },
+  {
+   "ym": "202608",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 555660
+  },
+  {
+   "ym": "202608",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 29003
+  },
+  {
+   "ym": "202608",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 777582
+  },
+  {
+   "ym": "202608",
+   "country": "5330",
+   "countryName": "INDIA",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202608",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1469146
+  },
+  {
+   "ym": "202608",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 796587
+  },
+  {
+   "ym": "202609",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 73333
+  },
+  {
+   "ym": "202609",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 5872916
+  },
+  {
+   "ym": "202609",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 526864
+  },
+  {
+   "ym": "202609",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 9839105
+  },
+  {
+   "ym": "202609",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 568546
+  },
+  {
+   "ym": "202609",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 4740
+  },
+  {
+   "ym": "202609",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 202126
+  },
+  {
+   "ym": "202609",
+   "country": "5330",
+   "countryName": "INDIA",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 6000
+  },
+  {
+   "ym": "202609",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 1280006
+  },
+  {
+   "ym": "202609",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202609",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 3844614
+  },
+  {
+   "ym": "202609",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "1220",
+   "countryName": "CANADA",
+   "usd": 309183
+  },
+  {
+   "ym": "202610",
+   "country": "2010",
+   "countryName": "MEXICO",
+   "usd": 5087
+  },
+  {
+   "ym": "202610",
+   "country": "3510",
+   "countryName": "BRAZIL",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "4010",
+   "countryName": "SWEDEN",
+   "usd": 52154
+  },
+  {
+   "ym": "202610",
+   "country": "4120",
+   "countryName": "UNITED KINGDOM",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "4210",
+   "countryName": "NETHERLANDS",
+   "usd": 4846098
+  },
+  {
+   "ym": "202610",
+   "country": "4279",
+   "countryName": "FRANCE",
+   "usd": 1423728
+  },
+  {
+   "ym": "202610",
+   "country": "4280",
+   "countryName": "GERMANY",
+   "usd": 3642259
+  },
+  {
+   "ym": "202610",
+   "country": "4330",
+   "countryName": "AUSTRIA",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "4419",
+   "countryName": "SWITZERLAND",
+   "usd": 576567
+  },
+  {
+   "ym": "202610",
+   "country": "4550",
+   "countryName": "POLAND",
+   "usd": 4865
+  },
+  {
+   "ym": "202610",
+   "country": "4700",
+   "countryName": "SPAIN",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "4759",
+   "countryName": "ITALY",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "4791",
+   "countryName": "CROATIA",
+   "usd": 876189
+  },
+  {
+   "ym": "202610",
+   "country": "4792",
+   "countryName": "SLOVENIA",
+   "usd": 101859
+  },
+  {
+   "ym": "202610",
+   "country": "5330",
+   "countryName": "INDIA",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "5490",
+   "countryName": "THAILAND",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "5520",
+   "countryName": "VIETNAM",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "5700",
+   "countryName": "CHINA",
+   "usd": 33679
+  },
+  {
+   "ym": "202610",
+   "country": "5800",
+   "countryName": "KOREA, SOUTH",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "5830",
+   "countryName": "TAIWAN",
+   "usd": 0
+  },
+  {
+   "ym": "202610",
+   "country": "5880",
+   "countryName": "JAPAN",
+   "usd": 1607368
+  },
+  {
+   "ym": "202610",
+   "country": "7230",
+   "countryName": "TUNISIA",
+   "usd": 0
+  }
+ ],
+ "lastYm": "202610",
+ "updated": "2026-12-17"
+}
