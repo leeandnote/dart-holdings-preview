@@ -147,13 +147,14 @@ async function gokr(url) {
 async function krProbe() {
   if (!GOKR) throw new Error('DATA_GO_KR_KEY 필요');
   const d = daysAgo(7).replace(/-/g, ''), t = today().replace(/-/g, '');
+  const P = 'https://apis.data.go.kr/1230000/ao/CntrctInfoService/', q = `serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&inqryDiv=1`;
   const urls = [
-    `https://apis.data.go.kr/1230000/ao/CntrctInfoService/getCntrctInfoListThng?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&inqryDiv=1&inqryBgnDate=${d}&inqryEndDate=${t}`,
-    `https://apis.data.go.kr/1230000/ao/CntrctInfoService/getCntrctInfoListThngPPSSrch?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&inqryDiv=1&inqryBgnDate=${d}&inqryEndDate=${t}&corpNm=${encodeURIComponent('한화')}`,
-    `https://apis.data.go.kr/1230000/CntrctInfoService/getCntrctInfoListThng?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&inqryDiv=1&inqryBgnDate=${d}&inqryEndDate=${t}`,
+    `${P}getCntrctInfoListThng?${q}&inqryBgnDt=${d}0000&inqryEndDt=${t}2359`,
+    `${P}getCntrctInfoListCnstwk?${q}&inqryBgnDt=${d}0000&inqryEndDt=${t}2359`,
+    `${P}getCntrctInfoListThngPPSSrch?${q}&inqryBgnDt=${d}0000&inqryEndDt=${t}2359&corpNm=${encodeURIComponent('한화')}`,
+    `${P}getCntrctInfoListThngPPSSrch?${q}&inqryBgnDate=${d}&inqryEndDate=${t}&cntrctNm=${encodeURIComponent('변압기')}`,
     `https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService07/getDrugPrdtPrmsnInq07?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`,
-    `https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService06/getDrugPrdtPrmsnInq06?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`,
-    `https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService05/getDrugPrdtPrmsnInq05?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`,
+    `https://apis.data.go.kr/1471000/DrugPrdtPrmsnInfoService07/getDrugPrdtPrmsnDtlInq06?serviceKey={KEY}&pageNo=1&numOfRows=2&type=json&entp_name=${encodeURIComponent('셀트리온')}`,
   ];
   for (const u of urls) { const r = await gokr(u); console.log('probe', r.status, u.split('?')[0].split('/').slice(-2).join('/'), hideKey(r.body.replace(/\s+/g, ' ').slice(0, 700))); }
 }
