@@ -1,0 +1,48 @@
+name: Patents pull
+
+# KIPRIS Plus 특허·실용 출원 동향(무료 월 1,000회). data/patents/ 정적 JSON만 커밋한다.
+on:
+  schedule:
+    - cron: '0 2 5 * *'   # 매월 5일 11:00 KST
+  workflow_dispatch:
+    inputs:
+      extra:
+        description: "옵션 (예: --probe 고영테크놀러지 / --only 098460)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: patents-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull
+        env:
+          KIPRIS_API_KEY: ${{ secrets.KIPRIS_API_KEY }}
+          EXTRA: ${{ inputs.extra }}
+        run: node patents/patents_pull.mjs $EXTRA
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          mkdir -p data/patents
+          git add data/patents
+          if ! git diff --cached --quiet; then
+            git commit -m "Patents data"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
