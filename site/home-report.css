@@ -25,7 +25,7 @@
 .hd-home #report-top.report-soft{--band:#fff;background:radial-gradient(70% 45% at 50% 0%,rgba(232,67,10,.08),rgba(232,67,10,0) 70%),#fff;text-align:center}
 .hd-home #report-top>.hd-eyebrow,.hd-home #report-top>h1{margin-inline:auto}
 .hd-home #report-top>.hd-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid #E6E8EC;border-radius:999px;background:#fff;color:#111418;font-size:13px}
-.hd-home #report-top>.hd-eyebrow::before{content:'';width:7px;height:7px;border-radius:999px;background:#E8430A;box-shadow:0 0 0 4px rgba(232,67,10,.15)}
+.hd-home #report-top>.hd-eyebrow::before{content:'';width:7px;height:7px;border-radius:999px;background:#D63F00;box-shadow:0 0 0 4px rgba(232,67,10,.15)}
 .hd-home #report-top>h1{color:#111418;letter-spacing:-.03em}
 .hd-home #report-top>h1 u{color:#C2410C;text-decoration:none}
 .hd-home .report-soft h2,.hd-home .report-soft a,.hd-home .report-soft .hd-metrics strong{color:#111418}
@@ -33,7 +33,7 @@
 .hd-home .report-soft .hd-metrics span,.hd-home .report-soft .hd-metrics small,.hd-home .report-soft .hd-basis,.hd-home .report-soft label{color:#5B6069}
 .hd-home .report-soft .hd-metrics{border-color:#D9DDE3;margin-inline:auto}
 .hd-home .report-soft .report-conversation{text-align:left;background:#fff;border:1px solid #E6E8EC;border-radius:16px;box-shadow:0 12px 32px rgba(20,24,32,.06)}
-.hd-home .report-soft u{text-decoration-color:#E8430A}
+.hd-home .report-soft u{text-decoration-color:#D63F00}
 .hd-home .report-soft .report-progress button{color:#5B6069}
 .hd-home .report-soft .report-progress [aria-pressed=true]{color:#111418}
 .hd-home .report-soft .report-progress i{background:#D9DDE3}

@@ -36,7 +36,7 @@
   .contractMobileCard:not(.is-open) .contractMobileParty strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .contractMobileCard:not(.is-open) .contractMobileParty em{display:none}
   /* 펼치기 표시 */
-  .contractMobileCard::after{content:'자세히 ▾';position:absolute;right:14px;bottom:8px;color:#8A9099;font-size:12px;font-weight:600}
+  .contractMobileCard::after{content:'자세히 ▾';position:absolute;right:14px;bottom:8px;color:#6F6F6F;font-size:12px;font-weight:600}
   .contractMobileCard.is-open::after{content:'접기 ▴'}
   /* 핵심 변동 큐레이션: 각 칸 상위 3개, 옆으로 넘김 */
   .topRankings .rankList>*:nth-child(n+4),.topRankings ol>li:nth-child(n+4),.topRankings .rankItem:nth-child(n+4){display:none!important}
@@ -44,6 +44,6 @@
   .infoEssay .dm-fold>*:not(h2):not(h3){display:none}
   .infoEssay .dm-fold.is-open>*{display:revert}
   .infoEssay .dm-fold>:is(h2,h3){cursor:pointer;position:relative;padding-right:22px}
-  .infoEssay .dm-fold>:is(h2,h3)::after{content:'▾';position:absolute;right:0;color:#8A9099}
+  .infoEssay .dm-fold>:is(h2,h3)::after{content:'▾';position:absolute;right:0;color:#6F6F6F}
   .infoEssay .dm-fold.is-open>:is(h2,h3)::after{content:'▴'}
 }

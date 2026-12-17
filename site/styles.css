@@ -22,17 +22,17 @@
 }
 
 .majorEventCuration{margin-bottom:20px;padding:16px;border:1px solid rgba(250,73,5,.24);border-top:3px solid var(--orange);border-radius:10px;background:linear-gradient(180deg,#fff9f6 0%,#fff 60%);box-shadow:0 12px 28px rgba(250,73,5,.07),0 6px 18px rgba(15,23,42,.04)}
-.majorCurationHead{display:flex;align-items:end;justify-content:space-between;margin-bottom:10px}.majorCurationHead h2{margin:0;color:var(--ink);font-size:18px;font-weight:900}.majorCurationHead p{margin:4px 0 0;color:var(--muted);font-size:12px;font-weight:650}
+.majorCurationHead{display:flex;align-items:end;justify-content:space-between;margin-bottom:10px}.majorCurationHead h2{margin:0;color:var(--ink);font-size:18px;font-weight:700}.majorCurationHead p{margin:4px 0 0;color:var(--muted);font-size:12px;font-weight:650}
 .majorCurationGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.majorCurationCard{min-width:0;padding:11px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;box-shadow:0 1px 0 rgba(15,23,42,.03)}.majorCurationCard.contract{border-left:4px solid #ff5520}.majorCurationCard.ratio{border-left:4px solid #e03131}.majorCurationCard.pipeline{border-left:4px solid #2563eb;background:linear-gradient(180deg,#f8fbff 0%,#fff 46%)}
-.majorCurationCardHead{display:flex;align-items:center;gap:7px;min-width:0}.majorCurationCardHead span{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;height:21px;padding:0 7px;border:1px solid rgba(250,73,5,.22);border-radius:999px;background:#fff2ed;color:var(--orange);font-size:10px;font-weight:900}.majorCurationCard.ratio .majorCurationCardHead span{border-color:#ffd3d3;background:#fff0f0;color:#e03131}.majorCurationCard.pipeline .majorCurationCardHead span{border-color:#c9dbfb;background:#eef5ff;color:#2563eb}.majorCurationCardHead h3{margin:0;overflow:hidden;color:#111827;font-size:13.5px;font-weight:900;text-overflow:ellipsis;white-space:nowrap}.majorCurationCard>p{margin:5px 0 9px;color:#768195;font-size:11px;font-weight:650}
-.majorCurationList{display:grid;gap:6px}.majorCurationItem{display:grid;grid-template-columns:24px minmax(0,1fr) minmax(94px,38%);gap:8px;align-items:center;padding:7px 8px;border:1px solid #e8edf3;border-radius:7px;background:#fbfcfd}.majorCurationRank{display:grid;width:23px;height:23px;place-items:center;border-radius:50%;background:#eef2f7;color:#526071;font-size:11px;font-weight:900}.majorCurationName,.majorCurationMetric{display:block;min-width:0}.majorCurationName strong,.majorCurationName em,.majorCurationMetric strong,.majorCurationMetric em{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.majorCurationName strong{color:#111827;font-size:12px;font-weight:900}.majorCurationName em{margin-top:2px;color:#667085;font-size:10px;font-style:normal;font-weight:600}.majorCurationMetric{text-align:right}.majorCurationMetric strong{color:#e03131;font-size:12px;font-weight:900}.majorCurationCard.pipeline .majorCurationMetric strong{color:#2563eb}.majorCurationMetric em{margin-top:2px;color:#667085;font-size:10px;font-style:normal;font-weight:650}.majorCurationEmpty{padding:24px 8px;color:#7b8493;font-size:12px;font-weight:700;text-align:center}
-.majorEventTable{width:100%;min-width:1120px;border-collapse:collapse;table-layout:fixed}.majorEventTable col.majorCol-stock{width:174px}.majorEventTable col.majorCol-date{width:112px}.majorEventTable col.majorCol-type{width:130px}.majorEventTable col.majorCol-event{width:350px}.majorEventTable col.majorCol-metric{width:190px}.majorEventTable col.majorCol-price{width:135px}.majorEventTable th{height:48px;padding:8px 10px;border-right:1px solid rgba(255,255,255,.08);background:#1e2530;color:#fff;font-size:12px;font-weight:900;text-align:center}.majorEventTable td{height:60px;padding:7px 10px;border-bottom:1px solid #e6ebf2;color:#111827;font-size:12px;line-height:1.28;text-align:center;vertical-align:middle}.majorEventTable tbody tr:last-child td{border-bottom:0}.majorEventTable tbody tr:hover{background:#fbfcfe}
-.majorStockCell{display:flex;align-items:center;gap:10px;min-width:0;text-align:left}.majorStockCell>span:last-child{display:grid;min-width:0;gap:3px}.majorStockCell strong{display:-webkit-box;overflow:hidden;color:#111827;font-size:14px;font-weight:900;line-height:1.25;word-break:keep-all;overflow-wrap:anywhere;-webkit-box-orient:vertical;-webkit-line-clamp:2}.majorStockCell em{color:#718096;font-size:11px;font-style:normal;font-weight:700;white-space:nowrap}.majorStockCell .stockLogoComponent{flex:0 0 30px;width:30px;height:30px}
-.majorDateCell{display:grid;justify-items:center;gap:5px}.majorDateCell strong{font-size:13px;font-weight:850}.majorDateCell a{color:#7b8493;font-size:11px;font-weight:700;text-decoration:none}.majorDateCell a:hover{color:#ff5520;text-decoration:underline}
-.majorTypeBadge{display:inline-flex;align-items:center;justify-content:center;min-height:25px;max-width:100%;padding:3px 8px;border:1px solid #ffb899;border-radius:999px;background:#fffaf7;color:#273142;font-size:10.5px;font-weight:800;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.majorTypeBadge.contract,.majorTypeBadge.clinical,.majorTypeBadge.milestone,.majorTypeBadge.litigation{border-color:#ffb899;background:#fffaf7;color:#273142}
-.majorEventContent{display:grid;min-width:0;gap:5px;text-align:left}.majorEventContent strong,.majorEventContent em{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.majorEventContent strong{color:#172033;font-size:14px;font-weight:900}.majorEventContent em{color:#667085;font-size:12px;font-style:normal;font-weight:600}
-.majorMetricValue{display:grid;justify-items:center;gap:3px;min-width:0;text-align:center}.majorMetricValue strong,.majorMetricValue em{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.majorMetricValue strong{color:#1f2937;font-size:12px;font-weight:900}.majorMetricValue em{color:#778294;font-size:10px;font-style:normal;font-weight:700}
-.majorPrice{display:grid;justify-items:center;gap:3px;text-align:center}.majorPrice strong{font-size:13px;font-weight:900}.majorPrice em{font-size:10.5px;font-style:normal;font-weight:800}.majorPrice .positive{color:#e03131}.majorPrice .negative{color:#1c64d1}.majorPrice .neutral{color:#7b8493}
+.majorCurationCardHead{display:flex;align-items:center;gap:7px;min-width:0}.majorCurationCardHead span{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;height:21px;padding:0 7px;border:1px solid rgba(250,73,5,.22);border-radius:999px;background:#fff2ed;color:var(--orange);font-size:10px;font-weight:700}.majorCurationCard.ratio .majorCurationCardHead span{border-color:#ffd3d3;background:#fff0f0;color:#e03131}.majorCurationCard.pipeline .majorCurationCardHead span{border-color:#c9dbfb;background:#eef5ff;color:#2563eb}.majorCurationCardHead h3{margin:0;overflow:hidden;color:#111827;font-size:13.5px;font-weight:700;text-overflow:ellipsis;white-space:nowrap}.majorCurationCard>p{margin:5px 0 9px;color:#768195;font-size:11px;font-weight:650}
+.majorCurationList{display:grid;gap:6px}.majorCurationItem{display:grid;grid-template-columns:24px minmax(0,1fr) minmax(94px,38%);gap:8px;align-items:center;padding:7px 8px;border:1px solid #e8edf3;border-radius:7px;background:#fbfcfd}.majorCurationRank{display:grid;width:23px;height:23px;place-items:center;border-radius:50%;background:#eef2f7;color:#526071;font-size:11px;font-weight:700}.majorCurationName,.majorCurationMetric{display:block;min-width:0}.majorCurationName strong,.majorCurationName em,.majorCurationMetric strong,.majorCurationMetric em{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.majorCurationName strong{color:#111827;font-size:12px;font-weight:700}.majorCurationName em{margin-top:2px;color:#667085;font-size:10px;font-style:normal;font-weight:600}.majorCurationMetric{text-align:right}.majorCurationMetric strong{color:#e03131;font-size:12px;font-weight:700}.majorCurationCard.pipeline .majorCurationMetric strong{color:#2563eb}.majorCurationMetric em{margin-top:2px;color:#667085;font-size:10px;font-style:normal;font-weight:650}.majorCurationEmpty{padding:24px 8px;color:#7b8493;font-size:12px;font-weight:700;text-align:center}
+.majorEventTable{width:100%;min-width:1120px;border-collapse:collapse;table-layout:fixed}.majorEventTable col.majorCol-stock{width:174px}.majorEventTable col.majorCol-date{width:112px}.majorEventTable col.majorCol-type{width:130px}.majorEventTable col.majorCol-event{width:350px}.majorEventTable col.majorCol-metric{width:190px}.majorEventTable col.majorCol-price{width:135px}.majorEventTable th{height:48px;padding:8px 10px;border-right:1px solid rgba(255,255,255,.08);background:#1e2530;color:#fff;font-size:12px;font-weight:700;text-align:center}.majorEventTable td{height:60px;padding:7px 10px;border-bottom:1px solid #e6ebf2;color:#111827;font-size:12px;line-height:1.28;text-align:center;vertical-align:middle}.majorEventTable tbody tr:last-child td{border-bottom:0}.majorEventTable tbody tr:hover{background:#fbfcfe}
+.majorStockCell{display:flex;align-items:center;gap:10px;min-width:0;text-align:left}.majorStockCell>span:last-child{display:grid;min-width:0;gap:3px}.majorStockCell strong{display:-webkit-box;overflow:hidden;color:#111827;font-size:14px;font-weight:700;line-height:1.25;word-break:keep-all;overflow-wrap:anywhere;-webkit-box-orient:vertical;-webkit-line-clamp:2}.majorStockCell em{color:#718096;font-size:11px;font-style:normal;font-weight:700;white-space:nowrap}.majorStockCell .stockLogoComponent{flex:0 0 30px;width:30px;height:30px}
+.majorDateCell{display:grid;justify-items:center;gap:5px}.majorDateCell strong{font-size:13px;font-weight:700}.majorDateCell a{color:#7b8493;font-size:11px;font-weight:700;text-decoration:none}.majorDateCell a:hover{color:#ff5520;text-decoration:underline}
+.majorTypeBadge{display:inline-flex;align-items:center;justify-content:center;min-height:25px;max-width:100%;padding:3px 8px;border:1px solid #ffb899;border-radius:999px;background:#fffaf7;color:#273142;font-size:10.5px;font-weight:700;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.majorTypeBadge.contract,.majorTypeBadge.clinical,.majorTypeBadge.milestone,.majorTypeBadge.litigation{border-color:#ffb899;background:#fffaf7;color:#273142}
+.majorEventContent{display:grid;min-width:0;gap:5px;text-align:left}.majorEventContent strong,.majorEventContent em{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.majorEventContent strong{color:#172033;font-size:14px;font-weight:700}.majorEventContent em{color:#667085;font-size:12px;font-style:normal;font-weight:600}
+.majorMetricValue{display:grid;justify-items:center;gap:3px;min-width:0;text-align:center}.majorMetricValue strong,.majorMetricValue em{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.majorMetricValue strong{color:#1f2937;font-size:12px;font-weight:700}.majorMetricValue em{color:#778294;font-size:10px;font-style:normal;font-weight:700}
+.majorPrice{display:grid;justify-items:center;gap:3px;text-align:center}.majorPrice strong{font-size:13px;font-weight:700}.majorPrice em{font-size:10.5px;font-style:normal;font-weight:700}.majorPrice .positive{color:#e03131}.majorPrice .negative{color:#1c64d1}.majorPrice .neutral{color:#7b8493}
 body[data-page-kind="major-events"] .contractTableToolbar{margin:14px 0 10px!important;padding:9px!important}body[data-page-kind="major-events"] .contractTableToolbar .searchInput{min-width:340px!important}body[data-page-kind="major-events"] .contractTableToolbar .toolIconButton,body[data-page-kind="major-events"] .contractTableToolbar .pageSizeSelect{height:38px!important;min-height:38px!important}
 .tableCount{margin:12px 4px 0;color:#667085;font-size:13px;font-weight:700}
 .emptyState{padding:52px 20px;border:1px solid #e5e9ef;border-radius:8px;background:#fff;color:#667085;text-align:center}
@@ -146,7 +146,7 @@ h2 {
   background: transparent;
   color: #374151;
   font-size: 14px;
-  font-weight: 900;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -257,7 +257,7 @@ h2 {
   border-radius: 7px;
   color: #293241;
   font-size: 13px;
-  font-weight: 800;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -435,7 +435,7 @@ button {
   background: #ffffff;
   color: #334155;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -562,7 +562,7 @@ button {
 
 .modalColumns label {
   font-size: 14px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .modalActions {
@@ -631,7 +631,7 @@ button {
   background: #f8fafc;
   color: var(--muted);
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .priceChartWrap {
@@ -795,7 +795,7 @@ button {
   margin: 0;
   color: var(--ink);
   font-size: 16px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .detailChangeHead p,
@@ -832,7 +832,7 @@ button {
   background: #f8fafc;
   color: #475467;
   font-size: 11.5px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .detailChangeTable td {
@@ -881,7 +881,7 @@ button {
   white-space: nowrap;
   background: #fff7f3;
   font-size: 11.5px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .shareholderPanel {
@@ -904,7 +904,7 @@ button {
   margin: 0;
   color: var(--ink);
   font-size: 17px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .shareholderHead p {
@@ -964,7 +964,7 @@ button {
   background: #f8fafc;
   color: #667085;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .shareholderReporter,
@@ -984,7 +984,7 @@ button {
   color: var(--ink);
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .shareholderReporter em,
@@ -1022,7 +1022,7 @@ button {
 }
 
 .shareholderCurrent {
-  font-weight: 800;
+  font-weight:700;
 }
 
 .shareholderStack i {
@@ -1034,14 +1034,14 @@ button {
 .shareholderMoney.positive,
 .shareholderGap.positive {
   color: var(--red);
-  font-weight: 800;
+  font-weight:700;
 }
 
 .shareholderDelta.down,
 .shareholderMoney.negative,
 .shareholderGap.negative {
   color: var(--blue);
-  font-weight: 800;
+  font-weight:700;
 }
 
 .shareholderMoney {
@@ -1076,7 +1076,7 @@ button {
   border-radius: 999px;
   color: var(--ink);
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -1187,7 +1187,7 @@ button {
   background: #ffffff;
   color: var(--ink);
   font-size: 13px;
-  font-weight: 800;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -1211,7 +1211,7 @@ button {
   border-radius: 6px;
   color: #4b5563;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .chartRangeGroup button.active {
@@ -1335,7 +1335,7 @@ button {
   background: rgba(250, 73, 5, 0.1);
   color: var(--orange);
   font-size: 10.5px;
-  font-weight: 900;
+  font-weight:700;
   letter-spacing: 0;
 }
 
@@ -1350,7 +1350,7 @@ button {
   overflow: hidden;
   color: var(--ink);
   font-size: 13.5px;
-  font-weight: 900;
+  font-weight:700;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -1400,7 +1400,7 @@ button {
   background: #f1f5f9;
   color: #475569;
   font-size: 11px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .rankName,
@@ -1412,7 +1412,7 @@ button {
 
 .rankName {
   color: var(--ink);
-  font-weight: 850;
+  font-weight:700;
 }
 
 .rankName em,
@@ -1430,7 +1430,7 @@ button {
 
 .rankMetric {
   font-variant-numeric: tabular-nums;
-  font-weight: 900;
+  font-weight:700;
   text-align: right;
 }
 
@@ -1598,7 +1598,7 @@ button {
 .stockLogoFallback {
   color: #475467;
   font-size: 13px;
-  font-weight: 800;
+  font-weight:700;
   line-height: 1;
 }
 
@@ -1688,7 +1688,7 @@ button {
   padding: 9px 12px;
   color: #1f2937;
   font-size: 13px;
-  font-weight: 900;
+  font-weight:700;
   cursor: pointer;
   list-style: none;
 }
@@ -1718,7 +1718,7 @@ button {
   min-width: 0;
   color: #374151;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .holdingFilterCell span {
@@ -1734,7 +1734,7 @@ button {
   min-width: 0;
   color: #ffffff;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -1883,7 +1883,7 @@ button {
   background: #fff7f2;
   color: #0f172a;
   font-size: 12.5px;
-  font-weight: 850;
+  font-weight:700;
   line-height: 1.2;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1969,7 +1969,7 @@ button {
 
 .shareChangeField strong {
   white-space: nowrap !important;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .trendField {
@@ -2059,7 +2059,7 @@ button {
   background: #fff5f0;
   color: var(--orange);
   font-size: 12.5px;
-  font-weight: 900;
+  font-weight:700;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -2099,7 +2099,7 @@ button {
   background: #f8fafc;
   color: #334155;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -2160,7 +2160,7 @@ button {
 
 .scanField.positive strong,
 .scanField.negative strong {
-  font-weight: 800;
+  font-weight:700;
 }
 
 .scanField.positive strong {
@@ -2183,12 +2183,12 @@ button {
 
 .shareChangeField.positive em {
   color: var(--red);
-  font-weight: 800;
+  font-weight:700;
 }
 
 .shareChangeField.negative em {
   color: var(--blue);
-  font-weight: 800;
+  font-weight:700;
 }
 
 .shareChangeField.positive strong,
@@ -2239,7 +2239,7 @@ button {
   background: #ffffff;
   color: var(--ink);
   font-size: 13px;
-  font-weight: 800;
+  font-weight:700;
   line-height: 1.2;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
@@ -2285,7 +2285,7 @@ button {
   color: var(--green);
   border-radius: 6px;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .insightPanel p {
@@ -2357,7 +2357,7 @@ button {
   display: grid;
   gap: 6px;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   color: var(--muted);
 }
 
@@ -2389,7 +2389,7 @@ button {
   margin: 0 0 10px;
   color: var(--orange);
   font-size: 14px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .reportArticleHeader h2 {
@@ -2544,7 +2544,7 @@ button {
 
 .reportMiniTable li > span {
   color: var(--muted);
-  font-weight: 900;
+  font-weight:700;
 }
 
 .reportMiniTable strong,
@@ -2651,7 +2651,7 @@ button {
 
 .reportDataTable a {
   color: var(--orange);
-  font-weight: 900;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -2689,7 +2689,7 @@ button {
   border-radius: 8px;
   background: var(--orange);
   color: #fff;
-  font-weight: 900;
+  font-weight:700;
   cursor: pointer;
 }
 
@@ -2753,7 +2753,7 @@ button {
   margin-top: 10px;
   color: var(--orange);
   font-size: 13px;
-  font-weight: 800;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -2810,7 +2810,7 @@ button {
   border-radius: 6px;
   color: #4b5563;
   font-size: 13px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .periodChips button.active {
@@ -2865,7 +2865,7 @@ button {
   background: #ffffff;
   color: var(--ink);
   font-size: 13px;
-  font-weight: 900;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -2950,7 +2950,7 @@ button {
 .earningsTrendSvg text {
   fill: #64748b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .earningsRawWrap {
@@ -2979,7 +2979,7 @@ button {
   background: #f8fafc;
   color: #475569;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .earningsRawTable td {
@@ -3034,7 +3034,7 @@ button {
   background: #f8fafc;
   color: #475569;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .regularShareholderRow strong {
@@ -3081,7 +3081,7 @@ button {
   flex: 0 0 auto;
   color: #64748b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -3152,7 +3152,7 @@ button {
 .institutionCurationHead span {
   color: var(--muted);
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -3204,7 +3204,7 @@ button {
 .institutionCurationPanel header strong {
   color: var(--ink);
   font-size: 14px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .institutionCurationPanel header span {
@@ -3236,7 +3236,7 @@ button {
   color: #64748b;
   text-align: center;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .institutionCurationTable td:last-child {
@@ -3316,7 +3316,7 @@ button {
   color: #334155;
   font-family: inherit;
   font-size: 12.5px;
-  font-weight: 850;
+  font-weight:700;
   cursor: pointer;
 }
 
@@ -3376,7 +3376,7 @@ button {
   color: #64748b;
   font-family: inherit;
   font-size: 12px;
-  font-weight: 850;
+  font-weight:700;
   cursor: pointer;
 }
 
@@ -3404,7 +3404,7 @@ button {
 .flowRankHead span {
   color: var(--muted);
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -3468,7 +3468,7 @@ button {
 .flowRankNo {
   color: #475569;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   text-align: center;
 }
 
@@ -3506,7 +3506,7 @@ button {
 .flowRankMain strong {
   color: #0f172a;
   font-size: 12.5px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .flowRankMain em {
@@ -3538,7 +3538,7 @@ button {
   border-top: 1px solid #edf1f5;
   color: #94a3b8;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   text-align: center;
   list-style: none;
 }
@@ -3599,7 +3599,7 @@ button {
   gap: 7px;
   color: var(--ink);
   font-size: 13px;
-  font-weight: 800;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -3645,7 +3645,7 @@ button {
   color: var(--muted);
   text-align: right;
   font-size: 11px;
-  font-weight: 850;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -3662,7 +3662,7 @@ button {
   color: #ffffff;
   text-align: left;
   font-size: 11px;
-  font-weight: 900;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -3708,7 +3708,7 @@ button {
 .institutionCompactTable strong {
   color: #0f172a;
   font-size: 12.5px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .institutionCompactTable em {
@@ -3863,7 +3863,7 @@ button {
 
 .institutionCellValue strong {
   color: #0f172a;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .institutionCellValue em {
@@ -3921,7 +3921,7 @@ button {
   background: #f8fafc;
   color: #475569;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -3934,7 +3934,7 @@ button {
   max-width: 320px;
   overflow: hidden;
   color: var(--ink);
-  font-weight: 850;
+  font-weight:700;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -3956,12 +3956,12 @@ button {
 
 .dataTable .strongCell {
   color: var(--orange);
-  font-weight: 900;
+  font-weight:700;
 }
 
 .dataTable a {
   color: var(--orange);
-  font-weight: 850;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -4000,7 +4000,7 @@ button {
   color: #475569;
   font-size: 11px;
   font-style: normal;
-  font-weight: 900;
+  font-weight:700;
   text-align: right;
 }
 
@@ -4015,7 +4015,7 @@ button {
   border-radius: 999px;
   background: #ffffff;
   color: var(--ink);
-  font-weight: 900;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -4033,12 +4033,12 @@ button {
 
 .positive {
   color: var(--red);
-  font-weight: 850;
+  font-weight:700;
 }
 
 .negative {
   color: var(--blue);
-  font-weight: 850;
+  font-weight:700;
 }
 
 @media (max-width: 1540px) {
@@ -4203,7 +4203,7 @@ button {
     content: attr(data-label);
     color: #64748b;
     font-size: 12px;
-    font-weight: 900;
+    font-weight:700;
   }
 
   .dataTable .num {
@@ -4417,7 +4417,7 @@ button {
   .fieldLabel {
     margin: 0;
     font-size: 12px;
-    font-weight: 800;
+    font-weight:700;
   }
 
   .moneyField strong {
@@ -4618,7 +4618,7 @@ button {
     margin-bottom: 4px;
     color: #7a8594;
     font-size: 11px;
-    font-weight: 850;
+    font-weight:700;
     line-height: 1.15;
   }
 
@@ -4698,7 +4698,7 @@ button {
   .holdingCardStack [data-col="delta"] strong,
   .holdingCardStack [data-col="tradeValue"] strong {
     font-size: 14px;
-    font-weight: 900;
+    font-weight:700;
   }
 }
 
@@ -4840,7 +4840,7 @@ button {
   border-radius: 999px;
   color: #334155;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -4880,7 +4880,7 @@ button {
   margin-bottom: 18px;
   color: #64748b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .reportImageButton {
@@ -4891,7 +4891,7 @@ button {
   background: #ffffff;
   color: #334155;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   cursor: pointer;
 }
 
@@ -5228,7 +5228,7 @@ button {
   display: block;
   color: var(--orange);
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   letter-spacing: .04em;
 }
 
@@ -5267,7 +5267,7 @@ button {
   color: #64748b;
   font-style: normal;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .premiumReportStack {
@@ -5367,7 +5367,7 @@ button {
   display: block;
   color: #64748b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .premiumMetricGrid strong {
@@ -5415,7 +5415,7 @@ button {
 .premiumBarRow span {
   overflow: hidden;
   color: #07111f;
-  font-weight: 900;
+  font-weight:700;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -5443,7 +5443,7 @@ button {
 .premiumTable b,
 .premiumList b {
   justify-self: end;
-  font-weight: 900;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -5469,7 +5469,7 @@ button {
 .premiumTable th {
   color: #64748b;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .premiumTable td strong,
@@ -5490,7 +5490,7 @@ button {
 .premiumDataRows span {
   color: #64748b;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .premiumDataRows,
@@ -5515,7 +5515,7 @@ button {
 
 .premiumList span {
   color: #64748b;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .premiumMatrix {
@@ -5539,7 +5539,7 @@ button {
 .premiumMatrix span {
   color: #64748b;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .premiumMatrix strong {
@@ -5551,7 +5551,7 @@ button {
 .premiumMatrix em {
   color: #526071;
   font-style: normal;
-  font-weight: 800;
+  font-weight:700;
   line-height: 1.45;
 }
 
@@ -5571,7 +5571,7 @@ button {
 
 .premiumEmpty {
   color: #64748b;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .up {
@@ -5655,7 +5655,7 @@ button {
 .dailyReportHeader p:not(.reportEyebrow),
 .dailyReportHeader time {
   color: #526071;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .dailyReportHeader time {
@@ -5719,7 +5719,7 @@ button {
 .dailyMetricTable span {
   color: #64748b;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .dailyMetricTable strong {
@@ -5734,7 +5734,7 @@ button {
   border-left: 4px solid var(--orange);
   background: #fff7ed;
   color: #1f2937;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .dailyOneLine b {
@@ -5815,7 +5815,7 @@ button {
   color: #64748b;
   font-size: 12px;
   font-style: normal;
-  font-weight: 850;
+  font-weight:700;
 }
 
 .dailyFlowBarTrack {
@@ -5868,7 +5868,7 @@ button {
   border-bottom: 1px solid #e5ecf4;
   color: #07111f;
   text-align: left;
-  font-weight: 850;
+  font-weight:700;
 }
 
 .dailyNewTable th {
@@ -5896,7 +5896,7 @@ button {
   border-radius: 999px;
   color: #475569;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 
@@ -5956,7 +5956,7 @@ button {
 .reportDisclosureTable th span {
   color: #cbd5e1;
   font-size: 12px;
-  font-weight: 850;
+  font-weight:700;
 }
 
 .reportDisclosureTable tbody tr:nth-child(even) {
@@ -6050,7 +6050,7 @@ button {
   margin-top: 5px;
   color: #2563eb;
   font-size: 12.5px;
-  font-weight: 900;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -6103,7 +6103,7 @@ button {
   margin: 12px 0 0;
   color: #64748b;
   font-size: 13px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .dailyPremiumNotice {
@@ -6130,14 +6130,14 @@ button {
 .dailyPremiumNotice p {
   margin: 8px 0;
   font-size: 16px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .dailyEmpty {
   margin: 0;
   padding: 16px;
   color: #64748b;
-  font-weight: 850;
+  font-weight:700;
 }
 
 @media (max-width: 900px) {
@@ -6231,7 +6231,7 @@ button {
 .deepKicker {
   margin: 0 0 8px;
   color: var(--orange);
-  font-weight: 900;
+  font-weight:700;
   font-size: 12px;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -6254,7 +6254,7 @@ button {
 .deepHeader time {
   flex: 0 0 auto;
   color: #07111f;
-  font-weight: 900;
+  font-weight:700;
   font-size: 18px;
 }
 
@@ -6279,7 +6279,7 @@ button {
   margin: 0;
   color: #1f2937;
   font-size: 16px;
-  font-weight: 800;
+  font-weight:700;
   line-height: 1.65;
 }
 
@@ -6299,7 +6299,7 @@ button {
 .deepSectionHead span {
   color: var(--orange);
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   letter-spacing: .06em;
 }
 
@@ -6324,7 +6324,7 @@ button {
   min-height: 42px;
   color: #5f6c7b;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   border-bottom: 1px solid #dbe3ee;
 }
 
@@ -6335,7 +6335,7 @@ button {
 
 .deepRank {
   color: #64748b;
-  font-weight: 900;
+  font-weight:700;
   text-align: center;
 }
 
@@ -6345,7 +6345,7 @@ button {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .deepName em,
@@ -6361,7 +6361,7 @@ button {
 }
 
 .deepPrice {
-  font-weight: 850;
+  font-weight:700;
   text-align: right;
 }
 
@@ -6420,7 +6420,7 @@ button {
 .deepMatrix th {
   color: #526071;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   background: #f7f9fc;
 }
 
@@ -6463,7 +6463,7 @@ button {
   padding: 24px;
   border: 1px dashed #cbd5e1;
   color: #64748b;
-  font-weight: 800;
+  font-weight:700;
 }
 
 @media (max-width: 860px) {
@@ -6539,7 +6539,7 @@ button {
   border-radius: 7px;
   color: #4b5563;
   font-size: 13px;
-  font-weight: 900;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -6594,7 +6594,7 @@ button {
   margin-top: 4px;
   color: #667085;
   font-size: 11px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .earningsRankList {
@@ -6645,7 +6645,7 @@ button {
   color: #667085;
   font-size: 10.5px;
   font-style: normal;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .earningsRankItem i {
@@ -6664,7 +6664,7 @@ button {
   border-radius: 8px;
   color: #667085;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   text-align: center;
 }
 
@@ -6760,7 +6760,7 @@ button {
   color: #667085;
   font-size: 11px;
   font-style: normal;
-  font-weight: 800;
+  font-weight:700;
   line-height: 1.35;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -6863,7 +6863,7 @@ button {
   color: #667085;
   font-size: 10.5px;
   font-style: normal;
-  font-weight: 900;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -6938,7 +6938,7 @@ button {
   color: #667085;
   font-size: 10.5px;
   font-style: normal;
-  font-weight: 900;
+  font-weight:700;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -7046,7 +7046,7 @@ button {
 .turnTransitionCell em > span:not(.profitBadge) {
   color: #667085;
   font-size: 10.5px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .turnTransitionCell .profitBadge {
@@ -7060,7 +7060,7 @@ button {
   overflow: hidden;
   color: #07111f;
   font-size: 13px;
-  font-weight: 900;
+  font-weight:700;
   line-height: 1.45;
   white-space: normal;
   -webkit-box-orient: vertical;
@@ -7074,7 +7074,7 @@ button {
   color: #667085;
   font-size: 11px;
   font-style: normal;
-  font-weight: 800;
+  font-weight:700;
   text-align: right;
 }
 
@@ -7144,7 +7144,7 @@ button {
 .earningsEmpty code {
   font-family: Consolas, monospace;
   color: var(--orange);
-  font-weight: 900;
+  font-weight:700;
 }
 
 .positive {
@@ -7241,7 +7241,7 @@ button {
   background: #fff3ed;
   color: var(--orange);
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   line-height: 1.2;
 }
 
@@ -7250,7 +7250,7 @@ button {
   color: var(--muted);
   font-size: 12px;
   font-style: normal;
-  font-weight: 800;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -7258,7 +7258,7 @@ button {
   margin: 0 0 4px;
   color: #111827;
   font-size: 22px;
-  font-weight: 900;
+  font-weight:700;
   letter-spacing: 0;
 }
 
@@ -7280,7 +7280,7 @@ button {
 .contractHighlightCard dt {
   color: #64748b;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .contractHighlightCard dd {
@@ -7288,7 +7288,7 @@ button {
   margin: 0;
   color: #0f172a;
   font-size: 13px;
-  font-weight: 900;
+  font-weight:700;
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
@@ -7322,7 +7322,7 @@ button {
 .contractDataTable td strong {
   display: block;
   color: #07111f;
-  font-weight: 900;
+  font-weight:700;
   line-height: 1.35;
 }
 
@@ -7332,7 +7332,7 @@ button {
   color: #64748b;
   font-size: 12px;
   font-style: normal;
-  font-weight: 800;
+  font-weight:700;
   line-height: 1.35;
 }
 
@@ -7352,7 +7352,7 @@ button {
   padding: 5px 9px;
   border-radius: 999px;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -7379,7 +7379,7 @@ button {
   margin-top: 6px;
   color: #2563eb;
   font-size: 12px;
-  font-weight: 900;
+  font-weight:700;
   text-decoration: none;
 }
 
@@ -7388,7 +7388,7 @@ button {
   justify-content: flex-end;
   min-width: 82px;
   color: #0f172a;
-  font-weight: 900;
+  font-weight:700;
   font-variant-numeric: tabular-nums;
 }
 
@@ -7521,7 +7521,7 @@ button {
   z-index: 1;
   color: #111827;
   font-size: 11px;
-  font-weight: 900;
+  font-weight:700;
   line-height: 1;
 }
 
@@ -7741,7 +7741,7 @@ button {
   color: #8a94a6;
   background: #fbfcfe;
   font-size: 11px;
-  font-weight: 800;
+  font-weight:700;
   white-space: nowrap;
 }
 
@@ -8276,7 +8276,7 @@ button {
 .livePreviewHead strong {
   color: rgba(255, 250, 240, 0.88);
   font-size: 13px;
-  font-weight: 900;
+  font-weight:700;
 }
 
 .livePreviewStats {
@@ -8299,7 +8299,7 @@ button {
 .livePreviewStats span {
   color: rgba(255, 250, 240, 0.62);
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .livePreviewStats strong {
@@ -8321,7 +8321,7 @@ button {
   border-radius: 14px;
   color: rgba(255, 250, 240, 0.68);
   font-size: 13px;
-  font-weight: 800;
+  font-weight:700;
 }
 
 .liveFeedItem {
@@ -8366,7 +8366,7 @@ button {
   align-self: start;
   color: #8a94a6;
   font-size: 11px;
-  font-weight: 850;
+  font-weight:700;
 }
 
 .landingRoadmapV2,
@@ -8690,7 +8690,7 @@ button {
   gap: 8px;
   color: #ff7a3d;
   font-size: 12px;
-  font-weight: 800;
+  font-weight:700;
   letter-spacing: 0;
 }
 
@@ -9981,30 +9981,30 @@ button {
 .contractRankings .rankGrid{grid-template-columns:repeat(4,minmax(240px,1fr))}
 .contractTableWrap{overflow-x:auto;border:1px solid #dce3ec;border-radius:12px;background:#fff;box-shadow:0 22px 54px rgba(15,23,42,.06)}
 .contractTable{width:100%;min-width:1320px;border-collapse:collapse;table-layout:fixed}
-.contractTable th{height:54px;padding:10px 14px;background:#101827;color:#fff;font-size:13px;font-weight:900;text-align:center;border-right:1px solid rgba(255,255,255,.08)}
+.contractTable th{height:54px;padding:10px 14px;background:#101827;color:#fff;font-size:13px;font-weight:700;text-align:center;border-right:1px solid rgba(255,255,255,.08)}
 .contractTable td{padding:16px 14px;border-bottom:1px solid #e7edf4;text-align:center;vertical-align:middle;color:#111827;font-size:14px;line-height:1.42}
-.contractTable tr:last-child td{border-bottom:0}.contractTable td strong{display:block;font-size:15px;font-weight:760}.contractTable td em{display:block;margin-top:4px;color:#6b7686;font-size:12px;font-style:normal;font-weight:600}.contractStock{color:var(--ink);font-size:16px!important;font-weight:800!important}.counterparty{display:inline-flex;align-items:center;justify-content:center;min-height:30px;font-weight:740}.counterparty.secret{padding:5px 9px;border-radius:999px;background:#fff2ed;color:var(--orange);font-size:12px}.miniTag{display:inline-flex;margin-top:7px;padding:3px 7px;border:1px solid #dce3ec;border-radius:999px;color:#687386;font-size:11px;font-weight:760}.mutedDash{display:block;color:#667085;font-size:13px;font-weight:700}.salesGauge{display:grid;gap:7px;text-align:left}.salesGauge strong{font-size:14px!important;font-weight:760!important}.salesGauge.large strong{color:#f97316}.salesGauge.mega strong{color:#e03131}.gaugeBar{display:block;height:8px;border-radius:999px;background:#eef2f7;overflow:hidden}.gaugeBar i{display:block;height:100%;border-radius:inherit;background:#ff5520}.salesGauge.mega .gaugeBar i{background:#e03131}.impactBadge{display:inline-flex;width:max-content;padding:3px 7px;border-radius:999px;font-size:11px;font-weight:800}.impactBadge.large{background:#fff3e6;color:#f97316}.impactBadge.mega{background:#fff0f0;color:#e03131}.dartLink{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 10px;border:1px solid #ffd8cc;border-radius:999px;color:#ff5520;text-decoration:none;font-size:12px;font-weight:760}.contractTable .positive{color:#e03131}.contractTable .negative{color:#1c64d1}.contractTable .neutral{color:#64748b}
+.contractTable tr:last-child td{border-bottom:0}.contractTable td strong{display:block;font-size:15px;font-weight:760}.contractTable td em{display:block;margin-top:4px;color:#6b7686;font-size:12px;font-style:normal;font-weight:600}.contractStock{color:var(--ink);font-size:16px!important;font-weight:700!important}.counterparty{display:inline-flex;align-items:center;justify-content:center;min-height:30px;font-weight:740}.counterparty.secret{padding:5px 9px;border-radius:999px;background:#fff2ed;color:var(--orange);font-size:12px}.miniTag{display:inline-flex;margin-top:7px;padding:3px 7px;border:1px solid #dce3ec;border-radius:999px;color:#687386;font-size:11px;font-weight:760}.mutedDash{display:block;color:#667085;font-size:13px;font-weight:700}.salesGauge{display:grid;gap:7px;text-align:left}.salesGauge strong{font-size:14px!important;font-weight:760!important}.salesGauge.large strong{color:#f97316}.salesGauge.mega strong{color:#e03131}.gaugeBar{display:block;height:8px;border-radius:999px;background:#eef2f7;overflow:hidden}.gaugeBar i{display:block;height:100%;border-radius:inherit;background:#ff5520}.salesGauge.mega .gaugeBar i{background:#e03131}.impactBadge{display:inline-flex;width:max-content;padding:3px 7px;border-radius:999px;font-size:11px;font-weight:700}.impactBadge.large{background:#fff3e6;color:#f97316}.impactBadge.mega{background:#fff0f0;color:#e03131}.dartLink{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 10px;border:1px solid #ffd8cc;border-radius:999px;color:#ff5520;text-decoration:none;font-size:12px;font-weight:760}.contractTable .positive{color:#e03131}.contractTable .negative{color:#1c64d1}.contractTable .neutral{color:#64748b}
 @media(max-width:720px){.contractTable{min-width:1180px}.contractTable td{padding:14px 12px}.contractTableWrap{margin-left:-6px;margin-right:-6px}}
 
 .contractTableToolbar{display:grid;grid-template-columns:minmax(260px,1fr) auto auto auto auto auto;gap:8px;align-items:center;margin:18px 0 10px;padding:10px;border:1px solid #dce3ec;border-radius:10px;background:#fff;box-shadow:0 10px 28px rgba(15,23,42,.04)}
 .contractTableToolbar .searchInput{height:40px;min-width:0;border-radius:8px}
-.contractTableToolbar .toolIconButton{height:38px;border-radius:8px;background:#fff;color:#111827;font-size:13px;font-weight:850;white-space:nowrap}
+.contractTableToolbar .toolIconButton{height:38px;border-radius:8px;background:#fff;color:#111827;font-size:13px;font-weight:700;white-space:nowrap}
 .contractTableToolbar .toolIconButton span{font-size:14px;color:#64748b}
 .contractTableToolbar .toolIconButton:hover{border-color:#ffd8cc;color:#ff5520;background:#fff7f3}
-.contractTableToolbar .pageSizeSelect{height:38px;min-width:120px;border-radius:8px;font-weight:850;color:#111827}
+.contractTableToolbar .pageSizeSelect{height:38px;min-width:120px;border-radius:8px;font-weight:700;color:#111827}
 .contractAdvancedFilters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0 0 12px;padding:14px;border:1px solid #e3e8ef;border-radius:12px;background:#fbfcfd}
 .contractAdvancedFilters[hidden]{display:none}
 .contractAdvancedFilters label{display:grid;gap:6px;min-width:0}
-.contractAdvancedFilters label span{color:#64748b;font-size:12px;font-weight:850}
+.contractAdvancedFilters label span{color:#64748b;font-size:12px;font-weight:700}
 .contractAdvancedFilters .filterSelect{width:100%;height:38px;border-radius:8px;background:#fff}
 .contractColumnMenu{position:relative;z-index:4}
 .contractColumnMenu summary{list-style:none;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .contractColumnMenu summary::-webkit-details-marker{display:none}
 .contractColumnPanel{position:absolute;right:0;top:44px;display:grid;gap:8px;min-width:220px;padding:12px;border:1px solid #dce3ec;border-radius:12px;background:#fff;box-shadow:0 18px 44px rgba(15,23,42,.14)}
-.contractColumnPanel label{display:flex;align-items:center;gap:8px;color:#111827;font-size:13px;font-weight:800;white-space:nowrap}
+.contractColumnPanel label{display:flex;align-items:center;gap:8px;color:#111827;font-size:13px;font-weight:700;white-space:nowrap}
 .contractColumnPanel input{accent-color:#ff5520}
 .contractSortButton{display:inline-flex;align-items:center;justify-content:center;gap:5px;width:100%;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer}
-.contractSortButton i{color:#96a0af;font-size:12px;font-style:normal;font-weight:900}.contractSortButton.active i{color:#ffb299}.emptyContractCell{height:130px;color:#64748b;font-weight:800}
+.contractSortButton i{color:#96a0af;font-size:12px;font-style:normal;font-weight:700}.contractSortButton.active i{color:#ffb299}.emptyContractCell{height:130px;color:#64748b;font-weight:700}
 @media(max-width:900px){.contractTableToolbar{grid-template-columns:minmax(180px,1fr) repeat(3,auto);overflow-x:auto}.contractTableToolbar .pageSizeSelect{grid-column:auto}.contractAdvancedFilters{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.contractTableToolbar{display:flex;overflow-x:auto;padding:8px}.contractTableToolbar .searchInput{min-width:230px}.contractAdvancedFilters{grid-template-columns:1fr}.contractColumnPanel{right:auto;left:0}}
 
@@ -10012,7 +10012,7 @@ button {
 .contractTableToolbar{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:8px!important;width:100%;margin:16px 0 12px!important;padding:10px!important;overflow-x:auto;border:1px solid #dce3ec;border-radius:10px;background:#fbfcfd;box-shadow:none}
 .contractTableToolbar .searchInput{flex:1 1 520px!important;min-width:420px;height:40px;border-radius:8px}
 .contractTableToolbar .toolIconButton,.contractTableToolbar .pageSizeSelect{flex:0 0 auto!important;height:40px;min-height:40px;border-radius:8px}
-.contractTableToolbar .pageSizeSelect{min-width:132px;background:#fff;color:#111827;font-weight:850}
+.contractTableToolbar .pageSizeSelect{min-width:132px;background:#fff;color:#111827;font-weight:700}
 .contractColumnMenu{flex:0 0 auto!important;display:inline-flex;position:relative;z-index:6}
 .contractColumnMenu summary.toolIconButton{display:inline-flex!important;align-items:center;justify-content:center;gap:6px;margin:0}
 .contractTable{min-width:1280px;table-layout:fixed}
@@ -10024,18 +10024,18 @@ button {
 
 /* Contracts: keep non-disclosed counterparty labels secondary, not a primary signal. */
 .contractTable .counterparty.secret{background:#f3f6fa!important;border:1px solid #e1e7ef!important;color:#667085!important;font-weight:750!important}
-.contractTable .dartLink{color:#475467;border-color:#d7dee8;background:#fff;font-weight:850}
+.contractTable .dartLink{color:#475467;border-color:#d7dee8;background:#fff;font-weight:700}
 .contractTable .dartLink:hover{color:#ff5520;border-color:#ffd8cc;background:#fff7f3}
 
 /* Contracts table final alignment with 5%/executive table behavior. */
 .contractTableToolbar{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:8px!important;padding:10px!important;background:#fbfcfd!important;border:1px solid #dce3ec!important;border-radius:10px!important;overflow-x:auto!important;box-shadow:none!important}
 .contractTableToolbar .searchInput{flex:1 1 520px!important;min-width:360px!important;height:40px!important}.contractTableToolbar .toolIconButton,.contractTableToolbar .pageSizeSelect{flex:0 0 auto!important}
 .contractTable{min-width:1145px!important;table-layout:fixed!important}.contractTable col.contractCol-stock{width:140px!important}.contractTable col.contractCol-date{width:95px!important}.contractTable col.contractCol-counterparty{width:240px!important}.contractTable col.contractCol-amount{width:125px!important}.contractTable col.contractCol-salesRatio{width:145px!important}.contractTable col.contractCol-recentSales{width:135px!important}.contractTable col.contractCol-period{width:145px!important}.contractTable col.contractCol-price{width:120px!important}
-.contractSortButton span{display:flex;flex-direction:column;align-items:center;gap:2px}.contractSortButton small{display:block;color:#aeb7c4;font-size:10px;font-weight:800;line-height:1;letter-spacing:0}
+.contractSortButton span{display:flex;flex-direction:column;align-items:center;gap:2px}.contractSortButton small{display:block;color:#aeb7c4;font-size:10px;font-weight:700;line-height:1;letter-spacing:0}
 .contractTable .counterparty,.contractTable .counterparty.secret{display:inline-flex!important;align-items:center!important;max-width:100%!important;min-height:26px!important;padding:2px 8px!important;border:1px solid #ffb899!important;border-radius:999px!important;background:#fffaf7!important;color:#111827!important;font-size:13px!important;font-weight:750!important;text-align:left!important;line-height:1.25!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}.contractTable .counterparty.secret{background:#f8fafc!important;border-color:#dce3ec!important;color:#667085!important}.contractTable .contractCol-counterparty em{display:block!important;margin-top:5px!important;overflow:hidden!important;color:#64748b!important;font-weight:540!important;line-height:1.3!important;text-overflow:ellipsis!important;white-space:nowrap!important}
 .contractTable .dartLink,.contractTable .amountLink{display:inline!important;min-height:0!important;margin-top:4px!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:#7b8493!important;font-size:11px!important;font-weight:650!important;text-decoration:none!important}.contractTable .dartLink:hover{color:#475467!important;text-decoration:underline!important}
-.salesGauge.compact{display:grid!important;grid-template-columns:88px max-content!important;align-items:center!important;justify-content:center!important;width:max-content!important;max-width:100%!important;margin:0 auto!important;gap:6px!important;text-align:left!important}.salesGauge.compact .gaugeBar{display:grid!important;grid-template-columns:repeat(10,7px)!important;gap:2px!important;width:88px!important;height:10px!important;overflow:visible!important;background:transparent!important}.gaugeSegment{display:block!important;width:7px!important;height:10px!important;border:1px solid #dce3eb!important;border-radius:2px!important;background:#f4f6f8!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.75)!important}.gaugeSegment.filled{border-color:#ff6a3a!important;background:#ff5520!important;box-shadow:none!important}.salesGauge.mega .gaugeSegment.filled,.contractMobileRatio.mega .gaugeSegment.filled{border-color:#e03131!important;background:#e03131!important}.salesGauge.compact strong{font-size:14px!important;line-height:1!important;text-align:left!important}.salesGauge.compact em,.salesGauge.compact .impactBadge{display:none!important}.contractTextMain{display:block;color:#1f2937;font-size:14px;font-weight:620;line-height:1.3}.contractTable td{padding:10px 12px!important;line-height:1.3!important}.contractTable td.contractCol-salesRatio{padding-right:5px!important;padding-left:5px!important}.contractTable td em{margin-top:3px!important}.contractTable .contractCol-amount strong{font-weight:800!important}.contractTable .contractCol-recentSales em,.contractTable .contractCol-price em{font-size:11px!important;color:#7b8493!important;font-weight:520!important}.contractCorrectionText{display:block;margin-top:3px;color:#7b8493;font-size:11px;font-weight:650}
-.contractAdvancedFilters.modalFilterPanel{display:grid!important;grid-template-columns:1fr!important;gap:12px!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important}.contractAdvancedFilters.modalFilterPanel label{display:grid!important;gap:6px!important}.contractAdvancedFilters.modalFilterPanel label span{color:#64748b;font-size:12px;font-weight:850}.contractAdvancedFilters.modalFilterPanel .filterSelect{width:100%;height:40px;border-radius:8px;background:#fff}
+.salesGauge.compact{display:grid!important;grid-template-columns:88px max-content!important;align-items:center!important;justify-content:center!important;width:max-content!important;max-width:100%!important;margin:0 auto!important;gap:6px!important;text-align:left!important}.salesGauge.compact .gaugeBar{display:grid!important;grid-template-columns:repeat(10,7px)!important;gap:2px!important;width:88px!important;height:10px!important;overflow:visible!important;background:transparent!important}.gaugeSegment{display:block!important;width:7px!important;height:10px!important;border:1px solid #dce3eb!important;border-radius:2px!important;background:#f4f6f8!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.75)!important}.gaugeSegment.filled{border-color:#ff6a3a!important;background:#ff5520!important;box-shadow:none!important}.salesGauge.mega .gaugeSegment.filled,.contractMobileRatio.mega .gaugeSegment.filled{border-color:#e03131!important;background:#e03131!important}.salesGauge.compact strong{font-size:14px!important;line-height:1!important;text-align:left!important}.salesGauge.compact em,.salesGauge.compact .impactBadge{display:none!important}.contractTextMain{display:block;color:#1f2937;font-size:14px;font-weight:620;line-height:1.3}.contractTable td{padding:10px 12px!important;line-height:1.3!important}.contractTable td.contractCol-salesRatio{padding-right:5px!important;padding-left:5px!important}.contractTable td em{margin-top:3px!important}.contractTable .contractCol-amount strong{font-weight:700!important}.contractTable .contractCol-recentSales em,.contractTable .contractCol-price em{font-size:11px!important;color:#7b8493!important;font-weight:520!important}.contractCorrectionText{display:block;margin-top:3px;color:#7b8493;font-size:11px;font-weight:650}
+.contractAdvancedFilters.modalFilterPanel{display:grid!important;grid-template-columns:1fr!important;gap:12px!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important}.contractAdvancedFilters.modalFilterPanel label{display:grid!important;gap:6px!important}.contractAdvancedFilters.modalFilterPanel label span{color:#64748b;font-size:12px;font-weight:700}.contractAdvancedFilters.modalFilterPanel .filterSelect{width:100%;height:40px;border-radius:8px;background:#fff}
 @media(max-width:900px){.contractTable{min-width:1100px!important}.contractTable col.contractCol-counterparty{width:230px!important}}@media(max-width:560px){.contractTableToolbar .searchInput{min-width:250px!important}.contractTable{min-width:1060px!important}}
 
 /* Contracts: give the stock identity a stable reading order and room for long names. */
@@ -10085,7 +10085,7 @@ button {
   .holdingCardStack .stockButton {
     color: #111827;
     font-size: 15.5px !important;
-    font-weight: 900;
+    font-weight:700;
     line-height: 1.25;
   }
 
@@ -10116,7 +10116,7 @@ button {
   .holdingCardStack [data-col="shareChange"] em {
     color: inherit;
     font-size: 12px !important;
-    font-weight: 900 !important;
+    font-weight:700 !important;
   }
 
   .holdingCardStack [data-col="reporter"],
@@ -10136,7 +10136,7 @@ button {
     background: transparent !important;
     color: #111827 !important;
     font-size: 13px !important;
-    font-weight: 850 !important;
+    font-weight:700 !important;
   }
 
   .holdingCardStack .moneyBadge {
@@ -10186,7 +10186,7 @@ button {
     overflow: hidden;
     color: #111827;
     font-size: 15.5px;
-    font-weight: 900;
+    font-weight:700;
     line-height: 1.25;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -10212,7 +10212,7 @@ button {
     margin-bottom: 4px;
     color: #7a8594;
     font-size: 10.5px;
-    font-weight: 850;
+    font-weight:700;
     line-height: 1.15;
   }
 

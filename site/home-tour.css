@@ -1,5 +1,5 @@
 /* 메인 "사이트 둘러보기" */
-.home-tour{--ink:#111418;--sub:#5B6069;--line:#E6E8EC;--soft:#F4F5F7;--brand:#C2410C;--brand-2:#E8430A;--blue:#1D4ED8;max-width:1080px;margin:8px auto 72px;padding:0 20px;font-family:Pretendard,'Noto Sans KR',sans-serif;color:var(--ink)}
+.home-tour{--ink:#111418;--sub:#5B6069;--line:#E6E8EC;--soft:#F4F5F7;--brand:#C2410C;--brand-2:#D63F00;--blue:#1D4ED8;max-width:1080px;margin:8px auto 72px;padding:0 20px;font-family:Pretendard,'Noto Sans KR',sans-serif;color:var(--ink)}
 .home-tour__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .home-tour__frame{background:#fff;border:1px solid #E1E4E9;border-radius:18px;box-shadow:0 24px 60px rgba(20,24,32,.10);overflow:hidden}
 .home-tour__bar{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid #ECEEF1;font-size:14px}
@@ -18,7 +18,7 @@
 .home-tour__panel[hidden]{display:none}
 .home-tour__head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .home-tour__head strong{font-size:18px}
-.home-tour__live{font-size:11px;font-weight:800;color:#fff;background:var(--brand);padding:3px 7px;border-radius:4px;letter-spacing:.04em}
+.home-tour__live{font-size:11px;font-weight:700;color:#fff;background:var(--brand);padding:3px 7px;border-radius:4px;letter-spacing:.04em}
 .home-tour__head small{margin-left:auto;font-size:13px;color:var(--sub)}
 .home-tour__chart{position:relative;height:160px;margin:4px 0 6px}
 .home-tour__spark{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
@@ -74,10 +74,10 @@ a.home-tour__row:hover{background:#F7F8FA}
 #report-top>.home-hero__sub{max-width:640px;margin:16px auto 0;color:#5B6069;font-family:inherit;font-size:17px;font-weight:400;line-height:1.6}
 .home-hero__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .home-hero__search{display:flex;gap:8px;max-width:640px;margin:32px auto 0;padding:8px;border:1px solid #D9DDE3;border-radius:16px;background:#fff;box-shadow:0 12px 32px rgba(20,24,32,.08)}
-.home-hero__search:focus-within{border-color:#E8430A;box-shadow:0 0 0 4px rgba(232,67,10,.12),0 12px 32px rgba(20,24,32,.08)}
+.home-hero__search:focus-within{border-color:#D63F00;box-shadow:0 0 0 4px rgba(232,67,10,.12),0 12px 32px rgba(20,24,32,.08)}
 .home-hero__search input{flex:1;min-width:0;height:48px;padding:0 14px;border:0;outline:0;background:transparent;font:inherit;font-size:16px;color:#111418}
 .home-hero__search button{flex:none;height:48px;padding:0 20px;border:0;border-radius:11px;background:#111418;color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
-.home-hero__search button:hover{background:#E8430A}
+.home-hero__search button:hover{background:#D63F00}
 #report-top>.home-hero__stats{font-family:inherit;font-weight:400;line-height:1.5;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px 10px;margin:20px auto 0;color:#5B6069;font-size:14px}
 .home-hero__stats b{margin-right:2px;color:#111418;font-family:Alata,sans-serif;font-size:17px;font-weight:400}
 .home-hero__stats i{font-style:normal;color:#B5BAC2}
@@ -103,12 +103,12 @@ a.home-tour__row:hover{background:#F7F8FA}
 .home-tour__panel.is-in .home-tour__dot{animation-delay:calc(var(--x,0) * 14ms + 200ms)}
 .home-tour__badge{width:22px!important;height:22px!important;font-size:10px!important;border-radius:999px!important;flex:none}
 .home-tour__badge.has-logo{box-shadow:inset 0 0 0 1px rgba(17,20,24,.08)}
-.stock-badge{display:inline-flex;align-items:center;justify-content:center;background:var(--badge,#495057);color:#fff;font-weight:800}
+.stock-badge{display:inline-flex;align-items:center;justify-content:center;background:var(--badge,#495057);color:#fff;font-weight:700}
 .stock-badge.has-logo{background:transparent;overflow:hidden}.stock-badge.has-logo img{display:block;width:100%;height:100%}
 .home-tour--slides .home-tour__panels{flex:1;min-width:0}
 
 /* 차트 애니메이션: 선을 따라가는 주황 세로선, 점이 뜰 때 한 번 퍼지는 원, 목록과 함께 날짜를 짚는 점선 */
-.home-tour__sweep{position:absolute;top:-6px;bottom:0;left:0;width:2px;margin-left:-1px;background:#E8430A;border-radius:2px;opacity:0;pointer-events:none}
+.home-tour__sweep{position:absolute;top:-6px;bottom:0;left:0;width:2px;margin-left:-1px;background:#D63F00;border-radius:2px;opacity:0;pointer-events:none}
 .home-tour__panel.is-in .home-tour__sweep{animation:home-tour-sweep 1.5s cubic-bezier(.3,.6,.2,1) both}
 @keyframes home-tour-sweep{0%{left:0;opacity:.85}90%{left:100%;opacity:.85}100%{left:100%;opacity:0}}
 .home-tour__dot::after{content:'';position:absolute;inset:-3px;border-radius:999px;border:2px solid var(--ev);opacity:0;pointer-events:none}
@@ -117,7 +117,7 @@ a.home-tour__row:hover{background:#F7F8FA}
 .home-tour__guide{position:absolute;top:-6px;bottom:0;left:0;width:0;border-left:1.5px dashed rgba(232,67,10,.65);opacity:0;transition:left .55s cubic-bezier(.3,.6,.2,1),opacity .3s;pointer-events:none}
 .home-tour__guide.is-on{opacity:1}
 .home-tour__guide::before{content:'';position:absolute;left:-10px;top:var(--y,50%);width:20px;height:20px;margin-top:-10px;border-radius:999px;background:rgba(232,67,10,.14);transition:top .55s cubic-bezier(.3,.6,.2,1)}
-.home-tour__guide::after{content:'';position:absolute;left:-8px;top:var(--y,50%);width:16px;height:16px;margin-top:-8px;border-radius:999px;border:2px solid #E8430A;animation:home-tour-ring 1.4s ease-out infinite;transition:top .55s cubic-bezier(.3,.6,.2,1)}
-.home-tour__guide b{position:absolute;top:-4px;left:8px;padding:3px 8px;border-radius:999px;background:#E8430A;color:#fff;font:700 11px/1.2 Pretendard,sans-serif;white-space:nowrap}
+.home-tour__guide::after{content:'';position:absolute;left:-8px;top:var(--y,50%);width:16px;height:16px;margin-top:-8px;border-radius:999px;border:2px solid #D63F00;animation:home-tour-ring 1.4s ease-out infinite;transition:top .55s cubic-bezier(.3,.6,.2,1)}
+.home-tour__guide b{position:absolute;top:-4px;left:8px;padding:3px 8px;border-radius:999px;background:#D63F00;color:#fff;font:700 11px/1.2 Pretendard,sans-serif;white-space:nowrap}
 .home-tour__guide.is-left b{left:auto;right:8px}
 @media(prefers-reduced-motion:reduce){.home-tour__sweep,.home-tour__guide{display:none}.home-tour__panel.is-in .home-tour__dot::after{animation:none}}

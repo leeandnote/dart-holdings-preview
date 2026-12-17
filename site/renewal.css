@@ -198,16 +198,20 @@ main .pageHero>div{padding:0!important;margin:0!important}
 :is(main header.stock-heading,main header.rn-discovery-heading:not(.hd-hero),main header.rn-series-heading,main .pageHero>div,main header.rn-page-head)>p:first-child,main .pageHero .eyebrow{margin:0 0 8px!important;padding:0!important;border:0!important;background:none!important;color:#C2410C!important;font-family:Alata,sans-serif!important;font-size:13px!important;font-weight:400!important;line-height:1.4!important;letter-spacing:.12em!important;text-transform:uppercase}
 :is(main header.stock-heading,main header.rn-discovery-heading:not(.hd-hero),main header.rn-series-heading,main .pageHero,main header.rn-page-head) h1{margin:0!important;color:#111418!important;font-size:clamp(26px,2.6vw,34px)!important;font-weight:700!important;line-height:1.25!important;letter-spacing:-.02em!important}
 :is(main header.stock-heading,main header.rn-discovery-heading:not(.hd-hero),main header.rn-series-heading,main .pageHero>div,main header.rn-page-head)>h1+p{max-width:760px;margin:10px 0 0!important;color:#5B6069!important;font-size:15px!important;line-height:1.6!important}
-:is(main header.stock-heading,main header.rn-series-heading,main .pageHero>div,main header.rn-page-head)>p+p,:is(main header.stock-heading,main header.rn-series-heading,main header.rn-page-head)>small,main .pageHero .muted{display:block;margin:6px 0 0!important;color:#8A9099!important;font-size:13px!important}
+:is(main header.stock-heading,main header.rn-series-heading,main .pageHero>div,main header.rn-page-head)>p+p,:is(main header.stock-heading,main header.rn-series-heading,main header.rn-page-head)>small,main .pageHero .muted{display:block;margin:6px 0 0!important;color:#6F6F6F!important;font-size:13px!important}
 .rn-footer{padding-inline:0!important}
 /* 텔레그램 알림 카드 (telegram_cta.mjs) — 모든 페이지 공통 */
 .ln-tg{display:flex;flex-wrap:wrap;align-items:center;gap:14px 16px;box-sizing:border-box;width:100%;margin:40px 0;padding:22px 24px;border:1px solid #F4C7B3;border-radius:16px;background:#FFF7F2;color:#111418;font-family:Pretendard,system-ui,sans-serif}
 .ln-tg__icon{display:flex;flex:none;align-items:center;justify-content:center;width:40px;height:40px;border-radius:999px;background:#fff}
-.ln-tg__icon svg{width:20px;height:20px;fill:none;stroke:#E8430A;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.ln-tg__icon svg{width:20px;height:20px;fill:none;stroke:#D63F00;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 .ln-tg .ln-tg__text{display:flex;flex-direction:column;gap:3px;flex:1 1 240px;min-width:0;margin:0}
 .ln-tg .ln-tg__text strong{font-size:16px;line-height:1.45;font-weight:700;color:#111418}
 .ln-tg .ln-tg__text span{font-size:14px;line-height:1.6;color:#5B6069}
-.ln-tg a.ln-tg__btn{flex:none;display:inline-flex;align-items:center;padding:11px 18px;border-radius:10px;background:#E8430A;color:#fff;font-size:14px;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap}
+.ln-tg a.ln-tg__btn{flex:none;display:inline-flex;align-items:center;padding:11px 18px;border-radius:10px;background:#D63F00;color:#fff;font-size:14px;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap}
 .ln-tg a.ln-tg__btn:hover{background:#C2410C;color:#fff}
 @media (max-width:640px){.ln-tg{padding:18px}.ln-tg .ln-tg__text strong{font-size:15px}.ln-tg .ln-tg__text span{font-size:13px}.ln-tg a.ln-tg__btn{flex:1 1 100%;justify-content:center}}
 .rn-footer .rn-data-source{margin-top:-6px;font-size:12.5px;color:#9a9a9a;max-width:900px}
+/* 디자인 원칙(IBM Carbon 참고, 2026-12-17): 숫자 자릿수 정렬, 키보드 포커스 표시, 오른쪽 퀵메뉴와 본문 겹침 방지 */
+td,th,.mv-chg,.mv-rank,.home-ticker,[class*="Price"],[class*="price"],[class*="Metric"],[class*="metric"]{font-variant-numeric:tabular-nums}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid #D63F00;outline-offset:2px}
+@media(min-width:1024px) and (max-width:1439px){html body.rn-site:not(.rn-article) main{padding-right:calc(var(--gut) + 64px)!important}}
