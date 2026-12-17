@@ -134,7 +134,8 @@ async function ecosItems() {
     try {
       const rows = ecosRows(await getJSON(`${ECOS}/StatisticItemList/${key}/json/kr/1/2000/${stat}`), 'StatisticItemList');
       console.log('ecos-items', stat, rows[0]?.STAT_NAME, rows.length);
-      for (const r of rows.slice(0, 60)) console.log('  ', r.GRP_NAME, '|', r.ITEM_CODE, r.ITEM_NAME, '|', r.CYCLE, r.START_TIME, '~', r.END_TIME);
+      const g = flag('--grep') && new RegExp(flag('--grep'));
+      for (const r of rows.filter(r => r.CYCLE === 'M' && (!g || g.test(r.ITEM_NAME))).slice(0, 80)) console.log('  ', r.GRP_NAME, '|', r.ITEM_CODE, r.ITEM_NAME, '|', r.CYCLE, r.START_TIME, '~', r.END_TIME);
     } catch (e) { console.error('ecos-items', stat, '실패', hide(e.message)); process.exitCode = 1; }
   }
 }
