@@ -1,0 +1,3404 @@
+{
+ "ticker": "VST",
+ "cik": 1692819,
+ "name": "Vistra Corp.",
+ "sic": "Electric Services",
+ "country": "TX",
+ "links": [
+  {
+   "code": "051600",
+   "name": "한전KPS",
+   "role": "peer"
+  }
+ ],
+ "filingsUpdated": "2026-12-17",
+ "filings": [
+  {
+   "form": "4",
+   "filed": "2026-11-27",
+   "period": "2026-11-24",
+   "adsh": "0001268406-26-000011",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840626000011/xslF345X06/wk-form4_1795814799.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-25",
+   "period": "2026-11-23",
+   "adsh": "0001940494-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000194049426000010/xslF345X06/wk-form4_1795613333.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-11-17",
+   "period": "2026-11-13",
+   "adsh": "0001602114-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160211426000010/xslF345X06/wk-form4_1794955762.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-16",
+   "period": "2026-11-16",
+   "adsh": "0001140361-26-044139",
+   "items": "7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126044139/ef20085745_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-09",
+   "period": "2026-11-09",
+   "adsh": "0001140361-26-042795",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042795/ef20085053_8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-11-09",
+   "period": "2026-09-30",
+   "adsh": "0001692819-26-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-06",
+   "period": "2026-11-06",
+   "adsh": "0001692819-26-000023",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000023/vistra-20261106.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "period": "2026-10-30",
+   "adsh": "0001140361-26-042013",
+   "items": "2.01,2.03,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042013/ef20084950_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-08",
+   "period": "2026-10-07",
+   "adsh": "0001940494-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000194049426000008/xslF345X06/wk-form4_1791503079.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-07",
+   "period": "2026-10-06",
+   "adsh": "0001728553-26-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000172855326000008/xslF345X06/wk-form4_1791416355.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-10-05",
+   "period": "2026-09-30",
+   "adsh": "0001140361-26-038468",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-09-24",
+   "period": "2026-09-24",
+   "adsh": "0001140361-26-037577",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-09-10",
+   "period": "2026-09-08",
+   "adsh": "0001940494-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000194049426000006/xslF345X06/wk-form4_1789072625.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-09-10",
+   "period": "2026-09-08",
+   "adsh": "0001728553-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000172855326000006/xslF345X06/wk-form4_1789072599.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-09-02",
+   "period": "2026-08-31",
+   "adsh": "0001268406-26-000009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840626000009/xslF345X06/wk-form4_1788356308.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-24",
+   "period": "2026-08-24",
+   "adsh": "0001268406-26-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840626000007/xslF345X06/wk-form4_1787601817.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-10",
+   "period": "2026-06-30",
+   "adsh": "0001692819-26-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-07",
+   "period": "2026-08-07",
+   "adsh": "0001692819-26-000017",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000017/vistra-20260807.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-16",
+   "period": "2026-07-10",
+   "adsh": "0001140361-26-028619",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126028619/ef20077984_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-14",
+   "period": "2026-07-14",
+   "adsh": "0001140361-26-028454",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126028454/ef20077988_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-06-30",
+   "period": "2026-06-24",
+   "adsh": "0001140361-26-026944",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126026944/ef20077059_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-23",
+   "period": "2026-06-18",
+   "adsh": "0001342932-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000134293226000004/xslF345X06/wk-form4_1782246285.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-23",
+   "period": "2026-06-18",
+   "adsh": "0001629039-26-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000162903926000016/xslF345X06/wk-form4_1782246178.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-18",
+   "period": "2026-06-16",
+   "adsh": "0001711936-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000171193626000004/xslF345X06/wk-form4_1781815087.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-16",
+   "period": "2026-06-12",
+   "adsh": "0001176453-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000117645326000004/xslF345X06/wk-form4_1781642542.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-04",
+   "period": "2026-06-02",
+   "adsh": "0001602114-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160211426000006/xslF345X06/wk-form4_1780604124.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-29",
+   "period": "2026-05-27",
+   "adsh": "0001602114-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160211426000004/xslF345X06/wk-form4_1780098912.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0001342932-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000134293226000002/xslF345X06/wk-form4_1779225456.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0002015795-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000201579526000002/xslF345X06/wk-form4_1779225404.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0001711936-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000171193626000002/xslF345X06/wk-form4_1779225354.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0001176453-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000117645326000002/xslF345X06/wk-form4_1779225299.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0001564675-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000156467526000002/xslF345X06/wk-form4_1779225098.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0001605616-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160561626000002/xslF345X06/wk-form4_1779224711.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0001629039-26-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000162903926000010/xslF345X06/wk-form4_1779224650.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0001558582-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000155858226000002/xslF345X06/wk-form4_1779224575.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0002051447-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000205144726000002/xslF345X06/wk-form4_1779224483.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-05-19",
+   "period": "2026-05-15",
+   "adsh": "0001712567-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000171256726000002/xslF345X06/wk-form4_1779224410.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-08",
+   "period": "2026-03-31",
+   "adsh": "0001692819-26-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000014/vistra-20260331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-07",
+   "period": "2026-05-07",
+   "adsh": "0001692819-26-000011",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000011/vistra-20260507.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-04",
+   "period": "2026-04-29",
+   "adsh": "0001140361-26-018872",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126018872/ef20072328_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-28",
+   "period": "2026-04-22",
+   "adsh": "0001140361-26-017445",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126017445/ef20071492_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-12",
+   "period": "2026-03-09",
+   "adsh": "0001703634-26-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363426000007/xslF345X05/wk-form4_1773309721.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-09",
+   "period": "2026-03-05",
+   "adsh": "0001690128-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169012826000004/xslF345X05/wk-form4_1773107270.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-09",
+   "period": "2026-03-05",
+   "adsh": "0001728553-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000172855326000004/xslF345X05/wk-form4_1773106045.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-09",
+   "period": "2026-03-05",
+   "adsh": "0001703634-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363426000004/xslF345X05/wk-form4_1773105526.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-09",
+   "period": "2026-03-05",
+   "adsh": "0001268406-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840626000004/xslF345X05/wk-form4_1773105272.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-09",
+   "period": "2026-03-05",
+   "adsh": "0001940494-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000194049426000004/xslF345X05/wk-form4_1773105200.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-09",
+   "period": "2026-03-05",
+   "adsh": "0001602114-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160211426000002/xslF345X05/wk-form4_1773105140.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-02-27",
+   "period": "2025-12-31",
+   "adsh": "0001692819-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0001690128-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169012826000002/xslF345X05/wk-form4_1772157173.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0001703634-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363426000002/xslF345X05/wk-form4_1772157005.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0001940494-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000194049426000002/xslF345X05/wk-form4_1772153214.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0001268406-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840626000002/xslF345X05/wk-form4_1772152717.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0001703633-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363326000002/xslF345X05/wk-form4_1772152638.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-26",
+   "period": "2026-02-24",
+   "adsh": "0001728553-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000172855326000002/xslF345X05/wk-form4_1772152571.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-26",
+   "period": "2026-02-26",
+   "adsh": "0001193125-26-073364",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526073364/d21122d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-27",
+   "period": "2026-01-22",
+   "adsh": "0001193125-26-024837",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526024837/d102638d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-09",
+   "period": "2026-01-09",
+   "adsh": "0001193125-26-008508",
+   "items": "7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526008508/d20785d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001193125-26-002589",
+   "items": "1.01,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526002589/d62722d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-12-17",
+   "period": "2025-12-17",
+   "adsh": "0001193125-25-322976",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525322976/d933668d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-15",
+   "period": "2025-12-11",
+   "adsh": "0001268406-25-000045",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000045/xslF345X05/wk-form4_1765852052.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-02",
+   "period": "2025-11-28",
+   "adsh": "0001703634-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363425000005/xslF345X05/wk-form4_1764722999.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-26",
+   "period": "2025-11-24",
+   "adsh": "0001703634-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363425000003/xslF345X05/wk-form4_1764200760.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-24",
+   "period": "2025-11-20",
+   "adsh": "0001703633-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363325000005/xslF345X05/wk-form4_1764033287.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-24",
+   "period": "2025-11-20",
+   "adsh": "0001268406-25-000043",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000043/xslF345X05/wk-form4_1764033183.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-18",
+   "period": "2025-11-14",
+   "adsh": "0001728553-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000172855325000003/xslF345X05/wk-form4_1763517157.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-18",
+   "period": "2025-11-14",
+   "adsh": "0001703633-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363325000003/xslF345X05/wk-form4_1763510785.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-17",
+   "period": "2025-11-13",
+   "adsh": "0001602114-25-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160211425000003/xslF345X05/wk-form4_1763419371.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-17",
+   "period": "2025-11-17",
+   "adsh": "0001193125-25-283860",
+   "items": "7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525283860/d74558d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-13",
+   "period": "2025-11-11",
+   "adsh": "0001268406-25-000041",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000041/xslF345X05/wk-form4_1763083016.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-11-07",
+   "period": "2025-09-30",
+   "adsh": "0001692819-25-000094",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000094/vistra-20250930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-06",
+   "period": "2025-11-06",
+   "adsh": "0001193125-25-268033",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525268033/d33941d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-31",
+   "period": "2025-10-29",
+   "adsh": "0001268406-25-000039",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000039/xslF345X05/wk-form4_1761946217.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-29",
+   "period": "2025-10-27",
+   "adsh": "0001268406-25-000037",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000037/xslF345X05/wk-form4_1761779187.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-28",
+   "period": "2025-10-22",
+   "adsh": "0001193125-25-253608",
+   "items": "2.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525253608/d912702d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-27",
+   "period": "2025-10-23",
+   "adsh": "0001268406-25-000035",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000035/xslF345X05/wk-form4_1761607198.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-23",
+   "period": "2025-10-21",
+   "adsh": "0001268406-25-000033",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000033/xslF345X05/wk-form4_1761253857.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-21",
+   "period": "2025-10-17",
+   "adsh": "0001268406-25-000031",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000031/xslF345X05/wk-form4_1761080049.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-17",
+   "period": "2025-10-15",
+   "adsh": "0001268406-25-000029",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000029/xslF345X05/wk-form4_1760747980.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-15",
+   "period": "2025-10-10",
+   "adsh": "0001268406-25-000027",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000027/xslF345X05/wk-form4_1760579028.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-15",
+   "period": "2025-10-10",
+   "adsh": "0001193125-25-240234",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525240234/d50483d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-10",
+   "period": "2025-10-08",
+   "adsh": "0001268406-25-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000025/xslF345X05/wk-form4_1760133381.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-08",
+   "period": "2025-10-06",
+   "adsh": "0001268406-25-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000023/xslF345X05/wk-form4_1759971169.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-06",
+   "period": "2025-10-02",
+   "adsh": "0001268406-25-000021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000021/xslF345X05/wk-form4_1759798378.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-06",
+   "period": "2025-10-01",
+   "adsh": "0001193125-25-230840",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525230840/d69542d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-09-30",
+   "adsh": "0001268406-25-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000019/xslF345X05/wk-form4_1759437544.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-30",
+   "period": "2025-09-26",
+   "adsh": "0001268406-25-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000017/xslF345X05/wk-form4_1759280440.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-09-29",
+   "period": "2025-09-29",
+   "adsh": "0001193125-25-221774",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525221774/d43667d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-26",
+   "period": "2025-09-24",
+   "adsh": "0001268406-25-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000015/xslF345X05/wk-form4_1758927125.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-24",
+   "period": "2025-09-22",
+   "adsh": "0001268406-25-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000013/xslF345X05/wk-form4_1758760575.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-22",
+   "period": "2025-09-18",
+   "adsh": "0001268406-25-000011",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000011/xslF345X05/wk-form4_1758575955.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-18",
+   "period": "2025-09-16",
+   "adsh": "0001268406-25-000009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000009/xslF345X05/wk-form4_1758230248.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-16",
+   "period": "2025-09-12",
+   "adsh": "0001268406-25-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000007/xslF345X05/wk-form4_1758063957.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-12",
+   "period": "2025-09-10",
+   "adsh": "0001268406-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840625000005/xslF345X05/wk-form4_1757723318.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-26",
+   "period": "2025-08-22",
+   "adsh": "0001692819-25-000087",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000087/xslF345X05/wk-form4_1756244817.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-08-08",
+   "period": "2025-06-30",
+   "adsh": "0001692819-25-000085",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000085/vistra-20250630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-07",
+   "period": "2025-08-07",
+   "adsh": "0001193125-25-174942",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525174942/d929557d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-05",
+   "period": "2025-08-01",
+   "adsh": "0001692819-25-000082",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000082/xslF345X05/wk-form4_1754431117.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-05",
+   "period": "2025-08-01",
+   "adsh": "0001692819-25-000080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000080/xslF345X05/wk-form4_1754428346.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-23",
+   "period": "2025-07-22",
+   "adsh": "0001193125-25-162749",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525162749/d907220d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-16",
+   "period": "2025-07-11",
+   "adsh": "0001193125-25-159906",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525159906/d66888d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-06-18",
+   "period": "2025-06-17",
+   "adsh": "0001628280-25-032228",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000162828025032228/xslF345X05/wk-form4_1750296586.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-06-10",
+   "period": "2025-06-06",
+   "adsh": "0001692819-25-000073",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000073/xslF345X05/wk-form4_1749594524.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-06-06",
+   "period": "2025-06-05",
+   "adsh": "0001692819-25-000071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000071/xslF345X05/wk-form4_1749261528.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-29",
+   "period": "2025-05-27",
+   "adsh": "0001692819-25-000069",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000069/xslF345X05/wk-form4_1748551253.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-29",
+   "period": "2025-05-27",
+   "adsh": "0001692819-25-000067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000067/xslF345X05/wk-form4_1748551156.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-22",
+   "period": "2025-05-20",
+   "adsh": "0001692819-25-000065",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000065/xslF345X05/wk-form4_1747961487.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-21",
+   "period": "2025-05-19",
+   "adsh": "0001692819-25-000063",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000063/xslF345X05/wk-form4_1747866770.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-21",
+   "period": "2025-05-19",
+   "adsh": "0001692819-25-000061",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000061/xslF345X05/wk-form4_1747866492.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-21",
+   "period": "2025-05-15",
+   "adsh": "0001193125-25-123660",
+   "items": "1.01,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525123660/d948204d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000059",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000059/xslF345X05/wk-form4_1747705680.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000057",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000057/xslF345X05/wk-form4_1747705516.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000055",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000055/xslF345X05/wk-form4_1747705424.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000053",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000053/xslF345X05/wk-form4_1747705233.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000051",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000051/xslF345X05/wk-form4_1747704969.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000049",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000049/xslF345X05/wk-form4_1747702379.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000047",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000047/xslF345X05/wk-form4_1747702215.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000045",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000045/xslF345X05/wk-form4_1747701988.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000043",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000043/xslF345X05/wk-form4_1747701775.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-19",
+   "period": "2025-05-15",
+   "adsh": "0001692819-25-000041",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000041/xslF345X05/wk-form4_1747701437.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-14",
+   "period": "2025-05-13",
+   "adsh": "0001692819-25-000037",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000037/xslF345X05/wk-form4_1747257261.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-05-08",
+   "period": "2025-03-31",
+   "adsh": "0001692819-25-000035",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000035/vistra-20250331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-07",
+   "period": "2025-05-07",
+   "adsh": "0001193125-25-114425",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525114425/d932115d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-05",
+   "period": "2025-04-30",
+   "adsh": "0001193125-25-112869",
+   "items": "3.03,5.02,5.03,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525112869/d786785d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-02",
+   "period": "2025-05-01",
+   "adsh": "0001692819-25-000031",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000031/xslF345X05/wk-form4_1746217973.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-14",
+   "period": "2025-03-12",
+   "adsh": "0001692819-25-000028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000028/xslF345X05/wk-form4_1741990355.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-13",
+   "period": "2025-03-03",
+   "adsh": "0001692819-25-000026",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000026/xslF345X05/wk-form4_1741907066.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-07",
+   "period": "2025-03-05",
+   "adsh": "0001692819-25-000024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000024/xslF345X05/wk-form4_1741398782.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-07",
+   "period": "2025-03-05",
+   "adsh": "0001692819-25-000022",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000022/xslF345X05/wk-form4_1741398677.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-07",
+   "period": "2025-03-05",
+   "adsh": "0001692819-25-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000020/xslF345X05/wk-form4_1741398584.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-07",
+   "period": "2025-03-05",
+   "adsh": "0001692819-25-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000019/xslF345X05/wk-form4_1741398507.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-07",
+   "period": "2025-03-05",
+   "adsh": "0001692819-25-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000018/xslF345X05/wk-form4_1741398429.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-07",
+   "period": "2025-03-05",
+   "adsh": "0001692819-25-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000017/xslF345X05/wk-form4_1741398347.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-07",
+   "period": "2025-03-05",
+   "adsh": "0001692819-25-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000015/xslF345X05/wk-form4_1741398240.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-02-28",
+   "period": "2024-12-31",
+   "adsh": "0001692819-25-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000013/vistra-20241231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-27",
+   "period": "2025-02-27",
+   "adsh": "0001193125-25-037636",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525037636/d126557d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-26",
+   "period": "2025-02-24",
+   "adsh": "0001692819-25-000009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000009/xslF345X05/wk-form4_1740619725.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-26",
+   "period": "2025-02-24",
+   "adsh": "0001692819-25-000008",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000008/xslF345X05/wk-form4_1740619635.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-26",
+   "period": "2025-02-24",
+   "adsh": "0001692819-25-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000007/xslF345X05/wk-form4_1740619555.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-26",
+   "period": "2025-02-24",
+   "adsh": "0001692819-25-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000006/xslF345X05/wk-form4_1740619498.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-26",
+   "period": "2025-02-24",
+   "adsh": "0001692819-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000005/xslF345X05/wk-form4_1740619437.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-26",
+   "period": "2025-02-24",
+   "adsh": "0001692819-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281925000004/xslF345X05/wk-form4_1740619368.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-30",
+   "period": "2024-12-24",
+   "adsh": "0001193125-24-286885",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524286885/d919263d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-19",
+   "period": "2024-12-17",
+   "adsh": "0001193125-24-282044",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524282044/d903599d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-16",
+   "period": "2024-12-10",
+   "adsh": "0001193125-24-278982",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524278982/d902830d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-11",
+   "period": "2024-12-09",
+   "adsh": "0001692819-24-000080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000080/xslF345X05/wk-form4_1733951790.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-09",
+   "period": "2024-12-04",
+   "adsh": "0001193125-24-273504",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524273504/d909511d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-26",
+   "period": "2024-11-25",
+   "adsh": "0001692819-24-000078",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000078/xslF345X05/wk-form4_1732675766.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-26",
+   "period": "2024-11-22",
+   "adsh": "0001692819-24-000076",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000076/xslF345X05/wk-form4_1732640611.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-26",
+   "period": "2024-11-22",
+   "adsh": "0001692819-24-000074",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000074/xslF345X05/wk-form4_1732639260.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-26",
+   "period": "2024-11-22",
+   "adsh": "0001692819-24-000073",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000073/xslF345X05/wk-form4_1732639083.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-20",
+   "period": "2024-11-19",
+   "adsh": "0001193125-24-262624",
+   "items": "5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524262624/d803417d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-19",
+   "period": "2024-11-17",
+   "adsh": "0001193125-24-261725",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524261725/d808714d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-19",
+   "period": "2024-11-19",
+   "adsh": "0001193125-24-261390",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524261390/d697196d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-15",
+   "period": "2024-11-13",
+   "adsh": "0001692819-24-000071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000071/xslF345X05/wk-form4_1731709953.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-15",
+   "period": "2024-11-15",
+   "adsh": "0001193125-24-259341",
+   "items": "7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524259341/d837228d8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-11-08",
+   "period": "2024-09-30",
+   "adsh": "0001692819-24-000069",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000069/vistra-20240930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-07",
+   "period": "2024-11-07",
+   "adsh": "0001193125-24-252608",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524252608/d852941d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-05",
+   "period": "2024-10-30",
+   "adsh": "0001193125-24-251248",
+   "items": "5.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524251248/d897756d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-17",
+   "period": "2024-10-11",
+   "adsh": "0001193125-24-238672",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524238672/d852493d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-08",
+   "period": "2024-10-02",
+   "adsh": "0001193125-24-233978",
+   "items": "1.01,2.03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524233978/d846196d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-09-24",
+   "period": "2024-09-18",
+   "adsh": "0001193125-24-224221",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524224221/d872243d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-27",
+   "period": "2024-08-23",
+   "adsh": "0001692819-24-000065",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000065/xslF345X05/wk-form4_1724774740.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-15",
+   "period": "2024-08-13",
+   "adsh": "0001692819-24-000063",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000063/xslF345X05/wk-form4_1723754212.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-08-09",
+   "period": "2024-06-30",
+   "adsh": "0001692819-24-000061",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000061/vistra-20240630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-08",
+   "period": "2024-08-08",
+   "adsh": "0001193125-24-196470",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524196470/d829534d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-05",
+   "period": "2024-08-01",
+   "adsh": "0001692819-24-000057",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000057/xslF345X05/wk-form4_1722900030.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-05",
+   "period": "2024-08-01",
+   "adsh": "0001692819-24-000055",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000055/xslF345X05/wk-form4_1722899926.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-31",
+   "period": "2024-07-30",
+   "adsh": "0001193125-24-189392",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524189392/d828589d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-12",
+   "period": "2024-07-11",
+   "adsh": "0001193125-24-178569",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524178569/d861698d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-06-11",
+   "period": "2024-06-10",
+   "adsh": "0001692819-24-000053",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000053/xslF345X05/wk-form4_1718140282.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-15",
+   "adsh": "0001692819-24-000051",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000051/xslF345X05/wk-form4_1715981835.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-15",
+   "adsh": "0001692819-24-000050",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000050/xslF345X05/wk-form4_1715981797.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-15",
+   "adsh": "0001692819-24-000049",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000049/xslF345X05/wk-form4_1715981714.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-15",
+   "adsh": "0001692819-24-000048",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000048/xslF345X05/wk-form4_1715981668.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-15",
+   "adsh": "0001692819-24-000047",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000047/xslF345X05/wk-form4_1715981611.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-15",
+   "adsh": "0001692819-24-000046",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000046/xslF345X05/wk-form4_1715981565.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-15",
+   "adsh": "0001692819-24-000045",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000045/xslF345X05/wk-form4_1715981500.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-15",
+   "adsh": "0001692819-24-000044",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000044/xslF345X05/wk-form4_1715981427.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-17",
+   "period": "2024-05-15",
+   "adsh": "0001692819-24-000043",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000043/xslF345X05/wk-form4_1715981366.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-05-10",
+   "period": "2024-03-31",
+   "adsh": "0001692819-24-000033",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000033/vistra-20240331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-08",
+   "period": "2024-05-08",
+   "adsh": "0001193125-24-133760",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524133760/d837065d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-06",
+   "period": "2024-05-01",
+   "adsh": "0001193125-24-131947",
+   "items": "5.02,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524131947/d829145d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-18",
+   "period": "2024-04-12",
+   "adsh": "0001193125-24-100770",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524100770/d796257d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-09",
+   "period": "2024-04-08",
+   "adsh": "0001193125-24-090258",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524090258/d816579d8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-01",
+   "period": "2024-03-26",
+   "adsh": "0001193125-24-083639",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524083639/d820354d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-18",
+   "period": "2024-03-14",
+   "adsh": "0001692819-24-000026",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000026/xslF345X05/wk-form4_1710799483.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-14",
+   "period": "2024-03-12",
+   "adsh": "0001692819-24-000024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000024/xslF345X05/wk-form4_1710449616.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001692819-24-000022",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000022/xslF345X05/wk-form4_1709860592.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001692819-24-000021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000021/xslF345X05/wk-form4_1709860529.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001692819-24-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000020/xslF345X05/wk-form4_1709860429.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001692819-24-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000019/xslF345X05/wk-form4_1709860364.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001692819-24-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000018/xslF345X05/wk-form4_1709860296.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001692819-24-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000017/xslF345X05/wk-form4_1709860234.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001692819-24-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000016/xslF345X05/wk-form4_1709860165.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-07",
+   "period": "2024-03-05",
+   "adsh": "0001692819-24-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000015/xslF345X05/wk-form4_1709860084.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-03-07",
+   "period": "2024-03-01",
+   "adsh": "0001193125-24-062246",
+   "items": "1.01,2.01,5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524062246/d763091d8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-04",
+   "period": "2024-03-01",
+   "adsh": "0001692819-24-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000013/xslF345X05/wk-form4_1709594227.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2024-02-29",
+   "period": "2023-12-31",
+   "adsh": "0001692819-24-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281924000012/vistra-20231231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-02-28",
+   "period": "2024-02-28",
+   "adsh": "0001193125-24-049124",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312524049124/d784050d8k.htm"
+  }
+ ],
+ "financialsUpdated": "2026-12-17",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 3207000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 5772000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 2565000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 8763000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 2991000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 12077000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 3125000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 4713000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 1588000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 9859000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-07"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 5146000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-07"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 13728000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 4425000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 7614000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 3189000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 11701000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 4086000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 14779000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 3054000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 6899000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 3845000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 13187000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 6288000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 17224000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 3933000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 8183000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 4250000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 13154000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 4971000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 17738000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 5640000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 9657000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 4017000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 16004000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 6347000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": -2583000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": -2521000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 62000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -2401000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 119000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -1515000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": -288000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": -1972000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": -1683000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -1079000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-07"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 894000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-07"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": -1177000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 1131000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1722000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 591000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 2559000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 834000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 2661000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 86000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 894000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 808000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 3482000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 2588000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 4081000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": -120000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 395000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 515000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 1432000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1037000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 1906000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 1499000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 2052000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 553000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 3758000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 1706000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    }
+   ]
+  },
+  "pretaxIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": -2525000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": -2604000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": -80000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -2563000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 41000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -1722000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": -375000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": -2139000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": -1764000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -1224000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-07"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 914000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-07"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": -1560000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 876000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1475000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 599000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 2146000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 671000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 2000000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": -2000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 624000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 626000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 3016000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 2392000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 3467000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": -444000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": -41000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 403000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 815000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 856000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 1123000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 1212000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 1639000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 427000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 3135000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 1496000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": -2043000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": -2006000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 36000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -2000000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 7000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -1274000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": -285000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": -1650000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": -1365000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -981000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-07"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 668000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-07"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": -1227000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 699000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1175000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 476000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 1677000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 502000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 1493000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": -35000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 330000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 365000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 2218000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 1888000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 2659000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": -268000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 59000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 327000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 711000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 652000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 944000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 1029000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 1334000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 305000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 2474000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 1140000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 192000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-06"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 546000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-05"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 790000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 1033000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 373000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 613000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 909000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-07"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 1301000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 484000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 926000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 1262000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 1676000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 465000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 963000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 1648000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 2078000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 768000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 1458000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 1916000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 2752000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 883000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 1572000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 2319000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    }
+   ]
+  },
+  "acquisitions": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2022-02-25"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-28"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 0,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 0,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 0,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 0,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-28"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 3070000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 3065000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 3065000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 3065000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-28"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 0,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 0,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 0,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": -6000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": -6000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": -6000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    }
+   ]
+  },
+  "backlog": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": null,
+     "end": "2024-03-31",
+     "val": 2197000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-10"
+    },
+    {
+     "start": null,
+     "end": "2024-06-30",
+     "val": 2100000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": null,
+     "end": "2024-09-30",
+     "val": 3052000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": null,
+     "end": "2024-12-31",
+     "val": 2969000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-28"
+    },
+    {
+     "start": null,
+     "end": "2025-03-31",
+     "val": 2790000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-08"
+    },
+    {
+     "start": null,
+     "end": "2025-06-30",
+     "val": 2676000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-08"
+    },
+    {
+     "start": null,
+     "end": "2025-09-30",
+     "val": 3631000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": null,
+     "end": "2025-12-31",
+     "val": 7889000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-27"
+    },
+    {
+     "start": null,
+     "end": "2026-03-31",
+     "val": 7474000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-08"
+    },
+    {
+     "start": null,
+     "end": "2026-06-30",
+     "val": 7128000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-10"
+    },
+    {
+     "start": null,
+     "end": "2026-09-30",
+     "val": 7847000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-09"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-17",
+ "events": [
+  {
+   "adsh": "0001140361-26-044139",
+   "form": "8-K",
+   "filed": "2026-11-16",
+   "items": "7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126044139/ef20085745_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): November 16, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of\nincorporation or organization)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n( 214 ) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under\nany of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading\nSymbol(s)\nName of Each Exchange\non Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405\nof this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for\ncomplying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 7.01. Regulation FD Disclosure\nOn November 13, 2026, pursuant to the Amended and Restated Tax Receivable Agreement, dated as of December 29, 2023\n(“Agreement”), entered into by and between Vistra Corp. (“Company”) and Equiniti Trust Company, LLC, as transfer agent (“Transfer Agent”), pursuant to which the respective holders (“Holders”) of certain rights thereunder have beneficial interests in\ncertain payments in respect of cumulative tax benefits realized by the Company (together with other benefits appertaining to such holders, the “TRA Rights”), the Company provided notice to such holders of an annual tax payment to be made in\naccordance with the terms of the Agreement.\nFor the subject taxable year of 2025, an annual tax payment with an aggregate value of $91,056 (which represents $72,149\nas a return of basis and $18,907 as interest income) will be paid on November 30, 2026 to holders of record as of November 23, 2026, with such annual tax payment being paid in proportion to the holder’s respective ownership of TRA Rights. The Company\nestimates the value of each TRA Right on October 3, 2016 (the “TCEH Effective Date”) to equal $2.99924 and the Company has made approximately $57,909,599 of prior payments in respect of the TRA Rights.\nUnder Federal income tax law, paying agents may be required to withhold up to 30% of the interest income amount to be\npaid to particular Holders for their proportion of ownership of the TRA Rights if such Holder has failed to furnish a taxpayer identification number certified to be correct under penalties of perjury. Holders with questions regarding such\nwithholdings may contact the Transfer Agent by phone at 1-800-937-5449 to inquire on the status of the account.\nThe information furnished pursuant to this Item 7.01 shall not be deemed to be “filed” for the purposes of Section 18 of the Securities\nExchange Act of 1934, as amended, and will not be incorporated by reference into any filing under the Securities Act unless specifically identified therein as being incorporated therein by reference.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be\nsigned on its behalf by the undersigned thereunto duly authorized.\nDated: November 16, 2026\nVISTRA CORP.\nBy:\n/s/ Kristopher E. Moldovan\nName:\nKristopher E. Moldovan\nTitle:\nExecutive Vice President and Chief Financial Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001140361-26-042795",
+   "form": "8-K",
+   "filed": "2026-11-09",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042795/ef20085053_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): November 9, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware 001-38086 36-4833255\n(State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n( 214 ) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class Trading\nSymbol(s) Name of Each Exchange\non Which Registered\nCommon stock, par value $0.01 per share VST\nNew York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ( § 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 ( § 240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\n1\nItem 8.01\nOther Events.\nOn November 9, 2026, Vistra Corp. filed a prospectus supplement to its automatic shelf registration statement on Form S-3 (Registration No. 333-298811) with the Securities and Exchange Commission. This Current Report on Form 8-K is being filed solely for the purpose of filing the opinion of Latham & Watkins LLP relating to the legality of the issuance and sale of the securities set forth in the prospectus supplement, which opinion is attached as Exhibit 5.1 hereto.\nItem 9.01.\nFinancial Statements and Exhibits.\nExhibit\nNo.\nDescription\n5.1\nOpinion of Latham & Watkins LLP.\n23.1\nConsent of Latham & Watkins LLP (contained in the opinion filed as Exhibit 5.1 hereto).\n104\nThe cover page from this Current Report on Form 8-K, formatted in Inline XBRL.\n2\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nDated: November 9, 2026\nVISTRA CORP.\nBy:\n/s/ Kristopher E. Moldovan\nName:\nKristopher E. Moldovan\nTitle:\nExecutive Vice President and Chief Financial Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001692819-26-000023",
+   "form": "8-K",
+   "filed": "2026-11-06",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000023/vistra-20261106.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "vistra-20261106\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): November 6, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086 36-4833255\n(State or other jurisdiction of incorporation or organization)\n(Commission File Number) (I.R.S. Employer Identification No.)\n6555 Sierra Drive,\nIrving,\nTexas\n75039 (214) 812-4600\n(Address of principal executive offices) (Zip Code)\n(Registrant's telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered\nCommon stock, par value $0.01 per share VST New York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02. Results of Operations and Financial Condition.\nOn November 6, 2026, Vistra Corp. (the “Company”) issued a news release announcing, among other matters, its financial results for the quarter ended September 30, 2026. A copy of such news release is furnished herewith as Exhibit 99.1 to this Current Report on Form 8-K. In accordance with General Instruction B.2 of Form 8-K, the information set forth in this Item 2.02 and in the attached Exhibit 99.1 is deemed to be furnished and shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”).\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No. Description\n99.1 News release dated November 6, 2026\n104 The cover page from this Current Report on Form 8-K, formatted in Inline XBRL\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized.\nVistra Corp.\nDated: November 6, 2026\n/s/ Margaret Montemayor\nName: Margaret Montemayor\nTitle: Senior Vice President and Chief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001140361-26-042013",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "2.01,2.03,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042013/ef20084950_ex99-1.htm",
+   "title": "Vistra Completes Acquisition of Cogentrix Energy, Expanding Diverse Generation Fleet",
+   "excerpt": "EX-99.1\n5\nef20084950_ex99-1.htm\nEXHIBIT 99.1\nExhibit 99.1\nNEWS RELEASE\nVistra Completes Acquisition of Cogentrix Energy, Expanding Diverse Generation Fleet\nApproximately 5,500 megawatts of modern natural gas capacity in key markets enhance company's ability to meet customer needs\nIRVING, Texas, Oct. 30, 2026 — Vistra Corp. (NYSE: VST) today announced it has completed the acquisition of Cogentrix Energy, consisting of 10 modern natural gas generation facilities totaling approximately 5,500 MW of capacity, from funds managed by Quantum Capital Group. The transaction closing follows receipt of all required regulatory approvals. Combined with Vistra’s existing fleet, the additional assets bring Vistra’s generation portfolio to nearly 50,000 MW of capacity across the U.S.\nWith this acquisition, Vistra further expands its diverse generation portfolio, adding efficient combined-cycle combustion turbine and cogeneration assets in some of the most attractive and fastest-growing power regions in the country: PJM, ISO New England, and ERCOT. The closing builds on Vistra's track record of completing and integrating large acquisitions, including Energy Harbor in March 2024, which added approximately 4,000 MW of nuclear generation, and seven natural gas plants from Lotus Infrastructure Partners in October 2025, which added more than 2,300 MW of capacity to Vistra’s current fleet.\n“Natural gas plays a critical role in meeting our nation’s growing energy needs, and the Cogentrix assets are a strong strategic fit for Vistra as we continue to grow our generation portfolio,” said Jim Burke, president and chief executive officer of Vistra. “We’re excited to bring these experienced teams together around a shared commitment to safety, operational excellence, and reliability. Our Vistra team knows how to successfully integrate generation assets into our fleet, and we look forward to building on Cogentrix’s strengths and delivering long-term value for our stakeholders.”\nAcquisition of Cogentrix Portfolio\nPortfolio Overview\nAsset\nState\nISO\nSize (MW)\nTechnology\nPatriot\nPennsylvania\nPJM\n881\nCCGT\nHamilton-Liberty\nPennsylvania\nPJM\n881\nCCGT\nLakewood\nNew Jersey\nPJM\n286\nCCGT\nRock Springs\nMaryland\nPJM\n740\nCT\nOcean\nNew Jersey\nPJM\n375\nCT\nNewington\nNew Hampshire\nISO-NE\n624\nCCGT\nBridgeport\nConnecticut\nISO-NE\n558\nCCGT\nTiverton\nRhode Island\nISO-NE\n297\nCCGT\nRumford\nMaine\nISO-NE\n271\nCCGT\nAltura Cogeneration\nTexas\nERCOT\n583\nCogeneration\nTotal\n5,496\nNote: Vistra has acquired 100% ownership in all the above plants, including the 25% interest in the Patriot and Hamilton-Liberty plants not previously owned by Cogentrix.\n1\nVistra – Press Release\nOct. 30, 2026, Page 2\nMedia\nMeranda Cohn\n214-875-8004\nMedia.Relations@vistracorp.com\nAnalysts\nEric Micek\n214-812-0046\nInvestor@vistracorp.com\nAbout Vistra\nVistra (NYSE: VST) is a leading, Fortune 500 integrated retail electricity and power generation company based in Irving, Texas, that provides essential resources to customers, businesses, and communities from California to Maine. Vistra is a leader in transforming the energy landscape, with an unyielding focus on reliability, affordability, and sustainability. The company safely operates a reliable, efficient power generation fleet of natural gas, nuclear, coal, solar, and battery energy storage facilities while taking an innovative, customer-centric approach to its retail business.",
+   "signals": {
+    "deal": [
+     "EX-99.1 5 ef20084950_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 NEWS RELEASE Vistra Completes Acquisition of Cogentrix Energy, Expanding Diverse Generation Fleet Approximately 5,500 megawatts of modern natural gas capacity in key markets enhance company's ability to meet customer needs IRVING, Texas, Oct. 30, 2026 — Vistra Corp.",
+     "(NYSE: VST) today announced it has completed the acquisition of Cogentrix Energy, consisting of 10 modern natural gas generation facilities totaling approximately 5,500 MW of capacity, from funds managed by Quantum Capital Group.",
+     "With this acquisition, Vistra further expands its diverse generation portfolio, adding efficient combined-cycle combustion turbine and cogeneration assets in some of the most attractive and fastest-growing power regions in the country: PJM, ISO New England, and ERCOT.",
+     "The closing builds on Vistra's track record of completing and integrating large acquisitions, including Energy Harbor in March 2024, which added approximately 4,000 MW of nuclear generation, and seven natural gas plants from Lotus Infrastructure Partners in October 2025, which added more than 2,300 MW of capacity to Vistra’s current fleet."
+    ]
+   }
+  },
+  {
+   "adsh": "0001140361-26-038468",
+   "form": "8-K",
+   "filed": "2026-10-05",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): September 30, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of incorporation or organization)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n( 214 ) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ( § 230.405\nof this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 ( § 240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised\nfinancial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01.\nEntry into a Material Definitive Agreement.\nOn September 30, 2026, Vistra Operations Company LLC (“Borrower”), an indirect, wholly owned subsidiary of Vistra Corp. (the “Company”), entered into an amendment (the\n“Credit Agreement Amendment”) to that certain credit agreement (as amended, including by the Credit Agreement Amendment, the “Commodity-Linked Credit Agreement”), dated as of February 4, 2022, by and among Borrower, the lenders party thereto and\nCitibank, N.A., as administrative agent.\nPursuant to the Credit Agreement Amendment, effective as of September 30, 2026, the Credit Agreement was amended to, among other things, (i) extend the Revolving Credit\nMaturity Date (as defined in the Commodity-Linked Credit Agreement) from September 30, 2026 to September 29, 2027 and (ii) make certain other amendments consistent with the terms of the Borrower’s Corporate Credit Agreement (as defined in the\nCommodity-Linked Credit Agreement).\nA copy of the Credit Agreement Amendment is filed as Exhibit 10.1 to this Current Report on Form 8-K (this “Current Report”) and is incorporated herein\nby reference. The foregoing summary of the Credit Agreement Amendment does not purport to be complete and is subject to, and qualified in its entirety by, the full text of the Credit Agreement Amendment.\nItem 2.03.\nCreation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.\nThe information contained in Item 1.01 of this Current Report concerning the Company’s direct financial obligations under the Credit Agreement Amendment\nis incorporated by reference herein.\nItem 9.01.\nFinancial Statements and Exhibits.\n(d) Exhibits\nExhibit No.\nDescription\n10.1\nEleventh Amendment to Credit Agreement, dated September 30, 2026, by and among Vistra Operations Company LLC (as Borrower), the lenders party thereto and\nCitibank, N.A. (as Administrative Agent and Collateral Agent)\n104\nCover Page Interactive Data File (embedded with the Inline XBRL document)\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the\nundersigned thereunto duly authorized.\nVistra Corp.\nDated: October 2, 2026\n/s/ William M. Quinn\nName:\nWilliam M. Quinn\nTitle:\nSenior Vice President and Treasurer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001140361-26-037577",
+   "form": "8-K",
+   "filed": "2026-09-24",
+   "items": "1.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): September 24, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of incorporation or organization)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n( 214 ) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following\nprovisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon stock, par value $0.01 per share\nVST\nNYSE\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ( § 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 ( § 240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised\nfinancial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01.\nEntry into a Material Definitive Agreement.\nOn September 24, 2026, Vistra Operations Company LLC (“Vistra Operations”), an indirect, wholly owned subsidiary of Vistra Corp. (“Vistra”), completed\nits underwritten public offering of $850,000,000 aggregate principal amount of its 7.000% Series A Junior Subordinated Notes due 2057 (the “Series A Notes”) and $650,000,000 aggregate principal amount of its 7.250% Series B Junior Subordinated\nNotes due 2057 (the “Series B Notes” and, together with the Series A Notes, the “Notes”), in each case irrevocably and unconditionally guaranteed by Vistra (the “Guarantee” and, together with the Notes, the “Securities”). The Securities were issued\npursuant to the Indenture, dated as of September 24, 2026 (the “Base Indenture”), among Vistra Operations, as issuer, Vistra, as guarantor, and Wilmington Trust, National Association, as trustee (the “Trustee”), as supplemented by the First\nSupplemental Indenture, dated as of September 24, 2026 (together with the Base Indenture, the “Indenture”), among Vistra Operations, Vistra and the Trustee. The Indenture and the terms of the Securities are further described under “Description of\nthe Notes” in the prospectus supplement of Vistra Operations and Vistra dated September 10, 2026, together with the related prospectus dated September 8, 2026, as filed with the Securities and Exchange Commission under Rule 424(b)(2) of the\nSecurities Act of 1933 on September 14, 2026, which descriptions are incorporated herein by reference. The sale of the Securities was registered under Vistra’s and Vistra Operations’ registration statement on Form S-3 filed on September 8, 2026\n(File Nos. 333-298811 and 333-298811-01) (the “Registration Statement”).\nCopies of the Base Indenture, the First Supplemental Indenture and the forms of the Notes of each series have been filed as Exhibits 4.1, 4.2, 4.3 and\n4.4, respectively, to this report and are incorporated herein by reference and into the Registration Statement. The foregoing description of the Indenture and the Securities does not purport to be complete and is qualified in its entirety by\nreference to such exhibits.\nItem 8.01.\nOther Events.\nThe Securities were sold pursuant to an Underwriting Agreement, dated September 10, 2026 (the “Underwriting Agreement”), among Vistra Operations,\nVistra and Barclays Capital Inc., BofA Securities, Inc., Mizuho Securities USA LLC, MUFG Securities Americas Inc. and Truist Securities, Inc., as representatives of the several underwriters named in Schedule A to the Underwriting Agreement. A copy\nof the Underwriting Agreement has been filed as Exhibit 1.1 to this report and is incorporated herein by reference and into the Registration Statement. Additionally, the legal opinion of Sidley Austin LLP issued in connection with the offering of\nthe Securities is attached hereto as Exhibit 5.1 and is incorporated herein by reference and into the Registration Statement.\nItem 9.01.\nFinancial Statements and Exhibits.\n(d) Exhibits.\nExhibit\nNo.\nDescription\n1.1\nUnderwriting Agreement, dated September 10, 2026, by and among Vistra Operations Company LLC, Vistra Corp. and Barclays Capital Inc., BofA Securities, Inc., Mizuho Securities USA LLC, MUFG\nSecurities Americas Inc. and Truist Securities, Inc., as representatives of the several underwriters named therein.\n4.1\nIndenture, dated as of September 24, 2026, by and among Vistra Operations Company LLC, as Issuer, Vistra Corp., as Guarantor, and Wilmington Trust, National Association, as Trustee.\n4.2\nFirst Supplemental Indenture, dated as of September 24, 2026, by and among Vistra Operations Company LLC, as Issuer, Vistra Corp., as Guarantor, and Wilmington Trust, National Association, as\nTrustee.\n4.3\nForm of 7.000% Series A Junior Subordinated Note due 2057 (included in Exhibit 4.2 hereto).\n4.4\nForm of 7.250% Series B Junior Subordinated Note due 2057 (included in Exhibit 4.2 hereto).\n5.1\nOpinion of Sidley Austin LLP.\n23.1\nConsent of Sidley Austin LLP (included in Exhibit 5.1 hereto).\n",
+   "signals": {}
+  },
+  {
+   "adsh": "0001692819-26-000017",
+   "form": "8-K",
+   "filed": "2026-08-07",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000017/vistra-20260807.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "vistra-20260807\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): August 7, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086 36-4833255\n(State or other jurisdiction of incorporation or organization)\n(Commission File Number) (I.R.S. Employer Identification No.)\n6555 Sierra Drive,\nIrving,\nTexas\n75039 (214) 812-4600\n(Address of principal executive offices) (Zip Code)\n(Registrant's telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered\nCommon stock, par value $0.01 per share VST New York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02. Results of Operations and Financial Condition.\nOn August 7, 2026, Vistra Corp. (the “Company”) issued a news release announcing, among other matters, its financial results for the quarter ended June 30, 2026. A copy of such news release is furnished herewith as Exhibit 99.1 to this Current Report on Form 8-K. In accordance with General Instruction B.2 of Form 8-K, the information set forth in this Item 2.02 and in the attached Exhibit 99.1 is deemed to be furnished and shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”).\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No. Description\n99.1 News release dated August 7, 2026\n104 The cover page from this Current Report on Form 8-K, formatted in Inline XBRL\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized.\nVistra Corp.\nDated: August 7, 2026\n/s/ Margaret Montemayor\nName: Margaret Montemayor\nTitle: Senior Vice President and Chief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001140361-26-028619",
+   "form": "8-K",
+   "filed": "2026-07-16",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126028619/ef20077984_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): July 10, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of incorporation or organization)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n( 214 ) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ( § 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 ( § 240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\n1\nItem 1.01.\nEntry into a Material Definitive Agreement.\nAccounts Receivable Securitization Facility\nOn July 10, 2026, TXU Energy Retail Company LLC (“TXU Retail”), TXU Energy Receivables Company LLC (“TXU Receivables”), a wholly owned subsidiary of TXU Retail, and Vistra Operations Company LLC (“Vistra Operations”), each of which are indirect, wholly owned subsidiaries of Vistra Corp., entered into an amendment (the “RPA Amendment”) to the Receivables Purchase Agreement dated as of August 21, 2018 (as amended, supplemented or otherwise modified from time to time, the “RPA”) among TXU Receivables, as seller, TXU Retail, as servicer, Vistra Operations, as performance guarantor, certain purchaser agents and purchasers named therein and Credit Agricole Corporate and Investment Bank, as administrator. The RPA Amendment amends certain provisions of the RPA, including (i) increasing the aggregate commitment of the committed purchasers from $1.1 billion to $1.25 billion and (ii) extending the term of the RPA until July 9, 2027.\nA copy of the RPA Amendment is included as Exhibit 4.1 to this Current Report and is incorporated herein by reference. The above description of the RPA Amendment does not purport to be complete and is qualified in its entirety by reference to the full text of the RPA Amendment.\nRepurchase Facility\nOn July 10, 2026, TXU Retail, as seller and seller party agent, Vistra Operations, as guarantor, the originators named therein (collectively with TXU Retail, the “Originators”), and MUFG Bank, Ltd., as buyer (“Buyer”), entered into an amendment (the “Framework Amendment”) to the Master Framework Agreement, dated as of October 9, 2020 (as amended, supplemented or otherwise modified from time to time, the “MFA”), among TXU Retail, the Originators, and Buyer. The Framework Amendment extended the term of the MFA until July 9, 2027.\nA copy of the Framework Amendment is included as Exhibit 10.1 to this Current Report and is incorporated herein by reference. The above description of the Framework Amendment does not purport to be complete and is qualified in its entirety by reference to the full text of the Framework Amendment.\nItem 2.03.\nCreation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.\nThe information set forth in Item 1.01 of this Current Report is incorporated by reference herein.\nItem 9.01.\nFinancial Statements and Exhibits.\n(d)\nExhibits.\nExhibit\nNo.\nDescription\n4.1\nSeventeenth Amendment to Receivables Purchase Agreement, dated as of July 10, 2026, among TXU Energy Receivables Company LLC, as seller, TXU Energy Retail Company LLC, as servicer, Vistra Operations Company LLC, as performance guarantor, certain purchaser agents and purchasers named therein and Credit Agricole Corporate and Investment Bank, as administrator.\n10.1\nAmendment No. 7 to Master Framework Agreement, dated as of July 10, 2026, by and among TXU Energy Retail Company LLC, as seller and seller party agent, certain originators named therein, Vistra Operations Company LLC, as guarantor, and MUFG Bank, Ltd., as buyer.\n104\nCover Page Interactive Data File (embedded within the Inline XBRL document)\n2\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized.\nVistra Corp.\nDated: July 16, 2026\n/s/ William M. Quinn\nName:\nWilliam M. Quinn\nTitle:\nSenior Vice President and Treasurer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001140361-26-028454",
+   "form": "8-K",
+   "filed": "2026-07-14",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126028454/ef20077988_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): July 14, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of\nincorporation or organization)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n( 214 ) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ( § 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 ( § 240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised\nfinancial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 8.01.\nOther Events\nOn July 14, 2026, Vistra Corp. (the “Company” or “Vistra”) received its results from\nthe PJM Capacity Auction for planning year 2028/2029. The Company cleared a total of approximately 10,924 megawatts (MW) in the auction at a weighted average clearing\nprice of $325.00 per megawatt-day.\nThe table below lists Vistra’s cleared capacity and associated clearing price for the\n2028/2029 capacity auction by zone.\nZone\nClearing Price\n($/MW-d)\nTotal MWs\nCleared\nRTO\n$\n325.00\n4,129.90\nCOMED\n$\n325.00\n1,174.00\nDEOK\n$\n325.00\n927.50\nEMAAC\n$\n325.00\n1,819.00\nMAAC\n$\n325.00\n584.80\nATSI\n$\n325.00\n2,069.50\nDOM\n$\n325.00\n219.70\nTotal\n$\n325.00\n10,924.40\nAbout Vistra\nVistra (NYSE: VST) is a leading Fortune 500 integrated retail electricity and power generation company based in Irving, Texas, that provides essential resources to customers, businesses, and communities from California to Maine. Vistra is a\nleader in transforming the energy landscape, with an unyielding focus on reliability, affordability, and sustainability. The company safely operates a reliable, efficient power generation fleet of natural gas, nuclear, coal, solar, and battery energy\nstorage facilities while taking an innovative, customer-centric approach to its retail business. Learn more at vistracorp.com.\nCautionary Note Regarding Forward-Looking Statements\nThe information presented herein includes forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These forward-looking\nstatements, which are based on current expectations, estimates and projections about the industry and markets in which Vistra operates and beliefs of and assumptions made by Vistra’s management, involve risks and uncertainties, which are difficult to\npredict and are not guarantees of future performance, that could significantly affect the financial results of Vistra. All statements, other than statements of historical facts, that are presented herein, or in response to questions or otherwise,\nthat address activities, events or developments that may occur in the future, including such matters as activities related to our financial or operational projections including financial condition and cash flows, projected synergy, net debt targets,\ncapital allocation, capital expenditures, liquidity, projected Adjusted EBITDA to free cash flow conversion rate, dividend policy, business strategy, competitive strengths, goals, future acquisitions or dispositions, development or operation of power\ngeneration assets, market and industry developments and the growth of our businesses and operations, including potential large load center opportunities (often, but not always, through the use of words or phrases, or the negative variations of those\nwords or other comparable words of a future or forward-looking nature, including, but not limited to: “intends,” “plans,” “will likely,” “unlikely,” “believe,” “confident”, “expect,” “seek,” “anticipate,” “estimate,” “continue,” “will,” “shall,”\n“should,” “could,” “may,” “might,” “predict,” “project,” “forecast,” “target,” “potential,” “goal,” “objective,” “guidance” and “outlook”), are forward-looking statements. Readers are cautioned not to place undue reliance on forward-looking\nstatements. Although Vistra believes that in making any such forward-looking statement, Vistra’s expectations are based on reasonable assumptions, any such forward-looking statement involves uncertainties and risks that could cause results to differ\nmaterially from those projected in or implied by any such forward-looking statement, including, but not limited to: (i) adverse changes in general economic or market conditions (including changes in interest rates) or changes in political conditions\nor federal or state laws and regulations; (ii) the ability of Vistra to execute upon its contemplated strategic, capital allocation, performance, and cost-saving initiatives and to successfully integrate acquired businesses; (iii) actions by credit\nratings agencies; (iv) th",
+   "signals": {}
+  },
+  {
+   "adsh": "0001140361-26-026944",
+   "form": "8-K",
+   "filed": "2026-06-30",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126026944/ef20077059_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): June 24, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of incorporation or organization)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n( 214 ) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following\nprovisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ( § 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 ( § 240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised\nfinancial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01.\nEntry into Material Definitive Agreements.\nOn June 24, 2026, Vistra Operations Company LLC (“Vistra Operations”) (as Borrower), an indirect, wholly owned subsidiary of Vistra Corp. (the “Company”), entered into\n(a) an amendment (the “Credit Agreement Amendment”) among Vistra Operations, the lenders party thereto, the letter of credit issuers party thereto, the cash management bank party thereto, Citibank, N.A., as Administrative and Collateral Agent, and\nthe other parties named therein, which amended that certain Credit Agreement, dated as of October 3, 2016 (as amended, supplemented or otherwise modified from time to time, including by the Credit Agreement Amendment, the “Credit Agreement”) and\n(b) an amendment (the “Commodity-Linked Credit Agreement Amendment”) among Vistra Operations, the lenders party thereto and Citibank, N.A., as Administrative and Collateral Agent, which amended that certain Credit Agreement, dated as of February 4,\n2022 (as amended, supplemented or otherwise modified from time to time, including by the Commodity-Linked Credit Agreement Amendment, the “Commodity-Linked Credit Agreement”). Capitalized terms used but not defined herein have the meanings given to\nsuch terms in the Credit Agreement Amendment, the Credit Agreement, the Commodity-Linked Credit Agreement Amendment or the Commodity-Linked Credit Agreement, as applicable.\nPursuant to the Credit Agreement Amendment, effective as of June 24, 2026, the Credit Agreement was amended to, among other things, (a) increase the aggregate\nrevolving credit commitments from $3.44 billion to $5.50 billion, (b) release each guarantor from its guarantee to the extent related to the revolving credit loans, revolving credit commitments, letters of credit, letter of credit commitments\nand/or secured cash management agreements, in each case, under the Credit Agreement, (c) remove the collateral reinstatement requirements described in the Credit Agreement, (d) amend, suspend and/or remove certain covenants and representations\nand warranties and (e) amend certain other provisions of the Credit Agreement and effect certain other conforming changes and modifications consistent with the foregoing.\nPursuant to the Commodity-Linked Credit Agreement Amendment, effective as of June 24, 2026, the Commodity-Linked Credit Agreement was amended to, among other things,\n(a) release each guarantor from its guarantee and (b) make certain amendments consistent with amendments to the Credit Agreement.\nA copy of the Credit Agreement Amendment is included as Exhibit 10.1 to this Current Report on Form 8-K (this “Current Report”) and is incorporated herein by\nreference. A copy of the Commodity-Linked Credit Agreement Amendment is included as Exhibit 10.2 to this Current Report and is incorporated herein by reference. The above description of each of the Credit Agreement Amendment and the\nCommodity-Linked Credit Agreement Amendment does not purport to be complete and is qualified in its entirety by reference to the full text of the Credit Agreement Amendment or the Commodity-Linked Credit Agreement Amendment, as applicable.\nItem 2.03.\nCreation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.\nThe information contained in Item 1.01 of this Current Report concerning the Company’s direct financial obligations under each of the Credit Agreement Amendment and\nthe Commodity-Linked Credit Agreement Amendment is incorporated by reference herein.\nItem 9.01.\nFinancial Statements and Exhibits.\n(d) Exhibits.\nExhibit\nNo.\nDescription\n10.1\nEighteenth Amendment to Credit Agreement, dated June 24, 2026, by and among Vistra Operations Company LLC (as Borrower), the lenders party thereto, the letter of credit issuers party\nthereto, the cash management bank party thereto, Citibank, N.A. (as Administrative Agent and as Collateral Agent) and the other parties named therein.\n10.2\nTenth Amendment to Credit Agreement, dated June 24, 2026, by and among Vistra Operations",
+   "signals": {}
+  },
+  {
+   "adsh": "0001692819-26-000011",
+   "form": "8-K",
+   "filed": "2026-05-07",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000011/vistra-20260507.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "vistra-20260507\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): May 7, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086 36-4833255\n(State or other jurisdiction of incorporation or organization)\n(Commission File Number) (I.R.S. Employer Identification No.)\n6555 Sierra Drive,\nIrving,\nTexas\n75039 (214) 812-4600\n(Address of principal executive offices) (Zip Code)\n(Registrant's telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered\nCommon stock, par value $0.01 per share VST New York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 2.02. Results of Operations and Financial Condition.\nOn May 7, 2026, Vistra Corp. (the “Company”) issued a news release announcing, among other matters, its financial results for the quarter ended March 31, 2026. A copy of such news release is furnished herewith as Exhibit 99.1 to this Current Report on Form 8-K. In accordance with General Instruction B.2 of Form 8-K, the information set forth in this Item 2.02 and in the attached Exhibit 99.1 is deemed to be furnished and shall not be deemed to be “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”).\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No. Description\n99.1 News release dated May 7, 2026\n104 The cover page from this Current Report on Form 8-K, formatted in Inline XBRL\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized.\nVistra Corp.\nDated: May 7, 2026 /s/ Margaret Montemayor\nName: Margaret Montemayor\nTitle: Senior Vice President and Chief Accounting Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001140361-26-017445",
+   "form": "8-K",
+   "filed": "2026-04-28",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126017445/ef20071492_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): April 22, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of incorporation or organization)\n(Commission File Number)\n(I.R.S. Employer Identification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n( 214 ) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading Symbol(s)\nName of Each Exchange on Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 ( § 230.405\nof this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 ( § 240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised\nfinancial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01.\nEntry into a Material Definitive Agreement.\nOn April 22, 2026, Vistra Operations Company LLC (“Vistra Operations” or the “Issuer”), an indirect, wholly owned subsidiary of Vistra Corp., a Delaware corporation (the\n“Company” or “Vistra”), completed its previously announced private offering (the “Offering”) of $4.0 billion aggregate principal amount of the Issuer’s senior notes, consisting of $500.0 million aggregate principal amount of the Issuer’s 4.550%\nsenior notes due 2028 (the “2028 Notes”), $1.0 billion aggregate principal amount of the Issuer’s 5.000% senior notes due 2031 (the “2031 Notes”), $1.0 billion aggregate principal amount of the Issuer’s 5.250% senior notes due 2033 (the “2033 Notes”)\nand $1.5 billion aggregate principal amount of the Issuer’s 5.550% senior notes due 2036 (the “2036 Notes” and, together with the 2028 Notes, the 2031 Notes and the 2033 Notes, the “Notes”). The sale of the Notes was not registered under the\nSecurities Act of 1933, as amended (the “Securities Act”), and the Notes were sold on a private placement basis to persons reasonably believed to be qualified institutional buyers under Rule 144A under the Securities Act and outside the United States\nto non-U.S. persons in compliance with Regulation S under the Securities Act.\nThe Notes were issued under an indenture (the “Base Indenture”), dated as of April 22, 2026, by and between the Issuer and Wilmington Trust, National Association, as\ntrustee (the “Trustee”), as supplemented by that certain First Supplemental Indenture, dated as of April 22, 2026, by and among the Issuer, certain direct and indirect subsidiaries of the Issuer that are subsidiary guarantors (collectively, the\n“Subsidiary Guarantors”) and the Trustee (the “First Supplemental Indenture” and, together with the Base Indenture and such other supplemental indentures entered into from time to time, the “Indenture”). The Indenture provides for the full and\nunconditional guarantee by the Subsidiary Guarantors, and those subsidiaries of the Issuer that become Subsidiary Guarantors in the future, of the punctual payment of the principal of, premium, if any, interest on and all other amounts due under the\nNotes and the Indenture.\nIn connection with the issuance and sale of the Notes, the Issuer, the Company, Citigroup Global Markets Inc., Credit Agricole Securities (USA) Inc., J.P. Morgan\nSecurities LLC, RBC Capital Markets, LLC and Scotia Capital (USA) Inc., as representatives of the initial purchasers, and the Subsidiary Guarantors entered into a Registration Rights Agreement (the “Registration Rights Agreement”) pursuant to which\nthe Issuer agreed to use commercially reasonable efforts to cause to be filed within a specified period of time after the completion of the Offering (i) a registration statement on an appropriate registration form with the U.S. Securities and\nExchange Commission with respect to a registered offer by the Issuer to exchange each series of the Notes and the Subsidiary Guarantees for new registered notes (the “Exchange Notes”) containing terms substantially similar to the Notes (except that\nthe Exchange Notes will not be subject to restrictions on transfer or to any increase in annual interest rate upon a registration default and are expected to be irrevocably and unconditionally guaranteed on a senior unsecured basis by Vistra) or,\n(ii) under specified circumstances, a shelf registration with respect to resales of each series of the Notes and the related guarantees.\nThe Issuer received approximately $3.97 billion of net proceeds from the sale of the Notes after deducting fees and expenses, including the initial purchasers’\ncommissions and original issue discount. The Company has used (or will use, as applicable) the net proceeds of the Offering, together with cash on hand, (i) to pay or redeem existing indebtedness, including the Company’s Senior Notes due February\n2027 and Term Loan B-3 Facility, (ii) for general corporate purposes and/or (iii) to pay fees and expenses",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-073364",
+   "form": "8-K",
+   "filed": "2026-02-26",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526073364/d21122dex991.htm",
+   "title": "Vistra Reports Fourth Quarter and Full-Year 2025 Results",
+   "excerpt": "EX-99.1\n2\nd21122dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nVistra Reports Fourth Quarter and Full-Year 2025 Results\nEarnings Release Highlights\n\nGAAP full-year 2025 Net Income of $944 million, including an unrealized loss from hedges\nexpected to settle in future years of $808 million, and Cash Flow from Operations of $4,070 million.\n\nOngoing Operations Adjusted EBITDA 1 of $5,912 million\nand Ongoing Operations Adjusted FCFbG 1 of $3,592 million, exceeding the midpoint of the original guidance range by approximately $112 million and approximately $292 million,\nrespectively.\n\n2026 Ongoing Operations Adjusted EBITDA 1 and Ongoing\nOperations Adjusted FCFbG 1 guidance ranges of $6.8 billion to $7.6 billion and $3.925 billion to $4.725 billion, respectively, excluding any potential impact from the Cogentrix\nassets.\n\nIndustry-leading power purchase agreements (PPAs) for ~3,800 megawatts of nuclear power with Amazon Web Services\n(AWS) at our Comanche Peak nuclear facility and nuclear energy, capacity, and uprates with Meta at our various PJM nuclear facilities; agreements at our PJM facilities support subsequent license renewal of additional 20 years for all four nuclear\nunits.\n\nAnnounced plans to acquire Cogentrix Energy, consisting of approximately 5,500 MW of natural gas-fueled generation capacity, with expectations to close in mid-to-late 2026; closed 2,600-MW\nacquisition from Lotus Infrastructure Partners in November 2025.\nIRVING, Texas — Feb. 26, 2026 — Vistra Corp.\n(NYSE: VST) today reported its fourth quarter and full-year 2025 financial results and other highlights.\n“I am proud of the 2025 performance of our\nVistra team – this was truly a transformational year for our company,” said Jim Burke, president and CEO of Vistra. “With our One Team mindset, we achieved several strategic milestones, including a\n20-year power purchase agreement with AWS for up to 1,200 MW of carbon-free power at our Comanche Peak Nuclear Power Plant; the announcement and successful closing of our acquisition of the 2,600-MW gas portfolio from Lotus in just five months; commissioning of the 200-MW Oak Hill Solar Facility on our retired and reclaimed coal mine site, which includes a PPA\nalso with AWS; significant construction progress at our Pulaski and Newton solar facilities in Illinois; execution of uprates across our Texas gas fleet; commencement of construction on two natural gas units totaling 860 MW at our Permian Basin\nplant, tripling its existing capacity; and TXU Energy becoming the top-rated large retail energy provider in the Texas Public Utility Commission rankings. In addition to this meaningful growth, the team also\ndelivered a record year financially, further demonstrating the strength and consistency of our integrated business model.”\nVistra – Press Release\nFeb. 26, 2026, Page\n2\nBurke continued, “Our momentum has already carried into 2026 – first with the announcement of our\nplans to acquire Cogentrix Energy and its 5,500-MW natural gas portfolio, followed by the signing of 20-year PPAs with Meta for more than 2,600 MW of energy, capacity,\nand uprates across our PJM nuclear facilities. The team continues to execute operationally, with strong fleet performance during Winter Storm Fern. As the power landscape continues to evolve, we remain focused on delivering safe, reliable, and\naffordable electricity to our customers and strong financial performance for our shareholders. We look forward to continuing to take advantage of these opportunities and creating long-term value for all of our stakeholders.”\nVistra – Press Release\nFeb. 26, 2026, Page\n3\nSummary of Financial Results for the Three and Twelve Months Ended December 31, 2025\nand 2024\n(Unaudited) (Millions of Dollars)\nThree Months Ended\nDecember 31,\nTwelve Months Ended\nDecember 31,\n2025\n2024\n2025\n2024\nNet income (loss)\n$\n233\n$\n490\n$\n944\n$\n2,812\nOngoing operations Adjusted EBITDA\n$\n1,742\n$\n1,983\n$\n5,912\n$\n5,643\nAdjusted EBITDA by Segment\nRetail\n$\n645\n$\n600\n$\n1,622\n$\n1,463\nTexas\n$\n418\n$\n598\n$\n1,834\n$\n2,032\nEast\n$\n631\n$\n774\n$\n2,282\n$\n2,017\nWest\n$\n70\n$\n42\n$\n244\n$\n225\nCorporate and Other\n$\n(22\n)\n$\n(31\n)\n$\n(70\n)\n$\n(94\n)\nAsset Closure\n$\n(16\n)\n$\n(49\n)\n$\n(74\n)\n$\n(104\n)\nFor the year ended December 31, 2025, Vistra reported Net Income of $944 million, including an unrealized pre-tax net loss from hedges expected to settle in future years of $808 million and Ongoing Operations Adjusted EBITDA 1 of $5,912 million. Net Income\nfor the full year 2025 decreased $(1,868) million from the full year 2024 driven primarily by unrealized losses resulting from commodity hedging transactions. Unrealized losses from hedges typically occur as forward commodity prices increase, which\ngenerally benefits the entire Vistra portfolio in future periods.\nOngoing Operations Adjusted EBITDA for the full year 2025 increased by\n$269 million compared to the full-year 2024 driven primarily by the inclusion of two additional months of owning the Energy Harbor assets, two months of owning the Lotus assets, and higher retail margins from favorable supply costs.\nGuidance\n($ in millions)\n2026 Guidance Ranges\nOngoing Operations Adjusted EBITDA\n$\n6,800 - $7,600\nOngoing Operations Adjusted FCFbG\n$\n3,925 - $4,725\n2027 Ongoing Operations Adjusted EBITDA Midpoint Opportunity 2 unchanged\nat $7.4 billion to $7.8 billion, excluding any estimated impact from the acquisition of the Cogentrix assets or the execution of the PPAs with Meta. As of February 18, 2026, Vistra has hedged approximately 100% of its expected\ngeneration volumes for 2026 and approximately 84% and 58% for 2027 and 2028, respectively. The company’s comprehensive hedging program supports our 2026 guidance ranges and the 2027 midpoint opportunity.\nVistra – Press Release\nFeb. 26, 2026, Page\n4\nShare Repurchase Program\nAs of February 18, 2026:\n\nVistra executed ~$5.9 billion in share repurchases since November 2021.\n\nVistra had ~337 million shares outstanding, representing a ~30% reduction of the amount of the shares\noutstanding on Nov",
+   "signals": {
+    "deal": [
+     "In addition to this meaningful growth, the team also delivered a record year financially, further demonstrating the strength and consistency of our integrated business model.” Vistra – Press Release Feb. 26, 2026, Page 2 Burke continued, “Our momentum has already carried into 2026 – first with the announcement of our plans to acquire Cogentrix Energy and its 5,500-MW natural gas portfolio, followed by the signing of 20-year PPAs with Meta for more than 2,600 MW of energy, capacity, and uprates across our PJM nuclear facilities.",
+     "Guidance ($ in millions) 2026 Guidance Ranges Ongoing Operations Adjusted EBITDA $ 6,800 - $7,600 Ongoing Operations Adjusted FCFbG $ 3,925 - $4,725 2027 Ongoing Operations Adjusted EBITDA Midpoint Opportunity 2 unchanged at $7.4 billion to $7.8 billion, excluding any estimated impact from the acquisition of the Cogentrix assets or the execution of the PPAs with Meta.",
+     "Vistra Operations received approximately $2.225 billion of net proceeds from the issuance, which it expects to use to fund a portion of the consideration for the acquisition of Cogentrix Energy and for general corporate purposes, including to repay existing indebtedness."
+    ],
+    "direction": [
+     "The company’s comprehensive hedging program supports our 2026 guidance ranges and the 2027 midpoint opportunity.",
+     "Vistra – Press Release Feb. 26, 2026, Page 4 Share Repurchase Program As of February 18, 2026:  Vistra executed ~$5.9 billion in share repurchases since November 2021.  Vistra had ~337 million shares outstanding, representing a ~30% reduction of the amount of the shares outstanding on November 2, 2021.  ~$1.8 billion dollars of the share repurchase authorization remains available, which we expect to complete by year end 2027.",
+     "Total segment information may not tie due to rounding. 2 Midpoint opportunities are not intended to be guidance and represent only our estimate of potential opportunities for Ongoing Operations Adjusted EBITDA in 2027 prepared as of and based on market curves as of October 31, 2025.",
+     "NON-GAAP RECONCILIATIONS - 2026 GUIDANCE (Unaudited) (Millions of Dollars) Ongoing Operations Asset Closure Vistra Corp.",
+     "Note: Regulation G Table for 2026 Guidance prepared as of Nov. 6, 2025, based on market curves as of Oct. 31, 2025."
+    ],
+    "invest": [
+     "(b) Excludes $1,126 million of capital expenditures related to growth and development and includes $111 million insurance recoveries related to property damage at Martin Lake."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-024837",
+   "form": "8-K",
+   "filed": "2026-01-27",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526024837/d102638d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): January 22, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of\nincorporation or organization)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n(214) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading\nSymbol(s)\nName of Each Exchange\non Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\n(indicate by check mark)\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 1.01. Entry into a Material Definitive Agreement.\nOn January 22, 2026, Vistra Operations Company LLC (“Vistra Operations” or the “Issuer”), an indirect, wholly owned subsidiary of Vistra Corp., a Delaware corporation (the “Company” or “Vistra”), completed its previously announced private offering (the “Offering”) of $2.250 billion aggregate principal amount of the Issuer’s senior secured notes, consisting of $1.0 billion aggregate principal amount of the Issuer’s 4.700% senior secured notes due 2031 (the “2031 Notes”), and $1.250 billion aggregate principal amount of the Issuer’s 5.350% senior secured notes due 2036 (the “2036 Notes” and, together with the 2031 Notes, the “Secured Notes”). The sale of the Secured Notes was not registered under the Securities Act of 1933, as amended (the “Securities Act”), and the Secured Notes were sold on a private placement basis to persons reasonably believed to be qualified institutional buyers under Rule 144A under the Securities Act and outside the United States to non-U.S. persons in compliance with Regulation S under the Securities Act.\nThe Secured Notes were issued under an indenture (the “Base Indenture”), dated as of June 11, 2019, by and between the Issuer and Wilmington Trust, National Association, as trustee (the “Trustee”), as supplemented by that certain Twenty-Third Supplemental Indenture, dated as of January 22, 2026, by and among the Issuer, certain direct and indirect subsidiaries of the Issuer that are subsidiary guarantors (collectively, the “Subsidiary Guarantors”) and the Trustee (the “Twenty-Third Supplemental Indenture” and, together with the Base Indenture and such other supplemental indentures entered into from time to time, the “Secured Notes Indenture”). The Secured Notes Indenture provides for the full and unconditional guarantee by the Subsidiary Guarantors, and those subsidiaries of the Issuer that become Subsidiary Guarantors in the future, of the punctual payment of the principal of, premium, if any, interest on and all other amounts due under the Secured Notes and the Secured Notes Indenture. The Secured Notes Indenture further provides that the Secured Notes will be secured by a first-priority security interest in the same collateral that is pledged for the benefit of the lenders under the Credit Agreement, which consists of a substantial portion of the property, assets and rights owned by the Issuer and the Subsidiary Guarantors, as well as the stock of the Issuer. The collateral securing the Secured Notes will be released if the Issuer’s senior, unsecured long-term debt securities obtain an investment grade rating from two out of the three rating agencies, subject to reversion if such rating agencies withdraw the investment grade rating of the Issuer’s senior, unsecured long-term debt securities or downgrade such rating below investment grade.\nThe Issuer received approximately $2.225 billion of net proceeds from the sale of the Secured Notes after deducting fees and expenses, including the Initial Purchasers’ commissions and original issue discount. The Company will use the net proceeds of the Offering, together with cash on hand, (i) to fund a portion of the consideration for the previously announced acquisition by the Company of Cogentrix Energy, (ii) for general corporate purposes, including to repay existing indebtedness and/or (iii) to pay fees and expenses related to the Offering.\nInterest on the Secured Notes will accrue from January 22, 2026, at a rate of 4.700% per annum on the 2031 Notes and at a rate of 5.350% per annum on the 2036 Notes. Interest on the Secured Notes will be payable by the Issuer on January 31 and July 31 of each year, commencing on July 31, 2026. The 2031 Notes will mature on January 31, 2031 and the 2036 Notes will mature on January 31, 2036.\nThe Issuer may redeem the Secured Notes, in whole or in part, at any time prior to December 31, 2030 with respect to the 2031 Notes, and at any time prior to October 31, 2035 wi",
+   "signals": {
+    "deal": [
+     "The Company will use the net proceeds of the Offering, together with cash on hand, (i) to fund a portion of the consideration for the previously announced acquisition by the Company of Cogentrix Energy, (ii) for general corporate purposes, including to repay existing indebtedness and/or (iii) to pay fees and expenses related to the Offering."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-008508",
+   "form": "8-K",
+   "filed": "2026-01-09",
+   "items": "7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526008508/d20785d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): January 9, 2026\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of\nincorporation or organization)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n(214) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading\nSymbol(s)\nName of Each Exchange\non Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\nIndicate by check\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 7.01.\nRegulation FD Disclosure.\nIn January 2026, Vistra Corp. (“Vistra” or the “Company”) announced that it has entered into 20-year power purchase agreements (“PPAs”) with Meta Platforms, Inc. (“Meta”), pursuant to which the Company has agreed to supply Meta with a total of 2,609 MW of carbon-free power and capacity from the Company’s PJM nuclear power plants as follows:\n•\n1,268 MW of energy and capacity from the Company’s operating Perry Nuclear Power Plant (“Perry”) and 908 MW of energy and capacity from the Company’s operating Davis-Besse Nuclear Power Plant (“Davis-Besse”); and\n•\n213 MW of uprate energy and capacity from Perry, 80 MW of uprate energy and capacity from Davis-Besse, and 140 MW of uprate energy and capacity from the Company’s Beaver Valley Nuclear Power Plant.\nUnder the terms of the PPAs, the Company anticipates commencing delivery on a portion of the operating energy and capacity in late 2026 and full delivery of the operating energy and capacity by year end 2027. Additionally, the Company anticipates commencing delivery on a portion of the uprate energy and capacity by 2031 and full delivery of the uprate energy and capacity by year end 2034. To achieve the uprates, the Company expects to incur capital expenditures commencing in 2026 and extending through 2034, with less than 20% of the aggregate spend projected to occur by year end 2028. The precise timing and amount of the expenditures are in the process of being finalized and are subject to several contingencies and assumptions. Based on the expected payments to be received for the uprate energy and capacity and the expected after-tax spend profile for the uprates (including some lifecycle extension investments that the Company expected to otherwise make prior to seeking future license extensions), the Company expects these investments to meet or exceed its publicly communicated mid-teens levered return target. At full delivery of the PPAs and assuming Vistra’s 2026 Adjusted Free Cash Flow before Growth from Ongoing Operations guidance, Vistra expects incremental Adjusted Free Cash Flow before Growth accretion from the PPAs to be in the range of approximately 8%-10% related to operating energy and capacity and an additional approximately 5%-7% related to uprate energy and capacity. The Company expects to convert incremental Adjusted EBITDA to incremental Adjusted Free Cash Flow before Growth from the PPAs, which excludes capital expenditures associated with the uprates and tax impacts, at a weighted average ratio of approximately 80%.\nAbout Vistra\nVistra (NYSE: VST) is a leading Fortune 500 integrated retail electricity and power generation company based in Irving, Texas, that provides essential resources to customers, businesses, and communities from California to Maine. Vistra is a leader in transforming the energy landscape, with an unyielding focus on reliability, affordability, and sustainability. The company safely operates a reliable, efficient power generation fleet of natural gas, nuclear, coal, solar, and battery energy storage facilities while taking an innovative, customer-centric approach to its retail business. Learn more at vistracorp.com .\nCautionary Note Regarding Forward-Looking Statements\nThe information presented herein includes forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These forward-looking statements, which are based on current expectations, estimates and projections about the industry and markets in which Vistra operates and beliefs of and assumptions made by the Company’s management, involve risks and uncertainties, which are difficult to predict and are not guarantees of future performance, that could significantly affect the financial results of Vistra. All statements, other than statements of historical facts, that are presented herein, or in response to questions or otherwise, that address activities, events or developments that may occur in the future, including s",
+   "signals": {
+    "deal": [
+     "(“Vistra” or the “Company”) announced that it has entered into 20-year power purchase agreements (“PPAs”) with Meta Platforms, Inc."
+    ],
+    "invest": [
+     "To achieve the uprates, the Company expects to incur capital expenditures commencing in 2026 and extending through 2034, with less than 20% of the aggregate spend projected to occur by year end 2028.",
+     "The Company expects to convert incremental Adjusted EBITDA to incremental Adjusted Free Cash Flow before Growth from the PPAs, which excludes capital expenditures associated with the uprates and tax impacts, at a weighted average ratio of approximately 80%."
+    ],
+    "direction": [
+     "At full delivery of the PPAs and assuming Vistra’s 2026 Adjusted Free Cash Flow before Growth from Ongoing Operations guidance, Vistra expects incremental Adjusted Free Cash Flow before Growth accretion from the PPAs to be in the range of approximately 8%-10% related to operating energy and capacity and an additional approximately 5%-7% related to uprate energy and capacity."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-002589",
+   "form": "8-K",
+   "filed": "2026-01-05",
+   "items": "1.01,3.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312526002589/d62722dex991.htm",
+   "title": "Vistra Adds to its Industry-Leading Generation Portfolio",
+   "excerpt": "EX-99.1\n4\nd62722dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nVistra Adds to its Industry-Leading Generation Portfolio\nwith Acquisition of Cogentrix\nHighlights\n\nAcquisition of Cogentrix includes ~5,500 megawatts of modern natural gas generation assets at an attractive\npurchase price, net of expected tax benefits, of approximately $730/kW of capacity.\n\nAcquisition is expected to deliver mid-single digit Ongoing Operations\nAFCFbG 1 per share accretion in 2027 and high single-digit accretion on average over 2027-2029.\n\nReiterating previously communicated capital allocation plan, including long-term net leverage target of less than\n3x 2 , the expected return of capital to shareholders by way of the planned $300 million in annual dividends, and at least $1 billion of share repurchases each year.\nIRVING, Texas, Jan. 5, 2026 — Vistra Corp. (NYSE: VST) today announced it has executed definitive agreements to acquire Cogentrix Energy,\nconsisting of 10 modern natural gas generation facilities totaling approximately 5,500 MW of capacity. Cogentrix is indirectly owned by funds managed by Quantum Capital Group. The acquisition includes three combined cycle gas turbine facilities and\ntwo combustion turbine facilities located across PJM, four combined cycle gas turbine facilities in ISO New England, and one cogeneration facility in ERCOT.\nVistra will acquire these assets at a net purchase price of approximately $4.0 billion, which is comprised of the payment of approximately\n$2.3 billion of cash consideration and approximately $0.9 billion of Vistra stock consideration (5 million shares of common stock at a mutually agreed-upon value of $185 per share) to be issued to Quantum, and the assumption of\napproximately $1.5 billion of outstanding indebtedness at Cogentrix, less approximately $0.7 billion of net present value of expected tax benefits generated directly as a result of the transaction. The consideration payable is also subject\nto certain customary net working capital, cash, and indebtedness adjustments. The approximately $4.0 billion net purchase price implies a multiple of approximately 7.25x the 2027 expected Adjusted EBITDA contribution and approximately $730/kW\nfor the portfolio.\n“The Vistra team is excited to announce the acquisition of the Cogentrix portfolio, marking the second opportunistic expansion\nof our generation footprint over the past year to support our ability to serve growing customer demand in our key markets,” said Vistra President and CEO Jim Burke. “Successfully integrating and operating generation assets is a major\nundertaking, and our talented team continues to demonstrate that it is a core competency of our company.”\nBurke continued, “Our diversified\nfleet, anchored on natural gas and nuclear generation, will play a critical role in the reliability, affordability, and flexibility of U.S. power grids. The addition of this natural gas portfolio is a great way to start another year of growth for\nVistra as we’ve completed, acquired, or developed projects in each of the competitive power regions where we operate. Vistra continues to look for opportunities that allow us to meet the growing demand of customers and meet our disciplined\ninvestment thresholds. We look forward to closing the transaction and welcoming new team members to the Vistra family.”\nVistra – Press Release\nJan. 5, 2026, Page 2\n“We are pleased to have reached an agreement to sell substantially all of the Cogentrix portfolio to\nVistra,” said Wil VanLoh, Founder and CEO of Quantum Capital Group. “We are excited to become shareholders of Vistra and have much confidence in Vistra’s ability to deliver long-term value through its industry-leading portfolio and\noperational excellence. Quantum thanks the Cogentrix team for their partnership and looks forward to seeing the business continue to grow as part of Vistra.”\nAcquisition of Cogentrix Portfolio\nPortfolio Overview\nAsset\nState\nISO\nSize (MW)\nTechnology\nPatriot\nPennsylvania\nPJM\n881\nCCGT\nHamilton-Liberty\nPennsylvania\nPJM\n881\nCCGT\nLakewood\nNew Jersey\nPJM\n286\nCCGT\nRock Springs\nMaryland\nPJM\n740\nCT\nOcean\nNew Jersey\nPJM\n375\nCT\nNewington\nNew Hampshire\nISO-NE\n624\nCCGT\nBridgeport\nConnecticut\nISO-NE\n558\nCCGT\nTiverton\nRhode Island\nISO-NE\n297\nCCGT\nRumford\nMaine\nISO-NE\n271\nCCGT\nAltura Cogeneration\nTexas\nERCOT\n583\nCogeneration\nTotal\n5,496\nNote: Vistra is acquiring 100% ownership in all the above plants, including the 25% interest in the Patriot and\nHamilton-Liberty plants not currently owned by Cogentrix.\nVistra – Press Release\nJan. 5, 2026, Page 3\nStrategic Rationale\n\nAdds Attractive Portfolio of Modern and Efficient Natural Gas Assets : Cogentrix portfolio is composed of a\nmodern and efficient set of gas assets that adds baseload-weighted capacity, complements Vistra’s fleet, and enhances Vistra’s efficient generation capabilities. The portfolio has an average heat rate of approximately 7,800 Btu / kWh and\nfeatures the Patriot and Hamilton-Liberty plants, which are 2016 COD facilities with sub 7,000 Btu / kWh heat rates.\n\nExpands Integrated Fleet in Key Regions: Acquisition diversifies and expands Vistra’s geographic\nfootprint by adding 5,500 MW of net capacity across some of the most attractive and fastest-growing power regions in North America: PJM, ISO New England, and ERCOT. Combined with our current fleet, Vistra’s generation portfolio will consist of\napproximately 50,000 MW of capacity across the US.\n\nFully Aligns with Vistra’s Disciplined Approach to Capital Allocation: Acquisition expected to\ndeliver immediate benefits to Vistra shareholders, including Ongoing Operations AFCFbG 1 per share accretion in the mid-single digits in 2027 and high\nsingle-digit accretion on average over 2027-2029, driven by an attractive cash flow generation profile of the Cogentrix portfolio and expected tax benefits generated directly as a result of the transaction. Vistra expects the transaction to exceed\nits mid-teens levered return target.\n\nMaintains Strength and Resilience of Vistra’s B",
+   "signals": {
+    "deal": [
+     "(NYSE: VST) today announced it has executed definitive agreements to acquire Cogentrix Energy, consisting of 10 modern natural gas generation facilities totaling approximately 5,500 MW of capacity.",
+     "The acquisition includes three combined cycle gas turbine facilities and two combustion turbine facilities located across PJM, four combined cycle gas turbine facilities in ISO New England, and one cogeneration facility in ERCOT.",
+     "Vistra will acquire these assets at a net purchase price of approximately $4.0 billion, which is comprised of the payment of approximately $2.3 billion of cash consideration and approximately $0.9 billion of Vistra stock consideration (5 million shares of common stock at a mutually agreed-upon value of $185 per share) to be issued to Quantum, and the assumption of approximately $1.5 billion of outstanding indebtedness at Cogentrix, less approximately $0.7 billion of net present value of expected tax benefits generated directly as a result of the transaction.",
+     "“The Vistra team is excited to announce the acquisition of the Cogentrix portfolio, marking the second opportunistic expansion of our generation footprint over the past year to support our ability to serve growing customer demand in our key markets,” said Vistra President and CEO Jim Burke.",
+     "The addition of this natural gas portfolio is a great way to start another year of growth for Vistra as we’ve completed, acquired, or developed projects in each of the competitive power regions where we operate."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-25-322976",
+   "form": "8-K",
+   "filed": "2025-12-17",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525322976/d933668d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): December 17, 2025\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction of\nincorporation or organization)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n(214) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading\nSymbol(s)\nName of Each Exchange\non Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\nIndicate by check\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 8.01.\nOther Events\nOn December 17, 2025, Vistra Corp. (the “Company” or “Vistra”) received its results from the PJM Capacity Auction for planning year 2027/2028. The company cleared a total of approximately 10,566 megawatts (MW) in the auction at a weighted average clearing price of $333.44 per megawatt-day.\nThe table below lists Vistra’s cleared capacity and associated clearing price for the 2027/2028 capacity auction by zone.\nZone\nClearing Price\n($/MW-d)\nTotal MWs\nCleared\nRTO\n$\n333.44\n3,975.5\nCOMED\n$\n333.44\n1,123.6\nDEOK\n$\n333.44\n939.0\nEMAAC\n$\n333.44\n1717.7\nMAAC\n$\n333.44\n561.3\nATSI\n$\n333.44\n2,036.1\nDOM\n$\n333.44\n212.9\nTotal\n$\n333.44\n10,566.1\nAbout Vistra\nVistra (NYSE: VST) is a leading Fortune 500 integrated retail electricity and power generation company based in Irving, Texas, that provides essential resources to customers, businesses, and communities from California to Maine. Vistra is a leader in transforming the energy landscape, with an unyielding focus on reliability, affordability, and sustainability. The company safely operates a reliable, efficient power generation fleet of natural gas, nuclear, coal, solar, and battery energy storage facilities while taking an innovative, customer-centric approach to its retail business. Learn more at vistracorp.com.\nCautionary Note Regarding Forward-Looking Statements\nThe information presented herein includes forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These forward-looking statements, which are based on current expectations, estimates and projections about the industry and markets in which Vistra operates and beliefs of and assumptions made by Vistra’s management, involve risks and uncertainties, which are difficult to predict and are not guarantees of future performance, that could significantly affect the financial results of Vistra. All statements, other than statements of historical facts, that are presented herein, or in response to questions or otherwise, that address activities, events or developments that may occur in the future, including such matters as activities related to our financial or operational projections including financial condition and cash flows, projected synergy, net debt targets, capital allocation, capital expenditures, liquidity, projected Adjusted EBITDA to free cash flow conversion rate, dividend policy, business strategy, competitive strengths, goals, future acquisitions or dispositions, development or operation of power generation assets, market and industry developments and the growth of our businesses and operations, including potential large load center opportunities (often, but not always, through the use of words or phrases, or the negative variations of those words or other comparable words of a future or forward-looking nature, including, but not limited to: “intends,” “plans,” “will likely,” “unlikely,” “believe,” “confident”, “expect,” “seek,” “anticipate,” “estimate,” “continue,” “will,” “shall,” “should,” “could,” “may,” “might,” “predict,” “project,” “forecast,” “target,” “potential,” “goal,” “objective,” “guidance” and “outlook”), are forward-looking statements. Readers are cautioned not to place undue reliance on forward-looking statements. Although Vistra believes that in making any such forward-looking statement, Vistra’s expectations are based on reasonable assumptions, any such forward-looking statement involves uncertainties and risks that could cause results to differ materially from those projected in or implied by any such forward-looking statement, including, but not limited to: (i) adverse changes in general economic or market conditions (including changes in interest rates) or changes in political conditions or federal or state laws and regulations; (ii) the ability of Vistra to execute upon its contemplated strategic, capital allocation, performance, and cost-saving initiatives and to successfully integrate acquired businesses; (iii) actions by credit ratings ag",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-25-283860",
+   "form": "8-K",
+   "filed": "2025-11-17",
+   "items": "7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000119312525283860/d74558d8k.htm",
+   "title": "Pursuant to Section 13 or 15(d)",
+   "excerpt": "8-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d)\nof the Securities Exchange Act of 1934\nDate of Report (Date of earliest event reported): November 17, 2025\nVISTRA CORP.\n(Exact name of registrant as specified in its charter)\nDelaware\n001-38086\n36-4833255\n(State or other jurisdiction\nof incorporation or organization)\n(Commission\nFile Number)\n(I.R.S. Employer\nIdentification No.)\n6555 Sierra Drive\nIrving , TX\n75039\n(Address of principal executive offices)\n(Zip Code)\n(214) 812-4600\n(Registrant’s telephone number, including area code)\nN/A\n(Former name or former address, if changed since last report)\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.l4a-12)\n☐\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240. 14d-2(b))\n☐\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of Each Class\nTrading\nSymbol(s)\nName of Each Exchange\non Which Registered\nCommon stock, par value $0.01 per share\nVST\nNew York Stock Exchange\n(indicate by check mark)\nNYSE Texas\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 7.01. Regulation FD Disclosure\nOn November 14, 2025, pursuant to the Amended and Restated Tax Receivable Agreement, dated as of December 29, 2023 (“Agreement”), entered into by and between Vistra Corp. (“Company”) and Equiniti Trust Company, LLC, as transfer agent (“Transfer Agent”), pursuant to which the respective holders (“Holders”) of certain rights thereunder have beneficial interests in certain payments in respect of cumulative tax benefits realized by the Company (together with other benefits appertaining to such holders, the “TRA Rights”), the Company provided notice to such holders of an annual tax payment to be made in accordance with the terms of the Agreement.\nFor the subject taxable year of 2024, an annual tax payment with an aggregate value of $687,690 (which represents $590,353 as a return of basis and $97,337 as interest income) will be paid on December 1, 2025 to holders of record as of November 24, 2025, with such annual tax payment being paid in proportion to the holder’s respective ownership of TRA Rights. The Company estimates the value of each TRA Right on October 3, 2016 (the “TCEH Effective Date”) to equal $2.99924 and the Company has made approximately $57,221,909 of prior payments in respect of the TRA Rights.\nUnder Federal income tax law, paying agents may be required to withhold up to 30% of the interest income amount to be paid to particular Holders for their proportion of ownership of the TRA Rights if such Holder has failed to furnish a taxpayer identification number certified to be correct under penalties of perjury. Holders with questions regarding such withholdings may contact the Transfer Agent by phone at 1-800-937-5449 to inquire on the status of the account.\nThe information furnished pursuant to this Item 7.01 shall not be deemed to be “filed” for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended, and will not be incorporated by reference into any filing under the Securities Act unless specifically identified therein as being incorporated therein by reference.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized.\nDated: November 17, 2025\nVISTRA CORP.\nBy:\n/s/ Kristopher E. Moldovan\nName:\nKristopher E. Moldovan\nTitle:\nExecutive Vice President and Chief Financial Officer",
+   "signals": {}
+  }
+ ]
+}

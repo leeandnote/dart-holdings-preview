@@ -1,0 +1,3424 @@
+{
+ "ticker": "CEG",
+ "cik": 1868275,
+ "name": "Constellation Energy Corp",
+ "sic": "Electric Services",
+ "country": "MD",
+ "links": [
+  {
+   "code": "051600",
+   "name": "한전KPS",
+   "role": "peer"
+  }
+ ],
+ "filingsUpdated": "2026-12-17",
+ "filings": [
+  {
+   "form": "8-K",
+   "filed": "2026-12-09",
+   "period": "2026-12-09",
+   "adsh": "0001868275-26-000125",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-11-09",
+   "period": "2026-09-30",
+   "adsh": "0001868275-26-000119",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-09",
+   "period": "2026-11-09",
+   "adsh": "0001868275-26-000116",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-02",
+   "period": "2026-09-30",
+   "adsh": "0000905148-26-004335",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826004335/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-02",
+   "period": "2026-09-30",
+   "adsh": "0000905148-26-004333",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826004333/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-13",
+   "period": "2026-08-11",
+   "adsh": "0000905148-26-003642",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826003642/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-06",
+   "period": "2026-08-04",
+   "adsh": "0000905148-26-003498",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826003498/xslF345X06/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-06",
+   "period": "2026-06-30",
+   "adsh": "0001868275-26-000104",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000104/ceg-20260630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-06",
+   "period": "2026-08-06",
+   "adsh": "0001868275-26-000097",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000097/ceg-20260806.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-05",
+   "period": "2026-08-04",
+   "adsh": "0001868275-26-000089",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000089/ceg-20260804.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-07-14",
+   "period": "2026-07-14",
+   "adsh": "0001868275-26-000080",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000080/ceg-20260714.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-01",
+   "period": "2026-06-30",
+   "adsh": "0000905148-26-003139",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826003139/xslF345X06/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-06-02",
+   "period": "2026-06-01",
+   "adsh": "0001104659-26-069482",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465926069482/tm2616531d1_8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-11",
+   "period": "2026-03-31",
+   "adsh": "0001868275-26-000067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000067/ceg-20260331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-11",
+   "period": "2026-05-11",
+   "adsh": "0001868275-26-000063",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000063/ceg-20260511.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-01",
+   "period": "2026-04-28",
+   "adsh": "0001868275-26-000050",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000050/ceg-20260428.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001966",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001966/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001965",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001965/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001964",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001964/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001963",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001963/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001962",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001962/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001961",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001961/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001960",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001960/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001959",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001959/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001958",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001958/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-30",
+   "period": "2026-04-28",
+   "adsh": "0000905148-26-001957",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001957/xslF345X06/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-02",
+   "period": "2026-03-31",
+   "adsh": "0000905148-26-001496",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001496/xslF345X06/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-31",
+   "period": "2026-03-31",
+   "adsh": "0001868275-26-000045",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000045/ceg-20260331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-26",
+   "period": "2026-03-23",
+   "adsh": "0001868275-26-000041",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000041/ceg-20260323.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-03-20",
+   "period": "2026-03-20",
+   "adsh": "0001868275-26-000037",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000037/ceg-20260320.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-09",
+   "adsh": "0000905148-26-001098",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826001098/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-02-24",
+   "period": "2025-12-31",
+   "adsh": "0001868275-26-000032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-24",
+   "period": "2026-02-24",
+   "adsh": "0001868275-26-000029",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000029/ceg-20260224.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-11",
+   "period": "2026-02-09",
+   "adsh": "0000905148-26-000646",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000646/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-11",
+   "period": "2026-02-09",
+   "adsh": "0000905148-26-000640",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000640/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-11",
+   "period": "2026-02-09",
+   "adsh": "0000905148-26-000643",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000643/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-11",
+   "period": "2026-02-09",
+   "adsh": "0000905148-26-000645",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000645/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-11",
+   "period": "2026-02-09",
+   "adsh": "0000905148-26-000644",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000644/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-11",
+   "period": "2026-02-09",
+   "adsh": "0000905148-26-000641",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000641/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-11",
+   "period": "2026-02-09",
+   "adsh": "0000905148-26-000647",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000647/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-11",
+   "period": "2026-02-09",
+   "adsh": "0000905148-26-000642",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000642/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-15",
+   "period": "2026-01-15",
+   "adsh": "0001868275-26-000009",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000009/ceg-20260115.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-13",
+   "period": "2026-01-09",
+   "adsh": "0000905148-26-000159",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000159/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-13",
+   "period": "2026-01-09",
+   "adsh": "0000905148-26-000158",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000158/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-13",
+   "period": "2026-01-09",
+   "adsh": "0000905148-26-000157",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000157/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-13",
+   "period": "2026-01-13",
+   "adsh": "0001868275-26-000005",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000005/ceg-20260113.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-09",
+   "period": "2026-01-07",
+   "adsh": "0000905148-26-000108",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000108/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-07",
+   "period": "2026-01-07",
+   "adsh": "0001104659-26-001780",
+   "items": "1.01,2.01,2.03,3.02,5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465926001780/tm2532248d1_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0000905148-26-000033",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000033/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0000905148-26-000032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000032/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0000905148-26-000030",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826000030/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-12-23",
+   "period": "2025-12-23",
+   "adsh": "0001868275-25-000119",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000119/ceg-20251223.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-12-17",
+   "period": "2025-12-17",
+   "adsh": "0001868275-25-000112",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000112/ceg-20251217.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-12-09",
+   "period": "2025-12-09",
+   "adsh": "0001104659-25-119690",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465925119690/tm2532248d2_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-12-09",
+   "period": "2025-12-09",
+   "adsh": "0001104659-25-119687",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465925119687/tm2532248d3_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-21",
+   "period": "2025-11-21",
+   "adsh": "0001868275-25-000107",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000107/ceg-20251121.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-18",
+   "period": "2025-11-17",
+   "adsh": "0001868275-25-000099",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000099/ceg-20251117.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-12",
+   "period": "2025-11-09",
+   "adsh": "0001868275-25-000094",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000094/ceg-20251109.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-11-07",
+   "period": "2025-09-30",
+   "adsh": "0001868275-25-000092",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000092/ceg-20250930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-07",
+   "period": "2025-11-07",
+   "adsh": "0001868275-25-000089",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000089/ceg-20251107.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-31",
+   "period": "2025-10-29",
+   "adsh": "0000905148-25-003731",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825003731/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-09-30",
+   "adsh": "0000905148-25-003488",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825003488/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-09-30",
+   "adsh": "0000905148-25-003487",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825003487/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-09-30",
+   "adsh": "0000905148-25-003486",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825003486/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-09-29",
+   "period": "2025-09-23",
+   "adsh": "0001868275-25-000078",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000078/ceg-20250923.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-08-07",
+   "period": "2025-06-30",
+   "adsh": "0001868275-25-000073",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000073/ceg-20250630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-07",
+   "period": "2025-08-07",
+   "adsh": "0001868275-25-000070",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000070/ceg-20250807.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-22",
+   "period": "2025-07-22",
+   "adsh": "0001868275-25-000060",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000060/ceg-20250722.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-02",
+   "period": "2025-06-30",
+   "adsh": "0000905148-25-002320",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825002320/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-02",
+   "period": "2025-06-30",
+   "adsh": "0000905148-25-002319",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825002319/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-02",
+   "period": "2025-06-30",
+   "adsh": "0000905148-25-002318",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825002318/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-05-06",
+   "period": "2025-03-31",
+   "adsh": "0001868275-25-000044",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000044/ceg-20250331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-06",
+   "period": "2025-05-06",
+   "adsh": "0001868275-25-000040",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000040/ceg-20250506.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001400",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001400/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001399",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001399/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001398",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001398/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001397",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001397/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001396",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001396/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001395",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001395/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001394",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001394/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001393",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001393/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001392",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001392/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001391",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001391/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0000905148-25-001390",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001390/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-01",
+   "period": "2025-04-29",
+   "adsh": "0001868275-25-000029",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000029/ceg-20250429.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-08",
+   "period": "2025-04-05",
+   "adsh": "0000905148-25-001154",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001154/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-02",
+   "period": "2025-03-31",
+   "adsh": "0000905148-25-001054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001054/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-02",
+   "period": "2025-03-31",
+   "adsh": "0000905148-25-001053",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001053/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-02",
+   "period": "2025-03-31",
+   "adsh": "0000905148-25-001052",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825001052/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-21",
+   "period": "2025-02-20",
+   "adsh": "0000905148-25-000741",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000741/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-02-18",
+   "period": "2024-12-31",
+   "adsh": "0001868275-25-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000023/ceg-20241231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-18",
+   "period": "2025-02-18",
+   "adsh": "0001868275-25-000020",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000020/ceg-20250218.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-12",
+   "period": "2025-02-10",
+   "adsh": "0000905148-25-000523",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000523/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-12",
+   "period": "2025-02-10",
+   "adsh": "0000905148-25-000522",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000522/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-12",
+   "period": "2025-02-10",
+   "adsh": "0000905148-25-000521",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000521/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-12",
+   "period": "2025-02-10",
+   "adsh": "0000905148-25-000520",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000520/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-12",
+   "period": "2025-02-10",
+   "adsh": "0000905148-25-000519",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000519/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-12",
+   "period": "2025-02-10",
+   "adsh": "0000905148-25-000518",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000518/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-12",
+   "period": "2025-02-10",
+   "adsh": "0000905148-25-000517",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000517/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-02-11",
+   "period": "2025-02-07",
+   "adsh": "0000905148-25-000486",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000486/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-13",
+   "period": "2025-01-10",
+   "adsh": "0001868275-25-000011",
+   "items": "1.01,3.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000011/ceg-20250110.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-10",
+   "period": "2025-01-10",
+   "adsh": "0001868275-25-000006",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000006/ceg-20250110.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000026",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000026/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000025/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000024/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000023/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000022",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000022/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000021/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000020/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000019",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000019/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000018/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000017",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000017/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000016/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-03",
+   "period": "2024-12-31",
+   "adsh": "0000905148-25-000015",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514825000015/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-13",
+   "period": "2024-12-09",
+   "adsh": "0001868275-24-000078",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000078/ceg-20241209.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-11-04",
+   "period": "2024-09-30",
+   "adsh": "0001868275-24-000069",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000069/ceg-20240930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-04",
+   "period": "2024-11-04",
+   "adsh": "0001868275-24-000066",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000066/ceg-20241104.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002627",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002627/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002626",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002626/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002625",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002625/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002624",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002624/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002623",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002623/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002622",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002622/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002621",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002621/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002620",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002620/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002619",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002619/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0000905148-24-002618",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824002618/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-09-20",
+   "period": "2024-09-20",
+   "adsh": "0001868275-24-000058",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000058/ceg-20240920.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-08-06",
+   "period": "2024-06-30",
+   "adsh": "0001868275-24-000054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000054/ceg-20240630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-06",
+   "period": "2024-08-06",
+   "adsh": "0001868275-24-000051",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000051/ceg-20240806.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-30",
+   "period": "2024-07-30",
+   "adsh": "0001868275-24-000045",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000045/ceg-20240730.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001829",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001829/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001828",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001828/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001827",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001827/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001826",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001826/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001825",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001825/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001824",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001824/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001823",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001823/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001822",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001822/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001821",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001821/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0000905148-24-001820",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001820/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-10",
+   "period": "2022-11-09",
+   "adsh": "0000905148-24-001357",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001357/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-05-09",
+   "period": "2024-03-31",
+   "adsh": "0001868275-24-000026",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000026/ceg-20240331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-09",
+   "period": "2024-05-09",
+   "adsh": "0001868275-24-000023",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000023/ceg-20240509.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-03",
+   "period": "2024-04-30",
+   "adsh": "0001868275-24-000017",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000017/ceg-20240430.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001070",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001070/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001069",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001069/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001068",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001068/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001067/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001066",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001066/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001065",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001065/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001064",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001064/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001063",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001063/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001062",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001062/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-02",
+   "period": "2024-03-31",
+   "adsh": "0000905148-24-001061",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824001061/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2024-02-27",
+   "period": "2023-12-31",
+   "adsh": "0001868275-24-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000014/ceg-20231231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-02-27",
+   "period": "2024-02-27",
+   "adsh": "0001868275-24-000010",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000010/ceg-20240227.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-07",
+   "period": "2024-02-05",
+   "adsh": "0000905148-24-000473",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000473/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-07",
+   "period": "2024-02-05",
+   "adsh": "0000905148-24-000472",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000472/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-07",
+   "period": "2024-02-05",
+   "adsh": "0000905148-24-000471",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000471/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-07",
+   "period": "2024-02-05",
+   "adsh": "0000905148-24-000470",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000470/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-07",
+   "period": "2024-02-05",
+   "adsh": "0000905148-24-000469",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000469/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-07",
+   "period": "2024-02-05",
+   "adsh": "0000905148-24-000468",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000468/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-07",
+   "period": "2024-02-05",
+   "adsh": "0000905148-24-000467",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000467/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-02-07",
+   "period": "2024-02-05",
+   "adsh": "0000905148-24-000466",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000466/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000055",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000055/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000054/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000053",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000053/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000052",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000052/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000051",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000051/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000050",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000050/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000049",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000049/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000048",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000048/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000047",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000047/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-01-03",
+   "period": "2023-12-31",
+   "adsh": "0000905148-24-000046",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514824000046/xslF345X05/form4.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-12-14",
+   "period": "2023-12-14",
+   "adsh": "0001868275-23-000084",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827523000084/ceg-20231214.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-11-06",
+   "period": "2023-09-30",
+   "adsh": "0001868275-23-000080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827523000080/ceg-20230930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-11-06",
+   "period": "2023-11-06",
+   "adsh": "0001868275-23-000078",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827523000078/ceg-20231106.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-11-01",
+   "period": "2023-11-01",
+   "adsh": "0001868275-23-000070",
+   "items": "7.01,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827523000070/ceg-20231101.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001087",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001087/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001086",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001086/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001078",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001078/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001077",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001077/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001076",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001076/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001075",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001075/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001073",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001073/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001072",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001072/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001071/xslF345X05/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-03",
+   "period": "2023-09-30",
+   "adsh": "0000905148-23-001070",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514823001070/xslF345X05/form4.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-08-03",
+   "period": "2023-06-30",
+   "adsh": "0001868275-23-000064",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827523000064/ceg-20230630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-08-03",
+   "period": "2023-08-03",
+   "adsh": "0001868275-23-000060",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827523000060/ceg-20230803.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-08-01",
+   "period": "2023-08-01",
+   "adsh": "0001868275-23-000051",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827523000051/ceg-20230801.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-05",
+   "period": "2023-06-30",
+   "adsh": "0001140361-23-033153",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000114036123033153/xslF345X04/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-05",
+   "period": "2023-06-30",
+   "adsh": "0001140361-23-033151",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000114036123033151/xslF345X04/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-05",
+   "period": "2023-06-30",
+   "adsh": "0001140361-23-033156",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000114036123033156/xslF345X04/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-05",
+   "period": "2023-06-30",
+   "adsh": "0001140361-23-033152",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000114036123033152/xslF345X04/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-05",
+   "period": "2023-06-30",
+   "adsh": "0001140361-23-033155",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000114036123033155/xslF345X04/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-05",
+   "period": "2023-06-30",
+   "adsh": "0001140361-23-033150",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000114036123033150/xslF345X04/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-05",
+   "period": "2023-06-30",
+   "adsh": "0001140361-23-033154",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000114036123033154/xslF345X04/form4.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2023-07-05",
+   "period": "2023-06-30",
+   "adsh": "0001140361-23-033149",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000114036123033149/xslF345X04/form4.xml"
+  }
+ ],
+ "financialsUpdated": "2026-12-17",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 5559000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 9712000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 4153000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 14117000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 4406000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 19649000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 5591000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 11056000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 5465000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 17107000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 6051000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 24440000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-18"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 7565000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 13011000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 5446000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 19122000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 6111000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 24918000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 6161000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 11637000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 5475000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 18186000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 6550000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 23568000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 6788000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 12889000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 6101000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 19459000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 6570000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 25533000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 11122000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 18626000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 7504000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": -1042000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": -1350000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": -308000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -344000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 1006000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -346000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 435000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 708000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 272000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 667000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": -41000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 495000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-18"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 31000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 700000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 669000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 1677000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 977000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 1610000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 813000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 1913000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 1100000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 3380000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 1467000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 4352000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 451000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 1402000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 951000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 2488000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1086000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 3086000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 2332000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 2912000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 580000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    }
+   ]
+  },
+  "pretaxIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": -947000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": -823000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 124000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -8000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 814000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 152000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 61000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": -377000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": -438000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -689000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": -312000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": -542000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-18"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 238000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1409000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 1171000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 2304000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 895000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 2447000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 1048000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 2012000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 964000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 3657000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 1645000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 4516000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 151000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 1424000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 1273000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 2819000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 1395000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 3511000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 2125000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 3025000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 900000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": -793000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": -854000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": -61000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -247000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 607000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -205000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 106000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": -5000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": -111000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -194000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": -188000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": -160000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-18"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 96000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 929000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 833000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 1660000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 731000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 1623000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 883000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 1697000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 814000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 2897000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 1200000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 3749000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 118000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 957000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 839000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 1887000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 930000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 2319000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 1590000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 2103000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 513000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 382000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 719000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 1086000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 1329000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 410000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-04"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 800000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 1090000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 1689000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-18"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 660000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1336000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 1735000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 2422000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 738000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 1284000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 1836000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 2565000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 806000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 1573000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 1963000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 2949000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 1275000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 2521000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    }
+   ]
+  },
+  "acquisitions": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 30000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-27"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 29000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-18"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 17000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 20000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 21000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 1690000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 14000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 15000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 22000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 32000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 0,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 0,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 13000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 14000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 2537000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 2537000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    }
+   ]
+  },
+  "backlog": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": null,
+     "end": "2022-03-31",
+     "val": 595000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-05-12"
+    },
+    {
+     "start": null,
+     "end": "2022-06-30",
+     "val": 522000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-04"
+    },
+    {
+     "start": null,
+     "end": "2022-09-30",
+     "val": 505000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-08"
+    },
+    {
+     "start": null,
+     "end": "2022-12-31",
+     "val": 485000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2023-02-16"
+    },
+    {
+     "start": null,
+     "end": "2023-03-31",
+     "val": 460000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-04"
+    },
+    {
+     "start": null,
+     "end": "2023-06-30",
+     "val": 438000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-03"
+    },
+    {
+     "start": null,
+     "end": "2023-09-30",
+     "val": 410000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-06"
+    },
+    {
+     "start": null,
+     "end": "2023-12-31",
+     "val": 364000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-02-27"
+    },
+    {
+     "start": null,
+     "end": "2024-03-31",
+     "val": 341000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": null,
+     "end": "2024-06-30",
+     "val": 329000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-06"
+    },
+    {
+     "start": null,
+     "end": "2024-09-30",
+     "val": 665000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-04"
+    },
+    {
+     "start": null,
+     "end": "2024-12-31",
+     "val": 915000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-02-18"
+    },
+    {
+     "start": null,
+     "end": "2025-03-31",
+     "val": 862000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-06"
+    },
+    {
+     "start": null,
+     "end": "2025-06-30",
+     "val": 855000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": null,
+     "end": "2025-09-30",
+     "val": 851000000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-07"
+    },
+    {
+     "start": null,
+     "end": "2025-12-31",
+     "val": 1047000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-24"
+    },
+    {
+     "start": null,
+     "end": "2026-03-31",
+     "val": 12034000000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-11"
+    },
+    {
+     "start": null,
+     "end": "2026-06-30",
+     "val": 11855000000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-06"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-17",
+ "events": [
+  {
+   "adsh": "0001868275-26-000116",
+   "form": "8-K",
+   "filed": "2026-11-09",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20261109\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nNovember 9, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 2 - Financial Information\nItem 2.02. Results of Operations and Financial Condition\nSection 7 - Regulation FD\nItem 7.01. Regulation FD Disclosure\nOn November 9, 2026, Constellation Energy Corporation (Nasdaq: CEG) announced via press release its results for the third quarter ended September 30, 2026. A copy of the press release and related attachments are attached hereto as Exhibit 99.1. Also attached as Exhibit 99.2 to this Current Report on Form 8-K are the presentation slides to be used during the third quarter 2026 earnings conference call. This Form 8-K and the attached exhibits are provided under Items 2.02, 7.01 and 9.01 of Form 8-K and are furnished to, but not filed with, the Securities and Exchange Commission.\nWe have scheduled the conference call for 9:00 AM ET on November 9, 2026. To access the call by phone, please follow the registration link available on the Investor Relations page of our website: https://investors.constellationenergy.com. The call will also be webcast and archived on the Investor Relations page of our website. Media representatives are invited to participate on a listen-only basis.\nSection 9 - Financial Statements and Exhibits\nItem 9.01. Financial Statements and Exhibits\n(d) Exhibits.\nExhibit No. Description\n99.1\nPress release and earnings release attachments\n99.2\nEarnings conference call presentation slides\n101 Cover Page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL document.\n104 The cover page from the Current Report on Form 8-K, formatted as Inline XBRL.\n* * * * *\nThis combined Current Report on Form 8-K is being furnished separately by Constellation Energy Corporation and Constellation Energy Generation, LLC, (collectively, the Registrants). Information contained herein relating to one of the Registrants has been furnished by the Registrant on its own behalf. Neither Registrant makes any representation as to information relating to the other Registrant.\nThis report contains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that are subject to risks and uncertainties. Words such as “could,” “may,” “expects,” “anticipates,” “will,” “targets,” “goals,” “projects,” “intends,” “plans,” “believes,” “seeks,” “estimates,” “predicts,” and variations on such words, and similar expressions that reflect our current views with respect to future events and operational, economic, and financial performance, are intended to identify such forward-looking statements. These forward-looking statements include, but are not limited to, statements regarding the acquisition of Calpine Corporation, the pro forma combined company and its operations, strategies and plans, enhancements to investment-grade credit profile, synergies, opportunities and anticipated future performance and capital structure, and expected accretion to earnings per share and free cash flow. Information adjusted for the acquisition should not be considered a forecast of future results.\nForward-looking statements are based on current expectations, estimates and assumptions that involve a number of risks and uncertainties that could cause actual results to differ materially from those projected. The factors that could cause actual results to differ materially from the forward-looking statements made by the Registrants include those factors discussed herein, as well as the items discussed in (1) the Registrants' combined 2025 Annual Report on Form 10-K in (a) Part I, ITEM 1A. Risk Factors, (b) Part II, ITEM 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations, and (c) Part II, ITEM 8. Financial Statements and Supplementary Data: Note 18 — Commitments and Contingencies; (2) the Registrants' Third Quarter 2026 Quarterly Report on Form 10-Q (to be filed on November 9, 2026) in (a) Part II, ITEM 1A. Risk Factors, (b) Part I, ITEM",
+   "signals": {
+    "deal": [
+     "Information adjusted for the acquisition should not be considered a forecast of future results."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-26-000097",
+   "form": "8-K",
+   "filed": "2026-08-06",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000097/ceg-20260806.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20260806\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nAugust 6, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 2 - Financial Information\nItem 2.02. Results of Operations and Financial Condition\nSection 7 - Regulation FD\nItem 7.01. Regulation FD Disclosure\nOn August 6, 2026, Constellation Energy Corporation (Nasdaq: CEG) announced via press release its results for the second quarter ended June 30, 2026. A copy of the press release and related attachments are attached hereto as Exhibit 99.1. Also attached as Exhibit 99.2 to this Current Report on Form 8-K are the presentation slides to be used during the second quarter 2026 earnings conference call. This Form 8-K and the attached exhibits are provided under Items 2.02, 7.01 and 9.01 of Form 8-K and are furnished to, but not filed with, the Securities and Exchange Commission.\nWe have scheduled the conference call for 10:00 AM ET on August 6, 2026. To access the call by phone, please follow the registration link available on the Investor Relations page of our website: https://investors.constellationenergy.com. The call will also be webcast and archived on the Investor Relations page of our website. Media representatives are invited to participate on a listen-only basis.\nSection 9 - Financial Statements and Exhibits\nItem 9.01. Financial Statements and Exhibits\n(d) Exhibits.\nExhibit No. Description\n99.1\nPress release and earnings release attachments\n99.2\nEarnings conference call presentation slides\n101 Cover Page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL document.\n104 The cover page from the Current Report on Form 8-K, formatted as Inline XBRL.\n* * * * *\nThis combined Current Report on Form 8-K is being furnished separately by Constellation Energy Corporation and Constellation Energy Generation, LLC, (collectively, the Registrants). Information contained herein relating to one of the Registrants has been furnished by the Registrant on its own behalf. Neither Registrant makes any representation as to information relating to the other Registrant.\nThis report contains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that are subject to risks and uncertainties. Words such as “could,” “may,” “expects,” “anticipates,” “will,” “targets,” “goals,” “projects,” “intends,” “plans,” “believes,” “seeks,” “estimates,” “predicts,” and variations on such words, and similar expressions that reflect our current views with respect to future events and operational, economic, and financial performance, are intended to identify such forward-looking statements. These forward-looking statements include, but are not limited to, statements regarding the acquisition of Calpine Corporation, the pro forma combined company and its operations, strategies and plans, enhancements to investment-grade credit profile, synergies, opportunities and anticipated future performance and capital structure, and expected accretion to earnings per share and free cash flow. Information adjusted for the acquisition should not be considered a forecast of future results.\nForward-looking statements are based on current expectations, estimates and assumptions that involve a number of risks and uncertainties that could cause actual results to differ materially from those projected. The factors that could cause actual results to differ materially from the forward-looking statements made by the Registrants include those factors discussed herein, as well as the items discussed in (1) the Registrants' combined 2025 Annual Report on Form 10-K in (a) Part I, ITEM 1A. Risk Factors, (b) Part II, ITEM 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations, and (c) Part II, ITEM 8. Financial Statements and Supplementary Data: Note 18 — Commitments and Contingencies; (2) the Registrants' Second Quarter 2026 Quarterly Report on Form 10-Q (to be filed on August 6, 2026) in (a) Part II, ITEM 1A. Risk Factors, (b) Part I, ITEM 2. Manag",
+   "signals": {
+    "deal": [
+     "Information adjusted for the acquisition should not be considered a forecast of future results."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-26-000080",
+   "form": "8-K",
+   "filed": "2026-07-14",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000080/ceg-20260714.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20260714\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nJuly 14, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 8 - Other Events\nItem 8.01. Other Events\nOn July 14, 2026, Constellation Energy Corporation (the Company) learned the results of the PJM capacity auction for the 2028-2029 planning year. Each of the Company's power plants located in the PJM market cleared in the auction. Capacity revenues for nuclear units are included in the gross receipts calculation for the Production Tax Credit. The auction results take effect June 1, 2028.\nThe table below lists the Company's cleared capacity volumes for the 2028-2029 capacity auction by zone. Cleared capacity volumes for generation assets held for sale are excluded.\nCleared Volumes at Ownership Capacity Performance\nMW Price\nCOMED\nNuclear 9,800 $ 325\nFossil/Others 400 325\nSub Total 10,200\nEMAAC\nNuclear 4,325 $ 325\nFossil/Others 2,225 325\nSub Total 6,550\nMAAC\nNuclear 1,575 $ 325\nFossil/Others 150 325\nSub Total 1,725\nBGE\nNuclear — $ 325\nFossil/Others 375 325\nSub Total 375\nRTO\nNuclear — $ 325\nFossil/Others 25 325\nSub Total 25\nPJM Portfolio\nNuclear 15,700\nFossil/Others 3,175\nGrand Total 18,875\n* * * * *\nThis combined Current Report on Form 8-K is being furnished separately by Constellation Energy Corporation and Constellation Energy Generation, LLC (collectively, the Registrants). Information contained herein relating to one of the Registrants has been furnished by the Registrant on its own behalf. Neither Registrant makes any representation as to information relating to the other Registrant.\nThis report contains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that are subject to risks and uncertainties. Words such as “could,” “may,” “expects,” “anticipates,” “will,” “targets,” “goals,” “projects,” “intends,” “plans,” “believes,” “seeks,” “estimates,” “predicts,” and variations on such words, and similar expressions that reflect our current views with respect to future events and operational, economic, and financial performance, are intended to identify such forward-looking statements.\nForward-looking statements are based on current expectations, estimates and assumptions that involve a number of risks and uncertainties that could cause actual results to differ materially from those projected. The factors that could cause actual results to differ materially from the forward-looking statements made by the Registrants include those factors discussed herein as well as the items discussed in (1) the Registrants' combined 2025 Annual Report on Form 10-K in (a) Part I, ITEM 1A. Risk Factors, (b) Part II, ITEM 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations, and (c) Part II, ITEM 8. Financial Statements and Supplementary Data: Note 18 — Commitments and Contingencies; (2) the Registrants' First Quarter 2026 Quarterly Report on Form 10-Q in (a) Part II, ITEM 1A. Risk Factors, (b) Part I, ITEM 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations, and (c) Part I, ITEM 1. Financial Statements: Note 15 — Commitments and Contingencies; and (3) other factors discussed in filings with the SEC by the Registrants.\nInvestors are cautioned not to place undue reliance on these forward-looking statements, whether written or oral, which apply only as of the date of this Current Report on Form 8-K. Neither Registrant undertakes any obligation to publicly release any revision to its forward-looking statements to reflect events or circumstances after the date of this Current Report on Form 8-K.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, each Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nCONSTELLATION ENERGY CORPORATION\n/s/ Shane P. Smith\nShane P. Smith\nExecutive Vice President and Chief Financial Officer\nConstellation Energy Corporation\nCONSTELLATION ENERGY GENERATION, LLC\n/s/ Shane P. Smith\nShan",
+   "signals": {}
+  },
+  {
+   "adsh": "0001104659-26-069482",
+   "form": "8-K",
+   "filed": "2026-06-02",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465926069482/tm2616531d1_8k.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM\n8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nJune 1, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number\nName of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number\nIRS Employer Identification Number\n001-41137\nCONSTELLATION ENERGY CORPORATION\n87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n( 833 ) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n¨\nWritten communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n¨\nSoliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n¨\nPre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n¨\nPre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class\nTrading Symbol(s)\nName of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value\nCEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ¨\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨\nItem 8.01. Other Events\nOn June 1, 2026, Constellation\nEnergy Corporation (the “Company”) entered into an underwriting agreement (the “Underwriting Agreement”) with\nthe selling shareholders named in Schedule I thereto (the “Selling Shareholders”) and Morgan Stanley & Co. LLC and J.P.\nMorgan Securities LLC (collectively, the “Underwriters”), pursuant to which the Selling Shareholders agreed to sell to the\nUnderwriters, and the Underwriters agreed to purchase from the Selling Shareholders, 11,000,000 shares of common stock, without par value\n(“Common Stock”), of the Company (such offering, the “Offering”). Under the terms of the Underwriting Agreement,\nthe Selling Shareholders granted the Underwriters a 30-day option to purchase up to 1,350,000 additional shares of Common Stock (the “Option\nShares”) from the Selling Shareholders. The Company did not sell any shares of Common Stock in the Offering and did not receive\nany proceeds from the sale of shares of Common Stock in the Offering.\nThe Underwriting Agreement\nalso provided for the Company’s purchase from the Underwriters of 2,000,000 shares of Common Stock that were subject to the Offering\nat a price per share equal to the price at which the Underwriters purchased the shares from the Selling Shareholders in the Offering,\nfor an aggregate purchase price of approximately $558.0 million (the “Share Repurchase”). The Share Repurchase was made pursuant\nto the Company’s existing share repurchase program. After the completion of the Share Repurchase described above, there is approximately\n$3.5 billion of remaining authority under the Company’s share repurchase program.\nThe Offering and the Share\nRepurchase closed on June 2, 2026.\nThe Underwriting Agreement\ncontains customary representations and warranties, agreements and obligations, closing conditions, and termination provisions. The Company\nand the Selling Shareholders have agreed to indemnify the Underwriters against certain liabilities, including liabilities under the Securities\nAct of 1933, as amended (the “Securities Act”).\nThe Offering was made pursuant\nto a prospectus supplement, dated June 1, 2026, and filed with the U.S. Securities and Exchange Commission (the “SEC”) on\nJune 2, 2026, and the base prospectus, dated January 7, 2026, filed as part of the Company’s automatic shelf registration statement\n(File No. 333-292608) filed with the SEC on January 7, 2026.\nThe foregoing description\nof the Underwriting Agreement is not complete and is qualified in its entirety by reference to the full text of such agreement, which\nis attached as Exhibit 1.1 to this Current Report on Form 8-K and incorporated herein by reference.\nBallard Spahr LLP has issued\nan opinion, dated June 2, 2026, regarding certain legal matters with respect to the Offering, a copy of which is filed as Exhibit 5.1\nhereto.\nThe Selling Shareholders are subject to a lock-up, subject to certain\nexceptions, pursuant to the registration rights agreement, dated January 7, 2026 (the “Registration Rights Agreement”), by\nand among the Company and the parties thereto from time to time (including the Selling Shareholders), with respect to the transfer of\nthe shares of Common Stock received by such Selling Shareholders in connection with the Company’s acquisition of Calpine Corporation,\nwith one-half of such shares scheduled to be released from the lock-up on June 30, 2026, and the remaining one-half of such shares scheduled\nto be released from the lock-up on June 30, 2027. In connection with the Offering, the Company has waived the lock-up under the Registration\nRights Agreement solely with respect to the shares subject to the Offering (including any Option Shares).\nThis Current Report on Form\n8-K does not constitute an offer to sell or the solicitation of an offer to buy any securities, nor shall there be any sale of any securities\nin any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under\nthe securities laws of any such state or jurisdiction. Any offers, solicitations, or offers to buy, or any sales of securities will",
+   "signals": {}
+  },
+  {
+   "adsh": "0001868275-26-000063",
+   "form": "8-K",
+   "filed": "2026-05-11",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000063/ceg-20260511.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20260511\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nMay 11, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 2 - Financial Information\nItem 2.02. Results of Operations and Financial Condition\nSection 7 - Regulation FD\nItem 7.01. Regulation FD Disclosure\nOn May 11, 2026, Constellation Energy Corporation (Nasdaq: CEG) announced via press release its results for the first quarter ended March 31, 2026. A copy of the press release and related attachments are attached hereto as Exhibit 99.1. Also attached as Exhibit 99.2 to this Current Report on Form 8-K are the presentation slides to be used during the first quarter 2026 earnings conference call. This Form 8-K and the attached exhibits are provided under Items 2.02, 7.01 and 9.01 of Form 8-K and are furnished to, but not filed with, the Securities and Exchange Commission.\nWe have scheduled the conference call for 10:00 AM ET on May 11, 2026. To access the call by phone, please follow the registration link available on the Investor Relations page of our website: https://investors.constellationenergy.com. The call will also be webcast and archived on the Investor Relations page of our website. Media representatives are invited to participate on a listen-only basis.\nSection 9 - Financial Statements and Exhibits\nItem 9.01. Financial Statements and Exhibits\n(d) Exhibits.\nExhibit No. Description\n99.1\nPress release and earnings release attachments\n99.2\nEarnings conference call presentation slides\n101 Cover Page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL document.\n104 The cover page from the Current Report on Form 8-K, formatted as Inline XBRL.\n* * * * *\nThis combined Current Report on Form 8-K is being furnished separately by Constellation Energy Corporation and Constellation Energy Generation, LLC, (collectively, the Registrants). Information contained herein relating to one of the Registrants has been furnished by the Registrant on its own behalf. Neither Registrant makes any representation as to information relating to the other Registrant.\nThis report contains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that are subject to risks and uncertainties. Words such as “could,” “may,” “expects,” “anticipates,” “will,” “targets,” “goals,” “projects,” “intends,” “plans,” “believes,” “seeks,” “estimates,” “predicts,” and variations on such words, and similar expressions that reflect our current views with respect to future events and operational, economic, and financial performance, are intended to identify such forward-looking statements. These forward-looking statements include, but are not limited to, statements regarding the acquisition of Calpine Corporation, the pro forma combined company and its operations, strategies and plans, enhancements to investment-grade credit profile, synergies, opportunities and anticipated future performance and capital structure, and expected accretion to earnings per share and free cash flow. Information adjusted for the acquisition should not be considered a forecast of future results.\nForward-looking statements are based on current expectations, estimates and assumptions that involve a number of risks and uncertainties that could cause actual results to differ materially from those projected. The factors that could cause actual results to differ materially from the forward-looking statements made by the Registrants include those factors discussed herein, as well as the items discussed in (1) the Registrants' combined 2025 Annual Report on Form 10-K in (a) Part I, ITEM 1A. Risk Factors, (b) Part II, ITEM 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations, and (c) Part II, ITEM 8. Financial Statements and Supplementary Data: Note 18 — Commitments and Contingencies; (2) the Registrants' First Quarter 2026 Quarterly Report on Form 10-Q (to be filed on May 11, 2026) in (a) Part II, ITEM 1A. Risk Factors, (b) Part I, ITEM 2. Management’s Di",
+   "signals": {
+    "deal": [
+     "Information adjusted for the acquisition should not be considered a forecast of future results."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-26-000045",
+   "form": "8-K",
+   "filed": "2026-03-31",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000045/ceg-20260331.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20260331\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nMarch 31, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 7 - Regulation FD\nItem 7.01. Regulation FD Disclosure\nConstellation has scheduled a conference call for 8:00 AM ET on March 31, 2026 to discuss our 2026 Business and Earnings Outlook. To access the call by phone, please follow the registration link available on the Investor Relations page of Constellation’s website: https://investors.constellationenergy.com. The call will also be webcast and archived on the Investor Relations page of Constellation’s website. Media representatives are invited to participate on a listen-only basis. The materials being presented on the call are attached as Exhibit 99.1, are incorporated by reference and are being furnished to, but not filed with, the SEC.\nSection 9 – Financial Statements and Exhibits\nItem 9.01. Financial Statements and Exhibits\n(d) Exhibits.\nExhibit No. Description\n99.1\n2026 Business and Earnings Outlook presentation\n101 Cover Page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL document.\n104 The cover page from this Current Report on Form 8-K, formatted as Inline XBRL.\n* * * * *\nThis combined Current Report on Form 8-K is being furnished separately by Constellation Energy Corporation and Constellation Energy Generation, LLC (collectively, the “Registrants”). Information contained herein relating to any individual Registrant has been furnished by such Registrant on its own behalf. Neither Registrant makes any representation as to information relating to the other Registrant.\nThis Current Report on Form 8-K contains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that are subject to risks and uncertainties. Words such as “could,” “may,” “expects,” “anticipates,” “will,” “targets,” “goals,” “projects,” “intends,” “plans,” “believes,” “seeks,” “estimates,” “predicts,” and variations on such words, and similar expressions that reflect the Registrants’ current views with respect to future events and operational, economic, and financial performance, are intended to identify such forward-looking statements. These forward-looking statements include, but are not limited to, statements regarding the acquisition of Calpine Corporation, the pro forma combined company and its operations, strategies and plans, enhancements to investment-grade credit profile, synergies, opportunities and anticipated future performance and capital structure, and expected accretion to earnings per share and free cash flow. Information adjusted for the transaction should not be considered a forecast of future results. Although the Registrants believe these forward-looking statements are reasonable, statements made regarding future results are not guarantees of future performance and are subject to numerous assumptions, uncertainties and risks that are difficult to predict. Forward-looking statements are based on current expectations, estimates and assumptions that involve a number of risks and uncertainties that could cause actual results to differ materially from those projected.\nThe factors that could cause actual results to differ materially from the forward-looking statements made by the Registrants include those factors discussed herein, as well as the items discussed in (1) the Registrants' 2025 Annual Report on Form 10-K in (a) Part I, ITEM 1A. Risk Factors, (b) Part II, ITEM 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations, and (c) Part II, ITEM 8. Financial Statements and Supplementary Data: Note 18, Commitments and Contingencies; and (2) other factors discussed in filings with the SEC by the Registrants.\nInvestors are cautioned not to place undue reliance on these forward-looking statements, whether written or oral, which apply only as of the date of this Current Report on Form 8-K. Neither Registrant undertakes any obligation to publicly release any revision to its forward-lookin",
+   "signals": {
+    "direction": [
+     "Regulation FD Disclosure Constellation has scheduled a conference call for 8:00 AM ET on March 31, 2026 to discuss our 2026 Business and Earnings Outlook.",
+     "Description 99.1 2026 Business and Earnings Outlook presentation 101 Cover Page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL document. 104 The cover page from this Current Report on Form 8-K, formatted as Inline XBRL. * * * * * This combined Current Report on Form 8-K is being furnished separately by Constellation Energy Corporation and Constellation Energy Generation, LLC (collectively, the “Registrants”).",
+     "Description 99.1 2026 Business and Earnings Outlook presentation 101 Cover Page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL document. 104 The cover page from this Current Report on Form 8-K, formatted as Inline XBRL."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-26-000037",
+   "form": "8-K",
+   "filed": "2026-03-20",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000037/ceg-20260320.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20260320\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nMarch 20, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 8.01. Other Events\nOn January 7, 2026, Constellation Energy Corporation (Nasdaq: CEG) (“CEG Parent”) and Constellation Energy Generation, LLC, a Pennsylvania limited liability company (“Constellation”) completed the previously announced transactions contemplated by the Agreement and Plan of Merger, dated January 10, 2025 (the “Merger Agreement”), by and among Calpine Corporation, a Delaware corporation (“Calpine”), certain wholly-owned direct and indirect subsidiaries of Calpine and CEG Parent, and Volt Energy Holdings GP, LLC, a Delaware limited liability company, solely in its capacity as the representative of the stockholders of Calpine (the “Merger”). As a result of the transactions contemplated by the Merger Agreement, Calpine was converted into a limited liability company, Calpine LLC, and became an indirect, wholly owned subsidiary of Constellation. In connection with the completion of the Merger, the following financial statements are filed as exhibits hereto:\n• The audited consolidated financial statements of Calpine as of December 31, 2025 and 2024 and for the years ended December 31, 2025, 2024 and 2023, and the related notes to the consolidated financial statements, which are filed as Exhibit 99.1 to this Current Report on Form 8-K and are incorporated herein by reference; and\n• The unaudited pro forma condensed combined financial statements of CEG Parent and Constellation as of and for the year ended December 31, 2025, and the related notes to the unaudited pro forma condensed combined financial statements, which are filed as Exhibit 99.2 to this Current Report on Form 8-K and are incorporated herein by reference.\nThe unaudited pro forma condensed combined financial statements give pro forma effect to the acquisition of Calpine. The pro forma financial statements are derived from the historical financial statements of CEG Parent, Constellation and Calpine.\nSection 9 - Financial Statements and Exhibits\nItem 9.01. Financial Statements and Exhibits\na) Financial statements of business to be acquired\nThe audited consolidated financial statements of Calpine as of December 31, 2025 and 2024 and for the years ended December 31, 2025, 2024 and 2023, and the related notes to the consolidated financial statements, which are filed as Exhibit 99.1 to this Current Report on Form 8-K and are incorporated herein by reference.\nb) Pro forma financial information\nThe unaudited pro forma condensed combined financial statements of CEG Parent and Constellation as of and for the year ended December 31, 2025, and the related notes to the pro forma combined financial statements, which are filed as Exhibit 99.2 to this Current Report on Form 8-K and are incorporated herein by reference.\n(d) Exhibits.\nExhibit No.\nDescription\n23.1\nConsent of Deloitte & Touche LLP, inde pendent auditors for Calpine.\n23.2\nC onsent of Pricewaterhouse Coopers LLP, ind ependen t auditors for Calp ine.\n99.1\nHistor ica l audited financial statements of Calpine as of December 31, 2025 and 2024 and for the years ended December 31, 2025, 2024 and 202 3.\n99.2\nUnaudited pro forma condensed combined financial statements of CEG Parent and Constellation as of and for the year ended December 31, 2025.\n101 Cover Page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL document.\n104 The cover page from the Current Report on Form 8-K, formatted as Inline XBRL.\n* * * * *\nThis combined Current Report on Form 8-K is being filed separately by Constellation Energy Corporation and Constellation Energy Generation, LLC, (collectively, the “Registrants”). Information contained herein relating to any individual Registrant has been filed by such Registrant on its own behalf. Neither Registrant makes any representation as to information relating to the other Registrant.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, each Registrant has dul",
+   "signals": {
+    "deal": [
+     "As a result of the transactions contemplated by the Merger Agreement, Calpine was converted into a limited liability company, Calpine LLC, and became an indirect, wholly owned subsidiary of Constellation.",
+     "The unaudited pro forma condensed combined financial statements give pro forma effect to the acquisition of Calpine."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-26-000029",
+   "form": "8-K",
+   "filed": "2026-02-24",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000029/ceg-20260224.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20260224\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nFebruary 24, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 2 - Financial Information\nItem 2.02. Results of Operations and Financial Condition\nSection 7 - Regulation FD\nItem 7.01. Regulation FD Disclosure\nOn February 24, 2026, Constellation Energy Corporation (Nasdaq: CEG) announced via press release its results for the fourth quarter ended December 31, 2025. A copy of the press release and related attachments are attached hereto as Exhibit 99.1.\nThis Form 8-K and the attached exhibits are provided under Items 2.02, 7.01 and 9.01 of Form 8-K and are furnished to, but not filed with, the Securities and Exchange Commission.\nSection 9 - Financial Statements and Exhibits\nItem 9.01. Financial Statements and Exhibits\n(d) Exhibits.\nExhibit No. Description\n99.1\nPress release and earnings release attachments\n101 Cover Page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL document.\n104 The cover page from the Current Report on Form 8-K, formatted as Inline XBRL.\n* * * * *\nThis combined Current Report on Form 8-K is being furnished separately by Constellation Energy Corporation and Constellation Energy Generation, LLC, (collectively, the Registrants). Information contained herein relating to one of the Registrants has been furnished by the Registrant on its own behalf. Neither Registrant makes any representation as to information relating to the other Registrant.\nThis report contains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that are subject to risks and uncertainties. Words such as “could,” “may,” “expects,” “anticipates,” “will,” “targets,” “goals,” “projects,” “intends,” “plans,” “believes,” “seeks,” “estimates,” “predicts,” and variations on such words, and similar expressions that reflect our current views with respect to future events and operational, economic, and financial performance, are intended to identify such forward-looking statements. These forward-looking statements include, but are not limited to, statements regarding the acquisition of Calpine Corporation, the pro forma combined company and its operations, strategies and plans, enhancements to investment-grade credit profile, synergies, opportunities and anticipated future performance and capital structure, and expected accretion to earnings per share and free cash flow. Information adjusted for the acquisition should not be considered a forecast of future results.\nForward-looking statements are based on current expectations, estimates and assumptions that involve a number of risks and uncertainties that could cause actual results to differ materially from those projected. The factors that could cause actual results to differ materially from the forward-looking statements made by the Registrants include those factors discussed herein, as well as the items discussed in (1) the Registrants' combined 2025 Annual Report on Form 10-K (to be filed on February 24, 2026) in (a) Part I, ITEM 1A. Risk Factors, (b) Part II, ITEM 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations, and (c) Part II, ITEM 8. Financial Statements and Supplementary Data: Note 18, Commitments and Contingencies; and (2) other factors discussed in filings with the SEC by the Registrants.\nInvestors are cautioned not to place undue reliance on these forward-looking statements, whether written or oral, which apply only as of the date of this report. Neither Registrant undertakes any obligation to publicly release any revision to its forward-looking statements to reflect events or circumstances after the date of this report.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, each Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nCONSTELLATION ENERGY CORPORATION\n/s/ Shane P. Smith\nShane P. Smith\nExecutive Vice President and Chief Financial Officer\nCon",
+   "signals": {
+    "deal": [
+     "Information adjusted for the acquisition should not be considered a forecast of future results."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-26-000009",
+   "form": "8-K",
+   "filed": "2026-01-15",
+   "items": "1.01,2.03,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000009/ceg-20260115.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20260115\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nJanuary 15, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 1 - Registrant’s Business and Operations\nItem 1.01. Entry into a Material Definitive Agreement\nExchange Offers and Consent Solicitation\nAs previously announced, on January 7, 2026, Constellation Energy Corporation (Nasdaq: CEG), a Pennsylvania corporation (“CEG Parent”) and Constellation Energy Generation, LLC, a Pennsylvania limited liability company (“Constellation”), completed the previously announced transactions contemplated by the Agreement and Plan of Merger, dated January 10, 2025 (the “Merger Agreement”), by and among CEG Parent, Calpine Corporation, a Delaware corporation (“Calpine”), CPN CS Holdco Corp., a Delaware corporation and wholly owned subsidiary of Calpine (“New Company”), CPN CKS Corp., a Delaware corporation and wholly owned subsidiary of New Company (“Company Merger Sub”), Cascade Transco Inc., a Delaware corporation and an indirect, wholly owned subsidiary of CEG Parent (“First Merger Sub”), Cascade Transco – 1, LLC, a Delaware limited liability company and an indirect, wholly owned subsidiary of CEG Parent (“Second Merger Sub”), and Volt Energy Holdings GP, LLC, a Delaware limited liability company, solely in its capacity as the representative of the stockholders of Calpine. Capitalized terms used but not defined herein have the meanings ascribed to them in the Merger Agreement. As a result of the transactions contemplated by the Merger Agreement, Calpine became a wholly owned subsidiary of Constellation.\nUpon closing, Calpine (as a wholly owned subsidiary of Constellation) remained the issuer of (i) $650 million in aggregate principal amount of 4.625% Senior Notes due 2029 (the “2029 Senior Notes”); (ii) $850 million in aggregate principal amount of 5.000% Senior Notes due 2031 (the “2031 Senior Notes”) and (iii) $900 million in aggregate principal amount of 3.750% Senior Secured Notes due 2031 (the “2031 Senior Secured Notes” and, together with the 2029 Senior Notes and the 2031 Senior Notes, the “Calpine Notes”). On January 15, 2026 (the “Settlement Date”), Constellation completed its previously announced private offers to exchange any and all of the outstanding Calpine Notes for, to the extent held by eligible holders, newly issued (i) 4.625% Senior Notes due 2029 (“New 2029 Senior Notes”), (ii) 5.000% Senior Notes due 2031 (“New February 2031 Senior Notes”) and (iii) 3.750% Senior Notes due 2031 (“New March 2031 Senior Notes,” and, together with the New 2029 Senior Notes and the New February 2031 Senior Notes, the “Constellation Notes”) by Constellation having the same interest payment dates, maturity dates and interest rates as the Calpine Notes (each, an “Exchange Offer”, and collectively, the “Exchange Offers”). In connection with the Exchange Offers, Constellation also solicited consents (the “Consent Solicitations”) on behalf of Calpine from eligible holders to amend the Calpine Notes and the related indentures under which they were issued (the “Calpine Indentures”) to eliminate substantially all of the restrictive covenants, restrictive provisions and events of default, other than payment-related and bankruptcy-related events of default (the “Proposed Amendments”).\nPursuant to the Exchange Offers and Consent Solicitations, $2,289,722,000 aggregate principal amount of Calpine Notes were validly tendered and subsequently accepted. Such accepted Calpine Notes have been retired and canceled and will not be reissued.\nThe Exchange Offers have expired, and are no longer open to participation by any eligible holders of the Calpine Notes.\nFollowing receipt of the requisite number of consents to adopt the Proposed Amendments with respect to the Calpine Notes and the Calpine Indentures, on the Settlement Date, Calpine entered into supplemental indentures with the trustee for the Calpine Notes to effect the Proposed Amendments. Reference is made to the supplemental indentures attached to this report as Exhibit 4.1",
+   "signals": {
+    "deal": [
+     "Capitalized terms used but not defined herein have the meanings ascribed to them in the Merger Agreement.",
+     "As a result of the transactions contemplated by the Merger Agreement, Calpine became a wholly owned subsidiary of Constellation.",
+     "Information adjusted for the acquisition of Calpine Corporation should not be considered a forecast of future results."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-26-000005",
+   "form": "8-K",
+   "filed": "2026-01-13",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000005/ceg-20260113.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20260113\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nJanuary 13, 2026\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 8 – Other Events\nItem 8.01. Other Events\nOn January 13, 2026, Constellation Energy Generation, LLC issued a press release announcing the expiration of its previously announced exchange offers and consent solicitations for outstanding notes of Calpine Corporation. A copy of the press release is attached to this Current Report on Form 8-K as Exhibit 99.1 and is incorporated herein by reference.\nSection 9 - Financial Statements and Exhibits\nItem 9.01. Financial Statements and Exhibits\n(d) Exhibits.\nExhibit No.\nDescription\n99.1\nPress Release dated January 13, 2026\n101 Cover Page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL document.\n104 The cover page from the Current Report on Form 8-K, formatted as Inline XBRL.\n* * * * *\nThis combined Current Report on Form 8-K is being furnished separately by Constellation Energy Corporation and Constellation Energy Generation, LLC, (collectively, the “Registrants”). Information contained herein relating to one of the Registrants has been furnished by such Registrant on its own behalf. Neither Registrant makes any representation as to information relating to the other Registrant.\nThis Current Report on Form 8-K contains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that are subject to risks and uncertainties. Words such as “could,” “may,” “expects,” “anticipates,” “will,” “targets,” “goals,” “projects,” “intends,” “plans,” “believes,” “seeks,” “estimates,” “predicts,” and variations on such words, and similar expressions that reflect the Registrants’ current views with respect to future events and operational, economic, and financial performance, are intended to identify such forward-looking statements. These forward-looking statements include, but are not limited to, statements regarding the exchange offers, the consent solicitations, the expected timing and likelihood of completion of the exchange offers and consent solicitations, the pro forma combined company and its operations, strategies, plans, synergies, opportunities and anticipated future performance and capital structure. Information adjusted for the acquisition of Calpine Corporation should not be considered a forecast of future results. Although the Registrants believe these forward-looking statements are reasonable, statements made regarding future results are not guarantees of future performance and are subject to numerous assumptions, uncertainties and risks that are difficult to predict. Forward-looking statements are based on current expectations, estimates and assumptions that involve a number of risks and uncertainties that could cause actual results to differ materially from those projected.\nActual outcomes and results may differ materially from the results stated or implied in the forward-looking statements included in this Current Report on Form 8-K due to a number of factors, including, but not limited to the risk that problems may arise in successfully integrating the businesses of the companies, which may result in the combined company not operating as effectively and efficiently as expected, and the risk that the combined company may be unable to achieve synergies or other anticipated benefits of the acquisition of Calpine Corporation or it may take longer than expected to achieve those synergies or benefits. Other unpredictable or unknown factors not discussed in this Current Report on Form 8-K could also have material adverse effects on forward-looking statements.\nThe factors that could cause actual results to differ materially from the forward-looking statements made by the Registrants include those factors discussed herein, as well as the items discussed in (1) the Registrants’ 2024 Annual Report on Form 10-K in (a) Part I, ITEM 1A. Risk Factors, (b) Part II, ITEM 7. Management’s Discussion and Analysis of Financial Condit",
+   "signals": {
+    "deal": [
+     "Information adjusted for the acquisition of Calpine Corporation should not be considered a forecast of future results."
+    ]
+   }
+  },
+  {
+   "adsh": "0001104659-26-001780",
+   "form": "8-K",
+   "filed": "2026-01-07",
+   "items": "1.01,2.01,2.03,3.02,5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465926001780/tm2532248d1_ex99-1.htm",
+   "title": "Constellation Communications",
+   "excerpt": "EX-99.1\n18\ntm2532248d1_ex99-1.htm\nEXHIBIT 99.1\nExhibit 99.1\nNews\nRelease\nContact:\nLinsey Wisniewski\nConstellation Communications\n667-218-7700\nlinsey.wisniewski@constellation.com\nfor\nimmediate release\nCONSTELLATION\nCOMPLETES CALPINE TRANSACTION, POWERING AMERICA'S CLEAN ENERGY FUTURE\nCombination brings\ntogether premier nuclear, natural gas and geothermal fleets with a leading commercial platform to deliver innovative customer solutions\nand strengthen U.S. energy leadership, national security and economic prosperity\nBALTIMORE and HOUSTON (January 7,\n2026) — Constellation (Nasdaq: CEG) today a nnounced it has completed its acquisition of Calpine Corporation from Energy\nCapital Partners (ECP), creating the nation's largest producer of electricity. With millions of customers depending on the company\nevery day, the combined organization will deliver reliable, clean power that keeps America moving forward. By uniting Constellation's\nzero-emission nuclear fleet with Calpine's industry-leading natural gas and geothermal generation, the company is building the\nfoundation for America's next great era of innovation — powering the data centers, advanced manufacturing facilities and\ncritical infrastructure that will define the AI age and secure the nation's economic leadership.\n\"This isn't just about two great companies coming together\n— it's about strengthening America's future,\" said Joe Dominguez, president and CEO of Constellation. \"Constellation\nis stepping up to power America's growth when our nation's demand for energy is surging, and our global competitors are racing\nto capture AI leadership. By uniting Constellation and Calpine, we're providing the reliable, clean energy that keeps our communities\nstrong, our businesses competitive and our nation secure.\"\nAndrew Novotny, president and CEO of Calpine, said, \"This is\nan exciting day for both our companies and for the customers and communities we serve. We have the assets that power America today and\nmeet the needs of tomorrow. Our expanded capabilities will allow us to better serve customers and communities, enable investment in critical\ninfrastructure and support national priorities for energy security, economic competitiveness and technological leadership. Our teams share\na relentless commitment to safety, sustainability and operational excellence, and I'm excited about what we will accomplish together.\"\n\"As a decades-long investor in power generation, ECP aims to\nunlock value, drive long-term growth opportunities and strengthen asset reliability — often serving as a bridge between public and\nprivate markets,\" said Tyler Reeder, president and managing partner of ECP. \"We are proud to have achieved those goals in\npartnership with Calpine's management team and believe this combination validates that vision, setting the company up for future\nsuccess while meeting the evolving needs of its customers, communities and the U.S.'s electrical grid.\"\n1\nThe combined company provides 2.5 million retail and business customers\nnationwide with access to the broadest array of clean and reliable energy solutions in the industry, offering customers greater choice,\ncompetitive prices and tailored clean energy products. The acquisition also strengthens Constellation's footprint in high-demand\nregions, including Texas and California, while maintaining significant operations in Illinois, Maryland, New York and Pennsylvania.\nWith 55 gigawatts of capacity, Constellation and Calpine together will\nbe the platform where new clean technologies can scale — including advanced nuclear, geothermal, carbon capture and sequestration,\nand long-duration storage. Building on shared cultures of safety, operational excellence and community partnership, the combined company\nis positioned to drive innovation and sustained investment in clean and reliable energy.\nThe company will maintain headquarters in Baltimore and a significant\npresence in Houston, continuing its commitment to the communities where it operates. Constellation will also expand its community impact\nthrough workforce development and philanthropy, contributing more than $23 million each year in foundation, corporate and employee giving,\nalong with thousands of volunteer hours.\n# # #\nAbout Constellation\nConstellation Energy Corporation (Nasdaq: CEG), a Fortune 200 company\nheadquartered in Baltimore, is the largest private-sector power producer in the world and the nation's largest producer of clean\nand reliable energy. With 55 gigawatts of capacity from nuclear, natural gas, geothermal, hydro, wind and solar facilities, our fleet\nhas the generating capacity to power the equivalent of 27 million homes, providing about 10% of the nation's clean energy and delivering\nthe around-the-clock reliability needed to power America's growing economy. We are also the largest nuclear energy company in the\nU.S. and a leading competitive retail supplier, serving more than 2.5 million homes, businesses and public sector customers nationwide,\nincluding three-fourths of the Fortune 100. We are committed to investing in innovation and new technologies to drive the transition\nto a reliable, sustainable and secure energy future. Follow Constellation on LinkedIn and X .\nCautionary Statements Regarding Forward-Looking Information\nThis press release\ncontains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that are subject\nto risks and uncertainties. Words such as \"could,\" \"may,\" \"expects,\" \"anticipates,\" \"will,\"\n\"targets,\" \"goals,\" \"projects,\" \"intends,\" \"plans,\" \"believes,\"\n\"seeks,\" \"estimates,\" \"predicts,\" and variations on such words, and similar expressions that reflect\nConstellation's current views with respect to future events and operational, economic, and financial performance, are intended to\nidentify such forward-looking statements. These forward-looking statements include, but are not limited to, statements regarding the combined\ncompany and its operations, strategies, pl",
+   "signals": {
+    "direction": [
+     "By uniting Constellation's zero-emission nuclear fleet with Calpine's industry-leading natural gas and geothermal generation, the company is building the foundation for America's next great era of innovation — powering the data centers, advanced manufacturing facilities and critical infrastructure that will define the AI age and secure the nation's economic leadership.",
+     "\"Constellation is stepping up to power America's growth when our nation's demand for energy is surging, and our global competitors are racing to capture AI leadership."
+    ],
+    "invest": [
+     "Our expanded capabilities will allow us to better serve customers and communities, enable investment in critical infrastructure and support national priorities for energy security, economic competitiveness and technological leadership.",
+     "Building on shared cultures of safety, operational excellence and community partnership, the combined company is positioned to drive innovation and sustained investment in clean and reliable energy.",
+     "We are committed to investing in innovation and new technologies to drive the transition to a reliable, sustainable and secure energy future."
+    ],
+    "deal": [
+     "\"We are proud to have achieved those goals in partnership with Calpine's management team and believe this combination validates that vision, setting the company up for future success while meeting the evolving needs of its customers, communities and the U.S.'s electrical grid.\" 1 The combined company provides 2.5 million retail and business customers nationwide with access to the broadest array of clean and reliable energy solutions in the industry, offering customers greater choice, competitive prices and tailored clean energy products.",
+     "The acquisition also strengthens Constellation's footprint in high-demand regions, including Texas and California, while maintaining significant operations in Illinois, Maryland, New York and Pennsylvania."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-25-000119",
+   "form": "8-K",
+   "filed": "2025-12-23",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000119/ceg-20251223.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20251223\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nDecember 23, 2025\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nItem 8.01. Other Events\nOn December 23, 2025, Constellation Energy Generation, LLC (“Constellation”) announced that it has extended the expiration date of (A) its previously announced private offers to exchange any and all of the outstanding (i) 4.625% Senior Unsecured Notes due 2029 (“Existing Unsecured 2029 Notes”), (ii) 5.000% Senior Unsecured Notes due 2031 (“Existing Unsecured 2031 Notes”) and (iii) 3.750% Senior Secured Notes (“Existing Secured 2031 Notes” and, together with the Existing Unsecured 2029 Notes and the Existing Unsecured 2031 Notes, the “Calpine Notes”) issued by Calpine Corporation, a Delaware corporation (“Calpine”), held by eligible holders for, to the extent held by eligible holders, newly issued (i) 4.625% Senior Unsecured Notes due 2029 (“New Unsecured 2029 Notes”), (ii) 5.000% Senior Unsecured Notes due 2031 (“New Unsecured February 2031 Notes”) and (iii) 3.750% Senior Unsecured Notes due 2031 (“New Unsecured March 2031 Notes”) by Constellation having the same interest payment dates, maturity dates and interest rates as the Calpine Notes (each, an “Exchange Offer”, and collectively, the “Exchange Offers”) and (B) Constellation’s related solicitation of consents, on behalf of Calpine (the “Consent Solicitations”), to adopt the Proposed Amendments (as defined below), pursuant to the terms and subject to the conditions set forth in an exchange offers memorandum and consent solicitations statement, dated December 9, 2025 (the “Offering Memorandum”).\nConstellation has extended the expiration date of the Exchange Offers and Consent Solicitations, which was originally scheduled to be 5:00 p.m., New York City time, on January 8, 2026, to 5:00 p.m., New York City time, on January 12, 2026, unless such date is extended or earlier terminated (such date and time, as they may be extended, the “Amended Expiration Date”). Constellation reserves the right to terminate, withdraw, amend or extend the Exchange Offers and Consent Solicitations in its sole discretion, subject to the terms and conditions set forth in the Offering Memorandum. The withdrawal deadline remains unchanged and has passed. As a result, any Calpine Notes tendered after 5:00 p.m., New York City time, on December 22, 2025 (the “Early Tender Deadline”) and on or prior to the Amended Expiration Date may not be withdrawn and the related consents delivered in the Consent Solicitations may not be revoked, except in certain limited circumstances where additional withdrawal rights are required by law.\nConstellation also announced that it has received, on behalf of Calpine, the requisite consents to amend the Calpine Notes and the indentures governing the Calpine Notes (the “Calpine Indentures”) to eliminate substantially all of the restrictive covenants and events of default, other than payment-related and bankruptcy-related events of default (collectively, the “Proposed Amendments”), based on the early tender results. As of 5:00 p.m., New York City time, on the Early Tender Deadline, (i) $646,822,000 in aggregate principal amount of Existing Unsecured 2029 Notes, representing approximately 99.51% of the aggregate principal amount of Existing Unsecured 2029 Notes outstanding, had been validly tendered and not validly withdrawn (and consents thereby validly given and not validly revoked), (ii) $846,337,000 in aggregate principal amount of Existing Unsecured 2031 Notes, representing approximately 99.57% of the aggregate principal amount of Existing Unsecured 2031 Notes outstanding, had been validly tendered and not validly withdrawn (and consents thereby validly given and not validly revoked) and (iii) $794,462,000 in aggregate principal amount of Existing Secured 2031 Notes, representing approximately 88.27% of the aggregate principal amount of Existing Secured 2031 Notes outstanding, had been validly tendered and not validly withdrawn (and consents thereby validly given and",
+   "signals": {
+    "deal": [
+     "However, the Proposed Amendments will only become operative on the settlement date of the Exchange Offers, which is expected to occur on or about the third business day after the Amended Expiration Date, unless Constellation extends or terminates the Exchange Offers, and no earlier than the consummation of the previously announced merger transaction contemplated by that certain Agreement and Plan of Merger, dated as of January 10, 2025, by and among Constellation Energy Corporation and Calpine (the “Transaction”)."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-25-000112",
+   "form": "8-K",
+   "filed": "2025-12-17",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000112/ceg-20251217.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20251217\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nDecember 17, 2025\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 8 - Other Events\nItem 8.01. Other Events\nOn December 17, 2025, Constellation Energy Corporation (the Company) learned the results of the PJM capacity auction for the 2027-2028 planning year. Each of the Company's power plants located in the PJM market cleared in the auction. The cleared volumes for RTO and MAAC include winter-only resources. Capacity revenues for nuclear units are included in the gross receipts calculation for the Production Tax Credit. The auction results take effect June 1, 2027.\nThe table below lists the Company's cleared capacity volumes for the 2027-2028 capacity auction by zone.\nCleared Volumes at Ownership Capacity Performance\nMW Price\nCOMED\nNuclear 9,725 $ 333\nFossil/Others — 333\nSubtotal\n9,725\nEMAAC\nNuclear 4,250 $ 333\nFossil/Others 1,925 333\nSubtotal\n6,175\nMAAC\nNuclear 1,550 $ 333\nFossil/Others 125 333\nSubtotal\n1,675\nBGE\nNuclear — $ 333\nFossil/Others 350 333\nSubtotal\n350\nRTO\nNuclear — $ 333\nFossil/Others 25 333\nSubtotal\n25\nPJM Portfolio\nNuclear 15,525\nFossil/Others 2,425\nGrand Total 17,950\n* * * * *\nThis combined Current Report on Form 8-K is being furnished separately by the Company and Constellation Energy Generation, LLC (Constellation, and together with the Company, the Registrants). Information contained herein relating to one of the Registrants has been furnished by the Registrant on its own behalf. Neither Registrant makes any representation as to information relating to the other Registrant.\nThis report contains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that are subject to risks and uncertainties. Words such as “could,” “may,” “expects,” “anticipates,” “will,” “targets,” “goals,” “projects,” “intends,” “plans,” “believes,” “seeks,” “estimates,” “predicts,” and variations on such words, and similar expressions that reflect our current views with respect to future events and operational, economic, and financial performance, are intended to identify such forward-looking statements.\nThe factors that could cause actual results to differ materially from the forward-looking statements made by the Registrants include those factors discussed herein as well as the items discussed in (1) the Registrants' combined 2024 Annual Report on Form 10-K in (a) Part I, ITEM 1A. Risk Factors, (b) Part II, ITEM 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations, and (c) Part II, ITEM 8. Financial Statements and Supplementary Data: Note 18 — Commitments and Contingencies; (2) the Registrants' Third Quarter 2025 Quarterly Report on Form 10-Q in (a) Part II, ITEM 1A. Risk Factors, (b) Part I, ITEM 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations, and (c) Part I, ITEM 1. Financial Statements: Note 14 — Commitments and Contingencies; and (3) other factors discussed in filings with the SEC by the Registrants.\nInvestors are cautioned not to place undue reliance on these forward-looking statements, whether written or oral, which apply only as of the date of this Current Report on Form 8-K. Neither Registrant undertakes any obligation to publicly release any revision to its forward-looking statements to reflect events or circumstances after the date of this Current Report on Form 8-K.\nSIGNATURES\nPursuant to the requirements of the Securities Exchange Act of 1934, each Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nCONSTELLATION ENERGY CORPORATION\n/s/ Daniel L. Eggers\nDaniel L. Eggers\nExecutive Vice President and Chief Financial Officer\nConstellation Energy Corporation\nCONSTELLATION ENERGY GENERATION, LLC\n/s/ Daniel L. Eggers\nDaniel L. Eggers\nExecutive Vice President and Chief Financial Officer\nConstellation Energy Generation, LLC\nDecember 17, 2025",
+   "signals": {}
+  },
+  {
+   "adsh": "0001104659-25-119690",
+   "form": "8-K",
+   "filed": "2025-12-09",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465925119690/tm2532248d2_ex99-1.htm",
+   "title": "year ended December 31, 2024",
+   "excerpt": "EX-99.1\n3\ntm2532248d2_ex99-1.htm\nEXHIBIT 99.1\nExhibit 99.1\nAnnual Report for the\nyear ended December 31, 2024\nCalpine Corporation\n(A Delaware Corporation)\nI.R.S. Employer Identification\nNo. 77-0212977 717\nTexas Avenue, Suite 1000,\nHouston, Texas 77002\nTelephone: (713) 830-2000\nCALPINE CORPORATION AND\nSUBSIDIARIES\nANNUAL REPORT\nFor the Year Ended December\n31, 2024\nTABLE OF CONTENTS\nPage\nPART I\nItem 1.\nBusiness\n3\nItem 1A.\nRisk Factors\n24\nItem 1B.\nUnresolved Staff Comments\n39\nItem 2.\nProperties\n39\nItem 3.\nLegal Proceedings\n39\nItem 4.\nMine Safety Disclosures\n39\nPART II\nItem 5.\nMarket for Registrant's Common Equity, Related Stockholder Matters\nand Issuer Purchases of Equity Securities\n40\nItem 7.\nManagement's Discussion and Analysis of Financial Condition and\nResults of Operations\n41\nItem 7A.\nQuantitative and Qualitative Disclosures about Market Risk\n60\nItem 8.\nFinancial Statements and Supplementary Data\n62\nItem 9.\nChanges in and Disagreements with Accountants on Accounting and Financial\nDisclosure\n62\nItem 9B.\nOther Information\n62\nPART III\nItem 10.\nDirectors, Executive Officers and Corporate Governance\n63\nItem 12.\nSecurity Ownership of Certain Beneficial Owners and Management and Related\nStockholder Matters\n66\nItem 13.\nCertain Relationships and Related Transactions and Director Independence\n67\nItem 14.\nPrincipal Accounting Fees and Services\n68\nPART IV\nItem 15.\nExhibits, Financial Statement Schedule\n69\nItem 16.\nForm 10-K Summary\n73\nSignatures\n74\nIndex to Consolidated Financial Statements\n75\ni\nDEFINITIONS\nAs used in this report for\nthe year ended December 31, 2024 (this \"Report\"), the following abbreviations and terms have the meanings as listed below.\nAdditionally, the terms \"Calpine,\" \"we,\" \"us,\" \"our,\" and \"the Company\" refer\nto Calpine Corporation and its consolidated subsidiaries unless the context clearly indicates otherwise. The term \"Calpine Corporation\"\nrefers only to Calpine Corporation and not to any of its subsidiaries. Unless and as otherwise stated, any references in this Report\nto any agreement means such agreement and all schedules, exhibits and attachments in each case as amended, restated, supplemented or\notherwise modified to the date of the issuance of this Report.\nABBREVIATION\nDEFINITION\n2026 First Lien\nNotes\nCollectively,\nthe $625 million initial aggregate principal amount of 5.25% Senior Secured Notes due 2026, issued May 31, 2016, and the $560 million\ninitial aggregate principal amount of 5.25% Senior Secured Notes due 2026, issued December 15, 2017.\n2026 First Lien\nTerm Loans\nCollectively,\nthe $950 million first lien senior secured term loan, issued April 5, 2019, and the $750 million first lien senior secured term loan,\nissued August 12, 2019.\n2027 First Lien\nTerm Loan\nThe $1.0 billion\nfirst lien senior secured term loan, issued December 16, 2020. In January 2024, we amended our 2027 First Lien Term Loan to reduce\nthe applicable margin.\n2028 First Lien\nNotes\nThe $1.25 billion\ninitial aggregate and current outstanding principal amount of 4.50% senior secured notes due 2028, issued December 20, 2019.\n2028 Senior Unsecured\nNotes\nThe $1.4 billion\ninitial aggregate and current outstanding principal amount of 5.125% senior unsecured notes due 2028, issued December 27, 2019.\n2029 Senior Unsecured\nNotes\nThe $650 million\ninitial aggregate and current outstanding principal amount of 4.625% senior unsecured notes due 2029, issued August 10, 2020.\n2031 First Lien\nTerm Loans\nThe $1.7 billion\nfirst lien senior secured term loan are our legacy 2026 First Lien Term Loans as refinanced in January 2024, and repriced and consolidated\nin December 2024 extending the maturity.\n2031 First Lien\nNotes\nThe $900 million\ninitial aggregate and current outstanding principal amount of 3.75% senior secured notes due 2031, issued December 16, 2020.\n2031 Senior Unsecured\nNotes\nThe $850 million\ninitial aggregate and current outstanding principal amount of 5.00% senior unsecured notes due 2031, issued August 10, 2020.\n2032 First Lien\nTerm Loan\nThe $1.0 billion\nfirst lien senior secured term loan are our legacy 2027 First Lien Term Loans as refinanced in December 2024 extending the maturity.\nAB\nAssembly Bill\nAB 32\nCalifornia Assembly\nBill 32\nAccounts Receivable\nSales Program\nThe receivables\npurchase agreement between Calpine Solutions and Calpine Receivables and the purchase and sale agreement between Calpine Receivables\nand an unaffiliated financial institution, which together, allows for the revolving sale of up to $500 million in certain trade accounts\nreceivables to third parties.\nAOCI\nAccumulated\nOther Comprehensive Income\nASC\nAccounting Standards\nCodification\nASU\nAccounting Standards\nUpdate\nAverage Availability\nRepresents the total hours during\nthe period that our plants were in-service or available for service as a percentage of the total hours in the period.\nii\nABBREVIATION\nDEFINITION\nAverage Capacity\nFactor, excluding Peakers\nA measure of\ntotal actual power generation as a percent of total potential power generation. It is calculated by dividing (1) the total MWh generated\nby our power plants, excluding peakers, by (2) the product of multiplying (a) the average total MW in operation, excluding peakers,\nduring the period by (b) the total hours in the period.\nBART\nBest Achievable\nRetrofit Technology\nBoard of Directors\nCalpine Corporation\nBoard of Directors\nBtu\nBritish thermal\nunit(s), a measure of heat content\nCAA\nFederal Clean\nAir Act, U.S. Code Title 42, Chapter 85\nCAISO\nCalifornia Independent\nSystem Operator is an entity that manages the power grid and operates the competitive power market in California.\nCAMT\nCorporate Alternative\nMinimum Tax\nCARB\nCalifornia Air\nResources Board\nCalpine Receivables\nCalpine Receivables,\nLLC, an indirect, wholly-owned subsidiary of Calpine, was established as a bankruptcy-remote, special-purpose subsidiary and is responsible\nfor administering the Accounts Receivable Sales Program.\nCalpine Solutions\nCalpine Energy\nSolutions, LLC, an indirect, wholly-owned subsidiary ",
+   "signals": {
+    "deal": [
+     "AB Assembly Bill AB 32 California Assembly Bill 32 Accounts Receivable Sales Program The receivables purchase agreement between Calpine Solutions and Calpine Receivables and the purchase and sale agreement between Calpine Receivables and an unaffiliated financial institution, which together, allows for the revolving sale of up to $500 million in certain trade accounts receivables to third parties.",
+     "MATS Mercury and Air Toxics Standards Merger Merger of Volt Merger Sub, Inc. with and into Calpine under the terms of the Merger Agreement, which was consummated on March 8, 2018.",
+     "PPAs Any term power purchase agreement or other contract for a physically settled sale (as distinguished from a financially settled future, option, or swap) of any power product, including power, capacity and/or ancillary services, in the form of a bilateral agreement or a written or oral confirmation of a transaction between two parties to a master agreement, including sales related to a tolling transaction in which the purchaser provides the fuel required by us to generate such power and we receive a variable payment to convert the fuel into power and steam.",
+     "Proposed Merger On January 10, 2025, the Company announced that it entered into an Agreement and Plan of Merger (the \"Plan of Merger Agreement\") with Constellation Energy Corporation (\"Constellation\") under which Constellation will acquire Calpine in a cash and stock transaction.",
+     "Management Discussion and Analysis and Note 19 to the Consolidated Financial Statements for additional details relating to the Plan of Merger Agreement and 1A."
+    ],
+    "invest": [
+     "Greenfield LP Effective September 5, 2023, Greenfield Energy Centre LP, became an indirect, wholly-owned subsidiary of Calpine, after our purchase of the partnership's outstanding 50% ownership interest from a third party.",
+     "Prior to September 5, 2023, we owned 50% of the ownership interest of Greenfield LP.",
+     "Greenfield Term Loan Facility The loan agreement issued by Greenfield LP in 2008, as amended, comprised of a Term Facility of $500 million CAD, a revolving working capital facility of $48 million CAD, and two other letter of credit facilities.",
+     "Effective December 29, 2023, Calpine Corporation, through a wholly-owned subsidiary, purchased an investment in Gregory Power Holdings, LLC, with the remaining ownership interest in the entity held by a third party, Gregory Power Investments, LLC.",
+     "We believe our continued investment in sustainable power generation technologies has positioned us as a leader in developing, constructing, owning and operating an environmentally responsible portfolio of flexible and reliable power plants."
+    ],
+    "customer": [
+     "See Note 18, Segment and Significant Customer Information of the Consolidated Financial Statements, for a discussion of financial information by reportable segment and geographic area and significant customer information for the years ended December 31, 2024, 2023 and 2022.",
+     "See Note 18, Segment and Significant Customer Information for additional disclosures required by Topic 280.",
+     "See Note 18, Segment and Significant Customer Information for a description of these segments.",
+     "Segment and Significant Customer Information Segment reporting is based on the management approach, using the method that management organizes the Company's reportable segments for which separate financial information is made available to, and evaluated regularly by, the Company's chief operating decision maker (\"CODM\") in allocating resources and in assessing performance.",
+     "For the year ended December 31, 2022, one customer (representing 11% of consolidated revenues) individually accounted for more than 10% of consolidated revenues. 135 19."
+    ],
+    "direction": [
+     "We expect that, as a result of the water injection program, the reservoir at our Geysers Assets will be able to supply economic quantities of steam for the foreseeable future.",
+     "We expect our growth to stem from three broad channels: growth from our existing assets, development of new assets and inorganic growth.",
+     "Since President Trump took office on January 20, 2025, the Trump Administration has issued a series of Executive Orders and agency memoranda generally intended to pause and review Biden-era programs and spending (to include renewable energy and environmental programs, as well as diversity, inclusion, and equity initiatives); reshape the federal government and workforce; and advance new priorities, to include supporting traditional energy exploration and production and ensuring AI dominance.",
+     "We continue to monitor and actively participate in federal and state initiatives that further our environmental and business objectives and where we anticipate an impact on our business.",
+     "We expect to continue to develop and construct other facilities in the future."
+    ]
+   }
+  },
+  {
+   "adsh": "0001104659-25-119687",
+   "form": "8-K",
+   "filed": "2025-12-09",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000110465925119687/tm2532248d3_ex99-1.htm",
+   "title": "investorrelations@constellation.com",
+   "excerpt": "EX-99.1\n2\ntm2532248d3_ex99-1.htm\nEXHIBIT 99.1\nExhibit 99.1\nContact:\nEmily Duncan\nfor\nimmediate release\nInvestor Relations\n833-447-2783\ninvestorrelations@constellation.com\nLinsey Wisniewski\nCorporate Communications\n667-218-7700\nlinsey.wisniewski@constellation.com\nConstellation Announces Private Exchange Offers\nand Consent Solicitations for Calpine Corporation Notes\nBALTIMORE – December 9, 2025 –\nConstellation Energy Generation, LLC (\"Constellation\"), a Pennsylvania limited liability company, announced today that it\nhas commenced private offers to exchange any and all of the outstanding (i) 4.625% Senior Unsecured Notes due 2029 (\"Existing\nUnsecured 2029 Notes\"), (ii) 5.000% Senior Unsecured Notes due 2031 (\"Existing Unsecured 2031 Notes\") and (iii) 3.750%\nSenior Secured Notes (\"Existing Secured 2031 Notes\" and, together with the Existing Unsecured 2029 Notes and the Existing\nUnsecured 2031 Notes, the \"Calpine Notes\") of Calpine Corporation (\"Calpine\"), a Delaware corporation, for, to\nthe extent held by eligible noteholders, newly issued (i) 4.625% Senior Unsecured Notes due 2029 (\"New Unsecured 2029 Notes\"),\n(ii) 5.000% Senior Unsecured Notes due 2031 (\"New Unsecured February 2031 Notes\") and (iii) 3.750% Senior Unsecured\nNotes due 2031 (\"New Unsecured March 2031 Notes,\" and, together with the New Unsecured 2029 Notes and New Unsecured February 2031\nNotes, the \"Constellation Notes\") by Constellation having the same interest payment dates, maturity dates and interest rates\nas the Calpine Notes (each, an \"Exchange Offer\", and collectively, the \"Exchange Offers\"). The New February 2031\nUnsecured Notes and New March 2031 Unsecured Notes will no longer have certain redemption features associated with their respective\nCalpine Notes and will contain superior call protection to the Calpine Notes. Eligible holders of Calpine Notes tendered by the Early\nTender Deadline (as defined below) and not validly withdrawn before the Withdrawal Deadline (as defined below), will also receive the\nCash Consideration (as defined below).\nConcurrently with the Exchange Offers, Constellation\nis soliciting consents (collectively, the \"Consent Solicitations\") from eligible holders of Calpine Notes, on behalf of Calpine,\nto amend the Calpine Notes and the indentures governing the Calpine Notes (collectively, the \"Calpine Indentures\") to eliminate\nsubstantially all of the restrictive covenants, restrictive provisions and events of default from the Calpine Indentures and the Calpine\nNotes, other than payment-related and bankruptcy-related events of default. Consents of the holders of not less than a majority in aggregate\nprincipal amount of the Calpine Notes must be obtained for the amendments to the Calpine Notes and the Calpine Indentures to be effective.\nHolders validly tendering their Calpine Notes will be deemed to have delivered consents to the proposed amendments with respect to such\ntendered Calpine Notes. Holders will not be permitted to tender their Calpine Notes without delivering consents or to deliver consents\nwithout tendering their Calpine Notes.\nThe Exchange Offers and Consent Solicitations\nare being made upon the terms and conditions set forth in an exchange offers memorandum and consent solicitations statement, dated December 9,\n2025 (the \"Offering Memorandum\"), copies of which will be made available to holders of the Calpine Notes eligible to participate\nin the Exchange Offers. The following table sets forth the Total Exchange Consideration (as defined below) and the Exchange Consideration\n(as defined below) being offered for the Calpine Notes:\nTotal\nExchange Consideration for Calpine Notes Validly Tendered by the Early Tender Deadline and Not Validly Withdrawn by the\nWithdrawal Deadline\nExchange Consideration\nfor Calpine Notes Validly\nTendered After the Early\nTender Deadline\nTitle of Series of\nCalpine Notes\nCUSIP Number\nAggregate\nPrincipal Amount\nof Calpine Notes\nOutstanding\nConstellation\nNotes to be Issued\nin Exchange for\nCalpine Notes\nPrincipal Amount\nof Constellation\nNotes (1)\nCash\nConsideration (2)\nPrincipal Amount of\nConstellation Notes (3)\nExisting Unsecured 2029 Notes\n131347CP9 (144A)/\nU13055AV7(Reg. S)\n$ 650,000,000\nNew Unsecured 2029 Notes\n$ 1,000\n$1.00 to $2.00\n____\n$ 970\nExisting Unsecured 2031 Notes\n131347CQ7 (144A)/\nU13055AW5 (Reg. S)\n$ 850,000,000\nNew Unsecured February 2031 Notes\n$ 1,000\n$1.00 to $2.00\n____\n$ 970\nExisting Secured 2031 Notes\n131347CR5 (144A)\n/U13055AX3 (Reg. S)\n$ 900,000,000\nNew Unsecured March 2031 Notes\n$ 1,000\n$2.50 to $5.00\n____\n$ 970\n(1) Principal amount of Constellation Notes issued in exchange for each $1,000 principal amount of Calpine\nNotes validly tendered and accepted for exchange.\n(2) Per $1,000 principal amount of the applicable series of Calpine Notes validly tendered by the Early Tender\nDeadline and not validly withdrawn by the Withdrawal Deadline and accepted for exchange, the Cash Consideration (as defined below) will\nbe an amount equal to the product of $1.00 (with respect to the Existing Unsecured 2029 Notes), $1.00 (with respect to the Existing Unsecured\n2031 Notes) and $2.50 (with respect to the Existing Secured 2031 Notes), in each case multiplied by a fraction, the numerator of which\nis the aggregate principal amount of the applicable series of Calpine Notes outstanding as of the Early Tender Deadline and the denominator\nof which is the aggregate principal amount of the applicable series of Calpine Notes validly tendered by the Early Tender Deadline and\nnot validly withdrawn by the Withdrawal Deadline. As a result, the Cash Consideration (as defined below) for each series of Calpine Notes\nwill range from $1.00 per $1,000 principal amount with respect to the Existing Unsecured 2029 Notes, $1.00 per $1,000 principal amount\nwith respect to the Existing Unsecured 2031 Notes or $2.50 per $1,000 principal amount with respect to the Existing Secured 2031 Notes\n(in each case, if all eligible noteholders of each such series of Calpine Notes tender), respec",
+   "signals": {
+    "deal": [
+     "The Exchange Offers and Consent Solicitations are not conditioned upon any minimum aggregate principal amount of Calpine Notes being validly tendered for exchange, but are conditioned upon, among others, the receipt of the requisite consents to adopt the proposed amendments to the Calpine Indentures and the consummation of the previously announced merger transaction contemplated by that certain Agreement and Plan of Merger, dated as of January 10, 2025, by and among Constellation Energy Corporation and Calpine (the \"Merger Agreement\").",
+     "Other than the consummation of the merger transaction contemplated by the Merger Agreement (without which the Exchange Offers will not be consummated, neither the Exchange Consideration nor the Total Exchange Consideration will be paid, nor will the amendments contemplated by the Consent Solicitations become effective), Constellation may generally waive any condition with respect to the Exchange Offers and Consent Solicitations, in its sole discretion, at any time.",
+     "The Constellation Notes will only be available to, and any invitation, offer or agreement to subscribe, purchase or otherwise acquire such notes will be engaged in only with, relevant persons."
+    ],
+    "invest": [
+     "We are committed to investing in innovative technologies to drive the transition to a reliable, sustainable and secure energy future."
+    ]
+   }
+  },
+  {
+   "adsh": "0001868275-25-000099",
+   "form": "8-K",
+   "filed": "2025-11-18",
+   "items": "1.01,2.03,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000099/ceg-20251117.htm",
+   "title": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+   "excerpt": "ceg-20251117\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934\nNovember 17, 2025\nDate of Report (Date of earliest event reported)\nCommission\nFile Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number\n001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716\n(a Pennsylvania corporation)\n1310 Point Street\nBaltimore , Maryland 21231-3380\n(833) 883-0162\n333-85496 CONSTELLATION ENERGY GENERATION, LLC 23-3064219\n(a Pennsylvania limited liability company)\n200 Energy Way\nKennett Square , Pennsylvania 19348-2473\n(833) 883-0162\nCheck the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange on which registered\nCONSTELLATION ENERGY CORPORATION:\nCommon Stock, without par value CEG\nThe Nasdaq Stock Market LLC\nIndicate by check mark whether any of the registrants are emerging growth companies as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐\nIf an emerging growth company, indicate by check mark if any of the registrants have elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐\nSection 1 - Registrant’s Business and Operations\nItem 1.01. Entry into a Material Definitive Agreement\nOn November 17, 2025, Constellation Energy Generation, LLC (“Constellation”) entered into (i) that certain Loan Guarantee Agreement, dated as of November 17, 2025 (the “Loan Guarantee Agreement”) with the U.S. Department of Energy (the “DOE”), as guarantor, acting by and through the Secretary of Energy, (ii) that certain Note Purchase Agreement, dated as of November 17, 2025 (the “Note Purchase Agreement”), among Constellation, the Federal Financing Bank (“FFB”) and the DOE, acting by and through the Secretary of Energy, pursuant to which FFB provided a $1.0 billion commitment to Constellation for the making of advances under the FFB Note (as defined below), and (iii) the Future Advance Promissory Note dated November 17, 2025, made by Constellation to FFB (the “Promissory Note” and, together with the Note Purchase Agreement, the “FFB Documents”, and together with the Loan Guarantee Agreement, the “Loan Documents”), as described below, and which agreements have been filed herewith as Exhibits 10.1 through 10.3, respectively. The financing provided to Constellation by the FFB Documents, and guaranteed by the DOE pursuant to the Loan Guarantee Agreement (the “Guaranteed Loan”), is expected to support the restart and repowering of the Christopher M. Crane Clean Energy Center, an 835 MW nuclear generating station located in Londonderry Township, Pennsylvania (the “Plant” and the restart and repowering thereof being hereinafter referred to as the “Project”). The information contained in Item 2.03 of this Current Report on Form 8-K is incorporated into this Item 1.01.\nSection 2 – Financial Information\nItem 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.\nPursuant to the loan guarantee program established under Title XVII of the Energy Policy Act of 2005, as amended from time to time (the “Title XVII Loan Guarantee Program”), Constellation and the DOE entered into the Loan Guarantee Agreement on November 17, 2025, pursuant to which the DOE agreed to guarantee the obligations of Constellation under the FFB Documents (the “DOE Guarantee”). The FFB Documents provide for a multi-advance term loan facility (the “Facility”), under which Constellation may make term loan borrowings (collectively, the “Guaranteed Loan”) through FFB, in a maximum principal amount not to exceed $1.0 billion, until the earliest of (a) the date the Guaranteed Loan reaches a balance equal to $1.0 billion and (b) September 15, 2030.\nAggregate borrowings under the Facility may not exceed at any time the lesser of (i) eighty percent (80%) of the aggregate amount of Eligible Project Costs incurred on or prior to the date of such requested advance, and (ii) $1.0 billion.\nProceeds of the Guaranteed Loan are required to be used to reimburse Constellation for a portion of certain costs relating to restoration, maintenance, repair, inspection, qualification and licensing of the Plant that are eligible for financing under the Title XVII Loan Guarantee Program (collectively, the “Eligible Project Costs”).\nThe Guaranteed Loan is full recourse to Constellation. Under the Loan Guarantee Agreement, Constellation is obligated to reimburse the DOE in the event that the DOE is required to make any payments to FFB under the DOE Guarantee.\nAdvances . Advances may be requested under the Facility on a quarterly basis through the earliest of (a) the date the Guaranteed Loan reaches an aggregate balance of $1 billion and (b) September 15, 2030. Constellation did not make, or request to make, an initial borrowing in connection with the initial closing of the Loan Guarantee Agreement. In order to utilize the Facility, Constellation must make the initial borrowing no later than May 17, 2027.\nAdvances are subject to satisfaction of custom",
+   "signals": {
+    "deal": [
+     "Entry into a Material Definitive Agreement On November 17, 2025, Constellation Energy Generation, LLC (“Constellation”) entered into (i) that certain Loan Guarantee Agreement, dated as of November 17, 2025 (the “Loan Guarantee Agreement”) with the U.S.",
+     "Department of Energy, in its capacity as guarantor and as loan servicer. 10.2 FFB Note Purchase Agreement, dated as of November 1 7 , 2025, by and among Constellation Energy Generation, LLC, the U.S.",
+     "Department of Energy, in its capacity as guarantor and as loan servicer. 10.2 FFB Note Purchase Agreement, dated as of November 17 , 2025, by and among Constellation Energy Generation, LLC, the U.S."
+    ],
+    "invest": [
+     "In addition, Constellation is subject to Project-related reporting requirements and other project-specific affirmative covenants, including compliance with the requirements of the Title XVII Loan Guarantee Program, construction of the Plant in accordance with the requirements of the Loan Guarantee Agreement and compliance with applicable law, including the Davis-Bacon Act and the Cargo Preference Act of 1954."
+    ]
+   }
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "kr": {
   "128940": {
    "sector": "바이오",
@@ -397,15 +397,74 @@
    "jp": [
     "6503"
    ]
+  },
+  "034020": {
+   "sector": "원전",
+   "name": "두산에너빌리티",
+   "en": [
+    "Doosan Enerbility"
+   ],
+   "peers": [
+    "BWXT",
+    "SMR",
+    "CCJ"
+   ],
+   "customers": [],
+   "jp": [
+    "7011",
+    "6501"
+   ]
+  },
+  "052690": {
+   "sector": "원전",
+   "name": "한전기술",
+   "en": [
+    "KEPCO Engineering",
+    "KEPCO E&C"
+   ],
+   "peers": [
+    "BWXT"
+   ],
+   "customers": [],
+   "jp": []
+  },
+  "051600": {
+   "sector": "원전",
+   "name": "한전KPS",
+   "en": [
+    "KEPCO KPS",
+    "KEPCO Plant Service"
+   ],
+   "peers": [
+    "CEG",
+    "VST"
+   ],
+   "customers": [],
+   "jp": []
+  },
+  "000720": {
+   "sector": "원전",
+   "name": "현대건설",
+   "en": [
+    "Hyundai Engineering & Construction",
+    "Hyundai E&C"
+   ],
+   "peers": [
+    "SMR",
+    "OKLO",
+    "LEU"
+   ],
+   "customers": [],
+   "jp": []
   }
  },
  "lastRun": {
   "probe": "2026-12-16",
-  "filings": "2026-12-16",
-  "financials": "2026-12-16",
-  "events": "2026-12-16",
-  "sections": "2026-12-16",
-  "mentions": "2026-12-16",
+  "filings": "2026-12-17",
+  "financials": "2026-12-17",
+  "events": "2026-12-17",
+  "sections": "2026-12-17",
+  "mentions": "2026-12-17",
   "nport": "2026-12-16"
  }
 }

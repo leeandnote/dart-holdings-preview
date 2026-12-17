@@ -1,0 +1,2357 @@
+{
+ "ticker": "CCJ",
+ "cik": 1009001,
+ "name": "CAMECO CORP",
+ "sic": "Miscellaneous Metal Ores",
+ "country": null,
+ "links": [
+  {
+   "code": "034020",
+   "name": "두산에너빌리티",
+   "role": "peer"
+  }
+ ],
+ "filingsUpdated": "2026-12-17",
+ "filings": [
+  {
+   "form": "6-K",
+   "filed": "2026-11-06",
+   "period": "2026-11-06",
+   "adsh": "0001193125-26-451174",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526451174/d58993d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-11-05",
+   "period": "2026-11-05",
+   "adsh": "0001193125-26-449424",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526449424/d172780d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-11-04",
+   "period": "2026-11-04",
+   "adsh": "0001193125-26-447681",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526447681/d183354d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-10-30",
+   "period": "2026-10-30",
+   "adsh": "0001193125-26-439858",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-10-01",
+   "period": "2026-10-01",
+   "adsh": "0001193125-26-410308",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526410308/d59652d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-07-31",
+   "period": "2026-07-31",
+   "adsh": "0001193125-26-327250",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526327250/d307413d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-07-31",
+   "period": "2026-07-31",
+   "adsh": "0001193125-26-326768",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526326768/d125942d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-07-15",
+   "period": "2026-07-15",
+   "adsh": "0001193125-26-304516",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526304516/d113725d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-07-06",
+   "period": "2026-07-06",
+   "adsh": "0001193125-26-295796",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526295796/d95710d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-07-02",
+   "period": "2026-07-02",
+   "adsh": "0001193125-26-293855",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526293855/d21040d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-06-26",
+   "period": "2026-06-26",
+   "adsh": "0001193125-26-284176",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526284176/d162933d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-06-23",
+   "period": "2026-06-23",
+   "adsh": "0001193125-26-279269",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526279269/d83887d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-06-01",
+   "period": "2026-06-01",
+   "adsh": "0001193125-26-251389",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526251389/d131530d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-05-28",
+   "period": "2026-05-28",
+   "adsh": "0001193125-26-243228",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526243228/d162807d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-05-11",
+   "period": "2026-05-11",
+   "adsh": "0001193125-26-216519",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526216519/d143481d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-05-08",
+   "period": "2026-05-08",
+   "adsh": "0001193125-26-213812",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526213812/d152766d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-05-05",
+   "period": "2026-05-05",
+   "adsh": "0001193125-26-205080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526205080/d103546d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-04-02",
+   "period": "2026-04-02",
+   "adsh": "0001193125-26-139310",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526139310/d48743d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-04-02",
+   "period": "2026-04-02",
+   "adsh": "0001193125-26-139308",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526139308/d711806d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-04-02",
+   "period": "2026-04-02",
+   "adsh": "0001193125-26-139305",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526139305/d852335d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2026-03-19",
+   "period": "2025-12-31",
+   "adsh": "0001193125-26-116229",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-03-02",
+   "period": "2026-03-02",
+   "adsh": "0001193125-26-085244",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526085244/d27416d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-02-13",
+   "period": "2026-02-13",
+   "adsh": "0001193125-26-049832",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526049832/d34107d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-01-23",
+   "period": "2026-01-23",
+   "adsh": "0001193125-26-020629",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526020629/d94294d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-11-05",
+   "period": "2025-11-05",
+   "adsh": "0001193125-25-265699",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525265699/d98134d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-10-31",
+   "period": "2025-10-31",
+   "adsh": "0001193125-25-260490",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525260490/d23402d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-10-28",
+   "period": "2025-10-28",
+   "adsh": "0001193125-25-253372",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525253372/d935274d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-09-15",
+   "period": "2025-09-15",
+   "adsh": "0001193125-25-203091",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525203091/d943493d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-08-28",
+   "period": "2025-08-28",
+   "adsh": "0001193125-25-191366",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525191366/d62382d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-07-31",
+   "period": "2025-07-31",
+   "adsh": "0001193125-25-170075",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525170075/d16083d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-06-27",
+   "period": "2025-06-27",
+   "adsh": "0001193125-25-150417",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525150417/d91531d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-06-09",
+   "period": "2025-06-09",
+   "adsh": "0001193125-25-137600",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525137600/d892144d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-06-04",
+   "period": "2025-06-04",
+   "adsh": "0001193125-25-134722",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525134722/d922227d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-05-12",
+   "period": "2025-05-12",
+   "adsh": "0001193125-25-117540",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525117540/d38166d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-05-01",
+   "period": "2025-05-01",
+   "adsh": "0001193125-25-108770",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525108770/d795097d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-04-03",
+   "period": "2025-04-03",
+   "adsh": "0001193125-25-072177",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525072177/d931328d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-04-03",
+   "period": "2025-04-03",
+   "adsh": "0001193125-25-072172",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525072172/d859263d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-04-03",
+   "period": "2025-04-03",
+   "adsh": "0001193125-25-072166",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525072166/d915457d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2025-03-21",
+   "period": "2024-12-31",
+   "adsh": "0001193125-25-060350",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525060350/d869009d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-02-21",
+   "period": "2025-02-21",
+   "adsh": "0001193125-25-031872",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525031872/d857304d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-02-20",
+   "period": "2025-02-20",
+   "adsh": "0001193125-25-030101",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525030101/d924960d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-01-27",
+   "period": "2025-01-27",
+   "adsh": "0001193125-25-013190",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525013190/d926709d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-01-23",
+   "period": "2025-01-23",
+   "adsh": "0001193125-25-011327",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525011327/d838855d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-01-17",
+   "period": "2025-01-17",
+   "adsh": "0001193125-25-008230",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525008230/d129831d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-01-10",
+   "period": "2025-01-10",
+   "adsh": "0001193125-25-004179",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525004179/d681031d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2025-01-02",
+   "period": "2025-01-02",
+   "adsh": "0001193125-25-000319",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312525000319/d921473d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-11-13",
+   "period": "2024-11-13",
+   "adsh": "0001193125-24-257086",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524257086/d846265d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-11-12",
+   "period": "2024-11-12",
+   "adsh": "0001193125-24-255298",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524255298/d872335d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-11-07",
+   "period": "2024-11-07",
+   "adsh": "0001193125-24-252580",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524252580/d814682d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-07-31",
+   "period": "2024-07-31",
+   "adsh": "0001193125-24-189480",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524189480/d806046d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-06-27",
+   "period": "2024-06-27",
+   "adsh": "0001193125-24-170728",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524170728/d835438d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-05-28",
+   "period": "2024-05-28",
+   "adsh": "0001193125-24-147792",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524147792/d840423d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-05-10",
+   "period": "2024-05-10",
+   "adsh": "0001193125-24-135871",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524135871/d807312d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-04-30",
+   "period": "2024-04-30",
+   "adsh": "0001193125-24-123700",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524123700/d799418d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-04-09",
+   "period": "2024-04-09",
+   "adsh": "0001193125-24-090328",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524090328/d804140d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-04-05",
+   "period": "2024-04-05",
+   "adsh": "0001193125-24-088138",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524088138/d764441d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-04-05",
+   "period": "2024-04-05",
+   "adsh": "0001193125-24-088137",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524088137/d99082d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-03-22",
+   "period": "2024-03-22",
+   "adsh": "0001193125-24-075474",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524075474/d811310d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2024-03-22",
+   "period": "2023-12-31",
+   "adsh": "0001193125-24-075464",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524075464/d764353d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-02-08",
+   "period": "2024-02-08",
+   "adsh": "0001193125-24-027551",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524027551/d752134d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-01-19",
+   "period": "2024-01-19",
+   "adsh": "0001193125-24-011294",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524011294/d624120d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2024-01-12",
+   "period": "2024-01-12",
+   "adsh": "0001193125-24-007156",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312524007156/d539389d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-12-01",
+   "period": "2023-12-01",
+   "adsh": "0001193125-23-286913",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523286913/d97736d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-11-08",
+   "period": "2023-11-08",
+   "adsh": "0001193125-23-273185",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523273185/d591628d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-11-03",
+   "period": "2023-11-03",
+   "adsh": "0001193125-23-270239",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523270239/d863268d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-10-31",
+   "period": "2023-10-31",
+   "adsh": "0001193125-23-266724",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523266724/d542228d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-10-30",
+   "period": "2023-10-30",
+   "adsh": "0001193125-23-266102",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523266102/d516646d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-10-18",
+   "period": "2023-10-18",
+   "adsh": "0001193125-23-258513",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523258513/d570584d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-09-05",
+   "period": "2023-09-05",
+   "adsh": "0001193125-23-228235",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523228235/d436665d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-08-02",
+   "period": "2023-08-02",
+   "adsh": "0001193125-23-201159",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523201159/d570853d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-07-07",
+   "period": "2023-07-07",
+   "adsh": "0001193125-23-183482",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523183482/d527994d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-05-11",
+   "period": "2023-05-11",
+   "adsh": "0001193125-23-141769",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523141769/d293704d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-04-28",
+   "period": "2023-04-28",
+   "adsh": "0001193125-23-124364",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523124364/d485185d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-04-06",
+   "period": "2023-04-06",
+   "adsh": "0001193125-23-093404",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523093404/d495249d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-04-06",
+   "period": "2023-04-06",
+   "adsh": "0001193125-23-093397",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523093397/d425438d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2023-03-29",
+   "period": "2022-12-31",
+   "adsh": "0001193125-23-083565",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523083565/d381976d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-03-27",
+   "period": "2023-03-27",
+   "adsh": "0001193125-23-080590",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523080590/d458299d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-02-09",
+   "period": "2023-02-09",
+   "adsh": "0001193125-23-029364",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523029364/d407700d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-02-09",
+   "period": "2023-02-09",
+   "adsh": "0001193125-23-029304",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523029304/d801906d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2023-01-13",
+   "period": "2023-01-13",
+   "adsh": "0001193125-23-007999",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312523007999/d410012d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-11-10",
+   "period": "2022-11-10",
+   "adsh": "0001193125-22-282140",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522282140/d408936d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-11-08",
+   "period": "2022-11-08",
+   "adsh": "0001193125-22-279770",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522279770/d394414d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-10-27",
+   "period": "2022-10-27",
+   "adsh": "0001193125-22-270353",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522270353/d377664d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-10-18",
+   "period": "2022-10-18",
+   "adsh": "0001193125-22-264515",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522264515/d413779d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-10-17",
+   "period": "2022-10-17",
+   "adsh": "0001193125-22-263444",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522263444/d397920d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-10-13",
+   "period": "2022-10-12",
+   "adsh": "0001193125-22-261661",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522261661/d356360d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-10-12",
+   "period": "2022-10-11",
+   "adsh": "0001193125-22-260824",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522260824/d576470d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-07-27",
+   "period": "2022-07-27",
+   "adsh": "0001193125-22-202679",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522202679/d381670d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-07-11",
+   "period": "2022-07-11",
+   "adsh": "0001193125-22-191067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522191067/d380101d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-05-20",
+   "period": "2022-05-20",
+   "adsh": "0001193125-22-155708",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522155708/d710965d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-05-11",
+   "period": "2022-05-11",
+   "adsh": "0001193125-22-147151",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522147151/d262189d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-05-11",
+   "period": "2022-05-11",
+   "adsh": "0001193125-22-147096",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522147096/d360768d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-05-05",
+   "period": "2022-05-05",
+   "adsh": "0001193125-22-141342",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522141342/d337682d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-04-06",
+   "period": "2022-04-06",
+   "adsh": "0001193125-22-097057",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522097057/d262168d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2022-03-22",
+   "period": "2021-12-31",
+   "adsh": "0001193125-22-081448",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522081448/d328590d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-02-18",
+   "period": "2022-02-18",
+   "adsh": "0001193125-22-046142",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522046142/d823005d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-02-09",
+   "period": "2022-02-09",
+   "adsh": "0001193125-22-031861",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522031861/d196778d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2022-01-24",
+   "period": "2022-01-24",
+   "adsh": "0001193125-22-015670",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312522015670/d246577d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-10-29",
+   "period": "2021-10-29",
+   "adsh": "0001193125-21-312347",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521312347/d219648d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-07-28",
+   "period": "2021-07-28",
+   "adsh": "0001193125-21-226561",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521226561/d192775d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-07-08",
+   "period": "2021-07-08",
+   "adsh": "0001193125-21-210483",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521210483/d192505d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-07-06",
+   "period": "2021-07-06",
+   "adsh": "0001193125-21-208288",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521208288/d148226d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-07-02",
+   "period": "2021-07-02",
+   "adsh": "0001193125-21-207160",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521207160/d151805d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-05-07",
+   "period": "2021-05-07",
+   "adsh": "0001193125-21-154158",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521154158/d274073d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-05-07",
+   "period": "2021-05-07",
+   "adsh": "0001193125-21-154085",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521154085/d333418d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-04-12",
+   "period": "2021-04-12",
+   "adsh": "0001193125-21-112794",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521112794/d115181d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-04-06",
+   "period": "2021-04-06",
+   "adsh": "0001193125-21-107214",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521107214/d125130d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2021-03-19",
+   "period": "2020-12-31",
+   "adsh": "0001193125-21-087174",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521087174/d141434d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-02-19",
+   "period": "2021-02-19",
+   "adsh": "0001193125-21-048524",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521048524/d143832d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-02-10",
+   "period": "2021-02-10",
+   "adsh": "0001193125-21-035711",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521035711/d121720d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-02-02",
+   "period": "2021-02-02",
+   "adsh": "0001193125-21-025546",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521025546/d108548d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2021-01-22",
+   "period": "2021-01-22",
+   "adsh": "0001193125-21-014359",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312521014359/d101640d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-12-16",
+   "period": "2020-12-16",
+   "adsh": "0001193125-20-318709",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520318709/d37051d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-12-15",
+   "period": "2020-12-15",
+   "adsh": "0001193125-20-317685",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520317685/d66408d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-11-04",
+   "period": "2020-11-04",
+   "adsh": "0001193125-20-285174",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520285174/d29588d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-11-02",
+   "period": "2020-11-02",
+   "adsh": "0001193125-20-283541",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520283541/d34184d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-10-26",
+   "period": "2020-10-26",
+   "adsh": "0001193125-20-276433",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520276433/d53248d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-10-22",
+   "period": "2020-10-22",
+   "adsh": "0001193125-20-274143",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520274143/d73056d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-10-19",
+   "period": "2020-10-19",
+   "adsh": "0001193125-20-271795",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520271795/d98156d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-07-29",
+   "period": "2020-07-29",
+   "adsh": "0001193125-20-201951",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520201951/d94491d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-07-29",
+   "period": "2020-07-29",
+   "adsh": "0001193125-20-201910",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520201910/d42842d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-06-29",
+   "period": "2020-06-29",
+   "adsh": "0001193125-20-182415",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520182415/d942484d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-05-12",
+   "period": "2020-05-12",
+   "adsh": "0001193125-20-140085",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520140085/d876692d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-05-01",
+   "period": "2020-05-01",
+   "adsh": "0001193125-20-129858",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520129858/d844790d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-05-01",
+   "period": "2020-05-01",
+   "adsh": "0001193125-20-129743",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520129743/d925244d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-04-15",
+   "period": "2020-04-15",
+   "adsh": "0001193125-20-107831",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520107831/d178632d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-04-14",
+   "period": "2020-04-14",
+   "adsh": "0001193125-20-106331",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520106331/d930999d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-04-09",
+   "period": "2020-04-08",
+   "adsh": "0001193125-20-102320",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520102320/d900721d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-04-08",
+   "period": "2020-04-08",
+   "adsh": "0001193125-20-101067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520101067/d914493d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-03-27",
+   "period": "2020-03-27",
+   "adsh": "0001193125-20-088715",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520088715/d898679d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2020-03-27",
+   "period": "2019-12-31",
+   "adsh": "0001193125-20-088317",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520088317/d888784d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-03-25",
+   "period": "2020-03-25",
+   "adsh": "0001193125-20-084699",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520084699/d905216d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-03-24",
+   "period": "2020-03-24",
+   "adsh": "0001193125-20-083410",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520083410/d832939d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-02-07",
+   "period": "2020-02-07",
+   "adsh": "0001193125-20-027606",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520027606/d866105d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2020-01-24",
+   "period": "2020-01-24",
+   "adsh": "0001193125-20-013805",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312520013805/d815753d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-11-01",
+   "period": "2019-11-01",
+   "adsh": "0001193125-19-282112",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519282112/d825946d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-11-01",
+   "period": "2019-11-01",
+   "adsh": "0001193125-19-281162",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519281162/d815943d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-07-25",
+   "period": "2019-07-25",
+   "adsh": "0001193125-19-202344",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519202344/d778047d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-07-15",
+   "period": "2019-07-13",
+   "adsh": "0001193125-19-193951",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519193951/d778425d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-05-08",
+   "period": "2019-05-08",
+   "adsh": "0001193125-19-141059",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519141059/d743624d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-05-01",
+   "period": "2019-05-01",
+   "adsh": "0001193125-19-131628",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519131628/d705708d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-04-30",
+   "period": "2019-04-30",
+   "adsh": "0001193125-19-128371",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519128371/d738750d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-04-05",
+   "period": "2019-04-05",
+   "adsh": "0001193125-19-098618",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519098618/d727251d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-04-01",
+   "period": "2019-04-01",
+   "adsh": "0001193125-19-094143",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519094143/d703747d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2019-03-29",
+   "period": "2018-12-31",
+   "adsh": "0001193125-19-092356",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519092356/d715162d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-03-04",
+   "period": "2019-03-01",
+   "adsh": "0001193125-19-061883",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519061883/d717502d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-02-11",
+   "period": "2019-02-11",
+   "adsh": "0001193125-19-033243",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519033243/d682996d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2019-01-22",
+   "period": "2019-01-22",
+   "adsh": "0001193125-19-013618",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312519013618/d650075d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-11-02",
+   "period": "2018-11-02",
+   "adsh": "0001193125-18-316636",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518316636/d602124d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-10-26",
+   "period": "2018-10-26",
+   "adsh": "0001193125-18-308805",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518308805/d645807d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-09-27",
+   "period": "2018-09-27",
+   "adsh": "0001193125-18-285113",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518285113/d623172d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-07-31",
+   "period": "2018-07-31",
+   "adsh": "0001193125-18-232771",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518232771/d568436d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-07-26",
+   "period": "2018-07-26",
+   "adsh": "0001193125-18-226987",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518226987/d521544d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-07-19",
+   "period": "2018-07-19",
+   "adsh": "0001193125-18-221206",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518221206/d558294d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-05-17",
+   "period": "2018-05-17",
+   "adsh": "0001193125-18-166180",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518166180/d780249d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-04-27",
+   "period": "2018-04-27",
+   "adsh": "0001193125-18-137628",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518137628/d553910d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-04-06",
+   "period": "2018-04-06",
+   "adsh": "0001193125-18-109457",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518109457/d551399d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2018-03-28",
+   "period": "2017-12-31",
+   "adsh": "0001193125-18-099445",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518099445/d479863d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-02-14",
+   "period": "2018-02-14",
+   "adsh": "0001193125-18-044823",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518044823/d492932d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-02-09",
+   "period": "2018-02-09",
+   "adsh": "0001193125-18-037217",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518037217/d479791d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-01-31",
+   "period": "2018-01-31",
+   "adsh": "0001193125-18-026927",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518026927/d500828d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2018-01-26",
+   "period": "2018-01-26",
+   "adsh": "0001193125-18-020932",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312518020932/d530494d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-12-11",
+   "period": "2017-12-11",
+   "adsh": "0001193125-17-366079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517366079/d510439d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-11-16",
+   "period": "2017-11-16",
+   "adsh": "0001193125-17-345407",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517345407/d497192d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-11-09",
+   "period": "2017-11-09",
+   "adsh": "0001193125-17-338534",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517338534/d492282d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-10-27",
+   "period": "2016-10-27",
+   "adsh": "0001193125-17-322424",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517322424/d393589d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-07-27",
+   "period": "2017-07-27",
+   "adsh": "0001193125-17-237934",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517237934/d403558d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-05-12",
+   "period": "2017-05-12",
+   "adsh": "0001193125-17-168225",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517168225/d395790d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-04-28",
+   "period": "2017-04-28",
+   "adsh": "0001193125-17-146437",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517146437/d380260d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-04-07",
+   "period": "2017-04-07",
+   "adsh": "0001193125-17-115364",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517115364/d268905d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-03-24",
+   "period": "2017-03-24",
+   "adsh": "0001193125-17-095011",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517095011/d331187d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2017-03-23",
+   "period": "2016-12-31",
+   "adsh": "0001193125-17-093880",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517093880/d326339d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-02-10",
+   "period": "2017-02-10",
+   "adsh": "0001193125-17-037686",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517037686/d342781d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-02-10",
+   "period": "2017-02-10",
+   "adsh": "0001193125-17-037574",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517037574/d330058d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-02-09",
+   "period": "2017-02-09",
+   "adsh": "0001193125-17-036195",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517036195/d337013d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-02-01",
+   "period": "2017-02-01",
+   "adsh": "0001193125-17-027001",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517027001/d338693d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-01-18",
+   "period": "2017-01-18",
+   "adsh": "0001193125-17-012170",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517012170/d320760d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2017-01-17",
+   "period": "2017-01-17",
+   "adsh": "0001193125-17-010660",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312517010660/d305429d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-12-07",
+   "period": "2016-12-06",
+   "adsh": "0001193125-16-787169",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516787169/d311587d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-12-02",
+   "period": "2016-12-01",
+   "adsh": "0001193125-16-783474",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516783474/d308000d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-11-02",
+   "period": "2016-09-30",
+   "adsh": "0001193125-16-756477",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516756477/d276143d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-07-28",
+   "period": "2016-07-28",
+   "adsh": "0001193125-16-661781",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516661781/d187050d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-07-11",
+   "period": "2016-07-11",
+   "adsh": "0001193125-16-645435",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516645435/d224017d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-06-01",
+   "period": "2016-06-01",
+   "adsh": "0001193125-16-610014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516610014/d194987d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-05-27",
+   "period": "2016-05-27",
+   "adsh": "0001193125-16-606276",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516606276/d188890d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-05-12",
+   "period": "2016-05-12",
+   "adsh": "0001193125-16-588420",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516588420/d165018d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-04-29",
+   "period": "2016-04-29",
+   "adsh": "0001193125-16-568980",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516568980/d186898d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-04-29",
+   "period": "2016-04-29",
+   "adsh": "0001193125-16-568367",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516568367/d186902d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-04-22",
+   "period": "2016-04-22",
+   "adsh": "0001193125-16-551417",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516551417/d177742d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-04-07",
+   "period": "2016-04-07",
+   "adsh": "0001193125-16-533285",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516533285/d164708d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-03-30",
+   "period": "2016-03-29",
+   "adsh": "0001193125-16-521667",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516521667/d166183d6k.htm"
+  },
+  {
+   "form": "40-F",
+   "filed": "2016-03-30",
+   "period": "2015-12-31",
+   "adsh": "0001193125-16-521653",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516521653/d166465d40f.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-02-08",
+   "period": "2016-02-08",
+   "adsh": "0001193125-16-453593",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516453593/d134768d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-02-05",
+   "period": "2016-02-05",
+   "adsh": "0001193125-16-451748",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516451748/d120123d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-02-04",
+   "period": "2016-02-04",
+   "adsh": "0001193125-16-450268",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516450268/d120157d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2016-01-07",
+   "period": "2016-01-07",
+   "adsh": "0001193125-16-423199",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312516423199/d115286d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2015-12-18",
+   "period": "2015-12-18",
+   "adsh": "0001193125-15-407290",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312515407290/d104672d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2015-12-17",
+   "period": "2015-12-17",
+   "adsh": "0001193125-15-405799",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312515405799/d107520d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2015-12-15",
+   "period": "2015-12-15",
+   "adsh": "0001193125-15-403628",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312515403628/d22516d6k.htm"
+  },
+  {
+   "form": "6-K",
+   "filed": "2015-12-04",
+   "period": "2015-12-04",
+   "adsh": "0001193125-15-395070",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312515395070/d30259d6k.htm"
+  }
+ ],
+ "financialsUpdated": "2026-12-17",
+ "financials": {
+  "revenue": {
+   "unit": "CAD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 1474984000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2023-03-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 1868003000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2024-03-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 2587758000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2025-03-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 3135772000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 3481933000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "CAD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -136212000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2023-03-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 15051000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2024-03-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 282861000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2025-03-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 510114000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 618142000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    }
+   ]
+  },
+  "pretaxIncome": {
+   "unit": "CAD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -103855000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2023-03-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 84795000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2024-03-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 487153000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2025-03-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 256716000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 777261000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "CAD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -102654000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2023-03-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 89264000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2024-03-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 360816000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2025-03-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 171842000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 589542000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "CAD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 98784000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2023-03-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 143448000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2024-03-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 153631000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2025-03-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 211635000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 333025000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    }
+   ]
+  },
+  "acquisitions": {
+   "unit": "CAD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 0,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2023-03-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 101681000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2024-03-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 3028977000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2025-03-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 0,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2025-03-21"
+    }
+   ]
+  },
+  "rnd": {
+   "unit": "CAD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 7168000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2023-03-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 12175000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2024-03-22"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 21036000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2025-03-21"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 36540000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 38467000,
+     "fp": "FY",
+     "form": "40-F",
+     "filed": "2026-03-19"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-17",
+ "events": [
+  {
+   "adsh": "0001193125-26-451174",
+   "form": "6-K",
+   "filed": "2026-11-06",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526451174/d58993dex991.htm",
+   "title": "EQUITY DISTRIBUTION AGREEMENT",
+   "excerpt": "EX-99.1\n2\nd58993dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nCAMECO CORPORATION\nUS$1,000,000,000\nEQUITY DISTRIBUTION AGREEMENT\nNovember 5, 2026\nTD Securities Inc.\n66 Wellington Street West, 10 th Floor\nToronto, Ontario M5K 1A2\nTD Securities (USA) LLC\n1 Vanderbilt Avenue\nNew York, New York 10017\nCIBC World Markets Inc.\n161 Bay Street, 6 th Floor\nToronto, Ontario M5J 2S8\nCIBC World Markets Corp.\n300 Madison Ave, 6 th Floor\nNew York, New York 10017\nScotia Capital Inc.\n40 Temperance Street, 6 th Floor\nToronto, Ontario M5H 0B4\nScotia Capital (USA) Inc.\n250 Vesey Street, 24 th Floor\nNew York, New York 10281\nLadies and Gentlemen:\nCameco Corporation, a corporation incorporated under the Canada Business Corporations Act (the\n“ Corporation ”), confirms its agreement (this “ Agreement ”) with TD Securities Inc., CIBC World Markets Inc. and Scotia Capital Inc. (collectively, the “ Canadian Agents ”), and TD Securities\n(USA) LLC, CIBC World Markets Corp. and Scotia Capital (USA) Inc. (collectively, the “ U.S. Agents ”, and together with the Canadian Agents, the “ Agents ”) to issue and sell common shares of the Corporation upon\nand subject to the terms and conditions contained herein. Capitalized terms used herein have the meanings given to them in Section 26 hereof.\n1.\nIssuance and Sale of Shares\nThe Corporation agrees that, from time to time during the term of this Agreement, on the terms and subject to the conditions\nset forth herein, it may issue and sell through the Agents, common shares (the “ Shares ”) of the Corporation having an aggregate sales price of up to US$1,000,000,000 (or the equivalent in Canadian currency) (the\n“ Offering ”). The Shares will be sold on the terms set forth herein at such times and in such amounts as the Corporation and the Agents shall agree from time to time. The issuance and sale of the Shares through the Agents will be\neffected pursuant to the Canadian Prospectus (as defined below) and the Registration Statement (as defined below) filed by the Corporation, which Registration Statement became effective upon filing with the U.S. Securities and Exchange Commission\n(the “ SEC ”) pursuant to Rule 467(a) under the Securities Act.\nWhen determining the aggregate value of\nthe Placement Shares (as defined below) sold, the Corporation will use the daily exchange rate posted by the Bank of Canada on the date the applicable Placement Shares were sold to determine the United States dollar equivalent of any Placement\nShares sold in consideration for Canadian dollars.\nNothing contained herein shall prohibit or restrict the Corporation from\nissuing securities or raising money in any manner other than through Placements pursuant to this Agreement.\n2.\nPlacements\n(a)  Placement Notice . Each time that the Corporation wishes to issue and sell Shares hereunder (each, a\n“ Placement ”), it will notify the applicable Agent that the Corporation has selected such Agent, in its sole discretion, to act as its agent in respect of such Placement by e-mail notice (or\nother method mutually agreed to in writing by the parties) (a “ Placement Notice ”) containing the parameters within which it desires to sell the Shares, which shall at a minimum include (i) the number of Shares to be sold\nunder the applicable Placement pursuant to this Agreement (“ Placement Shares ”), (ii) the time period during which sales are requested to be made, (iii) any limitation on the number of Placement Shares that may be sold in any\none Trading Day (as defined below), (iv) whether the Corporation desires the Placement Shares to be sold on a particular stock exchange, (v) any minimum price below which sales may not be made, and (vi) the amount of the Placement Fee,\nwith a copy to the other Agents. The Placement Notice shall originate from any two of the individuals (each an “ Authorized Representative ”) from the Corporation set forth on Schedule 1 , and shall be\naddressed to each of the respective individuals from the applicable Agent set forth on Schedule 1 attached hereto, as such Schedule 1 may be amended from time to time by notice given in accordance\nwith Section 14. The Placement Notice shall be effective upon delivery to the applicable Agent unless and until (A) the entire amount of the Placement Shares referred to in the Placement Notice have been sold, (B) the Placement Notice\nis suspended or terminated in accordance with the notice requirements set forth in Section 4 or Section 13 , as applicable, (C) the Corporation issues a subsequent Placement Notice with\nparameters superseding those on the earlier Placement Notice, or (D) this Agreement has been terminated under the provisions of Section 13 . Notwithstanding the foregoing, the Corporation may not deliver a Placement\nNotice to an Agent if the Corporation has delivered a continuing Placement Notice to another Agent, unless the Corporation has terminated the prior Placement Notice in accordance with the notice requirements set forth in\nSection 4 .\n(b)  Placement Fee . The amount of compensation to be paid by the\nCorporation to the Agents with respect to each Placement under this Agreement shall be equal to up to 2% of the gross proceeds from such Placement (the “ Placement Fee ”) as set out in the Placement Notice, which amount shall be\npaid in the same currency as the sale of the Placement Shares it pertains to.\n(c)  No Obligation . It is\nexpressly acknowledged and agreed that neither the Corporation nor the Agents will have any obligation whatsoever with respect to a Placement or any Placement Shares unless and until the Corporation delivers a Placement Notice to the applicable\nAgent, which Placement Notice has not been suspended or otherwise terminated in accordance with the terms of this Agreement, and then only upon the terms specified therein and herein. It is also expressly acknowledged that the Agents will be under\nno obligation to purchase Placement Shares on a principal basis. In the event of a conflict between the terms of this Agreement and the terms ",
+   "signals": {
+    "deal": [
+     "The Material Entities are the only material subsidiaries, joint venture or partnership in which the Corporation has an interest or participates in that would have to be disclosed by the Corporation in its Annual Information Form for its fiscal year ended December 31, 2025 pursuant to Section 3.2 – Intercorporate Relationships of Form 51-102F2 pursuant to NI 51-102.",
+     "JV Inkai has been formed and is existing under the laws of Kazakhstan, with power and authority to own, lease and operate its properties and to conduct its business as now conducted by it and the Corporation holds a 40.0% limited partnership interest in JV Inkai.",
+     "To the extent that the Corporation has or hereafter may acquire any immunity from jurisdiction of any court or from any legal process (whether through service of notice, attachment prior to judgment, attachment in aid of execution, execution or otherwise) with respect to itself or its property, it hereby irrevocably waives such immunity in respect of its obligations under the above-referenced documents, to the extent permitted by law.",
+     "Inkai was registered as a limited liability partnership formed under the laws of the Republic of Kazakhstan on 21 March 1996, and re-registered on 7 December 1998 in accordance with Kazakhstan Law, and is qualified to carry on its business in the Republic of Kazakhstan. 2."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-449424",
+   "form": "6-K",
+   "filed": "2026-11-05",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526449424/d172780dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd172780dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nSaskatoon\nSaskatchewan\nAll amounts in Canadian dollars\nCanada\nunless specified otherwise\nCameco Reports Document Filing\nNovember 4, 2026\nCameco Corporation (TSX: CCO; NYSE: CCJ) reported today that it filed a technical report for the McArthur River operation on a voluntary basis under National\nInstrument 43-101 – Standards of Disclosure for Mineral Projects (“NI 43-101”). The technical report is being filed to provide updated information\nrelating to the McArthur River operation and not as a result of a change in mineral reserves or mineral resources that constitutes a material change in relation to Cameco. The technical report has been posted on our website and SEDAR+ at\nwww.sedarplus.ca and on EDGAR on the SEC website at www.sec.gov. Our website, SEDAR+ and EDGAR are not part of this press release and are not incorporated by reference herein. Readers are encouraged to read the technical report in its entirety,\nincluding all qualifications, assumptions and exclusions therein.\nProfile\nCameco is one of the largest global providers of the uranium fuel needed to power a secure energy future. Our competitive position is based on our\ncontrolling ownership of the world’s largest high-grade reserves and low-cost operations, as well as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse\nElectric Company and Global Laser Enrichment. Utilities around the world rely on Cameco to provide global nuclear fuel solutions for the generation of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock\nexchanges. Our head office is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean\nCameco Corporation and its subsidiaries unless otherwise indicated.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\nVeronica Baker\n306-716-6782\n306-385-5541\ncory_kos@cameco.com\nveronica_baker@cameco.com",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-447681",
+   "form": "6-K",
+   "filed": "2026-11-04",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526447681/d183354dex991.htm",
+   "title": "National Instrument 43-101",
+   "excerpt": "EX-99.1\n2\nd183354dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nMcArthur River Operation\nNorthern\nSaskatchewan, Canada\nNational Instrument 43-101\nTechnical Report\nEffective Date: September 30, 2026\nDate of Technical Report: November 4, 2026\nPREPARED FOR CAMECO\nCORPORATION BY:\nBIMAN P. BHARADWAJ, P.ENG.\nDALEY MCINTYRE, P.ENG.\nGREGORY M. MURDOCK, P.ENG.\nKEITH PERRY, P.ENG.\nALAIN D. RENAUD, P.GEO.\nTable of contents\nTable of contents\ni\nTables\nv\nFigures\nvi\nUnits of measure and abbreviations\nviii\n1    Summary\n1\n1.1   Preamble\n1\n1.2   Introduction\n1\n1.3   Property tenure\n2\n1.4   Location and site description\n2\n1.5   Geology and mineralization\n3\n1.6   Exploration\n3\n1.7   Mineral resources and mineral reserves\n4\n1.8   Mining\n5\n1.9   Processing\n6\n1.10 Environmental assessment and licensing\n7\n1.11 Key Lake tailings management\n8\n1.12 Production plan\n8\n1.13 Economic analysis and costs\n9\n1.14 Mining and milling risks\n10\n1.15 Conclusions and recommendations\n10\n2    Introduction\n13\n2.1   Introduction and purpose\n13\n2.2   Report basis\n14\n3    Reliance on other experts\n15\n4    Property description and location\n16\n4.1   Location\n16\n4.2   Mineral tenure\n18\n4.3   Surface tenure\n21\n4.4   Taxes and royalties\n22\n4.5   Known environmental liabilities\n22\n4.6   Permitting\n22\n5    Accessibility, climate, local resources, infrastructure and\nphysiography\n24\n5.1   Access\n24\n5.2   Climate\n24\ni\n5.3   Physiography\n25\n5.4   Local resources\n25\n5.5   Mine and infrastructure\n26\n6    History\n27\n6.1   Ownership\n27\n6.2   Exploration and development history\n27\n6.3   Historical mineral resource and mineral reserve estimates\n29\n6.4   Historical production\n31\n7    Geological setting and mineralization\n32\n7.1   Regional geology\n32\n7.2   Local geology\n34\n7.3   Property geology\n36\n7.4   Mineralization\n37\n8    Deposit types\n41\n9    Exploration\n42\n9.1   Asamera 1976 – 1979\n42\n9.2   SMDC/Cameco 1980 – Present\n42\n10   Drilling\n44\n10.1 Surface drilling\n44\n10.2 Underground drilling\n48\n10.3 Factors that could materially affect the accuracy of the results\n49\n11   Sample preparation, analyses and security\n51\n11.1 Sample density and sampling methods\n51\n11.2 Core recovery\n51\n11.3 Sample quality and representativeness\n52\n11.4 Sample preparation by Cameco employees\n52\n11.5 Sample preparation\n52\n11.6 Assaying\n52\n11.7 Radiometric surveying\n52\n11.8 Density sampling\n54\n11.9 Quality assurance/quality control (QA/QC)\n54\n11.10 Adequacy of sample preparation, assaying, QA/QC and security\n58\n12   Data verification\n60\n13   Mineral processing and metallurgical testing\n61\n13.1 Metallurgical testing for McArthur River ore processing facilities\n61\nii\n13.2 Metallurgical testing for Key Lake milling facilities\n62\n13.3 Mill throughput evaluation\n62\n13.4 Metallurgical assumptions and risks\n63\n14   Mineral resource estimates\n64\n14.1 Definitions\n64\n14.2 Key assumptions, parameters and methods\n64\n14.3 Geological modelling\n65\n14.4 Compositing\n66\n14.5 Block modelling\n67\n14.6 Validation\n69\n14.7 Mineral resource classification\n69\n14.8 Factors that could materially affect the mineral resource estimate\n72\n15   Mineral reserve estimates\n74\n15.1 Definitions\n74\n15.2 Key assumptions, parameters and methods\n74\n15.3 Mineral reserves estimation and classification\n75\n15.4 Factors that could materially affect the mineral reserves estimate\n77\n16   Mining methods\n78\n16.1 Mine design parameters\n78\n16.2 Mine design\n83\n16.3 Mining methods\n93\n16.4 Production plan\n95\n16.5 Transition into new mining zones\n98\n17   Recovery methods\n101\n17.1 Overview\n101\n17.2 McArthur River handling and processing of mineralized material\n102\n17.3 Key Lake activities\n103\n17.4 Key Lake processing reliability upgrades\n104\n17.5 Energy and reagents requirements\n105\n18   Project infrastructure\n106\n18.1 McArthur River surface infrastructure\n106\n18.2 Key Lake infrastructure\n108\n19   Market studies and contracts\n112\n19.1 Market overview\n112\n19.2 Material contracts for property development\n112\niii\n19.3 Uranium price assumptions used for economic analysis\n114\n20   Environmental studies, permitting and social or community impact\n116\n20.1 Regulatory framework\n116\n20.2 Licences and permits\n116\n20.3 Environmental assessment\n116\n20.4 Environmental aspects\n117\n20.5 Decommissioning and reclamation\n119\n20.6 Known environmental liabilities\n119\n20.7 Social and community factors\n121\n21   Capital and operating costs\n123\n21.1 Capital and other costs\n123\n21.2 Operating cost estimates\n123\n22   Economic analysis\n125\n22.1 Economic analysis\n125\n22.2 Sensitivities\n127\n22.3 Payback\n127\n22.4 Mine life\n127\n22.5 Taxes\n128\n22.6 Royalties\n128\n23   Adjacent properties\n129\n24   Other relevant data and information\n130\n24.1 Production suspension, period in care and maintenance and production restart\n130\n24.2 McArthur River water inflow incidents\n130\n24.3 Mining and milling risks\n131\n24.4 Caution about forward-looking information\n133\n25   Interpretation and conclusions\n137\n26   Recommendations\n139\n27   References\n141\n28   Date and signature page\n143\niv\nTables\nTable 1-1: Summary of Mineral Resources as of\nSeptember 30, 2026\n4\nTable 1-2: Summary of Mineral Reserves as of\nSeptember 30, 2026\n5\nTable 3-1: Reliance on Other Experts\n15\nTable 4-1: McArthur River Operation – Mineral\nDisposition Status\n19\nTable 6-1: McArthur River Historical Mine Production (100%\nBasis)\n31\nTable 9-1: Summary of Surface Exploration at McArthur River\n1980 – 2025\n43\nTable 10-1: Summary of Surface Drilling by Year as of\nSeptember 30, 2026\n45\nTable 14-1: General Summary of Input data by Zone\n67\nTable 14-2: General Summary of Estimation Methods and Primary Run Parameters for Mineral Resources by Zone\n69\nTable 14-3: Reconciliation of Production and Model\n69\nTable 14-4: Mineral Resources by Zones as of\nSeptember 30, 2026\n72\nTable 15-1: Mineral Reserves by Zone as of September 30,\n2026\n76\nTable 16-1: Rock Geotechnical Classification\n81\nTable 16-2: McArthur River Main Underground Mobile\nEquipment\n91\nTable 16-3: McArthur River Main Surface Mobile\nEquipment\n91\nTable 16-4: McArthur River Mine Ann",
+   "signals": {
+    "deal": [
+     "In February 2022, as market conditions improved and long-term contracting activity increased significantly, Cameco and its joint venture partner, Orano Canada Inc.",
+     "The increase is related to increases in contract labour rates and material costs and the joint venture’s decision to pursue upward production flexibility at the mine and mill.",
+     "The right to mine this uranium deposit was acquired under this Mineral Lease.",
+     "A small portion of the reported mineral reserves crosses onto the adjacent Read Lake Claim (CBS 8927) which is owned by the Read Lake Joint Venture.",
+     "Cameco acquired the right to use and occupy the lands under a surface lease agreement with the Province of Saskatchewan."
+    ],
+    "direction": [
+     "Actual annual production is expected to vary in the range of 18 million to 25 million pounds, depending on contract commitments, mining cycles, non-routine maintenance timing and unplanned events.  As part of Cameco’s annual planning and budget cycle, production plans for the subsequent one-year period are approved, with disclosure of the one-year outlook being provided in Cameco’s annual management’s discussion and analysis.",
+     "(4) As part of Cameco’s annual planning and budget cycle, production plans for the subsequent one-year period are approved, with disclosure of the one-year outlook being provided in Cameco’s annual management’s discussion and analysis.",
+     "(5) In the Q3 MD&A, Cameco’s 2026 packaged production outlook range for Key Lake / McArthur River was 14.0 million to 14.5 million pounds U 3 O 8 .",
+     "Since 2016, the qualified person for this section has been involved with providing support and guidance for sampling of mineralization as well as verifying sampling activities over the course of numerous site visits. 11.5 Sample preparation Sample preparation is done at the Saskatchewan Research Council Geoanalytical Laboratories (SRCGL), which is located in Saskatoon, Saskatchewan, and is independent of the MRJV owners.",
+     "We expect that the majority of Zone A mineral resources, currently in the indicated category, will be upgraded to measured when the ongoing infill drilling program is completed."
+    ],
+    "invest": [
+     "It is not practical to allocate a resulting income tax cost to Cameco’s portion of the McArthur River Operation, as Cameco’s tax expense is a function of several variables, most of which are independent of its investment in McArthur River.",
+     "These initiatives build upon earlier investments in process debottlenecking, replacement of major utility systems, electrical infrastructure upgrades, and enhancements to effluent treatment, including molybdenum and selenium removal circuits.",
+     "(3) Cameco reports on a pre-tax basis since it is not practical to allocate a resulting income tax cost to Cameco’s portion of McArthur River as Cameco’s tax expense is a function of several variables, most of which are independent of the investment in McArthur River.",
+     "Estimated capital expenditures to the end of the mine life are forecast to be covered by operating cash flow. 22.4 Mine life Based upon its current mineral reserves, the remaining mine life of McArthur River is approximately 17 years based on an assumed production ramp-up to an average annual production rate of 22 million pounds U 3 O 8 by 2030. 2026 MCARTHUR RIVER OPERATION TECHNICAL REPORT 127 22.5 Taxes McArthur River operates as an unincorporated joint venture and is, therefore, not subject to direct income taxation at the joint venture level.",
+     "It is not practical to allocate a resulting income tax cost to Cameco’s portion of the McArthur River Operation, as Cameco’s tax expense is a function of several variables, most of which are independent of the investment in McArthur River. 22.6 Royalties Cameco pays royalties on the sale of all uranium extracted at its mines in the province of Saskatchewan."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-439858",
+   "form": "6-K",
+   "filed": "2026-10-30",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526439858/d106072dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd106072dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nwww.cameco.com\nSaskatoon\nSaskatchewan\nAll amounts in Canadian dollars\nCanada\nunless specified otherwise\nCameco reports third quarter results: year-to-date performance as expected;\nnuclear industry fundamentals continue to strengthen; disciplined strategy and integrated nuclear exposure support long-term value creation; annual dividend declared\nOctober 30, 2026\nCameco (TSX: CCO; NYSE:\nCCJ) today reported its consolidated financial and operating results for the third quarter ended September 30, 2026, in accordance with International Financial Reporting Standards (IFRS).\n“We continue to be guided by our disciplined strategy and the strength of our diversified nuclear energy platform,” said Tim Gitzel,\nCameco’s CEO. “Results for the quarter and the first nine months of 2026 were lower than the comparable period last year, largely due to a few significant items that affected year-over-year comparisons. We planned a longer maintenance\noutage at the Key Lake mill this year to undertake projects that are intended to ensure flexibility and sustainable operations, and as we expected, that outage, which began during the third quarter, resulted in lower production volume and higher\ncosts this quarter. Last year, Westinghouse also received a significant payment related to the Dukovany nuclear project in the Czech Republic, so our equity earnings from our investment in Westinghouse for the first nine months of 2026 were lower.\nAs with nearly every industry, we also continue to experience inflationary pressure, while broader market volatility is affecting sentiment. However, it is important to distinguish between changes in market sentiment and changes in underlying\nfundamentals. In our view, the fundamentals supporting nuclear energy remain stronger than ever. The reactors operating around the world today continue to require fuel; we believe fuel-cycle capacity remains constrained in many parts of the western\nmarket, and utilities continue to evaluate their long-term fuel requirements in an increasingly uncertain geopolitical environment. Importantly, our ownership interest in Westinghouse extends our participation across the nuclear value chain,\nproviding exposure to reactor services, operating reactors and future deployment opportunities.\n“We are encouraged by the increasing level of\nengagement we are seeing with customers as utilities continue to assess security of supply, fuel availability and future procurement needs. As we have consistently said, contracting activity is rarely linear and market conditions can influence the\npace of utility decision-making, but customer requirements do not disappear. We believe our contract portfolio continues to provide valuable insight into future demand and remains central to how we evaluate opportunities and inform supply and\ninvestment decisions across our business.\n“At Cameco, our strategy is built on discipline. We pursue disciplined contracting that supports\nlong-term value creation, we use those commitments to inform our supply decisions, and we maintain disciplined financial management when allocating capital. We will not advance production, commit capital or pursue growth simply in response to\nheadlines, short-term price movements or market enthusiasm surrounding any single theme. Instead, we remain focused on risk-adjusted returns, customer commitments and creating sustainable value for our owners over the long term.\n“While growing electricity demand associated with artificial intelligence, data centres and the broader technology sector may provide additional upside\nfor nuclear energy, it is important to recognize that our investment thesis does not depend on any single demand driver. The existing reactor fleet, life extensions, restarts, committed new-build activity,\nenergy-security priorities and the need to replace declining supply continue to underpin our long-term outlook today. We believe our combination of proven assets, long-term customer relationships, supply flexibility and integrated exposure across\nthe nuclear value chain provides a resilient foundation through periods of market volatility, and the potential for meaningful upside as nuclear growth continues to unfold. Stronger fundamentals reinforce our confidence in the market and underscore\nthe importance of disciplined execution.”\n- 1 -\nThird Quarter Highlights\nFINANCIAL HIGHLIGHTS\n\nConsolidated performance: Third quarter results included net earnings of $43 million, adjusted net\nloss of $2 million, and adjusted EBITDA of $267 million while results for the first nine months of the year included net earnings of $199 million, adjusted net earnings of $279 million and adjusted EBITDA of $1.2 billion.\nResults for the quarter and first nine months of the year were generally lower than in 2025, primarily due to lower equity earnings from our investment in Westinghouse, as well as lower sales volumes and higher average unit cost of sales, partially\noffset by higher average realized prices. See Consolidated financial results and Financial results by segment – Uranium in the third quarter MD&A for more information.\n\nStrong balance sheet: Thanks to our risk-managed financial discipline, our balance sheet remains strong.\nAs of September 30, 2026, we had $860 million in cash and cash equivalents, $1.0 billion in total debt and a $1.0 billion undrawn revolving credit facility.\n\nDividend: Our board of directors declared a 2026 annual dividend of $0.24 per common share, payable on\nDecember 15, 2026, to shareholders of record on November 30, 2026. The decision to declare an annual dividend is reviewed regularly by our board in the context of our cash flow, financial position, strategy and other relevant factors,\nincluding appropriate alignment with the cyclical nature of our earnings.\n\nUranium : In our core uranium segment, third quarter earnings before taxes were $175 million and\nadjusted EBITDA was $179 million compared to $172 ",
+   "signals": {
+    "direction": [
+     "We planned a longer maintenance outage at the Key Lake mill this year to undertake projects that are intended to ensure flexibility and sustainable operations, and as we expected, that outage, which began during the third quarter, resulted in lower production volume and higher costs this quarter.",
+     "“While growing electricity demand associated with artificial intelligence, data centres and the broader technology sector may provide additional upside for nuclear energy, it is important to recognize that our investment thesis does not depend on any single demand driver.",
+     "The existing reactor fleet, life extensions, restarts, committed new-build activity, energy-security priorities and the need to replace declining supply continue to underpin our long-term outlook today.",
+     "See Outlook for 2026 and Our operations in our third quarter MD&A for more information.  JV Inkai: JV Inkai remains on track to produce 10.4 million pounds of U 3 O 8 (100% basis) in 2026, of which our purchase allocation is expected to be 4.2 million pounds of U 3 O 8 .",
+     "See 2026 Outlook in our third quarter MD&A for more information."
+    ],
+    "invest": [
+     "Last year, Westinghouse also received a significant payment related to the Dukovany nuclear project in the Czech Republic, so our equity earnings from our investment in Westinghouse for the first nine months of 2026 were lower.",
+     "Results for the quarter and first nine months of the year were generally lower than in 2025, primarily due to lower equity earnings from our investment in Westinghouse, as well as lower sales volumes and higher average unit cost of sales, partially offset by higher average realized prices.",
+     "Equity earnings from our investment in Westinghouse were lower than in 2025 due to Westinghouse’s participation in the construction project for two nuclear reactors at the Dukovany power plant in the Czech Republic, which resulted in an approximate US$170 million increase in our share of Westinghouse’s 2025 second quarter revenue."
+    ],
+    "deal": [
+     "The framework builds upon the 2025 strategic partnership between Cameco, Brookfield and the US government and is subject to definitive agreements and other conditions.  In our 2026 second quarter MD&A, we updated the business framework for Westinghouse, replacing the framework that was previously disclosed in our 2025 annual report.",
+     "The bargain purchase gain that was recognized when we acquired our pro-rata share of Tokyo Electric Power Company Holding Inc’s (TEPCO) 5% participating interest in the Cigar Lake Joint Venture (CLJV) has also been removed in calculating ANE since it is non-cash, non-operating and outside of the normal course of our business.",
+     "As a result of the change in ownership of Westinghouse when it was acquired by Cameco and Brookfield, Westinghouse’s inventories at the acquisition date were revalued based on the market price at that date.",
+     "These include gains/losses on undesignated hedges, transaction costs related to acquisitions and gain/loss on disposition of a business."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-410308",
+   "form": "6-K",
+   "filed": "2026-10-01",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526410308/d59652dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd59652dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nAll amounts in Canadian dollars\nunless specified otherwise\nSaskato on\nSaskatchewan\nCanada\nThis news release constitutes a “designated news release” for the purposes of\nCameco’s prospectus\nsupplement dated November 12, 2024, to its short form base shelf prospectus dated\nNovember 12, 2024.\nCameco acknowledges United States and Republic of Korea\nannouncement of Framework for the Deployment of Nuclear Power\nSeptember 30, 2026\nCameco Corporation (TSX: CCO; NYSE: CCJ) acknowledges that the United States of America (“USG”) and the Republic of Korea (“Korea”),\nunder a previously entered Memorandum of Understanding (the “MOU”), today announced a framework that anticipates the investment by Korea of US$120 billion to help finance the buildout of Westinghouse reactor technology in the US\nusing expertise and companies from both nations (the “Framework”).\nThe Framework, which is separate and unrelated to the\nDepartment of Energy’s American Nuclear Supply Chain Loans conditional commitment, contemplates the construction of up to eight large nuclear reactors in the United States, including six Westinghouse AP1000 &reg; reactors and up to two Korean APR1400 reactors that are built on Westinghouse technology. If successfully concluded, both technologies are expected to be deployed on federal sites designated by\nthe USG, beginning with the deployment of two AP1000 reactors, contributing to the expansion of clean, reliable and domestically produced nuclear energy generation capacity.\nBuilding upon the strategic partnership announcement between Cameco, Brookfield Asset Management and the United States Department of Commerce in October\n2025 (the “Partnership”), this Framework outlines a potential funding and execution pathway for the construction of new nuclear reactors in the United States under the Partnership. The Framework is subject to the negotiation and\nexecution of definitive agreements, identification of planning of specific sites, regulatory approvals, financing arrangements, other customary conditions, and the finalization of definitive agreements under the Partnership.\nThe Framework contemplates a waiver under the 2025 settlement agreement reached by Westinghouse in its intellectual property dispute with Korea Electric\nPower Corporation and Korea Hydro & Nuclear Power Co., Ltd. The one-time waiver would allow for the construction of up to two APR1400 reactors in the United States, generating enhanced value for\nWestinghouse. The associated compensation package is expected to recognize the use of Westinghouse intellectual property and technology, providing approximately US$2 billion of value per APR1400 reactor through a combination of intellectual\nproperty licensing, engineering and procurement services, subcontracting opportunities and the long-term supply of fuel fabrication services, highlighting the strategic role that Westinghouse is expected to play across the contemplated reactor\nprojects in the US.\nThe Framework also includes a potential equity investment by Korea in Westinghouse. Any such investment would remain subject to\ndefinitive agreements, due diligence, corporate approvals and regulatory approvals. Cameco does\nnot expect any potential equity participation contemplated under the Framework to affect our ownership interest in Westinghouse.\n“We are pleased to see the US government continuing on a path to expanding nuclear power capacity in the US,” said Tim Gitzel, CEO of\nCameco. “Cameco remains focused on supporting the US government’s objective of quadrupling US civil nuclear capacity by 2050, using the industry-leading, fully licensed, generation III+ AP1000 reactor. Our priority continues to be on the\nDepartment of Energy’s American Nuclear Supply Chain Loans conditional commitment, under which AP1000 reactor construction timelines are expected to accelerate by as much as three years, along with the strengthening of the nuclear supply\nchain. New orders for AP1000 reactors, such as those envisioned by this Framework, represent an excellent opportunity to further derisk and accelerate the rapid buildout of the AP1000 fleet around the world.”\nTerms of the Framework are non-binding and are subject to final negotiations.\nCaution about Forward-Looking Information\nThis\nnews release includes statements and information about Cameco’s expectations for the future, which we refer to as forward-looking information. Forward-looking information is information that is not a historical fact. Words such as\n“guidance,” “expect,” “will,” “may,” “anticipate,” “plan,” “estimate,” “project,” “intend,” “should,” “can,”\n“likely,” “could,” “outlook” and similar expressions are intended to identify forward-looking information. Forward-looking information is based on Cameco’s current views, which can change significantly, and\nactual results and events may be significantly different from what we currently expect. Examples of forward-looking information in this news release include: the entering into the Framework and the anticipated investment by Korea to help finance the\nbuildout of Westinghouse technology in the US, and the deployment of reactor technology on U.S. federal lands; the negotiation and execution of definitive agreements, completion of due diligence, satisfaction of closing conditions and any required\napprovals and financing arrangements; the anticipated waiver under the settlement agreement between Westinghouse, KEPCO and KHNP; the expectation that the construction of the APR1400 reactors will generate value for Westinghouse; the expected impact\nof the potential equity investment by Korea in Westinghouse on the ownership interest of Cameco in Westinghouse; and the expectations regarding the American Nuclear Supply Chain Loans conditional commitment.\nMaterial risks that could lead to different results include: the risk that definitive agreements are not entered into, that required approvals are not obtained, that\nconditions to c",
+   "signals": {
+    "invest": [
+     "The Framework, which is separate and unrelated to the Department of Energy’s American Nuclear Supply Chain Loans conditional commitment, contemplates the construction of up to eight large nuclear reactors in the United States, including six Westinghouse AP1000 &reg; reactors and up to two Korean APR1400 reactors that are built on Westinghouse technology.",
+     "Building upon the strategic partnership announcement between Cameco, Brookfield Asset Management and the United States Department of Commerce in October 2025 (the “Partnership”), this Framework outlines a potential funding and execution pathway for the construction of new nuclear reactors in the United States under the Partnership.",
+     "The one-time waiver would allow for the construction of up to two APR1400 reactors in the United States, generating enhanced value for Westinghouse."
+    ],
+    "deal": [
+     "The Framework is subject to the negotiation and execution of definitive agreements, identification of planning of specific sites, regulatory approvals, financing arrangements, other customary conditions, and the finalization of definitive agreements under the Partnership.",
+     "Any such investment would remain subject to definitive agreements, due diligence, corporate approvals and regulatory approvals."
+    ],
+    "direction": [
+     "Words such as “guidance,” “expect,” “will,” “may,” “anticipate,” “plan,” “estimate,” “project,” “intend,” “should,” “can,” “likely,” “could,” “outlook” and similar expressions are intended to identify forward-looking information."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-327250",
+   "form": "6-K",
+   "filed": "2026-07-31",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526327250/d307413dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd307413dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nwww.cameco.com\nSaskatoon\nSaskatchewan\nAll amounts in Canadian dollars\nCanada\nunless specified otherwise\nCameco Announces Westinghouse’s Confidential Submission of Draft Registration Statement for Proposed Initial Public\nOffering\nJuly 31, 2026\nCameco (TSX: CCO; NYSE: CCJ) announced today that Westinghouse Electric Company, which is owned jointly by Cameco and Brookfield Renewable Partners, has\nconfidentially submitted a draft registration statement on Form S-1 with the Securities and Exchange Commission relating to the proposed initial public offering of its common stock.\nThe number of shares to be offered and the price range for the proposed offering have not yet been determined, and the proposed offering will be subject to market and\nother conditions.\nThis press release does not constitute an offer to sell or the solicitation of an offer to buy any securities. Any offers to sell, solicitations\nor offers to buy, and sales of any securities will be made in accordance with the registration requirements of the Securities Act of 1933, as amended (the “Securities Act”). This announcement is being issued in accordance with Rule 135\nunder the Securities Act.\nProfile\nCameco\nis one of the largest global providers of the uranium fuel needed to power a secure energy future. Our competitive position is based on our controlling ownership of the world’s largest high-grade reserves and\nlow-cost operations, as well as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse Electric Company and Global Laser Enrichment. Utilities around the world\nrely on Cameco to provide global nuclear fuel solutions for the generation of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock exchanges. Our head office is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean Cameco Corporation and its subsidiaries unless otherwise indicated.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\nVeronica Baker\n306-716-6782\n306-385-5541\ncory_kos@cameco.com\nveronica_baker@cameco.com",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-326768",
+   "form": "6-K",
+   "filed": "2026-07-31",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526326768/d125942dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd125942dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nwww.cameco.com\nSaskatoon\nSaskatchewan\nAll amounts in Canadian dollars\nCanada\nunless specified otherwise\nCameco reports second quarter results: year-to-date performance on track;\nproduction outlook unchanged; strategically positioned across the nuclear fuel cycle; significant support for nuclear energy reinforces stronger long-term uranium prices\nJuly 31, 2026\nCameco (TSX: CCO; NYSE: CCJ)\ntoday reported its consolidated financial and operating results for the second quarter ended June 30, 2026, in accordance with International Financial Reporting Standards (IFRS).\n“Our year-to-date financial and operational performance reflects the\nvalue of aligning our marketing, operational and financial decisions with strengthening industry fundamentals,” said Tim Gitzel, Cameco’s CEO. “Our second quarter financial results reflect normal quarterly variability, and while\nuranium production was impacted by challenging spring road conditions along our northern Saskatchewan supply routes, our annual production outlook remains unchanged.\n“Across the nuclear fuel cycle, market conditions continued to improve during the first half of the year. The long-term uranium price strengthened\nfurther, supported by increased on and off-market contracting activity in the first half of the year as customers’ increasingly focus on security of supply. Around the world, governments, utilities and\nenergy-intensive industries have recognized nuclear energy’s essential role in supporting energy security, national security and decarbonization objectives. Those objectives are translating into calls for the expansion of nuclear energy,\ndeclarations of government-enabled policy support, and continued improvements in public perception. In turn, we are seeing durable demand growth for the uranium and nuclear fuel services required to support these long-term structural drivers.\n“Our contracting discipline remains a key competitive advantage. We continue to be patient and selective in committing supply, ensuring our contract\nportfolio supports long-term value creation while preserving exposure to improving market conditions. Combined with our flexible supply strategy, strong balance sheet and disciplined capital allocation framework, we believe this approach positions\nus well to manage risk while capturing opportunities as the market evolves.\n“We also continued to advance our strategy across the nuclear fuel\ncycle. The closing of our agreement to increase our ownership interest in the Cigar Lake Mine reinforces our commitment to own and operate scarce, world-class, proven tier-one assets that we expect to be\nessential in supporting future reactor growth. And, the conditional commitment by the US Department of Energy to support deployment of AP1000 &reg;\nreactors, as well as the Government of Canada’s Nuclear Energy Strategy that was released in June, both highlight the growing importance of nuclear energy and the value of proven technologies and experienced industry participants.\n“Safely operating complex, heavily regulated uranium mining and milling assets is never without challenges, particularly in the remote conditions of\nnorthern Saskatchewan. The flooding-related disruptions to our supply routes that we experienced during the quarter and the operational challenges that came subsequent to quarter-end, are good reminders of\nthat reality. However, they also demonstrate the importance of maintaining operational flexibility and supply diversity, alongside a disciplined approach to risk management and a continual focus on value – capabilities developed through\ndecades of operating experience and demonstrated every day by the credible, experienced teams we have across the company.\n“With tier-one assets in stable jurisdictions, strategic investments across the nuclear fuel cycle, strong long-term customer relationships and a proven operating track record, we believe Cameco is uniquely positioned to\nsupport the continued growth of nuclear energy while creating sustainable long-term value for our shareholders, customers and communities.”\n-1-\nSECOND QUARTER HIGHLIGHTS\nFINANCIAL HIGHLIGHTS\n\nConsolidated performance: Second quarter results included net earnings of $25 million, adjusted net\nearnings of $77 million, and adjusted EBITDA of $391 million while results for the first six months of the year included net earnings of $156 million, adjusted net earnings of $281 million and adjusted EBITDA of\n$899 million. Quarterly and first half results were lower than in 2025, primarily due to lower equity earnings from our investment in Westinghouse. In the second quarter of 2025, Westinghouse’s participation in the construction project\nfor two nuclear reactors at the Dukovany power plant in the Czech Republic contributed approximately US$170 million to our share of Westinghouse’s 2025 second quarter revenue and adjusted EBITDA. Our second quarter and year-to-date sales volumes are lower than in 2025 due to normal quarterly variations in deliveries and our lower planned 2026 sales deliveries resulting from our contracting\ndiscipline. Our average realized prices continue to improve in both the uranium and fuel services segments as prices from market-related contracts have increased. See Consolidated financial results in the second quarter MD&A for more\ninformation.\n\nStrong balance sheet: Thanks to our risk-managed financial discipline, our balance sheet remains strong.\nAs of June 30, 2026, we had $1.1 billion in cash and cash equivalents, $1.0 billion in total debt and a $1.0 billion undrawn revolving credit facility. As previously disclosed, in the second quarter we received\nUS$124 million, net of withholdings, from JV Inkai as a dividend based on 2025 financial performance.\n\nUranium : In our core uranium segment, second quarter earnings before taxes were $170 million and\nadjusted EBITDA was $252 million compared to $281 million and $352 million, respectively, in 2025, due to o",
+   "signals": {
+    "direction": [
+     "“Our second quarter financial results reflect normal quarterly variability, and while uranium production was impacted by challenging spring road conditions along our northern Saskatchewan supply routes, our annual production outlook remains unchanged.",
+     "The closing of our agreement to increase our ownership interest in the Cigar Lake Mine reinforces our commitment to own and operate scarce, world-class, proven tier-one assets that we expect to be essential in supporting future reactor growth.",
+     "The temporary unplanned operational disruptions that occurred at Key Lake and McArthur River during the quarter, and at Cigar Lake subsequent to the quarter, have not changed our production guidance.",
+     "As the market continues to improve, we expect to continue layering in volumes that capture greater future upside using market-related pricing mechanisms. 2026 OUTLOOK UPDATE  Updated revenue, average realized price and cost of sales outlook: We have updated our outlook for average realized price, revenue and cost of sales in our uranium segment, for revenue and cost of sales in our Fuel Services segment, and for consolidated revenue, reflecting an increase in the UxC spot price and our updated exchange rate assumption based on the continued strength in the US dollar.",
+     "See Outlook in our second quarter MD&A for more information."
+    ],
+    "invest": [
+     "Quarterly and first half results were lower than in 2025, primarily due to lower equity earnings from our investment in Westinghouse.",
+     "Equity earnings from our investment in Westinghouse were lower than in 2025 due to Westinghouse’s participation in the construction project for two nuclear reactors at the Dukovany power plant in the Czech Republic, which resulted in an approximate US$170 million increase in our share of Westinghouse’s 2025 second quarter revenue.",
+     "ADJUSTED FREE CASH FLOW Adjusted free cash flow is defined as adjusted EBITDA less capital expenditures for the period."
+    ],
+    "deal": [
+     "This amount has been excluded from our ANE measure. - 5 - As a result of the change in ownership of Westinghouse when it was acquired by Cameco and Brookfield, Westinghouse’s inventories at the acquisition date were revalued based on the market price at that date.",
+     "Westinghouse has also expensed some non-operating acquisition-related transition costs that the acquiring parties agreed to pay for, which resulted in a reduction in the purchase price paid.",
+     "These include gains/losses on undesignated hedges, transaction, integration and restructuring costs related to acquisitions and gains/losses on disposition of business."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-304516",
+   "form": "6-K",
+   "filed": "2026-07-15",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526304516/d113725dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd113725dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nwww.cameco.com\nSaskatoon\nAll amounts in Canadian dollars\nunless specified otherwise\nSaskatchewan\nCanada\nCigar Lake Mine Resumes Production\nJuly 14, 2026\nCameco (TSX: CCO; NYSE: CCJ) today announced our Cigar Lake mine in\nnorthern Saskatchewan has resumed production activities following a temporary suspension due to challenges at Orano’s McClean Lake mill, where Cigar Lake ore is processed.\nThe McClean Lake mill has now resumed operations. Cigar Lake has begun shipping stockpiled ore to the mill and has restarted production at the mine.\nOur 2026 production outlook range for Cigar Lake has not been impacted by the temporary suspension of production and remains between 17.5 million and\n18.0 million pounds of U 3 O 8 (100% basis).\nCaution about forward-looking information\nThis news release includes statements and information about our expectations for the\nfuture, which we refer to as forward-looking information. Forward-looking information is based on our current views, which can change significantly, and actual results and events may be significantly different from what we currently expect. The\nforward-looking information in this news release relates to our 2026 production outlook for Cigar Lake. Material risks that could lead to different results include the possibility that our 2026 production outlook could be impacted if there is a\nfurther suspension of operations at Cigar Lake, or if production is adversely impacted for other reasons. In presenting this forward-looking information, we have made assumptions which may prove incorrect, including assumptions regarding the ability\nof Cigar Lake to continue its operations without further suspension, and otherwise to meet our production expectations. Please also see our most recent annual information form, and our most recent annual and quarterly management’s discussion\nand analysis, for a discussion of other risks that could impact our Cigar Lake 2026 production outlook. Forward-looking information is designed to help you understand management’s current views of our near-term and longer-term prospects, and\nit may not be appropriate for other purposes. We will not necessarily update this information unless we are required to by securities laws.\nProfile\nCameco is one of the largest global\nproviders of the uranium fuel needed to power a secure energy future. Our competitive position is based on our controlling ownership of the world’s largest high-grade reserves and low-cost operations, as\nwell as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse Electric Company and Global Laser Enrichment. Utilities around the world rely on Cameco to provide global nuclear fuel solutions for the\ngeneration of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock exchanges. Our head office is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean Cameco Corporation and its subsidiaries unless otherwise indicated.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\nVeronica Baker\n306-716-6782\n306-385-5541\ncory_kos@cameco.com\nveronica_baker@cameco.com\n- 2 -",
+   "signals": {
+    "direction": [
+     "Our 2026 production outlook range for Cigar Lake has not been impacted by the temporary suspension of production and remains between 17.5 million and 18.0 million pounds of U 3 O 8 (100% basis).",
+     "The forward-looking information in this news release relates to our 2026 production outlook for Cigar Lake.",
+     "Material risks that could lead to different results include the possibility that our 2026 production outlook could be impacted if there is a further suspension of operations at Cigar Lake, or if production is adversely impacted for other reasons.",
+     "Please also see our most recent annual information form, and our most recent annual and quarterly management’s discussion and analysis, for a discussion of other risks that could impact our Cigar Lake 2026 production outlook."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-295796",
+   "form": "6-K",
+   "filed": "2026-07-06",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526295796/d95710dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd95710dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nwww.cameco.com\nSaskatoon\nAll amounts in Canadian dollars\nunless specified otherwise\nSaskatchewan\nCanada\nCameco Closes Deal to Increase Ownership in Cigar Lake Mine\nJuly 2, 2026\nCameco\n(TSX: CCO; NYSE: CCJ) today announced that the acquisition of TEPCO Resources Inc.’s 5% participating interest in the Cigar Lake Joint Venture by Cameco and Orano Canada Inc. (Orano) has closed.\nCameco’s ownership stake in the Cigar Lake uranium mine in northern Saskatchewan has now increased by 2.871 percentage points to 57.418%, while\nOrano’s share has risen by 2.129 percentage points to 42.582%.\nFor more information regarding the transaction, please see Cameco’s June 1, 2026\nnews release announcing the acquisition.\nProfile\nCameco is one of the largest global providers of the uranium fuel needed to power a secure energy future. Our competitive position is based on our controlling ownership\nof the world’s largest high-grade reserves and low-cost operations, as well as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse Electric Company and\nGlobal Laser Enrichment. Utilities around the world rely on Cameco to provide global nuclear fuel solutions for the generation of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock exchanges. Our head\noffice is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean Cameco Corporation and its\nsubsidiaries unless otherwise indicated.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\nVeronica Baker\n306-716-6782\n306-385-5541\ncory_kos@cameco.com\nveronica_baker@cameco.com",
+   "signals": {
+    "deal": [
+     "EX-99.1 2 d95710dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 NEWS RELEASE www.cameco.com Saskatoon All amounts in Canadian dollars unless specified otherwise Saskatchewan Canada Cameco Closes Deal to Increase Ownership in Cigar Lake Mine July 2, 2026 Cameco (TSX: CCO; NYSE: CCJ) today announced that the acquisition of TEPCO Resources Inc.’s 5% participating interest in the Cigar Lake Joint Venture by Cameco and Orano Canada Inc.",
+     "For more information regarding the transaction, please see Cameco’s June 1, 2026 news release announcing the acquisition."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-293855",
+   "form": "6-K",
+   "filed": "2026-07-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526293855/d21040dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd21040dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nAll amounts in Canadian dollars\nunless specified otherwise\nwww.cameco.com\nSaskatoon\nSaskatchewan\nCanada\nCigar Lake Operation Update\nJuly 1, 2026\nCameco\n(TSX: CCO; NYSE: CCJ) today announced our Cigar Lake mine in northern Saskatchewan has temporarily suspended operations due to challenges at Orano’s McClean Lake mill, where Cigar Lake ore is\nprocessed.\nOrano’s McClean Lake mill has encountered operational challenges with its sulfuric acid plant that caused it to shut down in order to\nrepair the issue. Orano is currently working to bring the acid plant back online and is assessing options to obtain acid supply from an alternative source while it waits for replacement parts to complete the repair. With limited ore storage capacity\nat Cigar Lake, we have temporarily suspended mining activities until sufficient acid is available to allow milling to resume at McClean Lake.\nAt present, we expect\nthe McClean Lake mill to return to operation in approximately two weeks, and we do not expect the disruption to impact our 2026 production outlook for Cigar Lake. However, there is a risk that the repairs to the acid plant take longer than planned\nand that mining at Cigar Lake is unable to resume on the expected schedule. Depending on the duration of any additional delays, our 2026 production outlook could be impacted.\nCaution about forward-looking information\nThis\nnews release includes statements and information about our expectations for the future, which we refer to as forward-looking information. Forward-looking information is based on our current views, which can change significantly, and actual results\nand events may be significantly different from what we currently expect. Examples of forward-looking information in this news release include the temporary nature of the suspension, our expectations regarding the return to regular operations at the\nMcClean Lake mill, and our expectations regarding the impact on our 2026 production outlook for Cigar Lake. Material risks that could lead to different results include the possibility of a longer suspension of operations, due to the repairs to the\nacid plant taking longer than expected, difficulties in sourcing sulfuric acid from an alternative source, or for other reasons. In presenting this forward-looking information, we have made assumptions which may prove incorrect, including\nassumptions regarding the future availability of sulfuric acid and length of the period of disruption. Please also see our most recent annual information form, and our most recent annual and quarterly management’s discussion and analysis, for\na discussion of other risks that could impact our Cigar Lake 2026 production outlook. Forward-looking information is designed\nto help you understand management’s current views of our near-term and longer-term prospects, and it may not be\nappropriate for other purposes. We will not necessarily update this information unless we are required to by securities laws.\nProfile\nCameco is one of the largest global providers of the uranium fuel needed to power a secure energy future. Our competitive position is based on our\ncontrolling ownership of the world’s largest high-grade reserves and low-cost operations, as well as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse\nElectric Company and Global Laser Enrichment. Utilities around the world rely on Cameco to provide global nuclear fuel solutions for the generation of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock\nexchanges. Our head office is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean Cameco\nCorporation and its subsidiaries unless otherwise indicated.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\nVeronica Baker\n306-716-6782\n306-385-5541\ncory_kos@cameco.com\nveronica_baker@cameco.com",
+   "signals": {
+    "direction": [
+     "At present, we expect the McClean Lake mill to return to operation in approximately two weeks, and we do not expect the disruption to impact our 2026 production outlook for Cigar Lake.",
+     "Depending on the duration of any additional delays, our 2026 production outlook could be impacted.",
+     "Examples of forward-looking information in this news release include the temporary nature of the suspension, our expectations regarding the return to regular operations at the McClean Lake mill, and our expectations regarding the impact on our 2026 production outlook for Cigar Lake.",
+     "Please also see our most recent annual information form, and our most recent annual and quarterly management’s discussion and analysis, for a discussion of other risks that could impact our Cigar Lake 2026 production outlook."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-284176",
+   "form": "6-K",
+   "filed": "2026-06-26",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526284176/d162933dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd162933dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nAll amounts in Canadian dollars\nunless specified otherwise\nwww.cameco.com\nSaskatoon\nSaskatchewan\nCanada\nCameco Releases 2025 Sustainability Report\nJune 25, 2026\nCameco (TSX: CCO; NYSE: CCJ) released its 2025 Sustainability Report\ntoday, which communicates the initiatives and key metrics that demonstrate Cameco’s progress to date and the continual advancement of our sustainability reporting.\n“As I reflect on the past year, I see our commitment to operating sustainably and with integrity embedded in everything we do. It’s evident in how we manage\nour environmental impacts, in the way we treat our people, and in how we invest in communities and people to build local capacity,” CEO Tim Gitzel says.\nSustainability highlights from 2025 include:\n●\nThe development of nine site-specific climate adaptation plans;\n●\n$292 million procured from northern-owned companies;\n●\nA greater than 20% reduction in our combined Total Recordable Injury Rate since 2023;\n●\n49% of the workforce at our northern Saskatchewan operations self-identified as Indigenous; and,\n●\nMore than $1 million donated to charities through our employee giving campaign.\nCameco is committed to transparency and accountability for quality reporting on sustainability matters to our providers of capital, customers, employees, regulators,\nlocal Indigenous Peoples, communities around our operations, and other stakeholders.\nWe are continuing our longstanding practice of disclosing our sustainability\nperformance through an extensive range of environment, safety, social, economic, and governance indicators.\nIn this report, Cameco has incorporated relevant\nSustainability Accounting Standards Board (SASB) performance indicators and continued our progress toward integrating the recommendations of the Task Force on Climate-Related Financial Disclosures (TCFD). The report can be downloaded or read online\nat www.cameco.com/about/sustainability .\nCameco’s board of directors and executive team oversee the company’s sustainability strategy, execution, and reporting. In addition to SASB and TCFD, the\nreport contains other key performance indicators that we believe have an important bearing on Cameco’s long-term sustainability, some of which are unique to our company and some of which are based on the GRI Standards framework that we used as\nthe basis of our sustainability reporting prior to 2020. We have obtained a third-party limited assurance report on selected performance indicators.\nProfile\nCameco is one of the largest global providers of the uranium fuel needed to power a secure energy future. Our competitive position is based on our controlling ownership\nof the world’s largest high-grade reserves and low-cost operations, as well as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse Electric Company and\nGlobal Laser Enrichment. Utilities around the world rely on Cameco to provide global nuclear fuel solutions for the generation of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock exchanges. Our head\noffice is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean Cameco Corporation and its\nsubsidiaries unless otherwise indicated.\nCaution about forward-looking information\nThis news release includes statements considered to be forward-looking information or forward-looking statements under Canadian and U.S. securities laws (which we refer\nto as forward-looking information), including: our goal of continual advancement of our sustainability reporting, including transparency and accountability for quality reporting on sustainability matters; our commitment to operating sustainably and\nwith integrity; and our goal of investing in communities and people to build local capacity. This forward-looking information is based on a number of assumptions, including assumptions regarding our ability to maintain quality reporting on\nsustainability matters; our ability to operate sustainably and with integrity; and our ability to invest in communities and people to build local capacity. This information is subject to a number of risks, including: the risk that we may be unable\nto achieve our goal of investing in communities and people to build local capacity; the risk that we may not be able to maintain quality reporting on sustainability matters; and the risk that we may face unexpected challenges or delays in advancing\nour climate, environmental and social-related goals or that they may not achieve the intended outcomes or results. Additional assumptions and risks are detailed in the Caution About Forward-Looking Information in our Sustainability Report and our\nmost recent annual and quarterly Management’s Discussion and Analysis. The forward-looking information in this news release represents our current views, and actual results may differ significantly. Forward-looking information is designed to\nhelp you understand our current views and may not be appropriate for other purposes. We will not necessarily update this information unless we are required to by securities laws.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\nVeronica Baker\n306-716-6782\n306-385-5541\ncory_kos@cameco.com\nveronica_baker@cameco.com\n- 2 -",
+   "signals": {
+    "invest": [
+     "This information is subject to a number of risks, including: the risk that we may be unable to achieve our goal of investing in communities and people to build local capacity; the risk that we may not be able to maintain quality reporting on sustainability matters; and the risk that we may face unexpected challenges or delays in advancing our climate, environmental and social-related goals or that they may not achieve the intended outcomes or results."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-279269",
+   "form": "6-K",
+   "filed": "2026-06-23",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526279269/d83887dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd83887dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nAll amounts in Canadian dollars\nunless specified otherwise\nSaskatoon\nSaskatchewan\nCanada\nThis news release constitutes a “designated news release” for the purposes of\nCameco’s prospectus\nsupplement dated November 12, 2024, to its short form base shelf prospectus dated\nNovember 12, 2024.\nUS Department of Energy to Jumpstart Nuclear Supply Chain and Accelerate\nDeployment of Westinghouse AP1000 &reg; reactors\nJune 23, 2026\nCameco Corporation (TSX: CCO; NYSE: CCJ) welcomes today’s\nannouncement by the US Department of Energy’s (DOE) Office of Energy Dominance Financing (EDF) regarding its conditional commitment for the American Nuclear Supply Chain Loans to reenergize the large-scale nuclear reactor supply chain, drive\ndown costs and accelerate the deployment of AP1000 reactors in the US and globally. The DOE’s conditional commitment for a loan package of up to US$17.5 billion is expected to provide the majority of the financing for Westinghouse\nElectric Company (Westinghouse) to purchase the long-lead time items for up to 10 AP1000 nuclear reactors in the United States.\n“We are pleased to see\nthe US government make this additional commitment to expanding nuclear power capacity using the proven AP1000 reactor technology,” said Tim Gitzel, CEO of Cameco. “When combined with the May 23, 2025 Executive Orders and other US\ngovernment initiatives, we believe the right incentives are being created to advance the rapid deployment of AP1000 reactors in the US. The expansion of nuclear power in the United States is expected to create significant opportunities for\nWestinghouse and Cameco, accelerating growth in Westinghouse’s energy systems segment during the procurement and subsequent construction phase.”\nWhile\nthis conditional commitment indicates the DOE’s intent to provide a loan to finance these projects, Westinghouse, its owners, and its partners must satisfy certain technical, legal, environmental, and financial conditions before DOE\nenters into definitive financing documents and funds the loan.\nBackground\nBrookfield Renewable Partners (Brookfield) and Cameco acquired Westinghouse in November 2023. The partnership brought together Cameco’s expertise in the nuclear\nfuel supply chain with Brookfield’s recognized position as one of the world’s largest investors in energy generation technologies.\nWe expect the DOE\nloan arrangement to be implemented through a special purpose vehicle of Westinghouse (SPV) that will administer the loan funding for up to five project funding vehicles jointly owned by Westinghouse and the applicable partner for the procurement of\nthe long-lead items at a fixed price for two reactors per project. Both the SPV and the approved partner are required to fully commit their project equity totaling approximately $500 million each or $1 billion per project upfront prior to\naccessing DOE loan funds. As approved partners reach final investment decisions for the applicable projects, the DOE loan is expected to be repaid from the proceeds of the sale of the long-lead items.\nThe loan package arrangements contemplated by the conditional commitment are subject to, among other risks, the\nfactors discussed below under “Caution about Forward Looking Information” and remain subject to Westinghouse, its owners, and its partners satisfying certain technical, legal, environmental, and financial conditions with DOE, negotiation\nand completion of definitive agreements, any required approvals, and other customary conditions. There can be no assurance that definitive agreements will be entered into or that the proposed loan package will be completed on the terms currently\ncontemplated, or at all.\nWe are separately advancing discussions on the strategic partnership entered into among Brookfield, Cameco and the US Department of\nCommerce in October 2025.\nCaution about Forward-Looking Information\nThis news release includes statements and information about Cameco’s expectations for the future, which we refer to as forward-looking information. Forward-looking\ninformation is information that is not a historical fact. Words such as “guidance,” “expect,” “will,” “may,” “anticipate,” “plan,” “estimate,” “project,”\n“intend,” “should,” “can,” “likely,” “could,” “outlook” and similar expressions are intended to identify forward-looking information. Forward-looking information is based on\nCameco’s current views, which can change significantly, and actual results and events may be significantly different from what we currently expect. Examples of forward-looking information in this news release include: the entering into the\nloan package of up to US$17.5 billion, the expected initiation of orders for long-lead items, the commitment of project equity, the expected repayment of the DOE loan from the proceeds of the sale of long-lead items, and the negotiation and\nexecution of definitive agreements, satisfaction of closing conditions and any required approvals.\nMaterial risks that could lead to different results include: the\nrisk that definitive agreements are not entered into, that required approvals are not obtained, that conditions to completion including required technical, legal, environmental and financial conditions are not satisfied, that the proposed financing\nterms change materially, or that the proposed transaction is not completed.\nIn presenting the forward-looking information, Cameco has made material assumptions which\nmay prove incorrect about the ability of the parties to negotiate and execute definitive agreements, obtain any required approvals, satisfy closing conditions, and complete the proposed transaction on acceptable terms or at all.\nPlease also review the discussion in Cameco’s 2025 annual MD&A, 2026 first quarter MD&A and most recent annual information form for other material risks\nthat could cause actual results to differ significantly from Cameco’s current expectations, and other material assumptions we have made. We wil",
+   "signals": {
+    "deal": [
+     "Background Brookfield Renewable Partners (Brookfield) and Cameco acquired Westinghouse in November 2023.",
+     "The partnership brought together Cameco’s expertise in the nuclear fuel supply chain with Brookfield’s recognized position as one of the world’s largest investors in energy generation technologies.",
+     "The loan package arrangements contemplated by the conditional commitment are subject to, among other risks, the factors discussed below under “Caution about Forward Looking Information” and remain subject to Westinghouse, its owners, and its partners satisfying certain technical, legal, environmental, and financial conditions with DOE, negotiation and completion of definitive agreements, any required approvals, and other customary conditions.",
+     "There can be no assurance that definitive agreements will be entered into or that the proposed loan package will be completed on the terms currently contemplated, or at all.",
+     "We are separately advancing discussions on the strategic partnership entered into among Brookfield, Cameco and the US Department of Commerce in October 2025."
+    ],
+    "direction": [
+     "We expect the DOE loan arrangement to be implemented through a special purpose vehicle of Westinghouse (SPV) that will administer the loan funding for up to five project funding vehicles jointly owned by Westinghouse and the applicable partner for the procurement of the long-lead items at a fixed price for two reactors per project.",
+     "Words such as “guidance,” “expect,” “will,” “may,” “anticipate,” “plan,” “estimate,” “project,” “intend,” “should,” “can,” “likely,” “could,” “outlook” and similar expressions are intended to identify forward-looking information."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-251389",
+   "form": "6-K",
+   "filed": "2026-06-01",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526251389/d131530dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd131530dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nAll amounts in Canadian dollars\nunless specified otherwise\nwww.cameco.com\nSaskatoon\nSaskatchewan\nCanada\nCameco Increases Ownership Stake in Cigar Lake Mine\nJune 1, 2026\nCameco\n(TSX: CCO; NYSE: CCJ) and Orano Canada Inc. (Orano) have reached agreement with TEPCO Resources Inc. (TEPCO) to acquire TEPCO’s 5% participating interest in the Cigar Lake Joint Venture. Upon closing,\nCameco’s ownership stake in the Cigar Lake uranium mine in northern Saskatchewan will increase by 2.871 percentage points to 57.418%, while Orano’s share will rise by 2.129 percentage points to 42.582%.\n“Cigar Lake is among the world’s best uranium mines, producing the highest-grade uranium ore from a safe, reliable, and cost-effective operation,” said\nCameco’s Chief Executive Officer Tim Gitzel. “Increasing our ownership in this world-class, tier-one asset further demonstrates our commitment to our strategy, with scarce, licensed, permitted\nassets like Cigar Lake playing an essential role in fueling global ambitions to expand nuclear energy generation. Cigar Lake’s success wouldn’t be possible without supportive neighbouring Indigenous communities, which provide vital\nworkforce and supply chain support through our mutually beneficial partnerships.”\nCameco’s purchase cost to acquire our respective share of\nTEPCO’s interest in Cigar Lake is approximately $115.75 million, subject to customary closing adjustments. The acquisition is subject to certain regulatory approvals and other standard closing conditions. The transaction is expected to\nclose in the third quarter of 2026.\nCigar Lake’s reserve and resource base includes proven and probable reserves estimated at 172.4 million pounds of U 3 O 8 , measured and indicated resources of approximately 26.3 million pounds, and inferred resources of 20.0 million pounds (100%\nbasis, as of December 31, 2025). Since the time it began production in 2014, Cigar Lake has produced approximately 174.5 million packaged pounds (100% basis, as of December 31, 2025).\nOur 2026 production outlook for the Cigar Lake mine is between 17.5 million and 18 million pounds of uranium concentrate (U 3 O 8 ) on a 100% basis. In 2026, we plan to continue production and development activities in the area currently being mined (CLMain), while\ncontinuing to advance the development work related to Cigar Lake extension (CLExt) that is required to extend the life of the mine to 2036. Planned capital projects related to CLExt include construction of a freeze pad, freeze distribution, and\nunderground infrastructure, with capital investments at Cigar Lake remaining consistent and aligned with our disciplined contracting, operational and capital allocation strategy.\nCigar Lake proven and probable mineral reserves\nPROVEN\nPROBABLE\nTOTAL MINERAL RESERVES\nPROPERTY\nMINING\nMETHOD\nTONNES\nGRADE\n%\nU 3 O 8\nCONTENT\n(LB\nU 3 O 8 )\nTONNES\nGRADE\n%\nU 3 O 8\nCONTENT\n(LB\nU 3 O 8 )\nTONNES\nGRADE\n%\nU 3 O 8\nCONTENT\n(LB\nU 3 O 8 )\nMETALLURGICAL\nRECOVERY (%)\nCigar Lake\nUG\n263.7\n17.06\n99.2\n215.3\n15.43\n73.2\n479.0\n16.33\n172.4\n98.9\nAs of December 31, 2025 (100% basis); tonnes in thousands; pounds in millions)\nCigar Lake measured, indicated and inferred mineral resources\nMEASURED RESOURCES (M)\nINDICATED RESOURCES (I)\nTOTAL M+I\nINFERRED RESOURCES\nGRADE\nCONTENT\nGRADE\nCONTENT\nCONTENT\nGRADE\nCONTENT\nPROPERTY\nTONNES\n% U 3 O 8\n(LB U 3 O 8 )\nTONNES\n% U 3 O 8\n(LB U 3 O 8 )\n(LB U 3 O 8 )\nTONNES\n% U 3 O 8\n(LB\nU 3 O 8 )\nCigar Lake\n82.3\n5.00\n9.1\n153.8\n5.07\n17.2\n26.3\n163.4\n5.55\n20.0\nAs of December 31, 2025 (100% basis); tonnes in thousands; pounds in millions)\nPlease see pages 97 and 98 of Cameco’s 2025 annual information form for the key assumptions, parameters and methods used to estimate the Cigar Lake mineral\nreserves and resources.\nQualified Persons\nThe technical and scientific information discussed in this document for Cigar Lake was approved by the following individuals who are qualified persons for the purposes\nof NI 43-101:\n●\nKirk Lamont, general manager, Cigar Lake, Cameco\n●\nScott Bishop, director, technical services, Cameco\nCaution about Forward-Looking Information\nThis\nnews release includes statements and information about our expectations for the future, which we refer to as forward-looking information. Forward-looking information is based on our current views, which can change significantly, and actual results\nand events may be significantly different from what we currently expect. Examples of forward-looking information in this news release include: our views regarding the grade of uranium ore produced from Cigar Lake; our views regarding the safety,\nreliability and cost-effectiveness of Cigar Lake operations; our views regarding Cigar Lake’s ability to support the global ambitions to increase nuclear energy generation; our expectations regarding closing adjustments to Cameco’s\npurchase price; whether regulatory approvals will be granted and closing conditions will be met within the expected timeframes; our expectations as to the closing date; the 2026 production outlook for Cigar Lake; the present estimate of proven and\nprobable reserves and measured, indicated and inferred resources remaining at Cigar Lake; the continuation of production and development activities in CLMain; our plan to extend the mine life at Cigar Lake to 2036; our planned capital projects\nrelated to CLExt including construction of a freeze pad, freeze distribution, and underground infrastructure; and whether capital investments at Cigar Lake will remain consistent and aligned with our disciplined contracting, operational and capital\nallocation strategy. Material risks that could lead to different results include: failure to obtain regulatory approvals or meet closing conditions within the expected timeframes; unexpected changes in uranium supply, demand, long-term contracting\nand prices; the risk that we may not be able to implement our planned production and development activities in CLMain, our deve",
+   "signals": {
+    "deal": [
+     "(TEPCO) to acquire TEPCO’s 5% participating interest in the Cigar Lake Joint Venture.",
+     "Cigar Lake’s success wouldn’t be possible without supportive neighbouring Indigenous communities, which provide vital workforce and supply chain support through our mutually beneficial partnerships.” Cameco’s purchase cost to acquire our respective share of TEPCO’s interest in Cigar Lake is approximately $115.75 million, subject to customary closing adjustments.",
+     "The acquisition is subject to certain regulatory approvals and other standard closing conditions."
+    ],
+    "direction": [
+     "Our 2026 production outlook for the Cigar Lake mine is between 17.5 million and 18 million pounds of uranium concentrate (U 3 O 8 ) on a 100% basis.",
+     "In 2026, we plan to continue production and development activities in the area currently being mined (CLMain), while continuing to advance the development work related to Cigar Lake extension (CLExt) that is required to extend the life of the mine to 2036."
+    ],
+    "invest": [
+     "Planned capital projects related to CLExt include construction of a freeze pad, freeze distribution, and underground infrastructure, with capital investments at Cigar Lake remaining consistent and aligned with our disciplined contracting, operational and capital allocation strategy."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-243228",
+   "form": "6-K",
+   "filed": "2026-05-28",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526243228/d162807dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd162807dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nAll amounts in Canadian dollars\nunless specified otherwise\nwww.cameco.com\nSaskatoon\nSaskatchewan\nCanada\nCameco Announces McArthur River/Key Lake Operation Resumes Production\nMay 27, 2026\nCameco\n(TSX: CCO; NYSE: CCJ) today announced that the Key Lake mill and McArthur River mine have returned to full production activities following a disruption caused by flooding in northern Saskatchewan. Our 2026\nconsolidated production outlook remains unchanged.\nOn May 10, 2026, Cameco announced that Key Lake had temporarily halted production activities and\nMcArthur River had reduced activities due to the impact of flooding in northern Saskatchewan. While our northern Saskatchewan sites were not directly impacted by flood waters, the Smoothstone River Bridge, which is on the primary route we use to\ntransport supplies to the McArthur River and Key Lake sites, partially collapsed due to flood waters. There were also weight and traffic restrictions on the alternative roadway, which interrupted the delivery of critical operating materials.\nWe are in regular contact with the Saskatchewan Ministry of Highways, and while the timing to restore access to our primary supply route is still being confirmed, we\nhave now been able to consistently deliver the volume of critical materials required to resume full operations at Key Lake and McArthur River using the secondary route. However, as is the case every spring season, there remains a risk that continued\nthawing and precipitation events could result in further road restrictions, which could cause delays in future deliveries of critical operating materials to our sites.\nOur 2026 production plan for the McArthur River/Key Lake operation has not been impacted by this disruption. Cigar Lake mine was not impacted and continues to operate.\nOur consolidated 2026 production outlook remains unchanged at 19.5 million to 21.5 million pounds of U 3 O 8 (our share).\nCaution about forward-looking information\nThis\nnews release includes statements and information about expectations for the future, which are referred to as forward-looking information. This forward-looking information is based on current views, which can change significantly, and actual results\nand events may be significantly different from what is currently expected. Examples of forward-looking information in this news release include: statements regarding our 2026 consolidated production outlook and production plan; the uncertainty of\nthe timing to restore access to our primary supply route; and the possibility of further road restrictions resulting in delays in future deliveries of operating materials. Material risks that could lead to different results in our 2026 production\nplan and outlook include: the risk of delays in restoring access to our primary supply route; delays in future delivery of operating materials due to spring thawing and precipitation events, or for other reasons; or other factors that prevent us\nfrom achieving the expected production plan and outlook. In presenting the forward-looking information, we have made material assumptions which may prove incorrect about our supply routes and our ability to deliver operating materials, and otherwise\nabout our ability to meet our production plan and outlook. Other material risks and assumptions which may impact our 2026 production plan and outlook are described in greater detail in Cameco’s current annual information form\nand its most recent annual and subsequent quarterly management’s discussion and analysis. Forward-looking information is designed to help you understand management’s current views of\nour near-term and longer-term prospects, and it may not be appropriate for other purposes. Cameco will not necessarily update this information unless required by securities laws.\nProfile\nCameco is one of the largest global\nproviders of the uranium fuel needed to power a secure energy future. Our competitive position is based on our controlling ownership of the world’s largest high-grade reserves and low-cost operations, as\nwell as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse Electric Company and Global Laser Enrichment. Utilities around the world rely on Cameco to provide global nuclear fuel solutions for the\ngeneration of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock exchanges. Our head office is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean Cameco Corporation and its subsidiaries unless otherwise indicated.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\nVeronica Baker\n306-716-6782\n306-385-5541\ncory_kos@cameco.com\nveronica_baker@cameco.com\n- 2 -",
+   "signals": {
+    "direction": [
+     "Our consolidated 2026 production outlook remains unchanged at 19.5 million to 21.5 million pounds of U 3 O 8 (our share).",
+     "Examples of forward-looking information in this news release include: statements regarding our 2026 consolidated production outlook and production plan; the uncertainty of the timing to restore access to our primary supply route; and the possibility of further road restrictions resulting in delays in future deliveries of operating materials.",
+     "Material risks that could lead to different results in our 2026 production plan and outlook include: the risk of delays in restoring access to our primary supply route; delays in future delivery of operating materials due to spring thawing and precipitation events, or for other reasons; or other factors that prevent us from achieving the expected production plan and outlook.",
+     "In presenting the forward-looking information, we have made material assumptions which may prove incorrect about our supply routes and our ability to deliver operating materials, and otherwise about our ability to meet our production plan and outlook.",
+     "Other material risks and assumptions which may impact our 2026 production plan and outlook are described in greater detail in Cameco’s current annual information form and its most recent annual and subsequent quarterly management’s discussion and analysis."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-216519",
+   "form": "6-K",
+   "filed": "2026-05-11",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526216519/d143481dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd143481dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nAll amounts in Canadian dollars\nunless specified otherwise\nwww.cameco.com\nSaskatoon\nSaskatchewan\nCanada\nNorthern Saskatchewan Operations Update\nMay 10, 2026\nCameco (TSX: CCO; NYSE: CCJ) today provided an operational update for our northern Saskatchewan sites amidst flooding in the region, which is\nimpacting roadways.\nOur northern Saskatchewan sites are not directly impacted by flood waters. However, flooding has caused the collapse of the Smoothstone\nRiver Bridge, which is on the primary route we use to transport supplies to the McArthur River and Key Lake sites, and there are restrictions in place on the use of an alternative roadway. We are in regular contact with the Saskatchewan Ministry of\nHighways, and we are working with our sites to minimize the impact of delivery disruptions. However, we have temporarily halted production activities at Key Lake mill and reduced activity at McArthur River mine until the normal delivery of critical\noperating materials can resume. The timeline for the resumption of normal deliveries is currently unknown.\nAt present, the Cigar Lake mine continues to operate,\nand our consolidated annual production plan remains unchanged. Depending on the duration of the road restrictions and our ability to make deliveries of critical operating materials, there is a risk that our 2026 production outlook for the McArthur\nRiver/Key Lake operation could be impacted.\nProfile\nCameco is one of the largest global providers of the uranium fuel needed to power a secure energy future. Our competitive position is based on our controlling ownership\nof the world’s largest high-grade reserves and low-cost operations, as well as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse Electric Company and\nGlobal Laser Enrichment. Utilities around the world rely on Cameco to provide global nuclear fuel solutions for the generation of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock exchanges. Our head\noffice is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean Cameco Corporation and its\nsubsidiaries unless otherwise indicated.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\nVeronica Baker\n306-716-6782\n306-385-5541\ncory_kos@cameco.com\nveronica_baker@cameco.com",
+   "signals": {
+    "direction": [
+     "Depending on the duration of the road restrictions and our ability to make deliveries of critical operating materials, there is a risk that our 2026 production outlook for the McArthur River/Key Lake operation could be impacted."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-213812",
+   "form": "6-K",
+   "filed": "2026-05-08",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526213812/d152766dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd152766dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nwww.cameco.com\nSaskatoon\nSaskatchewan\nAll amounts in Canadian dollars\nunless specified\notherwise\nCanada\nCameco Announces Election of Directors\nMay 7, 2026\nCameco (TSX: CCO; NYSE: CCJ) has announced the election of nine board members at its annual meeting held on May 7, 2026.\nShareholders elected board members Tammy Cook-Searson, Catherine Gignac, Tim Gitzel, Marie Inkster, Kathryn Jackson, Don Kayne, Peter Kukielski, Dominique\nMini&egrave;re and Leontine van Leeuwen-Atkins.\nVoting Results for Cameco Directors\nNominee\nVotes For\n% Votes For\nAgainst\n% Votes Against\nCatherine\nGignac\n72,913,617\n98.13%\n1,385,967\n1.87%\nTammy\nCook-Searson\n73,976,654\n99.57%\n322,919\n0.43%\nTim\nGitzel\n74,100,179\n99.77%\n174,337\n0.23%\nMarie\nInkster\n73,781,111\n99.33%\n494,252\n0.67%\nKathryn\nJackson\n73,302,463\n98.69%\n972,353\n1.31%\nDon Kayne\n73,311,694\n98.81%\n882,589\n1.19%\nPeter\nKukielski\n74,137,072\n99.78%\n162,508\n0.22%\nDominique\nMini&egrave;re\n73,460,367\n99.35%\n480,348\n0.65%\nLeontine van\nLeeuwen-Atkins\n73,814,853\n99.38%\n460,340\n0.62%\nProfile\nCameco\nis one of the largest global providers of the uranium fuel needed to power a secure energy future. Our competitive position is based on our controlling ownership of the world’s largest high-grade reserves and\nlow-cost operations, as well as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse Electric Company and Global Laser Enrichment. Utilities around the world\nrely on Cameco to provide global nuclear fuel solutions for the generation of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock exchanges. Our head office is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean Cameco Corporation and its subsidiaries unless otherwise indicated.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\n306-716-6782\ncory_kos@cameco.com\nVeronica Baker\n306-385-5541\nveronica_baker@cameco.com",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-205080",
+   "form": "6-K",
+   "filed": "2026-05-05",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526205080/d103546dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd103546dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nwww.cameco.com\nSaskatoon\nSaskatchewan\nAll amounts in Canadian dollars\nCanada\nunless specified otherwise\nCameco reports first quarter 2026 results: financial results and operational execution reflect disciplined strategy; annual guidance unchanged; nuclear\nenergy on track for long-term growth in support of global demand\nMay 5, 2026\nCameco (TSX: CCO; NYSE: CCJ) today reported its consolidated financial and operating results for the first quarter ended March 31, 2026, in\naccordance with International Financial Reporting Standards (IFRS).\n“Our results for the first quarter of 2026 remained consistent with our annual\nexpectations across the business,” said Tim Gitzel, Cameco’s chief executive officer. “We are on track in our uranium, fuel services and Westinghouse segments, reinforcing the value of our disciplined contracting and operating\nstrategy that aligns marketing, production and capital decisions with strengthening industry fundamentals.\n“Operationally, we delivered solid\nperformance in the quarter, with on-track production at our uranium mining operations in Canada and Kazakhstan. We’re in a strong position ahead of the extended third quarter maintenance shutdown at the\nKey Lake mill that we mentioned at the beginning of the year, during which we will tie in new infrastructure to enhance future supply flexibility. And financially, our strong balance sheet, which allows us to be patient as the market evolves,\nremains a key strength.\n“Across the global energy space, ongoing geopolitical tensions and volatility in fossil fuel supply chains are reinforcing\nthe importance of secure, reliable and resilient baseload power. Governments, utilities and energy-intensive industries are recognizing that nuclear energy is uniquely positioned to meet these needs, providing long-term energy security and\nreinforcing national security, while advancing efforts to meet decarbonization targets. Against that backdrop, Cameco and Westinghouse are seeing significant interest in the proven AP1000 &reg;\nreactor technology: it’s the modern reactor that stands out as the most deployed Generation III+ technology in operation today, and we’re excited to see it being valued for its advanced passive safety features, standardized and\nrepeatable design, construction-ready certainty and proven world-class operating performance.\n“With tier-one mining assets, a disciplined approach\nto supply, and an integrated fuel and reactor life cycle strategy, we believe Cameco is uniquely positioned to take advantage of opportunities as the market evolves, while continuing to navigate market uncertainty and create long-term value as\nnuclear energy’s role expands.”\nFirst Quarter Highlights:\nFINANCIAL HIGHLIGHTS\n\nConsolidated performance: Results in the first quarter were higher compared to 2025 with net earnings of\n$131 million, adjusted net earnings of $203 million, and adjusted EBITDA of $509 million. As expected, first quarter sales volumes were higher in both uranium and fuel services, our average realized price continued to improve in the\nuranium segment, and quarterly variability in equity earnings from our investment in Westinghouse resulted in improved first quarter performance compared to 2025. See Consolidated financial results in the first quarter MD&A for more\ninformation.\n\nStrong balance sheet: Thanks to our risk-managed financial discipline, our balance sheet remains strong.\nAs of March 31, 2026, we had $1.1 billion in cash, cash equivalents and short-term investments, $1.0 billion in total debt and a $1.0 billion undrawn revolving credit facility. As previously disclosed, we received a distribution\nof US$49 million from Westinghouse\n- 1 -\nduring the first quarter. In addition, following the end of the quarter, we received US$124 million, net of withholdings, from JV Inkai as a dividend based on 2025 financial performance.\n\nUranium : In our core uranium segment, the first quarter earnings before taxes were $358 million and\nadjusted EBITDA was $423 million, compared to $227 million and $286 million, respectively, in the first quarter of 2025. As anticipated, sales volumes were higher in the first quarter of 2026, than in the first quarter of 2025. In\naddition, the average realized price continued to show improvements as prices under market-related contracts increased. See Financial results by segment – uranium in our first quarter MD&A for more information.\n\nFuel Services : In our fuel services segment, first quarter earnings before taxes were $44 million and\nadjusted EBITDA was $54 million, compared to $68 million and $75 million, respectively, in the first quarter of 2025. In 2026, results were mainly driven by a lower average realized price. See Financial results by segment –\nFuel services in our first quarter MD&A for more information.\n\nWestinghouse : Westinghouse reported a net loss of $46 million (our share) for the first quarter, an\nimprovement from a loss of $62 million (our share) in the first quarter of 2025. To better reflect the underlying operating performance, we use adjusted EBITDA as a performance measure for Westinghouse. In the first quarter of 2026, our share\nof Westinghouse’s adjusted EBITDA was $122 million, compared to $92 million in the first quarter of 2025. See Financial results by segment - Westinghouse , in our first quarter MD&A for more information.\nAdjusted net earnings and adjusted EBITDA are non-IFRS measures, see page 4.\nOPERATIONAL HIGHLIGHTS\n\nUranium: Total packaged production from McArthur River and Key Lake was 5.0 million pounds of U 3 O 8 (3.5 million pounds our share) and 4.9 million pounds of U 3 O 8 (2.7 million pounds our share) from Cigar Lake for the quarter. We continue to expect to produce between 19.5 to 21.5 million pounds of\nU 3 O 8 (our share) in 2026 in our uranium segment. In April, a new collective agreement with the United Steelworkers Local 8914 was reached\nat Key Lake and McArthur River, wh",
+   "signals": {
+    "invest": [
+     "As expected, first quarter sales volumes were higher in both uranium and fuel services, our average realized price continued to improve in the uranium segment, and quarterly variability in equity earnings from our investment in Westinghouse resulted in improved first quarter performance compared to 2025.",
+     "ADJUSTED FREE CASH FLOW Adjusted free cash flow is defined as adjusted EBTIDA less capital expenditures for the period."
+    ],
+    "direction": [
+     "We are not able to reconcile our forward-looking non-IFRS guidance because we cannot predict the timing and amounts of discrete items, which could significantly impact our IFRS results.",
+     "A recorded version of the proceedings will be available:  on our website, cameco.com, shortly after the call  on post view until midnight, Eastern, June 5, 2026, by calling (855) 669-9658 (Canada and US) or (412) 317-0088 (Passcode 2712496) 2026 second quarter report release date We plan to announce our 2026 second quarter results before markets open on Friday, July 31, 2026."
+    ],
+    "deal": [
+     "This amount has been excluded from our ANE measure. - 4 - As a result of the change in ownership of Westinghouse when it was acquired by Cameco and Brookfield, Westinghouse’s inventories at the acquisition date were revalued based on the market price at that date.",
+     "Westinghouse has also expensed some non-operating acquisition-related transition costs that the acquiring parties agreed to pay for, which resulted in a reduction in the purchase price paid.",
+     "These include gains/losses on undesignated hedges, transaction costs related to acquisitions and gain/loss on disposition of a business."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-139310",
+   "form": "6-K",
+   "filed": "2026-04-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526139310/d48743dex991.htm",
+   "title": "2025 Modern Slavery Report",
+   "excerpt": "EX-99.1\n2\nd48743dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nCameco Corporation\n2025 Modern Slavery Report\nFor financial year ended December 31, 2025.\nIntroduction\nOverview\nThis Modern Slavery Report has been produced in accordance with the Fighting Against Forced Labour and Child Labour in Supply Chains Act (the\nAct). It pertains to the financial year ended December 31, 2025 and is the joint report of Cameco Corporation and its wholly owned Canadian subsidiary, Cameco Fuel Manufacturing Inc. (CFM).\nCameco Corporation is a nuclear energy company with a proven track record of more than 35 years of providing secure and reliable nuclear fuel supplies\nto a global customer base to generate safe, secure, carbon-free and affordable baseload energy. Cameco Corporation is a publicly traded company listed on the Toronto Stock Exchange (TSX: CCO) and the New York Stock Exchange (NYSE: CCJ) with its head\noffice located in Saskatoon, Saskatchewan.\nCFM operates in Port Hope and Cobourg, Ontario as a nuclear fuel manufacturer serving Canada’s\nreactor fleet. CFM is licensed and regulated by the Canadian Nuclear Safety Commission (CNSC). For the purposes of this report, unless the circumstances require otherwise, Cameco Corporation and CFM will be collectively referred to as\n“Cameco”.\nOur Commitment\nAt Cameco,\nwe are guided by four values:\n\nSafety and Environment\n\nPeople\n\nIntegrity\n\nExcellence\nAs the foundation of our culture, these values and their aligning value statements 1 define who we\nare as a company and are at the core of everything we do. We are committed to acting ethically and with integrity. We respect human rights wherever we operate, and prohibit human trafficking, slavery, and child labour within our operations and\nsupply chains.\nWe are committed to respecting and observing the protection of human rights and share the values reflected in international\nproclamations, such as the Universal Declaration of Human Rights. We strive to provide a safe and healthy working environment that is free from harassment and discrimination. Our commitment to human rights is formalized in our Code of Conduct and\nEthics and our People Policy. We also have a Supplier Code of Conduct and Ethics that sets standards for those who provide goods and/or services to Cameco and requires compliance with all human rights and labour and employment laws in the countries\nwhere they operate. Our Supplier Code of Conduct and Ethics also specifically requires that our suppliers do not engage in or benefit from, directly or indirectly, any form of involuntary labour, such as forced labour, compulsory labour, or child\nlabour.\n1 Cameco – Our Values :\nhttps://www.cameco.com/about/sustainability/our-values\n2\nOperations and Supply Chains\nOur Operations and Locations\nAt Cameco our operations span the nuclear fuel cycle from exploration to fuel services, which include uranium production, refining, UO 2 and UF 6 conversion services, and CANDU fuel manufacturing for heavy water reactors. We have further enhanced our ability to meet our\ncustomers’ growing demand for reliable and secure nuclear fuel supplies, services and technologies with our investments in Westinghouse Electric Company (Westinghouse), augmenting the core of our business and providing fuel fabrication,\nmaintenance, design, and engineering for light water reactors, and our investment in Global Laser Enrichment’s (GLE) development of a third-generation enrichment technology, that if successful, we expect will allow us to participate in the\nentire nuclear fuel value chain.\nCameco controls and has mining and processing facilities in Canada and the United States. They include\nCameco’s tier-one mining operations located in northern Saskatchewan, all of which were in operation during 2025. Our tier-two mining operations, all of which are\ncurrently in care and maintenance, are located in northern Saskatchewan, Wyoming, and Nebraska. Cameco’s Fuel Services Division, which includes the refining, conversion, and fuel manufacturing operations, are located in Ontario, Canada. Cameco\nalso has exploration and development prospects in Canada, Australia, and the United States.\nAlong with the 49% ownership interest in each of\nWestinghouse and GLE, Cameco also holds a 40% ownership interest in JV Inkai LLP (JV Inkai), a Kazakhstan-based partnership for an in situ mining operation. The supply chains of these entities are not included as part of Cameco’s supply chain\ndescribed in this report as they are not controlled by Cameco.\nAs of December 31, 2025, Cameco, and its wholly owned subsidiaries, employed\n3,082 employees. Of these employees, 868 are represented by a labour union or are covered by collective bargaining agreements.\nOur most recent\nSustainability Report, Annual Information Form, and Annual Report provide more detailed information on our mining operations, manufacturing and conversion facilities, exploration and development projects, investments and locations, and are available\non our website ( www.cameco.com ).\nOur Supply Chain\nThe Cameco Supply Chain Management (SCM) department is responsible for the\nsourcing and delivery of inputs (goods and services) required for operation of all Cameco divisions and sites in Canada. The Cameco Marketing department is responsible for sourcing of uranium to meet our delivery commitments, including purchasing\nuranium when it is beneficial to do so and supports our strategic priorities.\nIn 2025, Cameco’s SCM department sourced inputs from\napproximately 2061 suppliers globally, for a total annual spend of approximately $1.264 billion for our Canadian operations. Further, in 2025 our Marketing department sourced uranium from 11 suppliers and purchased a total volume of\n9.6 million pounds.\nAs our operations span the nuclear fuel cycle, our SCM department sources a wide variety of goods and materials. This\nincludes items such as: industrial equipment and machinery, personal protective equipment, and other materials required to support conventional m",
+   "signals": {
+    "invest": [
+     "We have further enhanced our ability to meet our customers’ growing demand for reliable and secure nuclear fuel supplies, services and technologies with our investments in Westinghouse Electric Company (Westinghouse), augmenting the core of our business and providing fuel fabrication, maintenance, design, and engineering for light water reactors, and our investment in Global Laser Enrichment’s (GLE) development of a third-generation enrichment technology, that if successful, we expect will allow us to participate in the entire nuclear fuel value chain."
+    ],
+    "deal": [
+     "Along with the 49% ownership interest in each of Westinghouse and GLE, Cameco also holds a 40% ownership interest in JV Inkai LLP (JV Inkai), a Kazakhstan-based partnership for an in situ mining operation."
+    ],
+    "direction": [
+     "Cameco is committed to creating and maintaining a welcoming, equitable and inclusive work environment, where the dignity and self-respect of every person is valued, and we expect the same of our suppliers and their employees.",
+     "In the event there is a risk identified regarding the potential use of forced labour or child labour within our operations or supply chain, we expect that those mitigation strategies would be utilized to appropriately respond."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-139308",
+   "form": "6-K",
+   "filed": "2026-04-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526139308/d711806d6k.htm",
+   "title": "Report of Foreign Private Issuer",
+   "excerpt": "6-K\n1\nd711806d6k.htm\n6-K\n6-K\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, DC 20549\nFORM 6-K\nReport of Foreign Private Issuer\nPursuant to Rule 13a-16 or 15d-16\nUnder the Securities Exchange Act of 1934\nFor the month of April, 2026\nCameco Corporation\n(Commission file No. 1-14228)\n2121-11th Street West\nSaskatoon, Saskatchewan, Canada S7M 1J3\n(Address of Principal Executive Offices)\nIndicate by check mark whether the registrant files or will file annual reports under cover Form 20-F or Form 40-F.\nForm 20-F ☐   Form 40-F ☑\nIndicate by check mark whether the registrant by furnishing the information contained in this Form\nis also thereby furnishing the information to the Commission pursuant to Rule 12g3-2(b) under the Securities Exchange Act of 1934.\nYes ☐   No ☑\nIf “Yes” is marked, indicate below the file number assigned to the registrant in connection with\nRule 12g3-2(b):\nExhibit Index\nExhibit No.\nDescription\n99.1\nCameco Corporation 2025 Annual Report\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned,\nthereunto duly authorized.\nDate: April 2, 2026\nCameco Corporation\nBy:\n/s/ R. Liam Mooney\nR. Liam Mooney\nSenior Vice-President and Chief Legal Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-139305",
+   "form": "6-K",
+   "filed": "2026-04-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526139305/d852335dex991.htm",
+   "title": "Notice of our 2026 annual meeting",
+   "excerpt": "EX-99.1\n2\nd852335dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNotice of our 2026 annual meeting\nof shareholders\nWhen\nThursday, May 7, 2026\n10:00 a.m. CST\nVia live webcast from Saskatoon, SK\nhttps://meetings.lumiconnect.com/400-707-444-004\npassword: cameco2026 (case\nsensitive)\nYour vote is important\nIf you held Cameco common shares on March 9, 2026 (the record date ), you are entitled to receive notice of and to vote at this\nmeeting.\nYou can vote in advance or in real time at the meeting. We encourage shareholders to vote by proxy in advance of the meeting\nbecause it’s the easiest way to vote your shares.\nSee pages 9 through 14 of the attached management proxy circular for\ninformation about how to vote. To be valid, Computershare Investor Services Inc., our transfer agent, must receive your voting instructions before 10:00 a.m. CST on Tuesday, May 5, 2026 (the proxy deadline ).\nIf you have any questions or need assistance voting, please contact Kingsdale Advisors at 1-888-518-1558 (toll-free in North America) or 437-561-4997 (text and call enabled\noutside North America) or by email at contactus@kingsdaleadvisors.com.\nBy order of the Board of Directors,\nJenny Hoffman\nCorporate Secretary\nSaskatoon, Saskatchewan\nApril 2, 2026\nFor more information Shareholders (or their proxyholders) attending the virtual meeting will: receive the audited consolidated financial\nstatements of Cameco for the fiscal year ended December 31, 2025, and the report of the auditors elect directors appoint the auditors for the coming year and authorize the directors to fix their remuneration consider an advisory resolution on\nCameco’s approach to executive compensation, and consider any other business that may properly come before the meeting. Read more about the business of the meeting beginning on page 5 of the attached management proxy circular. Shareholder\nproposals for our 2027 annual meeting of shareholders must be received between December 8, 2026, and February 5, 2027, and we require advance notice for nominating directors (see page 61). Access our 2025 annual report and other documents\nand information online: cameco.com sedarplus.com (SEDAR+) sec.gov/edgar.shtml (EDGAR) See pages 61 and 62 for more information. Common shares outstanding 435,457,978 at December 31, 2025 435,532,978 at March 9, 2026 Computershare Investor\nServices Inc. is our transfer agent and registrar in Canada. Computershare Trust Company, N.A. is our co-transfer and co-registrar in the US.",
+   "signals": {}
+  },
+  {
+   "adsh": "0001193125-26-085244",
+   "form": "6-K",
+   "filed": "2026-03-02",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526085244/d27416dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd27416dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nwww.cameco.com\nSaskatoon\nSaskatchewan\nCanada\nAll amounts in Canadian dollars\nunless specified otherwise\nCameco Signs Long-Term Uranium Supply Agreement with India\nMarch 2, 2026\nCameco (TSX: CCO; NYSE: CCJ)\nhas entered a long-term agreement to supply uranium ore concentrate (U 3 O 8 ) to the Government of India’s Department of Atomic\nEnergy, for use in the country’s fleet of nuclear reactors. The agreement will see Cameco supply nearly 22 million pounds of uranium ore concentrate to India over a nine-year period\non market-related price terms, with a total contract value estimated at approximately $2.6 billion.\nIndia currently has 24 operating reactors along\nwith ambitious plans to deploy dozens more to reach 100 GW by 2047. Deliveries under the contract are expected to begin in 2027 and run through 2035 in alignment with Cameco’s long-term contracting strategy. The volumes under this contract\nwere included in the total long-term contracting volumes and in the expected five-year realized uranium price sensitivity analysis, disclosed in the 2025 annual Management’s Discussion and Analysis in February 2026.\nCameco’s CEO Tim Gitzel attended an event in Delhi today to celebrate the agreement alongside Indian Prime Minister Narendra Modi, Canadian Prime\nMinister Mark Carney and Saskatchewan Premier Scott Moe, highlighting the strong diplomatic and commercial trade relationships between the countries.\n“Cameco is proud to be a strategic partner with India to help meet its civil nuclear fuel needs and support its trade relationship with Canada,”\nsaid Gitzel. “India is embarking on an ambitious nuclear expansion to power its development plans and meet the future energy security needs of its people. That isn’t possible without a stable supply of uranium fuel. Importantly, this\ndemand underscores an emerging trend of sovereign buyers locking up large volumes from multiple suppliers, and in a window where demand continues to grow and available supplies continue to become more uncertain and constrained. As a proven and\nreliable producer, Cameco is globally recognized as a nuclear fuel supplier of choice, and we are pleased to be a trusted provider for India once again.”\nCameco previously supplied uranium to India under a five-year contract that began in 2015.\nAt the time of this news release, the estimated value of the new contract is approximately $2.6 billion based on a uranium price of US$86.95 per pound,\nwhich was the average of the month-end UxC and TradeTech uranium spot prices on February 28, 2026, and the exchange rate on February 27, 2026 of USD1.00/CAD1.36. Further details of the newly signed\ncontract are commercially sensitive and confidential.\n- 1 -\nForward Looking Information\nThis news release includes statements and information about expectations for the future, which are referred to as forward-looking information. This\nforward-looking information is based on current views, which can change significantly, and actual results and events may be significantly different from what is currently expected. Examples of forward-looking information in this news release\ninclude: the expected volume of uranium ore concentrate to be supplied, the period over which it is to be supplied and the estimated total contract value; the anticipated beginning and ending dates for deliveries; India’s future plans for\ndeployment of additional reactors and nuclear expansion to meet future energy needs, and the expectation that demand continues to grow and available supplies will continue to become more uncertain and constrained. Material risks that could lead to\ndifferent results include the risk that delivery obligations under the agreement are not fully satisfied, or are delayed, for unexpected reasons; the risk that prevailing pricing terms at time of delivery do not result in the full amount of the\nestimated contract value; the risk that India’s future deployment and expansion plans may be impeded or delayed for any reason, and the risk that there is not continued growth in demand. In presenting the forward-looking information, we have\nmade material assumptions which may prove incorrect about our ability to satisfy our delivery obligations fully in a timely manner, future uranium prices and India’s successful implementation of its plans.\nAbout Cameco\nCameco is one of the largest global\nproviders of the uranium fuel needed to power a secure energy future. Our competitive position is based on our controlling ownership of the world’s largest high-grade reserves and low-cost operations, as\nwell as significant investments across the nuclear fuel cycle, including ownership interests in Westinghouse Electric Company and Global Laser Enrichment. Utilities around the world rely on Cameco to provide global nuclear fuel solutions for the\ngeneration of safe, reliable, carbon-free nuclear power. Our shares trade on the Toronto and New York stock exchanges. Our head office is in Saskatoon, Saskatchewan, Canada.\nAs used in this news release, the terms we, us, our, the Company and Cameco mean Cameco Corporation and its subsidiaries unless otherwise indicated.\n- End -\nInvestor inquiries\nMedia inquiries\nCory Kos\nVeronica Baker\n306-716-6782\n306-385-5541\ncory_kos@cameco.com\nveronica_baker@cameco.com\n- 2 -",
+   "signals": {
+    "deal": [
+     "EX-99.1 2 d27416dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 NEWS RELEASE www.cameco.com Saskatoon Saskatchewan Canada All amounts in Canadian dollars unless specified otherwise Cameco Signs Long-Term Uranium Supply Agreement with India March 2, 2026 Cameco (TSX: CCO; NYSE: CCJ) has entered a long-term agreement to supply uranium ore concentrate (U 3 O 8 ) to the Government of India’s Department of Atomic Energy, for use in the country’s fleet of nuclear reactors."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-049832",
+   "form": "6-K",
+   "filed": "2026-02-13",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526049832/d34107dex991.htm",
+   "title": "All amounts in Canadian dollars",
+   "excerpt": "EX-99.1\n2\nd34107dex991.htm\nEX-99.1\nEX-99.1\nExhibit 99.1\nNEWS RELEASE\nAll amounts in Canadian dollars\nunless specified\notherwise\nSaskatoon\nSaskatchewan\nCanada\nCameco announces 2025 results; solid fourth quarter and 2025 performance; increasing long-term uranium market activity\nreinforces constructive outlook; disciplined supply strategy expected to position company to unlock value from growing demand\nFebruary 13,\n2026\nCameco (TSX: CCO; NYSE: CCJ) today reported its consolidated financial and operating results for the fourth quarter and year ended\nDecember 31, 2025, in accordance with International Financial Reporting Standards (IFRS).\n“Our fourth quarter and year-end results reflect another year of disciplined execution across our uranium, fuel services, and Westinghouse segments, demonstrating the strength of our strategy in a market that continues to evolve in support\nof long-term value creation,” said Tim Gitzel, Cameco’s CEO. “We delivered solid performance with strong contributions from our core assets and improved financial results tied to our disciplined long-term supply strategy in a\nconstructive demand environment. As anticipated, our fourth-quarter results were strengthened by robust contributions from all segments of our business, supporting a strong finish to the year. This outcome highlights our continued ability to\nnavigate market developments with a measured, deliberate approach that aligns with our long-term objectives.\n“Across the nuclear industry, 2025\nmarked another year of accelerating global momentum. We saw renewed commitments to nuclear energy from governments, utilities, and industrial energy users around the world, including policies that continued to reinforce nuclear’s critical role\nin delivering secure, reliable and carbon-free baseload power. That support was accompanied by increasing long-term contracting activity towards the end of the year, with a deepening focus on security of supply, and rising interest from existing and\nemerging nuclear markets, including traditional utilities and new industrial energy users that are considering nuclear. Utilities continue to seek dependable supply in an environment where finite secondary supplies are thinning, and it is becoming\nmore obvious each day that potential new production is expected to be challenged by longer-than-advertised lead times, mounting inflationary pressures and geopolitical uncertainty. The underlying message is clear to us: the fundamentals that have\nbeen steadily improving over the past several years gained further traction in 2025, and we expect these trends to continue through 2026 and beyond.\n“In this environment, our disciplined approach to supply in our uranium and fuel services segments remains a cornerstone of our strategy. We continued\nto align our production with our long-term contract portfolio, maintaining a deliberate and conservative approach which, based on our decades of experience, we believe to be the prudent position. Combined with our strong balance sheet, and about\n230 million pounds of uranium committed under long-term contracts, we believe we are well positioned to unlock value in a strengthening market. We do not manage the business to satisfy short-term themes in the market, nor do we chase volume for\nvolume’s sake, or plan to bring forward uncommitted supply that risks recreating the overhangs that historically disrupted contracting cycles. Instead, we remain focused on protecting and extending the value of our tier-one assets and\ninvestments, leveraging our integrated capabilities, and preserving the flexibility that allows us to respond to opportunities as the market continues its transition.\n- 1 -\n“Additionally, the value-accretive contributions from our Westinghouse investment continue to\noutperform the acquisition case expectations. The segment continued to positively impact our overall results in 2025, including a 30% increase in adjusted EBITDA over 2024, reflecting strong underlying performance across its core businesses. We also\nbenefited from a cash distribution from Westinghouse of US$350 million, with US$171.5 million representing our share, tied to its participation in the Dukovany nuclear project. While we don’t expect a comparable additional\ndistribution this year, the 2026 guidance for Westinghouse remains strong and reinforces the value of our investment, highlighting Westinghouse’s role as a stable, long-term player within a strengthening global nuclear market.\n“Looking forward, we believe we will continue to see a durable trend of growth across the nuclear fuel cycle supported by electrification, energy\nsecurity and decarbonization priorities, and the increasing recognition that nuclear must play a central role in addressing the world’s long-term energy challenges. Cameco is well positioned to benefit from this global shift, driving long-term\nvalue for our shareholders, our customers, and the communities where we operate.”\nConsolidated financial performance\nTHREE MONTHS ENDED\nYEAR ENDED\nCONSOLIDATED HIGHLIGHTS\nDECEMBER 31\nDECEMBER 31\n($ MILLIONS EXCEPT WHERE INDICATED)\n2025\n2024\n2025\n2024\nRevenue\n1,201\n1,183\n3,482\n3,136\nGross profit\n273\n250\n970\n783\nNet earnings attributable to equity holders\n199\n135\n590\n172\n$ per common share (basic)\n0.46\n0.31\n1.35\n0.40\n$ per common share (diluted)\n0.46\n0.31\n1.35\n0.39\nAdjusted net earnings (non-IFRS, see page 6) 1\n217\n157\n627\n292\n$ per common share (adjusted and diluted)\n0.50\n0.36\n1.44\n0.67\nAdjusted EBITDA (non-IFRS, see page 6)\n591\n524\n1,929\n1,531\nCash provided by operations\n677\n530\n1,408\n905\n1\nIn 2024, we revised our calculation of adjusted net earnings to adjust for unrealized foreign exchange gains\nand losses as well as for share-based compensation because it better reflects how we assess our operational performance. We have restated comparative periods to reflect this change.\n\nConsolidated performance: Strong fourth quarter results in the uranium and Westinghouse segments provided\na boost to annual results, relative",
+   "signals": {
+    "direction": [
+     "The underlying message is clear to us: the fundamentals that have been steadily improving over the past several years gained further traction in 2025, and we expect these trends to continue through 2026 and beyond.",
+     "While we don’t expect a comparable additional distribution this year, the 2026 guidance for Westinghouse remains strong and reinforces the value of our investment, highlighting Westinghouse’s role as a stable, long-term player within a strengthening global nuclear market.",
+     "Of note in 2025:  Uranium : We produced 21.0 million pounds of uranium (our share), exceeding our revised consolidated annual production guidance of up to 20 million pounds, announced on August 28, 2025.",
+     "At McArthur River/Key Lake, we produced 15.1 million pounds (100% basis), meeting our revised annual production guidance.",
+     "We are not able to reconcile our forward-looking non-IFRS guidance because we cannot predict the timing and amounts of discrete items, which could significantly impact our IFRS results."
+    ],
+    "deal": [
+     "Instead, we remain focused on protecting and extending the value of our tier-one assets and investments, leveraging our integrated capabilities, and preserving the flexibility that allows us to respond to opportunities as the market continues its transition. - 1 - “Additionally, the value-accretive contributions from our Westinghouse investment continue to outperform the acquisition case expectations.",
+     "As a result of the change in ownership of Westinghouse when it was acquired by Cameco and Brookfield, Westinghouse’s inventories at the acquisition date were revalued based on the market price at that date.",
+     "Westinghouse has also expensed some non-operating acquisition-related transition costs that the acquiring parties agreed to pay for, which resulted in a reduction in the purchase price paid.",
+     "These include gain/loss on undesignated hedges, transaction costs related to acquisitions and gain/loss on disposition of a business.",
+     "In addition, Westinghouse’s adjusted EBITDA outlook is based on both signed and expected contracts in its new build business and assumes that Westinghouse and the US Government enter into definitive agreements relating to the deployment of new AP1000 reactors in the US, and that work commences on at least one project during the year."
+    ],
+    "invest": [
+     "The outlook for Westinghouse capital expenditures is strategically focused on modernizing and reinforcing long-term reliability of its operations."
+    ]
+   }
+  },
+  {
+   "adsh": "0001193125-26-020629",
+   "form": "6-K",
+   "filed": "2026-01-23",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1009001/000119312526020629/d94294dex9914.htm",
+   "title": "Ethics and U CODE OF CONDUCT AND ETHICS Safety and Environment | People | Integrity | Excellence",
+   "excerpt": "EX-99.14\n2\nd94294dex9914.htm\nEX-99.14\nEX-99.14\nExhibit 99.14\nEthics and U CODE OF CONDUCT AND ETHICS Safety and Environment | People | Integrity | Excellence\nOur Responsibilities | Our Conduct: | Administration | Management Documents | Contacts under the law of this Code Referenced in the Code\nwithin Cameco within the community with shareholders & the public with customers, partners, contractors, suppliers & competitors “Our dedication to integrity allows us to take pride in our work and in our reputation as a good\ncorporate citizen.” Dear Employees, At Cameco, we have built a strong reputation for maintaining clear standard of what we expect you to follow in all of your company to investigate the matter and protect you from any the highest standards of\nethical behaviour. This is what has work-related activities at our offices, on sites, when you are form of retaliation when you report a concern in good faith. helped the company grow into the global business it is today, working remotely, at Cameco\nfunctions, during work-related Thank you for your continued dedication to Cameco and and is essential as we carry out our vision of Powering a travel or when you are representing Cameco. Because not your commitment to making a difference by\nupholding the Secure Energy Future. every situation is covered in the Code, it is important that we standards set forth in our Code. Our dedication to integrity follow the spirit of the document, not just the words. When in As we continue to grow\nour business, we will face ethical allows us to take pride in our work and in our reputation as a doubt, ask your manager or the contacts listed on the back choices. Cameco’s Code of Conduct and Ethics (the Code) is good corporate citizen.\npage for guidance. your guide on how we uphold our value of integrity. Integrity is hard earned and easily lost, and it’s something we all have to If you know of, or suspect, any violations of this Code, I work hard to protect. expect you to\nbring your concerns to your supervisor or local Tim Gitzel HR representative. If you prefer, you can report concerns The Code applies to all employees, senior executives and President and Chief Executive Officer anonymously through the Ethics\nHotline, either online or at board directors of Cameco and its subsidiaries, setting a Cameco Corporation the toll-free numbers listed in the Code. You can expect the\nOur Responsibilities | Our Conduct: | Administration | Management Documents | Contacts under the law of this Code Referenced in the Code\nwithin Cameco within the community with shareholders & the public Ethics and U with customers, partners, contractors, suppliers & competitors TABLE OF CONTENTS OUR RESPONSIBILITIES 2  We protect and respect intellectual\nproperty . 13  We report concerns regarding accounting practices 25  We use this Code to guide us in how to properly  We maintain our business records according to conduct ourselves and act ethically in connection the law and our\nown retention policies . 14  How to report a concern about an accounting practice . 26 with our work at Cameco 2  We do not take unfair advantage of  Our chief corporate officer and our corporate opportunities through our jobs . 14\nsecretary maintain this Code .2 OUR CONDUCT WITH CUSTOMERS,  We take action to identify and prevent fraud 14 PARTNERS, CONTRACTORS, SUPPLIERS  You contribute to the ethical culture of Cameco  We protect and properly use\nCameco’s property . 15 AND COMPETITORS . 27 when you report violations of this Code. You’re protected from any form of retaliation when  We use our computer systems, email and  We act fairly, honestly and respectfully you\nreport your concerns in good faith 3 Internet appropriately . 15 with everyone 27  Safety is our top priority 16  We only give and accept modest gifts and  We obey all human rights laws and treat invitations in the spirit of\nbusiness courtesy OUR CONDUCT UNDER THE LAW . 4 everyone with respect and dignity 18 and relationship management 27  We obey all applicable laws, rules and regulations 4  We follow the competition laws of the  We do not take part\nin insider trading .4 countries where we operate 30  We lobby governments only according to OUR CONDUCT WITHIN THE COMMUNITY 19 their rules 6  We do our work in a socially responsible manner . 19 OUR ADMINISTRATION OF THIS CODE 31 \nWe obey all import and export regulations .6  We engage people in the communities where we are located . 19  We commit to annually reviewing this Code 31  We do not make loans or guarantees to board directors or senior executives\nof Cameco .7  We support worthwhile community causes 20  We understand there are consequences for violating this Code or management documents 31  We follow our company guidelines when  We report violations of this Code or OUR\nCONDUCT CAMECO supporting or participating in political activities . 20 WITHIN . 8 management documents 31  We protect the environment 21  We avoid actual, potential or perceived  The conduct and ethics committee keeps conflicts of\ninterest 8  Report your concerns 22 a log of reports and complaints 32  We declare whether we have any conflicts  Waivers of this Code require approval before of interest . 10 they can proceed 32 OUR CONDUCT WITH OUR  We\nprotect confidential information about the SHAREHOLDERS AND THE PUBLIC 23 company, employees, customers, suppliers, partners and contractors . 12  We continuously disclose important OUR MANAGEMENT DOCUMENTS information to the public openly and\nhonestly 23 REFERENCED IN THIS CODE 33  We respect individuals’ rights to privacy and are committed to protecting privacy and safeguarding  We only share information publicly through the personal information we hold . 12 our\nauthorized spokespersons or with permission from the chief corporate officer 24 CONTACT INFORMATION . 34  We report all suspected privacy breaches to the privacy officer 12  We keep full and accurate financial reports and administrative\nrec",
+   "signals": {
+    "direction": [
+     "Cameco’s Code of Conduct and Ethics (the Code) is good corporate citizen. page for guidance. your guide on how we uphold our value of integrity.",
+     "Check We recognize uranium products and nuclear sure you follow all regulatory requirements and technologies have the potential to be misused with your supervisor or the corporate legal have all the necessary licences and permits in department if you need guidance on any aspect and so we make sure we export only to people, place.",
+     "You are We expect others we work with, including company directly or if you wish to report your protected from any form of punishment consultants, agents, contractors and suppliers concerns anonymously. when you report your concern in good to respect and adhere to our health and safety requirements. faith.",
+     "In this case, consult with a member of the conduct and ethics committee for guidance.  Reasonable invitations to business-related meetings or conferences.  Invitations to social, cultural or sporting events if the cost is reasonable, your host will be present and your attendance serves a customary business purpose.",
+     "When a violation concerns actual, potential or perceived conflict of interest a director, the investigation is conducted Each of us reads the Code and signs a arises that you haven’t already declared. under the guidance of our board’s nominating, declaration form when we begin our jobs or corporate governance and risk committee. board appointments at Cameco."
+    ],
+    "deal": [
+     "For  You realized financial gains or savings from the purchase or sale example, you may have a conflict if: of stocks, bonds, shares or other assets in any industry using  You award a contract to a private company in which you are a information which isn’t generally available to the public. shareholder."
+    ]
+   }
+  }
+ ]
+}

@@ -11,8 +11,16 @@
    "role": "peer"
   }
  ],
- "filingsUpdated": "2026-12-16",
+ "filingsUpdated": "2026-12-17",
  "filings": [
+  {
+   "form": "8-K",
+   "filed": "2026-12-16",
+   "period": "2026-12-15",
+   "adsh": "0001437749-26-040032",
+   "items": "5.02,5.03,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/21535/000143774926040032/cohu20261215_8k.htm"
+  },
   {
    "form": "4",
    "filed": "2026-11-17",
@@ -1604,17 +1612,9 @@
    "adsh": "0001209191-22-051292",
    "items": "",
    "url": "https://www.sec.gov/Archives/edgar/data/21535/000120919122051292/xslF345X03/doc4.xml"
-  },
-  {
-   "form": "4",
-   "filed": "2022-08-05",
-   "period": "2022-08-04",
-   "adsh": "0001209191-22-044513",
-   "items": "",
-   "url": "https://www.sec.gov/Archives/edgar/data/21535/000120919122044513/xslF345X03/doc4.xml"
   }
  ],
- "financialsUpdated": "2026-12-16",
+ "financialsUpdated": "2026-12-17",
  "financials": {
   "revenue": {
    "unit": "USD",
@@ -3473,7 +3473,7 @@
    ]
   }
  },
- "eventsUpdated": "2026-12-16",
+ "eventsUpdated": "2026-12-17",
  "events": [
   {
    "adsh": "0001437749-26-033788",

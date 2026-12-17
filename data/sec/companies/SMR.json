@@ -1,0 +1,3322 @@
+{
+ "ticker": "SMR",
+ "cik": 1822966,
+ "name": "NUSCALE POWER Corp",
+ "sic": "Fabricated Plate Work (Boiler Shops)",
+ "country": "OR",
+ "links": [
+  {
+   "code": "034020",
+   "name": "두산에너빌리티",
+   "role": "peer"
+  },
+  {
+   "code": "000720",
+   "name": "현대건설",
+   "role": "peer"
+  }
+ ],
+ "filingsUpdated": "2026-12-17",
+ "filings": [
+  {
+   "form": "10-Q",
+   "filed": "2026-11-05",
+   "period": "2026-09-30",
+   "adsh": "0001822966-26-000091",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "period": "2026-11-05",
+   "adsh": "0001822966-26-000089",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000089/smr-20261105.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-05",
+   "period": "2026-10-01",
+   "adsh": "0001922054-26-000009",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000192205426000009/xslF345X06/wk-form4_1791230618.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-02",
+   "period": "2026-09-30",
+   "adsh": "0001194751-26-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119475126000006/xslF345X06/wk-form4_1790971958.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-10-02",
+   "period": "2026-09-30",
+   "adsh": "0001197571-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119757126000002/xslF345X06/wk-form4_1790971909.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-28",
+   "period": "2026-08-26",
+   "adsh": "0001922054-26-000003",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000192205426000003/xslF345X06/wk-form4_1787950354.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-20",
+   "period": "2026-08-18",
+   "adsh": "0001957490-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000195749026000004/xslF345X06/wk-form4_1787258468.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-19",
+   "period": "2026-08-17",
+   "adsh": "0001922054-26-000001",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000192205426000001/xslF345X06/wk-form4_1787169657.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-11",
+   "period": "2026-08-11",
+   "adsh": "0001104659-26-094073",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000110465926094073/tm2622138d2_8k.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-08-06",
+   "period": "2026-08-04",
+   "adsh": "0001983680-26-000001",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000198368026000001/xslF345X06/wk-form4_1786046932.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-08-05",
+   "period": "2026-08-05",
+   "adsh": "0001822966-26-000086",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000086/smr-20260805.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-08-05",
+   "period": "2026-06-30",
+   "adsh": "0001822966-26-000085",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000085/smr-20260630.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-01",
+   "period": "2026-06-30",
+   "adsh": "0001822966-26-000079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000079/xslF345X06/wk-form4_1782936927.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-01",
+   "period": "2026-06-30",
+   "adsh": "0001822966-26-000078",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000078/xslF345X06/wk-form4_1782936870.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-07-01",
+   "period": "2026-06-30",
+   "adsh": "0001822966-26-000076",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000076/xslF345X06/wk-form4_1782936799.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001822966-26-000073",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000073/xslF345X06/wk-form4_1780433922.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001822966-26-000071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000071/xslF345X06/wk-form4_1780433854.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001822966-26-000069",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000069/xslF345X06/wk-form4_1780433777.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001956517-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000195651726000002/xslF345X06/wk-form4_1780433708.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001194751-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119475126000004/xslF345X06/wk-form4_1780433635.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001822966-26-000067",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000067/xslF345X06/wk-form4_1780433557.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001822966-26-000065",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000065/xslF345X06/wk-form4_1780433431.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001822966-26-000063",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000063/xslF345X06/wk-form4_1780433325.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-06-02",
+   "period": "2026-05-29",
+   "adsh": "0001822966-26-000058",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000058/smr-20260529.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2026-05-07",
+   "period": "2026-03-31",
+   "adsh": "0001822966-26-000054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000054/smr-20260331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-05-07",
+   "period": "2026-05-07",
+   "adsh": "0001822966-26-000052",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000052/smr-20260507.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-23",
+   "period": "2026-04-21",
+   "adsh": "0001124198-26-000049",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419826000049/xslF345X06/wk-form4_1776940981.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-17",
+   "period": "2026-04-15",
+   "adsh": "0001124198-26-000047",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419826000047/xslF345X06/wk-form4_1776457917.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-13",
+   "period": "2026-04-09",
+   "adsh": "0001124198-26-000038",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419826000038/xslF345X06/wk-form4_1776114526.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-04-08",
+   "period": "2026-04-08",
+   "adsh": "0001822966-26-000038",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000038/smr-20260408.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-02",
+   "period": "2026-03-31",
+   "adsh": "0001194751-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119475126000002/xslF345X06/wk-form4_1775163943.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-04-02",
+   "period": "2026-03-31",
+   "adsh": "0001822966-26-000035",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000035/xslF345X06/wk-form4_1775163845.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-26",
+   "period": "2026-03-24",
+   "adsh": "0001822966-26-000033",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000033/xslF345X06/wk-form4_1774555325.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-06",
+   "period": "2026-03-04",
+   "adsh": "0001822966-26-000031",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000031/xslF345X05/wk-form4_1772832037.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-02-28",
+   "adsh": "0001822966-26-000029",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000029/xslF345X05/wk-form4_1772584012.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-02-28",
+   "adsh": "0001822966-26-000027",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000027/xslF345X05/wk-form4_1772583935.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-02-28",
+   "adsh": "0001822966-26-000025",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000025/xslF345X05/wk-form4_1772583849.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-02-28",
+   "adsh": "0001953454-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000195345426000002/xslF345X05/wk-form4_1772583713.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-02-28",
+   "adsh": "0001822966-26-000023",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000023/xslF345X05/wk-form4_1772583599.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-02-28",
+   "adsh": "0002107278-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000210727826000002/xslF345X05/wk-form4_1772583403.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-03",
+   "period": "2026-02-28",
+   "adsh": "0001822966-26-000021",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000021/xslF345X05/wk-form4_1772583338.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-03-02",
+   "period": "2026-02-26",
+   "adsh": "0001124198-26-000028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419826000028/xslF345X05/wk-form4_1772495734.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-26",
+   "period": "2026-02-26",
+   "adsh": "0001822966-26-000019",
+   "items": "1.01,1.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000019/smr-20260226.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2026-02-26",
+   "period": "2025-12-31",
+   "adsh": "0001822966-26-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-02-26",
+   "period": "2026-02-26",
+   "adsh": "0001822966-26-000016",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000016/smr-20260226.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-02-17",
+   "period": "2026-02-13",
+   "adsh": "0001124198-26-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419826000016/xslF345X05/wk-form4_1771363214.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-27",
+   "period": "2026-01-26",
+   "adsh": "0001822966-26-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000012/xslF345X05/wk-form4_1769554851.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-01-27",
+   "period": "2026-01-27",
+   "adsh": "0001822966-26-000007",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000007/smr-20260127.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001822966-26-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000004/xslF345X05/wk-form4_1767648066.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2026-01-05",
+   "period": "2025-12-31",
+   "adsh": "0001822966-26-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000002/xslF345X05/wk-form4_1767648007.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-12-17",
+   "period": "2025-12-16",
+   "adsh": "0001822966-25-000186",
+   "items": "5.03,5.07,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000186/smr-20251216.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-12-10",
+   "period": "2025-12-08",
+   "adsh": "0001822966-25-000184",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000184/xslF345X05/wk-form4_1765404162.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-25",
+   "period": "2025-11-21",
+   "adsh": "0001124198-25-000098",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419825000098/xslF345X05/wk-form4_1764112192.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-17",
+   "period": "2025-11-16",
+   "adsh": "0001822966-25-000179",
+   "items": "5.02,5.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000179/smr-20251116.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-11-07",
+   "period": "2025-11-07",
+   "adsh": "0001124198-25-000083",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419825000083/xslF345X05/wk-form4_1762541970.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-07",
+   "period": "2025-11-07",
+   "adsh": "0001104659-25-108186",
+   "items": "1.01,1.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000110465925108186/tm2530019d1_8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-11-06",
+   "period": "2025-09-30",
+   "adsh": "0001822966-25-000175",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000175/smr-20250930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-11-06",
+   "period": "2025-11-06",
+   "adsh": "0001822966-25-000173",
+   "items": "2.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000173/smr-20251106.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-22",
+   "period": "2025-10-20",
+   "adsh": "0001822966-25-000168",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000168/xslF345X05/wk-form4_1761163315.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-20",
+   "period": "2025-10-20",
+   "adsh": "0001822966-25-000165",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000165/smr-20251020.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-09",
+   "period": "2025-10-07",
+   "adsh": "0001124198-25-000061",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419825000061/xslF345X05/wk-form4_1760041519.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-10-07",
+   "period": "2025-10-07",
+   "adsh": "0001822966-25-000162",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000162/smr-20251007.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-06",
+   "period": "2025-10-02",
+   "adsh": "0001124198-25-000058",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419825000058/xslF345X05/wk-form4_1759787877.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-03",
+   "period": "2025-07-01",
+   "adsh": "0001912965-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000191296525000004/xslF345X05/wk-form4_1759521674.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-09-30",
+   "adsh": "0001822966-25-000160",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000160/xslF345X05/wk-form4_1759438515.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-02",
+   "period": "2025-09-30",
+   "adsh": "0001822966-25-000158",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000158/xslF345X05/wk-form4_1759438424.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-10-01",
+   "period": "2025-09-29",
+   "adsh": "0001124198-25-000053",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419825000053/xslF345X05/wk-form4_1759361868.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-26",
+   "period": "2025-09-24",
+   "adsh": "0001124198-25-000048",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419825000048/xslF345X05/wk-form4_1758925142.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-09-24",
+   "period": "2025-09-22",
+   "adsh": "0001822966-25-000146",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000146/smr-20250922.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-23",
+   "period": "2025-09-19",
+   "adsh": "0001124198-25-000043",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419825000043/xslF345X05/wk-form4_1758669098.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-09-18",
+   "period": "2025-09-16",
+   "adsh": "0001124198-25-000038",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419825000038/xslF345X05/wk-form4_1758235062.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-09-02",
+   "period": "2025-08-27",
+   "adsh": "0001822966-25-000144",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000144/smr-20250827.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-28",
+   "period": "2025-08-26",
+   "adsh": "0001822966-25-000141",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000141/xslF345X05/wk-form4_1756412739.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-18",
+   "period": "2025-08-14",
+   "adsh": "0001822966-25-000136",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000136/xslF345X05/wk-form4_1755549415.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-14",
+   "period": "2025-08-12",
+   "adsh": "0001124198-25-000031",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000112419825000031/xslF345X05/wk-form4_1755206498.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-13",
+   "period": "2025-08-11",
+   "adsh": "0001104659-25-077025",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000110465925077025/tm2522845d5_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-11",
+   "period": "2025-08-11",
+   "adsh": "0001104659-25-075986",
+   "items": "1.01,1.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000110465925075986/tm2522845d4_8k.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-08-07",
+   "period": "2025-06-30",
+   "adsh": "0001822966-25-000133",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000133/smr-20250630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-07",
+   "period": "2025-08-07",
+   "adsh": "0001822966-25-000131",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000131/smr-20250807.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-08-06",
+   "period": "2025-08-04",
+   "adsh": "0001822966-25-000126",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000126/xslF345X05/wk-form4_1754514264.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-08-01",
+   "period": "2025-07-31",
+   "adsh": "0001104659-25-072905",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000110465925072905/tm2522274d1_8k.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-07-08",
+   "period": "2025-07-08",
+   "adsh": "0001822966-25-000120",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000120/smr-20250708.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-02",
+   "period": "2025-06-30",
+   "adsh": "0001989147-25-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000198914725000010/xslF345X05/wk-form4_1751473642.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-02",
+   "period": "2025-06-30",
+   "adsh": "0001197571-25-000005",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119757125000005/xslF345X05/wk-form4_1751473255.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-07-02",
+   "period": "2025-06-30",
+   "adsh": "0001194751-25-000007",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119475125000007/xslF345X05/wk-form4_1751473171.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-06-30",
+   "period": "2025-06-30",
+   "adsh": "0001822966-25-000115",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000115/smr-20250630.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-06-02",
+   "period": "2025-05-30",
+   "adsh": "0001822966-25-000112",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000112/xslF345X05/wk-form4_1748894556.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-30",
+   "period": "2025-05-28",
+   "adsh": "0001822966-25-000110",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000110/xslF345X05/wk-form4_1748636831.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-30",
+   "period": "2025-05-28",
+   "adsh": "0001822966-25-000109",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000109/xslF345X05/wk-form4_1748636727.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-30",
+   "period": "2025-05-28",
+   "adsh": "0001822966-25-000107",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000107/xslF345X05/wk-form4_1748636784.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-30",
+   "period": "2025-05-28",
+   "adsh": "0001822966-25-000108",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000108/xslF345X05/wk-form4_1748636747.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-30",
+   "period": "2025-05-28",
+   "adsh": "0001822966-25-000102",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000102/xslF345X05/wk-form4_1748636272.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-30",
+   "period": "2025-05-28",
+   "adsh": "0001822966-25-000101",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000101/xslF345X05/wk-form4_1748636088.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-29",
+   "period": "2025-05-29",
+   "adsh": "0001822966-25-000096",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000096/smr-20250529.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-28",
+   "period": "2025-05-28",
+   "adsh": "0001822966-25-000094",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000094/smr-20250528.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-16",
+   "period": "2025-05-15",
+   "adsh": "0001822966-25-000092",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000092/xslF345X05/wk-form4_1747431779.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-15",
+   "period": "2025-05-13",
+   "adsh": "0001822966-25-000090",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000090/xslF345X05/wk-form4_1747340720.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2025-05-12",
+   "period": "2025-03-31",
+   "adsh": "0001822966-25-000088",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000088/smr-20250331.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-05-12",
+   "period": "2025-05-12",
+   "adsh": "0001822966-25-000086",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000086/smr-20250512.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-09",
+   "period": "2025-05-08",
+   "adsh": "0001822966-25-000082",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000082/xslF345X05/wk-form4_1746822234.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001822966-25-000080",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000080/xslF345X05/wk-form4_1746576075.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001822966-25-000078",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000078/xslF345X05/wk-form4_1746575996.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001822966-25-000074",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000074/xslF345X05/wk-form4_1746562302.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-05-06",
+   "period": "2025-05-02",
+   "adsh": "0001822966-25-000072",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000072/xslF345X05/wk-form4_1746562121.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-04-10",
+   "period": "2025-04-10",
+   "adsh": "0001822966-25-000061",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000061/smr-20250410.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-04",
+   "period": "2025-04-02",
+   "adsh": "0001822966-25-000057",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000057/xslF345X05/wk-form4_1743806585.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-02",
+   "period": "2025-03-31",
+   "adsh": "0001822966-25-000055",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000055/xslF345X05/wk-form4_1743625307.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-04-02",
+   "period": "2025-03-31",
+   "adsh": "0001822966-25-000053",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000053/xslF345X05/wk-form4_1743625209.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-21",
+   "period": "2025-03-20",
+   "adsh": "0001822966-25-000048",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000048/xslF345X05/wk-form4_1742587940.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-11",
+   "period": "2025-03-07",
+   "adsh": "0001822966-25-000046",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000046/xslF345X05/wk-form4_1741726093.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-06",
+   "period": "2025-03-04",
+   "adsh": "0001822966-25-000044",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000044/xslF345X05/wk-form4_1741296271.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-06",
+   "period": "2025-03-04",
+   "adsh": "0001822966-25-000042",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000042/xslF345X05/wk-form4_1741277275.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001822966-25-000040",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000040/xslF345X05/wk-form4_1741132316.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001822966-25-000038",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000038/xslF345X05/wk-form4_1741132237.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001822966-25-000036",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000036/xslF345X05/wk-form4_1741132168.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001822966-25-000034",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000034/xslF345X05/wk-form4_1741132102.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001822966-25-000032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000032/xslF345X05/wk-form4_1741132026.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001822966-25-000030",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000030/xslF345X05/wk-form4_1741131960.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-03-04",
+   "period": "2025-02-28",
+   "adsh": "0001822966-25-000028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000028/xslF345X05/wk-form4_1741131907.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-03-03",
+   "period": "2025-03-03",
+   "adsh": "0001822966-25-000026",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000026/smr-20250303.htm"
+  },
+  {
+   "form": "10-K",
+   "filed": "2025-03-03",
+   "period": "2024-12-31",
+   "adsh": "0001822966-25-000024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000024/smr-20241231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-02-25",
+   "period": "2025-02-25",
+   "adsh": "0001822966-25-000018",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000018/smr-20250225.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-28",
+   "period": "2025-01-28",
+   "adsh": "0001822966-25-000016",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000016/smr-20250128.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-16",
+   "period": "2025-01-15",
+   "adsh": "0001822966-25-000013",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000013/xslF345X05/wk-form4_1737044170.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2025-01-14",
+   "period": "2025-01-14",
+   "adsh": "0001822966-25-000011",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000011/smr-20250114.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-10",
+   "period": "2024-12-31",
+   "adsh": "0001822966-25-000006",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000006/xslF345X05/wk-form4_1736553153.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-10",
+   "period": "2024-12-31",
+   "adsh": "0001822966-25-000004",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000004/xslF345X05/wk-form4_1736552986.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2025-01-06",
+   "period": "2025-01-02",
+   "adsh": "0001822966-25-000002",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000002/xslF345X05/wk-form4_1736198121.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-26",
+   "period": "2024-12-26",
+   "adsh": "0001822966-24-000165",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000165/smr-20241226.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-26",
+   "period": "2024-12-26",
+   "adsh": "0001822966-24-000164",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000164/smr-20241226.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-12-23",
+   "period": "2024-12-20",
+   "adsh": "0001822966-24-000158",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000158/smr-20241220.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-16",
+   "period": "2024-12-12",
+   "adsh": "0001822966-24-000156",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000156/xslF345X05/wk-form4_1734383975.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-11",
+   "period": "2024-12-09",
+   "adsh": "0001822966-24-000154",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000154/xslF345X05/wk-form4_1733952168.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-12-03",
+   "period": "2024-11-29",
+   "adsh": "0001822966-24-000152",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000152/xslF345X05/wk-form4_1733239447.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-11-27",
+   "period": "2024-11-25",
+   "adsh": "0001104659-24-123464",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000110465924123464/xslF345X05/tm2429342-1_4seq1.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-19",
+   "period": "2024-11-19",
+   "adsh": "0001822966-24-000150",
+   "items": "8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000150/smr-20241119.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-08",
+   "period": "2024-11-08",
+   "adsh": "0001822966-24-000148",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000148/smr-20241108.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-11-08",
+   "period": "2024-09-30",
+   "adsh": "0001822966-24-000144",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000144/smr-20240930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-11-07",
+   "period": "2024-11-07",
+   "adsh": "0001822966-24-000140",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000140/smr-20241107.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-18",
+   "period": "2024-10-16",
+   "adsh": "0001822966-24-000138",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000138/xslF345X05/wk-form4_1729282511.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-09",
+   "period": "2024-10-09",
+   "adsh": "0001822966-24-000136",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000136/smr-20241009.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-08",
+   "period": "2024-10-04",
+   "adsh": "0001822966-24-000134",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000134/xslF345X05/wk-form4_1728410793.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-10-07",
+   "period": "2024-10-07",
+   "adsh": "0001822966-24-000131",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000131/smr-20241007.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0001822966-24-000129",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000129/xslF345X05/wk-form4_1727909734.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-10-02",
+   "period": "2024-09-30",
+   "adsh": "0001822966-24-000127",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000127/xslF345X05/wk-form4_1727909610.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-09-27",
+   "period": "2024-09-25",
+   "adsh": "0001822966-24-000125",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000125/xslF345X05/wk-form4_1727452241.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-09-24",
+   "period": "2024-09-20",
+   "adsh": "0001822966-24-000123",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000123/xslF345X05/wk-form4_1727197822.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-09-16",
+   "period": "2024-09-13",
+   "adsh": "0001822966-24-000121",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000121/xslF345X05/wk-form4_1726511136.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-28",
+   "period": "2024-08-26",
+   "adsh": "0001822966-24-000119",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000119/xslF345X05/wk-form4_1724859054.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-15",
+   "period": "2024-08-13",
+   "adsh": "0001822966-24-000117",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000117/xslF345X05/wk-form4_1723739072.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-08-09",
+   "period": "2024-06-30",
+   "adsh": "0001822966-24-000115",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000115/smr-20240630.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-08",
+   "period": "2024-08-08",
+   "adsh": "0001822966-24-000110",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000110/smr-20240808.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-07",
+   "period": "2024-08-05",
+   "adsh": "0001822966-24-000108",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000108/xslF345X05/wk-form4_1723067366.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-08-02",
+   "period": "2024-08-02",
+   "adsh": "0001822966-24-000104",
+   "items": "8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000104/smr-20240802.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-08-01",
+   "period": "2024-08-01",
+   "adsh": "0001822966-24-000101",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000101/xslF345X05/wk-form4_1722546973.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-07-09",
+   "period": "2024-07-09",
+   "adsh": "0001822966-24-000099",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000099/smr-20240709.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0001822966-24-000095",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000095/xslF345X05/wk-form4_1719936662.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-07-02",
+   "period": "2024-06-30",
+   "adsh": "0001822966-24-000093",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000093/xslF345X05/wk-form4_1719936413.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-29",
+   "period": "2024-05-28",
+   "adsh": "0001822966-24-000087",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000087/xslF345X05/wk-form4_1716997166.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-29",
+   "period": "2024-05-28",
+   "adsh": "0001822966-24-000085",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000085/xslF345X05/wk-form4_1716997021.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-29",
+   "period": "2024-05-28",
+   "adsh": "0001822966-24-000083",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000083/xslF345X05/wk-form4_1716996837.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-29",
+   "period": "2024-05-28",
+   "adsh": "0001822966-24-000081",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000081/xslF345X05/wk-form4_1716996707.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-29",
+   "period": "2024-05-28",
+   "adsh": "0001822966-24-000079",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000079/xslF345X05/wk-form4_1716996586.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-29",
+   "period": "2024-05-28",
+   "adsh": "0001822966-24-000077",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000077/xslF345X05/wk-form4_1716995372.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-29",
+   "period": "2024-05-28",
+   "adsh": "0001822966-24-000075",
+   "items": "5.07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000075/smr-20240528.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-24",
+   "period": "2024-05-24",
+   "adsh": "0001822966-24-000073",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000073/xslF345X05/wk-form4_1716585622.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-10",
+   "period": "2024-05-08",
+   "adsh": "0001822966-24-000071",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000071/xslF345X05/wk-form4_1715371765.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-05-09",
+   "period": "2024-05-09",
+   "adsh": "0001822966-24-000069",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000069/smr-20240509.htm"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2024-05-09",
+   "period": "2024-03-31",
+   "adsh": "0001822966-24-000068",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000068/smr-20240331.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-06",
+   "period": "2024-05-02",
+   "adsh": "0001822966-24-000062",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000062/xslF345X05/wk-form4_1715039903.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-06",
+   "period": "2024-05-02",
+   "adsh": "0001822966-24-000060",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000060/xslF345X05/wk-form4_1715035036.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-06",
+   "period": "2024-05-02",
+   "adsh": "0001822966-24-000058",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000058/xslF345X05/wk-form4_1715034566.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-06",
+   "period": "2024-05-02",
+   "adsh": "0001822966-24-000056",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000056/xslF345X05/wk-form4_1715034477.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-05-06",
+   "period": "2024-05-02",
+   "adsh": "0001822966-24-000054",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000054/xslF345X05/wk-form4_1715033979.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-04-11",
+   "period": "2024-04-11",
+   "adsh": "0001822966-24-000045",
+   "items": "7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000045/smr-20240411.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-04-03",
+   "period": "2024-04-01",
+   "adsh": "0001822966-24-000043",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000043/xslF345X05/wk-form4_1712159519.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-22",
+   "period": "2024-03-22",
+   "adsh": "0001822966-24-000041",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000041/xslF345X05/wk-form4_1711147322.xml"
+  },
+  {
+   "form": "10-K",
+   "filed": "2024-03-15",
+   "period": "2023-12-31",
+   "adsh": "0001822966-24-000039",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000039/smr-20231231.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-03-14",
+   "period": "2024-03-14",
+   "adsh": "0001822966-24-000036",
+   "items": "2.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000036/smr-20240314.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-08",
+   "period": "2024-03-06",
+   "adsh": "0001822966-24-000032",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000032/xslF345X05/wk-form4_1709915512.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-08",
+   "period": "2024-03-06",
+   "adsh": "0001822966-24-000030",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000030/xslF345X05/wk-form4_1709915408.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-08",
+   "period": "2024-03-06",
+   "adsh": "0001822966-24-000028",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000028/xslF345X05/wk-form4_1709915339.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-08",
+   "period": "2024-03-06",
+   "adsh": "0001822966-24-000026",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000026/xslF345X05/wk-form4_1709915252.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-08",
+   "period": "2024-03-06",
+   "adsh": "0001822966-24-000024",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000024/xslF345X05/wk-form4_1709915167.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-08",
+   "period": "2024-03-06",
+   "adsh": "0001822966-24-000022",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000022/xslF345X05/wk-form4_1709915045.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-08",
+   "period": "2024-03-06",
+   "adsh": "0001822966-24-000020",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000020/xslF345X05/wk-form4_1709914818.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-01",
+   "period": "2024-02-28",
+   "adsh": "0001822966-24-000018",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000018/xslF345X05/wk-form4_1709329223.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-01",
+   "period": "2024-02-28",
+   "adsh": "0001822966-24-000016",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000016/xslF345X05/wk-form4_1709329085.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-01",
+   "period": "2024-02-28",
+   "adsh": "0001822966-24-000014",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000014/xslF345X05/wk-form4_1709328958.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-01",
+   "period": "2024-02-28",
+   "adsh": "0001822966-24-000012",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000012/xslF345X05/wk-form4_1709328663.xml"
+  },
+  {
+   "form": "4",
+   "filed": "2024-03-01",
+   "period": "2024-02-28",
+   "adsh": "0001822966-24-000010",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000010/xslF345X05/wk-form4_1709328500.xml"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-02-15",
+   "period": "2024-02-15",
+   "adsh": "0001822966-24-000008",
+   "items": "5.02,7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000008/smr-20240215.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2024-01-08",
+   "period": "2024-01-08",
+   "adsh": "0001822966-24-000003",
+   "items": "2.05,5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296624000003/smr-20240108.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-12-26",
+   "period": "2023-12-26",
+   "adsh": "0001822966-23-000265",
+   "items": "5.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000265/smr-20231226.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-11-21",
+   "period": "2022-08-04",
+   "adsh": "0001822966-23-000262",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000262/xslF345X05/wk-form4_1700606868.xml"
+  },
+  {
+   "form": "10-Q",
+   "filed": "2023-11-09",
+   "period": "2023-09-30",
+   "adsh": "0001822966-23-000260",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000260/smr-20230930.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-11-08",
+   "period": "2023-11-08",
+   "adsh": "0001822966-23-000258",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000258/smr-20231108.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-11-08",
+   "period": "2023-11-08",
+   "adsh": "0001822966-23-000256",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000256/smr-20231108.htm"
+  },
+  {
+   "form": "8-K",
+   "filed": "2023-10-24",
+   "period": "2023-10-24",
+   "adsh": "0001822966-23-000251",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000251/smr-20231024.htm"
+  },
+  {
+   "form": "4",
+   "filed": "2023-10-17",
+   "period": "2023-10-13",
+   "adsh": "0001822966-23-000248",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296623000248/xslF345X05/wk-form4_1697561318.xml"
+  }
+ ],
+ "financialsUpdated": "2026-12-17",
+ "financials": {
+  "revenue": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 1036000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 372000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 1333000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 297000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 2862000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-03-15"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 2445000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 5194000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 2749000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 8366000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 3172000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 11804000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 5505000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 11300000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 5795000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 18250000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 6950000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 22810000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 1379000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-12"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 2346000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 967000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 2821000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 475000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 37045000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 13375000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 21429000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 8054000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 29671000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 8242000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 31479000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 565000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 640000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 75000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 921000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 281000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "operatingIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": -299060,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-29"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": -77405000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": -40946000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -123241000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": -45836000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -174300000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-03-15"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": -43848000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": -96514000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": -52666000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -162612000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": -66098000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": -229995000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": -55472000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": -111593000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": -56121000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": -204509000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": -92916000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": -275565000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": -43973000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-12"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": -85851000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": -41878000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": -126870000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": -41019000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": -138725000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": -35327000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": -78409000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": -43082000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": -616849000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": -538440000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": -689571000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": -57524000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": -121527000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": -64003000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": -186347000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": -64820000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "pretaxIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": -47345000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": -24679000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -74446000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": -27101000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -102493000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-03-15"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": -23373000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": -44753000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": -21380000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -94383000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": -49630000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": -141573000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": -35610000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": -65344000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": -29734000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": -123672000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": -58328000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": -180115000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": -48080000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-12"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": -122518000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": -74438000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": -168060000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": -45542000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": -346452000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": -30053000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": -67662000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": -37609000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": -600308000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": -532646000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": -664120000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": -46685000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": -96748000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": -50063000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": -142457000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": -45709000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "netIncome": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-03-31",
+     "val": 8734669,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-29"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": -47345000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": -24679000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": -74446000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": -27101000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": -102493000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-03-15"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": -15958891,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2022-04-29"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": -2593000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": -2593000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": -13300000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": -10707000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": -25914000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": -10962000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": -20485000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": -9523000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": -39607000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": -19122000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": -58362000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": -16572000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-12"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": -44189000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": -27617000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": -61648000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": -17459000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": -136623000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": -14005000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": -31646000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": -17641000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": -304965000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": -273319000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": -355794000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": -44015000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": -91554000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": -47539000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": -135207000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": -43653000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "capex": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 437000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 1573000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 1952000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-03-15"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 1187000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 1581000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 1744000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 2332000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 351000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 1620000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 1674000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 1725000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 0,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-12"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 0,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 0,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 44000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 67000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 0,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 141000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 508000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 1522000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 1953000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 2047000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "rnd": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": "2021-01-01",
+     "end": "2021-06-30",
+     "val": 39651000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-04-01",
+     "end": "2021-06-30",
+     "val": 20900000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2022-08-12"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-09-30",
+     "val": 66021000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-07-01",
+     "end": "2021-09-30",
+     "val": 26370000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2022-11-14"
+    },
+    {
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "val": 94388000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2024-03-15"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-03-31",
+     "val": 24380000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2023-05-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-06-30",
+     "val": 54369000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-04-01",
+     "end": "2022-06-30",
+     "val": 29506000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2023-08-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-09-30",
+     "val": 89673000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-07-01",
+     "end": "2022-09-30",
+     "val": 35304000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2023-11-09"
+    },
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "val": 127662000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-03-31",
+     "val": 27570000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2024-05-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-06-30",
+     "val": 54502000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-04-01",
+     "end": "2023-06-30",
+     "val": 26932000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2024-08-09"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-09-30",
+     "val": 118227000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-07-01",
+     "end": "2023-09-30",
+     "val": 63725000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2024-11-08"
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "val": 156050000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "val": 13155000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2025-05-12"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-06-30",
+     "val": 25287000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "val": 12132000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2025-08-07"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-09-30",
+     "val": 37447000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "val": 12160000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2025-11-06"
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "val": 46817000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "val": 9131000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-06-30",
+     "val": 20933000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "val": 11802000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-09-30",
+     "val": 31987000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "val": 11054000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "val": 45532000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2026-02-26"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "val": 12805000,
+     "fp": "Q1",
+     "form": "10-Q",
+     "filed": "2026-05-07"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-06-30",
+     "val": 31234000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "val": 18429000,
+     "fp": "Q2",
+     "form": "10-Q",
+     "filed": "2026-08-05"
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-09-30",
+     "val": 49241000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "val": 18007000,
+     "fp": "Q3",
+     "form": "10-Q",
+     "filed": "2026-11-05"
+    }
+   ]
+  },
+  "backlog": {
+   "unit": "USD",
+   "values": [
+    {
+     "start": null,
+     "end": "2024-12-31",
+     "val": 5000000,
+     "fp": "FY",
+     "form": "10-K",
+     "filed": "2025-03-03"
+    }
+   ]
+  }
+ },
+ "eventsUpdated": "2026-12-17",
+ "events": [
+  {
+   "adsh": "0001822966-26-000089",
+   "form": "8-K",
+   "filed": "2026-11-05",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000089/smr-20261105.htm",
+   "title": "__________________________________",
+   "excerpt": "smr-20261105\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n__________________________________\nFORM 8-K\n__________________________________\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(D)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): November 5, 2026\nNuScale Power Corporation\n(Exact name of registrant as specified in its charter)\nDelaware\n001-39736\n98-1588588\n(State or other jurisdiction\nof incorporation)\n(Commission File Number)\n(I.R.S. Employer\nIdentification No.)\n1100 NE Circle Blvd. , Suite 350\nCorvallis , OR\n97330\n(Address of principal executive offices) (Zip Code)\n(971) 371-1592\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange\non which registered\nClass A common stock, $0.0001 par value per share SMR New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934\n(§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to\nSection 13(a) of the Exchange Act. ☐\nItem 2.02. Results of Operations and Financial Condition.\nOn November 5, 2026, NuScale Power Corporation announced its financial results for the second quarter which ended September 30, 2026. A copy of the press release making this announcement is attached hereto as Exhibit 99.1.\nThe information in this Current Report on Form 8-K, including the exhibit, shall not be deemed “filed” for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to liabilities of that section. Furthermore, this Current Report on Form 8-K, including the exhibit, shall not be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Securities Exchange Act of 1934.\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\n99.1\nPress Release issued by NuScale Power Corporation on November 5, 2026.\n104 Cover Page Interactive Data File (formatted as Inline XBRL).\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nNuScale Power Corporation\nDate: November 5, 2026 By: /s/ Robert Ramsey Hamady\nName: Robert Ramsey Hamady\nTitle: Chief Financial Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001104659-26-094073",
+   "form": "8-K",
+   "filed": "2026-08-11",
+   "items": "1.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000110465926094073/tm2622138d2_8k.htm",
+   "title": "PURSUANT TO SECTION 13 OR 15(D)",
+   "excerpt": "UNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 8-K\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(D)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported):\nAugust 11, 2026\nNuScale Power Corporation\n(Exact name of registrant as specified in its\ncharter)\nDelaware\n001-39736\n98-1588588\n(State or other jurisdiction\nof incorporation)\n(Commission File Number)\n(I.R.S.\nEmployer\nIdentification No.)\n1100 NE Circle Blvd. , Suite 350\nCorvallis , OR\n97330\n(Address of principal executive offices)\n(Zip\nCode)\n( 971 ) 371-1592\n(Registrant’s telephone number, including\narea code)\nNot Applicable\n(Former name or former address, if changed since\nlast report.)\nCheck the appropriate box below if the Form 8-K is\nintended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n¨ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n¨ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n¨ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n¨ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of\nthe Act:\nTitle of each class\nTrading Symbol(s)\nName of each exchange\non which registered\nClass A common stock, $0.0001\npar value\nper share\nSMR\nNew York\nStock Exchange\nIndicate by check mark whether the registrant is an emerging\ngrowth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities\nExchange Act of 1934 (§240.12b-2 of this chapter).\nEmerging\ngrowth company ¨\nIf an emerging growth company,\nindicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised\nfinancial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨\nItem 1.01\nEntry into a Material Definitive Agreement.\nOn August 11, 2026, NuScale Power Corporation (the “Company”)\nentered into a Sales Agreement (the “Sales Agreement”) with UBS Securities LLC (“UBS”), B. Riley Securities, Inc.\n(“B. Riley”), Canaccord Genuity LLC (“Canaccord”), Craig-Hallum Capital Group, LLC (“Craig-Hallum”),\nTCBI Securities, Inc., doing business as Texas Capital Securities (“TCS”) and Tuohy Brothers Investment Research, Inc. (“Tuohy\nBrothers”) with respect to an at-the-market offering program under which the Company may offer and sell, from time to time at its\nsole discretion, shares of its Class A common stock, par value $0.0001 per share (the “Common Stock”), having an aggregate\noffering price of up to $750,000,000 (the “Shares”) through any of UBS, B. Riley, Canaccord, Craig-Hallum, TCS or Tuohy Brothers\nas its “sales agent” (together, the “Sales Agents”).\nUnder the Sales Agreement, the Company will set the parameters for\nthe sale of Shares, including the number of Shares to be issued, the time period during which sales are requested to be made, limitations\non the number of Shares that may be sold in any one trading day and any minimum price below which sales may not be made. Subject to the\nterms of the Sales Agreement, the sales agent may sell the Shares by any method that is deemed to be an “at the market offering”\nas defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”), including sales\nmade through The New York Stock Exchange or any other trading market for the Common Stock.\nThe Company will pay the sales agent a commission equal up to 2% of\nthe gross sales proceeds of any Shares sold through the sales agent under the Sales Agreement, and has provided each sales agent with\ncustomary indemnification and contribution rights.\nThe Sales Agreement will terminate upon the earlier of (i) the sale\nof all Shares subject to the Sales Agreement or (ii) termination of the Sales Agreement in accordance with the terms and conditions set\nforth therein.\nAny Shares to be offered and sold under the Sales Agreement will be\nissued and sold pursuant to the Company’s Registration Statement on Form S-3ASR (File No. 333-289467), which was filed with the\nSecurities and Exchange Commission (“SEC”) on August 11, 2025 and became automatically effective upon filing pursuant to Rule\n462(e) under the Securities Act. The Company filed a prospectus supplement, dated August 11, 2026, with the SEC in connection with the\noffer and sale of the Shares pursuant to the Sales Agreement.\nThe foregoing description of the Sales Agreement does not purport to\nbe complete and is qualified in its entirety by reference to the full text of the Sales Agreement, a copy of which is attached as Exhibit\n1.1 to this Current Report on Form 8-K (this “Current Report”) and is incorporated herein by reference.\nO’Melveny & Myers LLP, counsel to the Company, has issued\nan opinion to the Company, dated August 11, 2026, relating to the validity of the Shares to be issued and sold pursuant to the Sales Agreement,\na copy of which is filed as Exhibit 5.1 to this Current Report.\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit\nNo.\n1.1\nSales\nAgreement, dated as of August 11, 2026, between the Company and the Sales Agents\n5.1\nOpinion\nof O’Melveny & Myers LLP\n23.1\nConsent\nof O’Melveny & Myers LLP (contained in Exhibit 5.1)\n104\nCover\nPage Interactive Data File (embedded within the Inline XBRL document)\nSIGNATURE\nPursuant to the requirements of\nthe Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the\nundersigned hereunto duly authorized.\nNuScale Power Corporation\nDate: August 11, 2026\nBy:\n/s/ Robert Ramsey Hamady\nName:\nRobert Ramsey Hamady\nTitle:\nChief Financial Officer",
+   "signals": {
+    "deal": [
+     "Emerging growth company ¨ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨ Item 1.01 Entry into a Material Definitive Agreement."
+    ]
+   }
+  },
+  {
+   "adsh": "0001822966-26-000086",
+   "form": "8-K",
+   "filed": "2026-08-05",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000086/smr-20260805.htm",
+   "title": "__________________________________",
+   "excerpt": "smr-20260805\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n__________________________________\nFORM 8-K\n__________________________________\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(D)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): August 5, 2026\nNuScale Power Corporation\n(Exact name of registrant as specified in its charter)\nDelaware\n001-39736\n98-1588588\n(State or other jurisdiction\nof incorporation)\n(Commission File Number)\n(I.R.S. Employer\nIdentification No.)\n1100 NE Circle Blvd. , Suite 350\nCorvallis , OR\n97330\n(Address of principal executive offices) (Zip Code)\n(971) 371-1592\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange\non which registered\nClass A common stock, $0.0001 par value per share SMR New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934\n(§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to\nSection 13(a) of the Exchange Act. ☐\nItem 2.02. Results of Operations and Financial Condition.\nOn August 5, 2026, NuScale Power Corporation announced its financial results for the second quarter which ended June 30, 2026. A copy of the press release making this announcement is attached hereto as Exhibit 99.1.\nThe information in this Current Report on Form 8-K, including the exhibit, shall not be deemed “filed” for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to liabilities of that section. Furthermore, this Current Report on Form 8-K, including the exhibit, shall not be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Securities Exchange Act of 1934.\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\n99.1\nPress Release issued by NuScale Power Corporation on August 5, 2026.\n104 Cover Page Interactive Data File (formatted as Inline XBRL).\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nNuScale Power Corporation\nDate: August 5, 2026 By: /s/ Robert Ramsey Hamady\nName: Robert Ramsey Hamady\nTitle: Chief Financial Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001822966-26-000052",
+   "form": "8-K",
+   "filed": "2026-05-07",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000052/smr-20260507.htm",
+   "title": "__________________________________",
+   "excerpt": "smr-20260507\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n__________________________________\nFORM 8-K\n__________________________________\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(D)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): May 7, 2026\nNuScale Power Corporation\n(Exact name of registrant as specified in its charter)\nDelaware\n001-39736\n98-1588588\n(State or other jurisdiction\nof incorporation)\n(Commission File Number)\n(I.R.S. Employer\nIdentification No.)\n1100 NE Circle Blvd. , Suite 350\nCorvallis , OR\n97330\n(Address of principal executive offices) (Zip Code)\n(971) 371-1592\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange\non which registered\nClass A common stock, $0.0001 par value per share SMR New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934\n(§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to\nSection 13(a) of the Exchange Act. ☐\nItem 2.02. Results of Operations and Financial Condition.\nOn May 7, 2026, NuScale Power Corporation announced its financial results for the first quarter which ended March 31, 2026. A copy of the press release making this announcement is attached hereto as Exhibit 99.1.\nThe information in this Current Report on Form 8-K, including the exhibit, shall not be deemed “filed” for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to liabilities of that section. Furthermore, this Current Report on Form 8-K, including the exhibit, shall not be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Securities Exchange Act of 1934.\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\n99.1\nPress Release issued by NuScale Power Corporation on May 7, 2026.\n104 Cover Page Interactive Data File (formatted as Inline XBRL).\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nNuScale Power Corporation\nDate: May 7, 2026 By: /s/ Robert Ramsey Hamady\nName: Robert Ramsey Hamady\nTitle: Chief Financial Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001822966-26-000038",
+   "form": "8-K",
+   "filed": "2026-04-08",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000038/smr-20260408.htm",
+   "title": "__________________________________",
+   "excerpt": "smr-20260408\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n__________________________________\nFORM 8-K\n__________________________________\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(D)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): April 8, 2026\nNuScale Power Corporation\n(Exact name of registrant as specified in its charter)\nDelaware\n001-39736\n98-1588588\n(State or other jurisdiction\nof incorporation)\n(Commission File Number)\n(I.R.S. Employer\nIdentification No.)\n1100 NE Circle Blvd. , Suite 350\nCorvallis , OR\n97330\n(Address of principal executive offices) (Zip Code)\n(971) 371-1592\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange\non which registered\nClass A common stock, $0.0001 par value per share SMR New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934\n(§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to\nSection 13(a) of the Exchange Act. ☐\nItem 7.01. Regulation FD Disclosure.\nNuScale Power Corporation announced it would hold an update call regarding the Company’s business and financial results on Thursday, May 7, 2026, at 5:00 p.m. Eastern Time. The press release is filed as Exhibit 99.1 to this Current Report on Form 8-K.\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\n99.1\nPress Release issued by NuScale Power Corporation on April 8, 2026.\n104 Cover Page Interactive Data File (formatted as Inline XBRL).\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nNuScale Power Corporation\nDate: April 8, 2026 By: /s/ Robert Ramsey Hamady\nName: Robert Ramsey Hamady\nTitle: Chief Financial Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001822966-26-000019",
+   "form": "8-K",
+   "filed": "2026-02-26",
+   "items": "1.01,1.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000019/smr-20260226.htm",
+   "title": "__________________________________",
+   "excerpt": "smr-20260226\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n__________________________________\nFORM 8-K\n__________________________________\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(D)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): February 26, 2026\nNuScale Power Corporation\n(Exact name of registrant as specified in its charter)\nDelaware\n001-39736\n98-1588588\n(State or other jurisdiction\nof incorporation)\n(Commission File Number)\n(I.R.S. Employer\nIdentification No.)\n1100 NE Circle Blvd. , Suite 350\nCorvallis , OR\n97330\n(Address of principal executive offices) (Zip Code)\n(971) 371-1592\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange\non which registered\nClass A common stock, $0.0001 par value per share SMR New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934\n(§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to\nSection 13(a) of the Exchange Act. ☐\nItem 1.01 Entry into a Matrial Definitive Agreement.\nOn February 26, 2026, NuScale Power Corporation (the “Company”) entered into a Sales Agreement (the “Sales Agreement”) with UBS Securities LLC (“UBS”), B. Riley Securities, Inc. (“B. Riley”), Canaccord Genuity LLC (“Canaccord”) and Tuohy Brothers Investment Research, Inc. (“Tuohy Brothers”) with respect to an at-the-market offering program under which the Company may offer and sell, from time to time at its sole discretion, shares of its Class A common stock, par value $0.0001 per share (the “Common Stock”), having an aggregate offering price of up to $1,000,000,000 (the “Shares”) through any of UBS, B. Riley, Canaccord or Tuohy Brothers as its “sales agent” (together, the “Sales Agents”).\nUnder the Sales Agreement, the Company will set the parameters for the sale of Shares, including the number of Shares to be issued, the time period during which sales are requested to be made, limitations on the number of Shares that may be sold in any one trading day and any minimum price below which sales may not be made. Subject to the terms of the Sales Agreement, the sales agent may sell the Shares by any method that is deemed to be an “at the market offering” as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended (the “Securities Act”), including sales made through The New York Stock Exchange or any other trading market for the Common Stock.\nThe Company will pay the sales agent a commission equal up to 2% of the gross sales proceeds of any Shares sold through the sales agent under the Sales Agreement, and has provided each sales agent with customary indemnification and contribution rights.\nThe Sales Agreement will terminate upon the earlier of (i) the sale of all Shares subject to the Sales Agreement or (ii) termination of the Sales Agreement in accordance with the terms and conditions set forth therein.\nAny Shares to be offered and sold under the Sales Agreement will be issued and sold pursuant to the Company’s Registration Statement on Form S-3ASR (File No. 333-289467), which was filed with the Securities and Exchange Commission (“SEC”) on August 11, 2025 and became automatically effective upon filing pursuant to Rule 462(e) under the Securities Act. The Company filed a prospectus supplement, dated February 26, 2026, with the SEC in connection with the offer and sale of the Shares pursuant to the Sales Agreement.\nThe foregoing description of the Sales Agreement does not purport to be complete and is qualified in its entirety by reference to the full text of the Sales Agreement, a copy of which is attached as Exhibit 1.1 to this Current Report on Form 8-K (this “Current Report”) and is incorporated herein by reference.\nO’Melveny & Myers LLP, counsel to the Company, has issued an opinion to the Company, dated February 26, 2026, relating to the validity of the Shares to be issued and sold pursuant to the Sales Agreement, a copy of which is filed as Exhibit 5.1 to this Current Report.\nItem 1.02. Termination of a Material Definitive Agreement\nIn connection with the entry into the Sales Agreement, the Company terminated its at-the-market offering program pursuant to its prior sales agreement, dated as of November 7, 2025 (the “Prior Sales Agreement”), between the Company and the sales agents named therein.\nThe foregoing description of the Prior Sales Agreement is not complete and is qualified in its entirety by reference to the full text of the Prior Sales Agreement, a copy of which is filed as Exhibit 1.1 to the Company's Report on Form 8-K filed with the Securities and Exchange Commission on November 7, 2025.\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\n1.1\nSales Agreement, dated as of February 2 6 , 2026, between the Company and the Sales Agents\n5.1\nOpinion of O’Melveny & Myers LLP\n23.1\nConsent of O’Melveny & Myers LLP (contained in Exhibit 5.1)\n104 C",
+   "signals": {
+    "deal": [
+     "Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Matrial Definitive Agreement.",
+     "Termination of a Material Definitive Agreement In connection with the entry into the Sales Agreement, the Company terminated its at-the-market offering program pursuant to its prior sales agreement, dated as of November 7, 2025 (the “Prior Sales Agreement”), between the Company and the sales agents named therein."
+    ]
+   }
+  },
+  {
+   "adsh": "0001822966-26-000016",
+   "form": "8-K",
+   "filed": "2026-02-26",
+   "items": "2.02,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000016/smr-20260226.htm",
+   "title": "__________________________________",
+   "excerpt": "smr-20260226\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n__________________________________\nFORM 8-K\n__________________________________\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(D)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): February 26, 2026\nNuScale Power Corporation\n(Exact name of registrant as specified in its charter)\nDelaware\n001-39736\n98-1588588\n(State or other jurisdiction\nof incorporation)\n(Commission File Number)\n(I.R.S. Employer\nIdentification No.)\n1100 NE Circle Blvd. , Suite 350\nCorvallis , OR\n97330\n(Address of principal executive offices) (Zip Code)\n(971) 371-1592\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange\non which registered\nClass A common stock, $0.0001 par value per share SMR New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934\n(§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to\nSection 13(a) of the Exchange Act. ☐\nItem 2.02. Results of Operations and Financial Condition.\nOn February 26, 2026, NuScale Power Corporation announced its financial results for the fourth quarter and full year which ended December 31, 2025. A copy of the press release making this announcement is attached hereto as Exhibit 99.1.\nThe information in this Current Report on Form 8-K, including the exhibit, shall not be deemed “filed” for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to liabilities of that section. Furthermore, this Current Report on Form 8-K, including the exhibit, shall not be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Securities Exchange Act of 1934.\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\n99.1\nPress Release issued by NuScale Power Corporation on February 26, 2026.\n104 Cover Page Interactive Data File (formatted as Inline XBRL).\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nNuScale Power Corporation\nDate: February 26, 2026 By: /s/ Robert Ramsey Hamady\nName: Robert Ramsey Hamady\nTitle: Chief Financial Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001822966-26-000007",
+   "form": "8-K",
+   "filed": "2026-01-27",
+   "items": "7.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000007/smr-20260127.htm",
+   "title": "__________________________________",
+   "excerpt": "smr-20260127\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n__________________________________\nFORM 8-K\n__________________________________\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(D)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): January 27, 2026\nNuScale Power Corporation\n(Exact name of registrant as specified in its charter)\nDelaware\n001-39736\n98-1588588\n(State or other jurisdiction\nof incorporation)\n(Commission File Number)\n(I.R.S. Employer\nIdentification No.)\n1100 NE Circle Blvd. , Suite 350\nCorvallis , OR\n97330\n(Address of principal executive offices) (Zip Code)\n(971) 371-1592\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange\non which registered\nClass A common stock, $0.0001 par value per share SMR New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934\n(§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to\nSection 13(a) of the Exchange Act. ☐\nItem 7.01. Regulation FD Disclosure.\nNuScale Power Corporation announced it would hold an update call regarding the Company’s business and financial results on Thursday, February 26, 2026, at 5:00 p.m. Eastern Time. The press release is filed as Exhibit 99.1 to this Current Report on Form 8-K.\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\n99.1\nPress Release issued by NuScale Power Corporation on January 27, 2026.\n104 Cover Page Interactive Data File (formatted as Inline XBRL).\nSIGNATURE\nPursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.\nNuScale Power Corporation\nDate: January 27, 2026 By: /s/ Robert Ramsey Hamady\nName: Robert Ramsey Hamady\nTitle: Chief Financial Officer",
+   "signals": {}
+  },
+  {
+   "adsh": "0001822966-25-000179",
+   "form": "8-K",
+   "filed": "2025-11-17",
+   "items": "5.02,5.03,8.01,9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296625000179/smr-20251116.htm",
+   "title": "__________________________________",
+   "excerpt": "smr-20251116\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\n__________________________________\nFORM 8-K\n__________________________________\nCURRENT REPORT\nPURSUANT TO SECTION 13 OR 15(D)\nOF THE SECURITIES EXCHANGE ACT OF 1934\nDate of Report (Date of earliest event reported): November 16, 2025\nNuScale Power Corporation\n(Exact name of registrant as specified in its charter)\nDelaware\n001-39736\n98-1588588\n(State or other jurisdiction\nof incorporation)\n(Commission File Number)\n(I.R.S. Employer\nIdentification No.)\n1100 NE Circle Blvd. , Suite 350\nCorvallis , OR\n97330\n(Address of principal executive offices) (Zip Code)\n(971) 371-1592\n(Registrant’s telephone number, including area code)\nNot Applicable\n(Former name or former address, if changed since last report.)\nCheck the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:\n☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)\n☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)\n☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))\n☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))\nSecurities registered pursuant to Section 12(b) of the Act:\nTitle of each class Trading Symbol(s) Name of each exchange\non which registered\nClass A common stock, $0.0001 par value per share SMR New York Stock Exchange\nIndicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934\n(§240.12b-2 of this chapter).\nEmerging growth company ☐\nIf an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to\nSection 13(a) of the Exchange Act. ☐\nItem 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.\n(b) Effective November 22, 2025, Jacqueline F. Engel will have completed her service as Interim Vice President, Accounting.\n(c) On November 16, 2025, the Board of Directors (the “Board”) of NuScale Power Corporation (the “Company”) unanimously appointed David Tonnel as Chief Accounting Officer of the Company, effective November 22, 2025. Mr. Tonnel will assume the role of principal accounting officer at that time.\nMr. Tonnel, 54, previously served the Company as Senior Vice President, Accounting since March 2025. Prior to his joining the Company, Mr. Tonnel worked for Transocean Ltd., an offshore drilling contractor, from 2012 to 2024, holding the following positions: Senior Vice President, Chief Accounting Officer, Corporate Controller, and Supply Chain Leader.\nThere are no arrangements or understandings between Mr. Tonnel and any other persons pursuant to which Mr. Tonnel was appointed as an officer of the Company, and there are no family relationships between Mr. Tonnel and any director or executive officer of the Company.\nMr. Tonnel does not have any direct or indirect material interest in any transaction required to be disclosed pursuant to Item 404(a) of Regulation S-K promulgated under the Securities Exchange Act of 1934, as amended, nor are any such transactions currently proposed.\nItem 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year.\nOn November 16, 2025, the Board approved and adopted an amendment to the Company’s Amended and Restated Bylaws (together with the amendment, the “Bylaws”). The Bylaws updated Article V to designate the Chief Accounting Officer as an officer of the Company and removed the requirement for the Controller of the Company to be the Chief Accounting Officer.\nThe foregoing description is qualified in its entirety by the Bylaws, a copy of which is filed as Exhibit 3.1 hereto and is incorporated by reference herein.\nItem 8.01. Other Events\nOn November 16, 2025, the Board, upon the recommendation of the Organization & Compensation Committee of the Board, adopted a deferred compensation plan for non-employee members of the Board (the “Deferred Compensation Plan for Non-Employee Directors”). Pursuant to the Deferred Compensation Plan for Non-Employee Directors, subject to compliance with Section 409A of the Internal Revenue Code of 1986, as amended, non-employee directors may elect to defer receipt of compensation for services on the Board or on a committee of the Board, including (i) cash retainer fees elected to be paid in shares of the Company’s Class A common stock, par value $0.0001 per share (including an annual cash retainer, an additional annual cash retainer for the non-executive chairman of the Board, and additional annual cash retainers for Board committee memberships and chairs of Board committees), and (ii) restricted stock unit awards, in each case until the non-employee director experiences a separation from service or, if earlier upon a change in control of the Company or the non-employee director’s death or disability. Directors may choose to defer their compensation on an annual basis.\nThe foregoing description of the Deferred Compensation Plan for Non-Employee Directors does not purport to be complete and is qualified in its entirety by reference to the full text of the Deferred Compensation Plan for Non-Employee Directors, a copy of which is attached as Exhibit 10.1 to this Current Report on Form 8-K and is incorporated herein by reference.\nItem 9.01. Financial Statements and Exhibits.\n(d) Exhibits.\nExhibit No.\n3.1\nAmended and Restated Bylaws of NuScale Power Corporation\n10.1+\nNuScale Power Corporation Deferred Compensation Plan for Non-Employee Directors, dated November 22, 2025.\n104 Cover Page Interactive Data File (fo",
+   "signals": {}
+  }
+ ]
+}

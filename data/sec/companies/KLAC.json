@@ -11,8 +11,16 @@
    "role": "peer"
   }
  ],
- "filingsUpdated": "2026-12-16",
+ "filingsUpdated": "2026-12-17",
  "filings": [
+  {
+   "form": "4",
+   "filed": "2026-12-16",
+   "period": "2026-12-15",
+   "adsh": "0001193125-26-499336",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526499336/xslF345X06/ownership.xml"
+  },
   {
    "form": "4",
    "filed": "2026-12-15",
@@ -1604,17 +1612,9 @@
    "adsh": "0000319201-24-000006",
    "items": "",
    "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920124000006/klac-20231231.htm"
-  },
-  {
-   "form": "8-K",
-   "filed": "2024-01-25",
-   "period": "2024-01-25",
-   "adsh": "0000319201-24-000003",
-   "items": "2.02,9.01",
-   "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920124000003/klac-20240125.htm"
   }
  ],
- "financialsUpdated": "2026-12-16",
+ "financialsUpdated": "2026-12-17",
  "financials": {
   "revenue": {
    "unit": "USD",
@@ -3220,7 +3220,7 @@
    ]
   }
  },
- "eventsUpdated": "2026-12-16",
+ "eventsUpdated": "2026-12-17",
  "events": [
   {
    "adsh": "0001193125-26-451824",

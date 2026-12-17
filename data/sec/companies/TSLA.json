@@ -11,8 +11,16 @@
    "role": "customer"
   }
  ],
- "filingsUpdated": "2026-12-16",
+ "filingsUpdated": "2026-12-17",
  "filings": [
+  {
+   "form": "4",
+   "filed": "2026-12-16",
+   "period": "2026-12-14",
+   "adsh": "0001104659-26-137966",
+   "items": "",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/xslF345X06/tm2632077-1_4seq1.xml"
+  },
   {
    "form": "4",
    "filed": "2026-12-15",
@@ -1604,17 +1612,9 @@
    "adsh": "0001790565-22-000013",
    "items": "",
    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000179056522000013/xslF345X03/edgardoc.xml"
-  },
-  {
-   "form": "8-K",
-   "filed": "2022-09-28",
-   "period": "2022-09-25",
-   "adsh": "0001564590-22-032575",
-   "items": "5.02,9.01",
-   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022032575/tsla-8k_20220925.htm"
   }
  ],
- "financialsUpdated": "2026-12-16",
+ "financialsUpdated": "2026-12-17",
  "financials": {
   "revenue": {
    "unit": "USD",
@@ -3457,7 +3457,7 @@
    ]
   }
  },
- "eventsUpdated": "2026-12-16",
+ "eventsUpdated": "2026-12-17",
  "events": [
   {
    "adsh": "0001628280-26-077532",
