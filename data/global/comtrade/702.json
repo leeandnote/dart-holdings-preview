@@ -1318,6 +1318,51 @@
   },
   {
    "period": "2021",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 29780.049,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8401",
+   "usd": 27051.321,
+   "kg": 52.809
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8401",
+   "usd": 1534.072,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 1149.251,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 45.404,
+   "kg": null
+  },
+  {
+   "period": "2021",
    "flow": "X",
    "partner": 0,
    "partnerName": "World",
@@ -177145,6 +177190,7 @@
  ],
  "cmd": {
   "3002": "바이오의약품",
+  "8401": "원자로·핵연료요소",
   "8486": "반도체·디스플레이 제조장비",
   "8504": "변압기·전력변환기",
   "8507": "축전지(2차전지)",
@@ -177154,7 +177200,7 @@
   "9031": "측정·검사기기",
   "9306": "탄약·미사일"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "unit": "USD",
  "lastAnnual": "2025",
  "lastMonthly": "202603"

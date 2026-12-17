@@ -4885,6 +4885,24 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 41921527,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 41921527,
+   "kg": null
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 324624596,
    "kg": null
@@ -18490,6 +18508,24 @@
   },
   {
    "period": "2025",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 163924825,
+   "kg": null
+  },
+  {
+   "period": "2025",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 163924825,
+   "kg": null
+  },
+  {
+   "period": "2025",
    "flow": "X",
    "partner": 0,
    "partnerName": "World",
@@ -27852,6 +27888,24 @@
   },
   {
    "period": "202501",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 3059704,
+   "kg": null
+  },
+  {
+   "period": "202501",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 3059704,
+   "kg": null
+  },
+  {
+   "period": "202501",
    "flow": "X",
    "partner": 0,
    "partnerName": "World",
@@ -31143,6 +31197,24 @@
    "cmd": "3002",
    "usd": 4292,
    "kg": 183.077
+  },
+  {
+   "period": "202502",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 113824174,
+   "kg": null
+  },
+  {
+   "period": "202502",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 113824174,
+   "kg": null
   },
   {
    "period": "202502",
@@ -95992,6 +96064,7 @@
  ],
  "cmd": {
   "3002": "바이오의약품",
+  "8401": "원자로·핵연료요소",
   "8486": "반도체·디스플레이 제조장비",
   "8504": "변압기·전력변환기",
   "8507": "축전지(2차전지)",
@@ -96001,7 +96074,7 @@
   "9031": "측정·검사기기",
   "9306": "탄약·미사일"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "unit": "USD",
  "lastAnnual": "2025",
  "lastMonthly": "202608"

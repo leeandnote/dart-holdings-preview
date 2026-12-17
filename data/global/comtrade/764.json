@@ -1384,6 +1384,114 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 4317670.713,
+   "kg": 528155.036
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 380,
+   "partnerName": "Italy",
+   "cmd": "8401",
+   "usd": 3181204.897,
+   "kg": 388415
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8401",
+   "usd": 1101787.264,
+   "kg": 123194
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 34603.978,
+   "kg": 16543
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 6113.744,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8401",
+   "usd": 3325.658,
+   "kg": 7
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 604,
+   "partnerName": "Peru",
+   "cmd": "8401",
+   "usd": 2471.996,
+   "kg": 1
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 699,
+   "partnerName": "India",
+   "cmd": "8401",
+   "usd": 270.013,
+   "kg": null
+  },
+  {
+   "period": "2021",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8401",
+   "usd": 46.077,
+   "kg": 2
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 764,
+   "partnerName": "Thailand",
+   "cmd": "8401",
+   "usd": 44.836,
+   "kg": 2
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 18.358,
+   "kg": 0.036
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8401",
+   "usd": 11.379,
+   "kg": 1
+  },
+  {
+   "period": "2021",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 305908746.637,
    "kg": 5691542.797
@@ -11367,6 +11475,114 @@
    "partnerName": "Austria",
    "cmd": "3002",
    "usd": 1.01,
+   "kg": 1
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 8102.099,
+   "kg": 268
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 5782.524,
+   "kg": 86
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8401",
+   "usd": 4316.228,
+   "kg": 45
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 2891.269,
+   "kg": 156
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 2776.444,
+   "kg": 97
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8401",
+   "usd": 2360.089,
+   "kg": 12
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8401",
+   "usd": 983.6,
+   "kg": 29
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8401",
+   "usd": 396.578,
+   "kg": 6
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8401",
+   "usd": 57.005,
+   "kg": 5
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 392,
+   "partnerName": "Japan",
+   "cmd": "8401",
+   "usd": 52.238,
+   "kg": 2
+  },
+  {
+   "period": "2022",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8401",
+   "usd": 29.113,
+   "kg": 1
+  },
+  {
+   "period": "2022",
+   "flow": "M",
+   "partner": 56,
+   "partnerName": "Belgium",
+   "cmd": "8401",
+   "usd": 22.059,
    "kg": 1
   },
   {
@@ -21411,6 +21627,132 @@
    "partnerName": "Iraq",
    "cmd": "3002",
    "usd": 10.107,
+   "kg": 1
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 5835040.184,
+   "kg": 282104
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 3721434.335,
+   "kg": 158404
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8401",
+   "usd": 3701473.504,
+   "kg": 137372
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 3155573.339,
+   "kg": 89126
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 490,
+   "partnerName": "Other Asia, nes",
+   "cmd": "8401",
+   "usd": 2328110.013,
+   "kg": 146046
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8401",
+   "usd": 349682.59,
+   "kg": 46901
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 418,
+   "partnerName": "Lao People's Dem. Rep.",
+   "cmd": "8401",
+   "usd": 19255.065,
+   "kg": 21000
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8401",
+   "usd": 762.721,
+   "kg": 18
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 360,
+   "partnerName": "Indonesia",
+   "cmd": "8401",
+   "usd": 494.17,
+   "kg": 10
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 392.275,
+   "kg": 2
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 276,
+   "partnerName": "Germany",
+   "cmd": "8401",
+   "usd": 325.011,
+   "kg": 9
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8401",
+   "usd": 321.661,
+   "kg": 22
+  },
+  {
+   "period": "2023",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8401",
+   "usd": 59.093,
+   "kg": 1
+  },
+  {
+   "period": "2023",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8401",
+   "usd": 25.075,
    "kg": 1
   },
   {
@@ -31498,6 +31840,141 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 369168.036,
+   "kg": 122755.118
+  },
+  {
+   "period": "2024",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 368797.517,
+   "kg": 122723.118
+  },
+  {
+   "period": "2024",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 8057.586,
+   "kg": 716
+  },
+  {
+   "period": "2024",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8401",
+   "usd": 6324.605,
+   "kg": 151
+  },
+  {
+   "period": "2024",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8401",
+   "usd": 791.115,
+   "kg": 529
+  },
+  {
+   "period": "2024",
+   "flow": "X",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8401",
+   "usd": 471.481,
+   "kg": 20
+  },
+  {
+   "period": "2024",
+   "flow": "X",
+   "partner": 598,
+   "partnerName": "Papua New Guinea",
+   "cmd": "8401",
+   "usd": 443.372,
+   "kg": 3
+  },
+  {
+   "period": "2024",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 118.665,
+   "kg": 2
+  },
+  {
+   "period": "2024",
+   "flow": "M",
+   "partner": 484,
+   "partnerName": "Mexico",
+   "cmd": "8401",
+   "usd": 95.475,
+   "kg": 5
+  },
+  {
+   "period": "2024",
+   "flow": "M",
+   "partner": 104,
+   "partnerName": "Myanmar",
+   "cmd": "8401",
+   "usd": 69.834,
+   "kg": 20
+  },
+  {
+   "period": "2024",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8401",
+   "usd": 41.244,
+   "kg": 3
+  },
+  {
+   "period": "2024",
+   "flow": "M",
+   "partner": 826,
+   "partnerName": "United Kingdom",
+   "cmd": "8401",
+   "usd": 37.022,
+   "kg": 1
+  },
+  {
+   "period": "2024",
+   "flow": "X",
+   "partner": 124,
+   "partnerName": "Canada",
+   "cmd": "8401",
+   "usd": 20.005,
+   "kg": 5
+  },
+  {
+   "period": "2024",
+   "flow": "M",
+   "partner": 784,
+   "partnerName": "United Arab Emirates",
+   "cmd": "8401",
+   "usd": 8.279,
+   "kg": 1
+  },
+  {
+   "period": "2024",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8401",
+   "usd": 7.008,
+   "kg": 8
+  },
+  {
+   "period": "2024",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 176531218.875,
    "kg": 5611509.387
@@ -41497,6 +41974,105 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 3689370.512,
+   "kg": 117045.131
+  },
+  {
+   "period": "2025",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 3688431.831,
+   "kg": 117019
+  },
+  {
+   "period": "2025",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 10536.593,
+   "kg": 540
+  },
+  {
+   "period": "2025",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8401",
+   "usd": 8009.364,
+   "kg": 430
+  },
+  {
+   "period": "2025",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8401",
+   "usd": 1902.512,
+   "kg": 10
+  },
+  {
+   "period": "2025",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 906.58,
+   "kg": 23.131
+  },
+  {
+   "period": "2025",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8401",
+   "usd": 457.477,
+   "kg": 43
+  },
+  {
+   "period": "2025",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8401",
+   "usd": 149.989,
+   "kg": 54
+  },
+  {
+   "period": "2025",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8401",
+   "usd": 32.1,
+   "kg": 3
+  },
+  {
+   "period": "2025",
+   "flow": "X",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8401",
+   "usd": 12.239,
+   "kg": 1
+  },
+  {
+   "period": "2025",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8401",
+   "usd": 5.013,
+   "kg": 2
+  },
+  {
+   "period": "2025",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 335848674.424,
    "kg": 4338392.95
@@ -50892,6 +51468,33 @@
   },
   {
    "period": "202412",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 6330.613,
+   "kg": 158
+  },
+  {
+   "period": "202412",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8401",
+   "usd": 6324.605,
+   "kg": 151
+  },
+  {
+   "period": "202412",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8401",
+   "usd": 6.008,
+   "kg": 7
+  },
+  {
+   "period": "202412",
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
@@ -56325,6 +56928,24 @@
    "cmd": "3002",
    "usd": 6.919,
    "kg": 0.044
+  },
+  {
+   "period": "202501",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 3503499.991,
+   "kg": 58500
+  },
+  {
+   "period": "202501",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 3503499.991,
+   "kg": 58500
   },
   {
    "period": "202501",
@@ -62055,6 +62676,51 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 120215.003,
+   "kg": 24501
+  },
+  {
+   "period": "202502",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 120175.223,
+   "kg": 24500
+  },
+  {
+   "period": "202502",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 3572.872,
+   "kg": 15
+  },
+  {
+   "period": "202502",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8401",
+   "usd": 3572.872,
+   "kg": 15
+  },
+  {
+   "period": "202502",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 39.78,
+   "kg": 1
+  },
+  {
+   "period": "202502",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 26972689.033,
    "kg": 200389.753
@@ -67583,6 +68249,33 @@
    "partnerName": "Japan",
    "cmd": "3002",
    "usd": 0.299,
+   "kg": 1
+  },
+  {
+   "period": "202503",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 150.976,
+   "kg": 55
+  },
+  {
+   "period": "202503",
+   "flow": "X",
+   "partner": 608,
+   "partnerName": "Philippines",
+   "cmd": "8401",
+   "usd": 149.989,
+   "kg": 54
+  },
+  {
+   "period": "202503",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8401",
+   "usd": 0.987,
    "kg": 1
   },
   {
@@ -78816,6 +79509,51 @@
    "cmd": "3002",
    "usd": 29.971,
    "kg": 0.688
+  },
+  {
+   "period": "202505",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 2961.456,
+   "kg": 420
+  },
+  {
+   "period": "202505",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8401",
+   "usd": 2804.973,
+   "kg": 400
+  },
+  {
+   "period": "202505",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 849.57,
+   "kg": 12
+  },
+  {
+   "period": "202505",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 849.57,
+   "kg": 12
+  },
+  {
+   "period": "202505",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8401",
+   "usd": 156.483,
+   "kg": 20
   },
   {
    "period": "202505",
@@ -90357,6 +91095,42 @@
   },
   {
    "period": "202507",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 1631.518,
+   "kg": 15
+  },
+  {
+   "period": "202507",
+   "flow": "X",
+   "partner": 116,
+   "partnerName": "Cambodia",
+   "cmd": "8401",
+   "usd": 1631.518,
+   "kg": 15
+  },
+  {
+   "period": "202507",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 139.875,
+   "kg": 17
+  },
+  {
+   "period": "202507",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 139.875,
+   "kg": 17
+  },
+  {
+   "period": "202507",
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
@@ -96282,6 +97056,24 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 32.1,
+   "kg": 3
+  },
+  {
+   "period": "202508",
+   "flow": "M",
+   "partner": 410,
+   "partnerName": "Rep. of Korea",
+   "cmd": "8401",
+   "usd": 32.1,
+   "kg": 3
+  },
+  {
+   "period": "202508",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 34896527.782,
    "kg": 379507.962
@@ -102138,6 +102930,33 @@
   },
   {
    "period": "202509",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 1907.525,
+   "kg": 12
+  },
+  {
+   "period": "202509",
+   "flow": "X",
+   "partner": 458,
+   "partnerName": "Malaysia",
+   "cmd": "8401",
+   "usd": 1902.512,
+   "kg": 10
+  },
+  {
+   "period": "202509",
+   "flow": "X",
+   "partner": 702,
+   "partnerName": "Singapore",
+   "cmd": "8401",
+   "usd": 5.013,
+   "kg": 2
+  },
+  {
+   "period": "202509",
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
@@ -107858,6 +108677,51 @@
    "partnerName": "Sweden",
    "cmd": "3002",
    "usd": 1.014,
+   "kg": null
+  },
+  {
+   "period": "202510",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 300.008,
+   "kg": 22
+  },
+  {
+   "period": "202510",
+   "flow": "X",
+   "partner": 344,
+   "partnerName": "China, Hong Kong SAR",
+   "cmd": "8401",
+   "usd": 300.008,
+   "kg": 22
+  },
+  {
+   "period": "202510",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 68.796,
+   "kg": null
+  },
+  {
+   "period": "202510",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 51.565,
+   "kg": 1
+  },
+  {
+   "period": "202510",
+   "flow": "M",
+   "partner": 842,
+   "partnerName": "USA",
+   "cmd": "8401",
+   "usd": 17.23,
    "kg": null
   },
   {
@@ -113733,6 +114597,24 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 62245.85,
+   "kg": 33858
+  },
+  {
+   "period": "202511",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 62245.85,
+   "kg": 33858
+  },
+  {
+   "period": "202511",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 35148616.945,
    "kg": 358421.803
@@ -119601,6 +120483,42 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 2319.326,
+   "kg": 143
+  },
+  {
+   "period": "202512",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 2319.326,
+   "kg": 143
+  },
+  {
+   "period": "202512",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 12.239,
+   "kg": 1
+  },
+  {
+   "period": "202512",
+   "flow": "X",
+   "partner": 752,
+   "partnerName": "Sweden",
+   "cmd": "8401",
+   "usd": 12.239,
+   "kg": 1
+  },
+  {
+   "period": "202512",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 37798617.471,
    "kg": 343081.847
@@ -125391,6 +126309,42 @@
    "cmd": "3002",
    "usd": 22.02,
    "kg": 3.245
+  },
+  {
+   "period": "202601",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 11866.455,
+   "kg": 2
+  },
+  {
+   "period": "202601",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8401",
+   "usd": 11866.455,
+   "kg": 2
+  },
+  {
+   "period": "202601",
+   "flow": "X",
+   "partner": 0,
+   "partnerName": "World",
+   "cmd": "8401",
+   "usd": 13.167,
+   "kg": 1
+  },
+  {
+   "period": "202601",
+   "flow": "X",
+   "partner": 76,
+   "partnerName": "Brazil",
+   "cmd": "8401",
+   "usd": 13.167,
+   "kg": 1
   },
   {
    "period": "202601",
@@ -142425,6 +143379,24 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 370.296,
+   "kg": 8
+  },
+  {
+   "period": "202604",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 370.296,
+   "kg": 8
+  },
+  {
+   "period": "202604",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 36275282.087,
    "kg": 370664.508
@@ -148104,6 +149076,33 @@
    "flow": "M",
    "partner": 0,
    "partnerName": "World",
+   "cmd": "8401",
+   "usd": 139.841,
+   "kg": 4
+  },
+  {
+   "period": "202605",
+   "flow": "M",
+   "partner": 156,
+   "partnerName": "China",
+   "cmd": "8401",
+   "usd": 126.309,
+   "kg": 3
+  },
+  {
+   "period": "202605",
+   "flow": "M",
+   "partner": 251,
+   "partnerName": "France",
+   "cmd": "8401",
+   "usd": 13.532,
+   "kg": 1
+  },
+  {
+   "period": "202605",
+   "flow": "M",
+   "partner": 0,
+   "partnerName": "World",
    "cmd": "8486",
    "usd": 40897992.62,
    "kg": 489274.18
@@ -153142,6 +154141,7 @@
  ],
  "cmd": {
   "3002": "바이오의약품",
+  "8401": "원자로·핵연료요소",
   "8486": "반도체·디스플레이 제조장비",
   "8504": "변압기·전력변환기",
   "8507": "축전지(2차전지)",
@@ -153151,7 +154151,7 @@
   "9031": "측정·검사기기",
   "9306": "탄약·미사일"
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "unit": "USD",
  "lastAnnual": "2025",
  "lastMonthly": "202605"
