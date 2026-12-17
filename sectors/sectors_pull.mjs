@@ -141,7 +141,7 @@ const hideKey = s => (GOKR ? String(s).split(GOKR).join('***').split(encodeURICo
 async function gokr(url) {
   const wait = Math.max(0, last + 300 - Date.now()); if (wait) await new Promise(r => setTimeout(r, wait));
   last = Date.now(); calls++;
-  const r = await fetch(url.replace('{KEY}', encodeURIComponent(GOKR)), { signal: AbortSignal.timeout(60000) }).catch(e => ({ ok: false, status: 0, text: async () => e.message }));
+  const r = await fetch(url.replace('{KEY}', encodeURIComponent(GOKR)), { signal: AbortSignal.timeout(60000) }).catch(e => ({ ok: false, status: 0, text: async () => `${e.message} ${e.cause?.code || ''} ${e.cause?.message || ''}` }));
   return { status: r.status, body: await r.text() };
 }
 async function krProbe() {
