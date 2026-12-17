@@ -2,10 +2,16 @@
   "date": "2026-12-18",
   "slot": "morning",
   "scheduledAt": "2026-12-18T06:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/equipment-capex-depreciation/",
   "contentSha256": "104f61103bd028a21694cd75d64c87e71d9d0f8db4950d18692c2dbe7b9a434d",
   "topic": "equipment-capex-depreciation",
   "selectedAt": "2026-12-17T21:01:24.246Z",
-  "expiresAt": "2027-01-10T23:59:59+09:00"
+  "expiresAt": "2027-01-10T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-17T21:11:38.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-17T21:04:19.548Z",
+    "modifiedAt": "2026-12-17T21:04:19.548Z",
+    "noteHash": "104f61103bd028a21694cd75d64c87e71d9d0f8db4950d18692c2dbe7b9a434d"
+  }
 }
