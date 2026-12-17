@@ -208,6 +208,8 @@ async function pps() {
   st.window = win;
   const cutoff = daysAgo(730);
   for (const [sector, d] of Object.entries(docs)) {
+    // corpList 형식: [순번^주계약업체^단독^업체명^대표자^국적^지분^...] 여러 개면 "],[" 로 이어짐
+    for (const x of maps[sector].values()) x.corps = [...String(x.corp || '').matchAll(/\[([^\]]*)\]/g)].map(m => m[1].split('^')[3]).filter(Boolean);
     d.contracts = [...maps[sector].values()].filter(x => (x.date || '') >= cutoff).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
     d.updated = today(); d.scannedTo = st.scannedTo; d.note = '조달청 나라장터 계약정보(계약명 키워드 일치). 금액은 이번 계약금액(원)';
     writeJSON(path.join(OUT, 'pps', `${sector}.json`), d);
