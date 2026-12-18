@@ -1,4 +1,4 @@
-// 홈: 업종별 핵심 차트 모션 + 리포트 타일(무료는 PDF, 유료는 미리보기 페이지). research_pages.mjs가 리포트를 만든 뒤 부른다.
+// 홈: 업종별 핵심 차트 모션 + 리포트 타일(모두 리포트 페이지로 연결). research_pages.mjs가 리포트를 만든 뒤 부른다.
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseHTML } from 'linkedom';
@@ -7,7 +7,7 @@ const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&
 const PICK = [['반도체', 'semi-taiwan-cycle'], ['전력기기', 'power-global-vs-korea'], ['화장품', 'kbeauty-vs-us-exports'], ['방산', 'defense-export-tracker'], ['조선', 'ship-export-tracker'], ['바이오', 'bio-global-pipeline']];
 const ORDER = ['반도체', '전력기기', '조선', '방산', '원전', '2차전지', '바이오', '화장품'];
 const ICON = { 반도체: '<rect x="11" y="11" width="18" height="18" rx="2"/><rect x="16" y="16" width="8" height="8"/><path d="M15 6v5M20 6v5M25 6v5M15 29v5M20 29v5M25 29v5M6 15h5M6 20h5M6 25h5M29 15h5M29 20h5M29 25h5"/>', 전력기기: '<path d="M22 4 9 22h10l-2 14 14-19H21z"/>', 조선: '<path d="M5 24h30l-5 9H10zM12 24V14h14v10M18 14V8h5"/><path d="M4 36c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2 3-2 6-2"/>', 방산: '<path d="M20 4 7 9v10c0 8 6 14 13 17 7-3 13-9 13-17V9z"/><path d="m14 20 4 4 8-8"/>', 원전: '<circle cx="20" cy="20" r="3"/><ellipse cx="20" cy="20" rx="16" ry="6"/><ellipse cx="20" cy="20" rx="16" ry="6" transform="rotate(60 20 20)"/><ellipse cx="20" cy="20" rx="16" ry="6" transform="rotate(120 20 20)"/>', '2차전지': '<rect x="6" y="12" width="26" height="16" rx="2"/><path d="M32 17h3v6h-3M11 16v8M16 16v8M21 16v8"/>', 바이오: '<path d="M15 4h10M17 4v11L8 32a3 3 0 0 0 3 4h18a3 3 0 0 0 3-4l-9-17V4"/><path d="M12 25h16"/>', 화장품: '<rect x="12" y="16" width="16" height="20" rx="3"/><path d="M16 16v-4h8v4M18 12V6h4v6"/><path d="M16 24h8"/>' };
-const href = r => r.tier === 'paid' || !r.pdf ? `/research/${r.slug}/` : `/research/${r.slug}/${r.slug}.pdf`;
+const href = r => `/research/${r.slug}/`;
 const CSS = `.home-research .mo{max-width:1040px;margin:0 auto;text-align:left;background:#fff;border:1px solid #E0E0E0}
 .home-research .mo-tabs{display:flex;border-bottom:1px solid #E0E0E0;overflow-x:auto}
 .home-research .mo-tabs button{flex:1;min-width:110px;font:inherit;font-size:14px;font-weight:500;color:#6F6F6F;background:none;border:0;border-right:1px solid #E0E0E0;padding:16px 12px 15px;cursor:pointer;position:relative;text-align:left}
@@ -87,7 +87,7 @@ function split(s){const rows=s.rows,W=600,L=110,R=10,H=Math.min(34,290/rows.leng
 function show(i){cur=i;const s=D[i];document.querySelectorAll('.home-research .mo-tabs button').forEach((b,j)=>{b.classList.toggle('on',j===i);const n=b.querySelector('i');n.style.animation='none';n.offsetWidth;n.style.animation=''});
  const L=document.querySelector('.home-research .mo-l');L.classList.remove('mo-fade');L.offsetWidth;L.classList.add('mo-fade');
  moK.textContent=s.sec+(s.tier==='paid'?' · 기업용 샘플':' · 무료 리포트');moT.textContent=s.title;moS.textContent=s.sub;moSrc.textContent='출처: '+s.src;
- moKpi.innerHTML=s.kpi.map(k=>'<div><small>'+k[0]+'</small><b>'+k[1]+'</b></div>').join('');moGo.href=s.href;moGo.textContent='';moGo.insertAdjacentHTML('afterbegin',(s.tier==='paid'?'기업용 샘플 미리보기':'리포트 PDF 보기')+' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg>');s.tier==='paid'?moGo.removeAttribute('target'):moGo.target='_blank';
+ moKpi.innerHTML=s.kpi.map(k=>'<div><small>'+k[0]+'</small><b>'+k[1]+'</b></div>').join('');moGo.href=s.href;moGo.textContent='';moGo.insertAdjacentHTML('afterbegin',(s.tier==='paid'?'기업용 샘플 미리보기':'무료 리포트 보기')+' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg>');s.tier==='paid'?moGo.removeAttribute('target'):moGo.target='_blank';
  C.innerHTML='';({bars,line,stack,split,col:bars})[s.kind](s);clearTimeout(tm);tm=setTimeout(()=>show((cur+1)%D.length),7000)}
 document.querySelectorAll('.home-research .mo-tabs button').forEach(b=>b.onclick=()=>show(+b.dataset.i));show(0)})();`;
 
@@ -96,7 +96,7 @@ export function homeResearchSection(reports, formUrl = '') {
   const slides = PICK.filter(([, s]) => by[s]?.hook).map(([sec, s]) => ({ sec, slug: s, tier: by[s].tier, href: href(by[s]), ...by[s].hook }));
   const list = ORDER.flatMap(sec => ['free', 'paid'].map(t => reports.find(r => r.sector === sec && r.tier === t && (sec !== '전력기기' || t === 'paid' || r.slug === 'eu-transformer-tracker')))).filter(Boolean);
   if (!slides.length || !list.length) return '';
-  const tile = r => `<a class="ti${r.tier === 'paid' ? ' pd' : ''}" data-s="${e(r.sector)}" href="${href(r)}"${r.tier === 'paid' ? '' : ' target="_blank" rel="noopener"'}><div class="tl1"><span>${e(r.sector)}</span><em class="${r.tier === 'paid' ? 'p' : 'f'}">${r.tier === 'paid' ? '기업용 샘플' : '무료'}</em><span class="pg">${r.pages.length + 1}쪽</span></div><h4>${e(r.title)}</h4><svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">${ICON[r.sector] || ''}</svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>`;
+  const tile = r => `<a class="ti${r.tier === 'paid' ? ' pd' : ''}" data-s="${e(r.sector)}" href="${href(r)}"><div class="tl1"><span>${e(r.sector)}</span><em class="${r.tier === 'paid' ? 'p' : 'f'}">${r.tier === 'paid' ? '기업용 샘플' : '무료'}</em><span class="pg">${r.pages.length + 1}쪽</span></div><h4>${e(r.title)}</h4><svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">${ICON[r.sector] || ''}</svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>`;
   const sectors = ORDER.filter(s => list.some(r => r.sector === s));
   const ask = formUrl || '/research/enterprise/';
   return `<section id="home-research" class="hd-section home-research" aria-labelledby="homeResearchTitle"><style>${CSS}</style>

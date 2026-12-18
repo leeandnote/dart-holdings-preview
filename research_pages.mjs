@@ -64,6 +64,9 @@ const STYLE = `<style>
 .rs-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:22px 0}
 .rs-kpi{border:1px solid #E5E7EB;border-radius:12px;padding:16px}.rs-kpi b{display:block;font-size:26px;letter-spacing:-.02em;margin:6px 0 2px}
 .rs-kpi span{font-size:13px;color:#6B7280}.rs-kpi small{font-size:12px;color:#9CA3AF}
+.rs-sum p.rs-desc{font-size:16px;line-height:1.75;color:#262626;margin:8px 0 0}.rs-sum .rs-kpis{margin:18px 0;grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:640px){.rs-sum .rs-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.rs-sum .rs-kpi{padding:12px}.rs-sum .rs-kpi b{font-size:21px}}.rs-sum .rs-kpi{border-radius:0}
+.rs-facts{display:grid;grid-template-columns:120px 1fr;gap:8px 16px;margin:0;padding:16px 0;border-top:1px solid #E0E0E0;border-bottom:1px solid #E0E0E0;font-size:14px}.rs-facts dt{color:#6F6F6F;font-weight:600}.rs-facts dd{margin:0;color:#161616}
+.rs-sum h3{font-size:16px;margin:22px 0 8px}.rs-toc{margin:0;padding-left:22px;columns:2;column-gap:32px;font-size:14px;line-height:1.9;color:#393939}@media(max-width:640px){.rs-toc{columns:1}.rs-facts{grid-template-columns:90px 1fr}}
 .rs-note{font-size:13px;color:#6B7280;line-height:1.6}
 .rs-bars{margin:14px 0;display:grid;gap:7px}.rs-bar{display:grid;grid-template-columns:minmax(120px,210px) 1fr minmax(84px,auto);gap:10px;align-items:center;font-size:14px}
 .rs-bar i{display:block;height:14px;border-radius:3px;background:#1F5BFF}.rs-bar.kr i{background:#D63F00}.rs-bar em{font-style:normal;color:#374151;text-align:right;white-space:nowrap}
@@ -368,35 +371,50 @@ function shotPage(chrome, html, n, pngFile) {
 const pdfUrl = r => `/research/${r.slug}/${r.slug}.pdf`, thumbUrl = r => `/research/${r.slug}/cover.png`;
 const PREVIEW = [2, 3];
 const shotUrl = (r, n) => `/research/${r.slug}/page-${n}.png`;
+// 검색엔진이 읽을 수 있는 텍스트 요약(미리보기 이미지는 글자가 읽히지 않는다). 공개 수치는 표지에 이미 있는 핵심 4개만 쓴다.
+function summaryBlock(r) {
+  const kpis = Array.isArray(r.kpis) ? r.kpis : [], toc = Array.isArray(r.toc) ? r.toc : [];
+  return `<section class="rs-sum" aria-labelledby="sumTitle"><h2 id="sumTitle">리포트 요약</h2>
+${r.description ? `<p class="rs-desc">${e(r.description)}</p>` : ''}
+${kpis.length ? `<div class="rs-kpis">${kpis.map(([l, n, sub]) => `<div class="rs-kpi"><span>${e(l)}</span><b>${e(n)}</b><small>${e(sub || '')}</small></div>`).join('')}</div>` : ''}
+<dl class="rs-facts">${r.target ? `<dt>분석 대상</dt><dd>${e(r.target)}</dd>` : ''}${r.period ? `<dt>분석 기간</dt><dd>${e(r.period)}</dd>` : ''}<dt>데이터 기준</dt><dd>${e(r.updated)}</dd><dt>분량</dt><dd>${r.pages.length + 1}쪽 PDF</dd></dl>
+${toc.length ? `<h3>목차</h3><ol class="rs-toc">${toc.map(t => `<li>${e(t)}</li>`).join('')}</ol>` : ''}</section>`;
+}
+const reportLd = (r, extra = {}) => ({ '@context': 'https://schema.org', '@type': 'Report', name: r.title, headline: r.title, description: r.description, abstract: r.summary,
+  about: r.sector, inLanguage: 'ko', dateModified: r.updated, datePublished: r.updated, url: `${SITE}/research/${r.slug}/`, isAccessibleForFree: r.tier !== 'paid',
+  publisher: { '@type': 'Organization', name: '리앤노트', url: SITE }, ...extra });
 function paidPage(r) {
   const imgs = [[thumbUrl(r), '표지·목차'], ...PREVIEW.filter(n => r.shots?.includes(n)).map(n => [shotUrl(r, n), `${n}쪽`])];
   const body = `<div class="rs-eyebrow">기업용 샘플 · ${e(r.sector)}</div><h1>${e(r.title)}</h1>
 <div class="rs-meta"><span>데이터 기준 ${e(r.updated)}</span><span>전체 ${r.pages.length + 1}쪽</span><span>출처 ${e(r.sources || '')}</span></div>
 <div class="rs-sowhat"><small>한 줄 결론</small>${e(r.summary)}</div>
+${summaryBlock(r)}
 <h2>미리보기</h2><p class="rs-note">표지·목차와 본문 ${imgs.length - 1}쪽을 공개합니다. 전체 샘플은 문의해 주시면 보내드립니다.</p>
 <div class="rs-preview">${imgs.map(([src, cap]) => `<figure><img src="${src}" alt="${e(r.title)} ${cap}" loading="lazy" width="794" height="1123"><figcaption>${cap}</figcaption></figure>`).join('')}</div>
 <div class="rs-cta"><p><b>전체 샘플 받기</b><br>회사명과 관심 주제를 남겨주시면 전체 샘플 PDF와 귀사 기준 맞춤 구성안을 보내드립니다.</p><a href="${ask(r.slug)}">전체 샘플 요청하기 →</a></div>
 <p class="rs-disclaimer">${DISCLAIMER}</p>`;
   return page({ url: `/research/${r.slug}/`, title: r.title, description: r.description, body,
-    jsonld: { '@context': 'https://schema.org', '@type': 'Report', name: r.title, description: r.description, dateModified: r.updated } });
+    jsonld: reportLd(r) });
 }
 function reportPage(r) {
   if (r.tier === 'paid') return paidPage(r);
   const body = `<div class="rs-eyebrow">${e(GRADES[r.grade])} · ${e(r.sector)}</div><h1>${e(r.title)}</h1>
 <div class="rs-meta"><span>데이터 기준 ${e(r.updated)}</span><span>PDF ${r.pages.length + 1}쪽</span><span>출처 ${e(r.sources || '')}</span></div>
 <div class="rs-sowhat"><small>한 줄 결론</small>${e(r.summary)}</div>
+${summaryBlock(r)}
+<h2>리포트 PDF</h2>
 <div class="rs-pdfhead">${r.pdf ? `<a class="rs-btn" href="${pdfUrl(r)}" target="_blank" rel="noopener">PDF 보기</a><a class="rs-btn g" href="${pdfUrl(r)}" download>PDF 다운로드</a>` : '<span class="rs-note">PDF를 준비 중입니다.</span>'}<a class="rs-btn g" href="/research/">리포트 목록</a></div>
 ${r.pdf ? `<object class="rs-pdf" data="${pdfUrl(r)}#view=FitH" type="application/pdf"><a href="${pdfUrl(r)}"><img src="${thumbUrl(r)}" alt="${e(r.title)} 표지" width="397" height="562"></a></object>` : ''}
 ${cta()}
 <p class="rs-disclaimer">${DISCLAIMER}</p>`;
   return page({ url: `/research/${r.slug}/`, title: r.title, description: r.description, body,
-    jsonld: { '@context': 'https://schema.org', '@type': 'Report', name: r.title, description: r.description, dateModified: r.updated, encoding: r.pdf ? { '@type': 'MediaObject', contentUrl: `${SITE}${pdfUrl(r)}`, encodingFormat: 'application/pdf' } : undefined, publisher: { '@type': 'Organization', name: '리앤노트', url: SITE }, url: `${SITE}/research/${r.slug}/` } });
+    jsonld: reportLd(r, { encoding: r.pdf ? { '@type': 'MediaObject', contentUrl: `${SITE}${pdfUrl(r)}`, encodingFormat: 'application/pdf' } : undefined, publisher: { '@type': 'Organization', name: '리앤노트', url: SITE }, url: `${SITE}/research/${r.slug}/` }) });
 }
 
 function listPage(reports) {
   const sectors = SECTORS.filter(s => reports.some(r => r.sector === s));
   const cards = reports.map(r => `<article class="rs-card" data-sector="${e(r.sector)}">
-<a class="rs-thumb" href="${r.pdf ? pdfUrl(r) : `/research/${r.slug}/`}"${r.pdf ? ' target="_blank" rel="noopener"' : ''}>${r.pdf || r.cover ? `<img src="${thumbUrl(r)}" alt="${e(r.title)} 표지" loading="lazy" width="397" height="562">` : ''}</a>
+<a class="rs-thumb" href="/research/${r.slug}/">${r.pdf || r.cover ? `<img src="${thumbUrl(r)}" alt="${e(r.title)} 표지" loading="lazy" width="397" height="562">` : ''}</a>
 <div class="rs-badges">${r.tier === 'paid' ? '<span class="rs-badge p">기업용 샘플</span>' : '<span class="rs-badge">무료</span>'}<span class="rs-badge g">${e(r.sector)}</span><span class="rs-badge g">${r.pages.length + 1}쪽</span></div>
 <h3><a href="/research/${r.slug}/">${e(r.title)}</a></h3><p>${e(r.summary.slice(0, 120))}${r.summary.length > 120 ? '…' : ''}</p>
 <div class="rs-cardfoot"><small>데이터 기준 ${e(r.updated)}</small>${r.pdf ? `<a href="${pdfUrl(r)}" target="_blank" rel="noopener">PDF 열기 ↗</a>` : r.tier === 'paid' ? `<a href="/research/${r.slug}/">미리보기 →</a>` : ''}</div></article>`).join('');
