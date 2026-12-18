@@ -2,10 +2,16 @@
   "date": "2026-12-19",
   "slot": "morning",
   "scheduledAt": "2026-12-19T06:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/treasury-bills-notes-cash-flow/",
   "contentSha256": "3105cd6104cd395ea1885e5ebf3e19a18997892dcbb63998cbc00a45c36f5961",
   "topic": "treasury-bills-notes-cash-flow",
   "selectedAt": "2026-12-18T21:01:02.388Z",
-  "expiresAt": "2027-01-10T23:59:59+09:00"
+  "expiresAt": "2027-01-10T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-18T21:25:57.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-18T21:03:50.902Z",
+    "modifiedAt": "2026-12-18T21:03:50.902Z",
+    "noteHash": "3105cd6104cd395ea1885e5ebf3e19a18997892dcbb63998cbc00a45c36f5961"
+  }
 }
