@@ -16,7 +16,7 @@ const fmt = (n, d = 0) => n == null || !isFinite(n) ? '–' : n.toLocaleString('
 const pct = n => n == null || !isFinite(n) ? '–' : `${n > 0 ? '+' : ''}${n.toFixed(1)}%`;
 const sum = a => a.reduce((s, v) => s + (v || 0), 0);
 
-export const SOURCES = ['DART', 'SEC EDGAR', 'EDINET', 'e-Stat', '관세청', 'KOSIS', '한국은행 ECOS', 'FRED', 'EIA', 'US Census', 'UN Comtrade', '대만 MOPS', 'EU TED', 'USAspending', 'ClinicalTrials.gov', 'openFDA', '조달청 나라장터', '식약처', 'KIPRIS'];
+export const SOURCES = ['DART', 'SEC EDGAR', 'EDINET', 'e-Stat', '관세청', 'KOSIS', '한국은행 ECOS', 'FRED', 'EIA', 'US Census', 'UN Comtrade', '대만 MOPS', 'EU TED', 'USAspending', 'ClinicalTrials.gov', 'openFDA', '조달청 나라장터', '식약처'];
 export const SECTORS = ['전력기기', '방산', '반도체', '원전', '조선', '2차전지', '바이오', '화장품'];
 // 문의는 사이트 안 폼(/research/enterprise/#inquiry)으로 받아 Convex에 저장한다(convex/inquiries.ts). 카카오톡은 보조 창구.
 const CONVEX_URL = 'https://quiet-cardinal-118.convex.cloud', KAKAO_URL = 'https://open.kakao.com/me/leeandnote';
@@ -453,7 +453,7 @@ export async function buildResearchPages(distDir) {
   write('/research/', listPage(reports));
   write('/research/enterprise/', enterprisePage(reports));
   const { applyHomeResearch } = await import('./home_research.mjs');
-  const home = applyHomeResearch(distDir, reports, ask());
+  const home = applyHomeResearch(distDir, reports, ask(), SOURCES.length);
   return { chrome: !!chrome, home, reports: reports.map(r => ({ slug: r.slug, tier: r.tier, pdf: r.pdf, shots: r.shots })) };
 }
 

@@ -100,14 +100,14 @@ export function homeResearchSection(reports, formUrl = '') {
   const sectors = ORDER.filter(s => list.some(r => r.sector === s));
   const ask = formUrl || '/research/enterprise/';
   return `<section id="home-research" class="hd-section home-research" aria-labelledby="homeResearchTitle"><style>${CSS}</style>
-<div class="hd-section-heading"><div><p class="hd-eyebrow">SECTOR REPORTS · 무료 리포트와 기업용 샘플</p><h2 id="homeResearchTitle">산업에 무슨 일이, 업종 리포트로</h2></div><a href="/research/">리포트 전체 보기 →</a></div>
+<div class="hd-section-heading"><div><p class="hd-eyebrow">SECTOR REPORTS · 무료 리포트와 기업용 샘플</p><h2 id="homeResearchTitle">해외 수주·수출·경쟁사 실적, 업종 리포트로</h2></div><a href="/research/">리포트 전체 보기 →</a></div>
 <p class="hr-lead">업종마다 무료 리포트 1개와 기업용 샘플 1개를 둡니다. 무료는 PDF 전체를, 기업용 샘플은 표지와 본문 일부를 공개합니다.</p>
 <div class="mo" id="mo"><div class="mo-tabs">${slides.map((s, i) => `<button type="button" data-i="${i}"${i ? '' : ' class="on"'}><span>${e(s.sec)}</span><i></i></button>`).join('')}</div>
 <div class="mo-stage"><div class="mo-l"><div class="mo-k" id="moK"></div><h3 id="moT"></h3><p id="moS"></p><div class="mo-kpi" id="moKpi"></div><a class="mo-go" id="moGo"></a></div>
 <div class="mo-r"><svg id="moC" viewBox="0 0 600 340" preserveAspectRatio="xMidYMid meet" role="img" aria-label="업종별 핵심 차트"></svg><div class="mo-src" id="moSrc"></div></div></div></div>
 <div class="flt" role="group" aria-label="업종 필터"><button type="button" class="on" data-f="">전체</button>${sectors.map(s => `<button type="button" data-f="${e(s)}">${e(s)}</button>`).join('')}</div>
 <div class="tiles">${list.map(tile).join('')}</div>
-<div class="ent"><div><h3>우리 회사 기준으로 받아보고 싶다면</h3><p>상장사 IR·전략팀을 위한 경쟁사·시장 월간 모니터링과 맞춤 리포트. 투자 의견 없이 데이터만 정리합니다.</p></div><div class="b"><a class="btn" href="${e(ask)}">샘플·견적 문의</a></div></div>
+<div class="ent"><div><h3>우리 회사 기준으로 받아보고 싶다면</h3><p>영문·일문·유럽 공식 원문과 국내 공시를 한 번에 교차해 정리해 드립니다. 상장사 IR·전략팀을 위한 경쟁사·시장 월간 모니터링과 맞춤 리포트이며, 투자 의견 없이 데이터만 정리합니다.</p></div><div class="b"><a class="btn" href="${e(ask)}">샘플·견적 문의</a></div></div>
 <script>${JS.replace('__D__', JSON.stringify(slides).replace(/</g, '\\u003c'))}
 document.querySelectorAll('.home-research .flt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.home-research .flt button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.home-research .ti').forEach(t=>t.classList.toggle('hide',!!b.dataset.f&&t.dataset.s!==b.dataset.f))});</script></section>`;
 }
@@ -115,19 +115,20 @@ document.querySelectorAll('.home-research .flt button').forEach(b=>b.onclick=()=
 // 홈 첫 화면을 리포트 중심으로 바꾼다: 히어로 카피 교체 → 바로 아래 업종 리포트 섹션 → 종목 검색은 차트 타임라인 섹션으로 내린다.
 const HERO = {
   slogan: 'DISCLOSURES · GLOBAL DATA · REPORTS',
-  title: '종목부터 산업까지, 무슨 일이 있는지<br><u>숫자로</u> 한눈에',
-  sub: '종목은 차트 위 공시와 뉴스로, 산업은 해외 입찰·수출입·해외 공시를 더한 업종 리포트로 정리합니다.',
+  title: '한국부터 미국·일본·유럽까지,<br><u>공식 데이터</u>로 읽는 종목과 산업',
+  sub: '각국 공시와 무역·입찰 통계를 원문에서 자동으로 모아, 종목은 타임라인으로, 산업은 리포트로 정리합니다.',
 };
 const HERO_CSS = `.home-hero__chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:28px auto 0}
 .home-hero__chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #161616;border-radius:999px;background:#fff;color:#161616;font-size:15px;font-weight:600;text-decoration:none}
 .home-hero__chips a.p{background:#161616;color:#fff}.home-hero__chips a:hover{border-color:#D63F00;color:#D63F00}.home-hero__chips a.p:hover{background:#D63F00;color:#fff}
 .home-tour>.home-hero__search,.home-tour>.hd-section-heading{grid-column:1/-1;flex:0 0 100%;width:100%;box-sizing:border-box}.home-tour>.home-hero__search{margin:0 0 20px;max-width:640px}
-.home-hero__stats>[data-stat="reports"]+i{display:inline}`;
-export function applyHomeResearch(distDir, reports, formUrl = '') {
+.home-hero__stats>[data-stat="reports"]+i{display:inline}
+html body #report-top>p.home-hero__trust{display:block;width:auto;margin:14px auto 0!important;max-width:900px;text-align:center;font-family:inherit;font-size:13px!important;font-weight:400!important;line-height:1.6!important;letter-spacing:0!important;text-transform:none!important;color:#525252!important;word-break:keep-all}html body #report-top>p.home-hero__trust::before,html body #report-top>p.home-hero__trust::after{content:none!important;display:none!important}html body #report-top>p.home-hero__trust span{display:inline-block;margin-right:8px;padding:1px 6px;border:1px solid #C6C6C6;font-size:11px;font-weight:600;letter-spacing:.04em;color:#161616;vertical-align:1px}`;
+export function applyHomeResearch(distDir, reports, formUrl = '', sourceCount = 0) {
   const f = path.join(distDir, 'index.html'); if (!fs.existsSync(f)) return false;
   const sec = homeResearchSection(reports, formUrl); if (!sec) return false;
   const { document } = parseHTML(fs.readFileSync(f, 'utf8'));
-  document.querySelector('#home-research')?.remove(); document.querySelectorAll('.home-hero__chips').forEach(n => n.remove());
+  document.querySelector('#home-research')?.remove(); document.querySelectorAll('.home-hero__chips, .home-hero__trust').forEach(n => n.remove());
   const hero = document.querySelector('#report-top'), tour = document.querySelector('#home-tour');
   if (!hero) return false;
   const set = (sel, html) => { const n = hero.querySelector(sel); if (n) n.innerHTML = html; };
@@ -136,7 +137,7 @@ export function applyHomeResearch(distDir, reports, formUrl = '') {
   const chips = document.createElement('div'); chips.className = 'home-hero__chips';
   chips.innerHTML = '<a class="p" href="#home-research">업종 리포트 보기</a><a href="#home-tour">종목 차트 타임라인</a>';
   if (form) form.before(chips); else hero.querySelector('.home-hero__sub')?.after(chips);
-  if (form && tour) { tour.prepend(form); form.insertAdjacentHTML('beforebegin', '<div class="hd-section-heading home-tour__head"><div><p class="hd-eyebrow">CHART TIMELINE</p><h2>종목에 무슨 일이, 차트 위 공시와 뉴스로</h2></div><a href="/stocks/">전체 종목 보기 →</a></div>'); }
+  if (form && tour) { tour.prepend(form); form.insertAdjacentHTML('beforebegin', '<div class="hd-section-heading home-tour__head"><div><p class="hd-eyebrow">CHART TIMELINE</p><h2>종목에 무슨 일이, 차트 위 공시·뉴스로</h2></div><a href="/stocks/">전체 종목 보기 →</a></div>'); }
   document.querySelectorAll('.home-tour__head').forEach((n, i) => { if (i) n.remove(); });
   const stats = hero.querySelector('.home-hero__stats');
   if (stats && !stats.querySelector('[data-stat="reports"]')) {
@@ -145,6 +146,8 @@ export function applyHomeResearch(distDir, reports, formUrl = '') {
     if (news) { if (news.nextElementSibling?.tagName === 'I') news.nextElementSibling.remove(); news.remove(); }
     const up = stats.querySelector('.home-hero__updated'); if (up) for (const t of [...up.childNodes]) if (t.nodeType === 3 && /주가 .*기준/.test(t.textContent)) t.textContent = t.textContent.replace(/\s*·\s*주가 .*기준/, '');
   }
+  const trust = `<p class="home-hero__trust"><span>공식 출처</span>한국 DART · 관세청 · 미국 SEC · USAspending · 일본 EDINET · 대만 MOPS · 유럽 TED${sourceCount ? ` 외, 총 ${sourceCount}개 공식 기관` : ''}</p>`;
+  if (stats) stats.insertAdjacentHTML('afterend', trust); else chips.insertAdjacentHTML('afterend', trust);
   hero.insertAdjacentHTML('afterend', sec.replace('<style>', `<style>${HERO_CSS}`));
   fs.writeFileSync(f, document.toString());
   return true;

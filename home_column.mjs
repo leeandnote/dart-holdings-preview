@@ -84,7 +84,7 @@ export const DATA_PAGES = [
 ];
 const SHOT_VERSION = '20261206b';
 export function dataShowcaseHtml(pages = DATA_PAGES, {shotDate = '2026.12.06'} = {}) {
-  return `<p class="hd-eyebrow">DISCLOSURE DATA</p><h2>오늘의 공시, 유형별로 정리</h2>
+  return `<p class="hd-eyebrow">DISCLOSURE DATA</p><h2>오늘의 공시, 유형별로 한눈에</h2>
 <p class="data-show__lead">DART 전자공시를 네 가지로 나눠 매일 정리합니다. 항목을 열면 실제 페이지 화면을 볼 수 있어요.</p>
 <div class="data-show">${pages.map((p, i) => `<details class="data-show__item" name="home-data"${i === 0 ? ' open' : ''}>
 <summary><span class="data-show__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${p.icon}"/></svg></span><strong>${e(p.title)}</strong><span class="data-show__chev" aria-hidden="true"></span></summary>
