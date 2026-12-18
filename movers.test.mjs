@@ -44,7 +44,7 @@ test('movers: latest day first, up and down sorted, news and disclosures attache
     assert.equal(d[0].down[0].code, '000002');
     assert.equal(dayLabel('2026-12-04'), '12.04 (금)');
     const home = moversSectionHtml(d);
-    assert.match(home, /지난 장, 크게 움직인 종목과 그날 뉴스/);
+    assert.match(home, /지난 장, 크게 움직인 종목과 이유/);
     assert.match(home, /href="\/stock\/000001\/#trend-2026-12-04"/);
     assert.match(home, /id="mv-home-down"[^>]*hidden/);
     const page = moversPageBody(d);

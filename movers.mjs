@@ -85,7 +85,7 @@ export function moversSectionHtml(data, {limit = 5} = {}) {
   if (!d || (!d.up.length && !d.down.length)) return '';
   const list = (rows, k) => `<ol class="mv-list" role="tabpanel" id="mv-home-${k}" aria-labelledby="mv-home-tab-${k}"${k === 'down' ? ' hidden' : ''}>${rows.slice(0, limit).map((r, i) => rowHtml(r, d.date, {rank: i + 1, compact: true})).join('')}</ol>`;
   return `<section id="home-movers" class="hd-section home-movers" aria-labelledby="home-movers-title">
-<div class="hd-section-heading"><div><p class="hd-eyebrow">MARKET MOVERS · ${e(d.label)}</p><h2 id="home-movers-title">지난 장, 크게 움직인 종목과 그날 뉴스</h2></div><a href="/movers/">전체 보기 →</a></div>
+<div class="hd-section-heading"><div><p class="hd-eyebrow">MARKET MOVERS · ${e(d.label)}</p><h2 id="home-movers-title">지난 장, 크게 움직인 종목과 이유</h2></div><a href="/movers/">전체 보기 →</a></div>
 <div class="ins-tabs mv-tabs" role="tablist" aria-label="상승·하락"><button type="button" role="tab" id="mv-home-tab-up" aria-controls="mv-home-up" aria-selected="true">많이 오른 종목</button><button type="button" role="tab" id="mv-home-tab-down" aria-controls="mv-home-down" aria-selected="false" tabindex="-1">많이 내린 종목</button></div>
 ${list(d.up, 'up')}${list(d.down, 'down')}
 <p class="mv-note">${e(d.label)} 종가 기준 · 차트 타임라인 종목 중 · 뉴스는 제목에 종목명이 들어간 기사만 · 누르면 그날 차트로 이동</p>

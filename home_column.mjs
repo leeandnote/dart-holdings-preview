@@ -84,7 +84,7 @@ export const DATA_PAGES = [
 ];
 const SHOT_VERSION = '20261206b';
 export function dataShowcaseHtml(pages = DATA_PAGES, {shotDate = '2026.12.06'} = {}) {
-  return `<p class="hd-eyebrow">DISCLOSURE DATA</p><h2>공시 데이터</h2>
+  return `<p class="hd-eyebrow">DISCLOSURE DATA</p><h2>오늘의 공시, 유형별로 정리</h2>
 <p class="data-show__lead">DART 전자공시를 네 가지로 나눠 매일 정리합니다. 항목을 열면 실제 페이지 화면을 볼 수 있어요.</p>
 <div class="data-show">${pages.map((p, i) => `<details class="data-show__item" name="home-data"${i === 0 ? ' open' : ''}>
 <summary><span class="data-show__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${p.icon}"/></svg></span><strong>${e(p.title)}</strong><span class="data-show__chev" aria-hidden="true"></span></summary>
@@ -106,7 +106,7 @@ export function insightsHtml(groups) {
   if (!tabs.length) return '';
   const row = c => { const [label, color] = SERIES[c.series] || ['인사이트', '#5B6069']; return `<li><a href="${e(c.href)}">${c.img ? `<img src="${e(c.img)}" width="1200" height="630" alt="" loading="lazy">` : '<span class="ins-noimg"></span>'}<span class="ins-body"><span class="ins-meta" style="--c:${color}"><i></i>${e(label)}${c.no ? ` <b>no.${e(c.no)}</b>` : ''}</span><strong>${e(c.title)}</strong>${c.sub ? `<span class="ins-sub">${e(c.sub)}</span>` : ''}<span class="ins-date">${e([c.date, c.read].filter(Boolean).join(' · '))}</span></span></a></li>`; };
   return `<section id="home-insights" class="hd-section home-insights" aria-labelledby="home-insights-title">
-<div class="hd-section-heading"><div><p class="hd-eyebrow">INSIGHT</p><h2 id="home-insights-title">공시로 읽는 시장 이야기</h2></div><a href="/blog/">블로그 전체 →</a></div>
+<div class="hd-section-heading"><div><p class="hd-eyebrow">INSIGHT</p><h2 id="home-insights-title">공시로 읽는 시장, 쉽게 풀어서</h2></div><a href="/blog/">블로그 전체 →</a></div>
 <div class="ins-tabs" role="tablist" aria-label="인사이트 분류">${tabs.map(([k, label], i) => `<button type="button" role="tab" id="ins-tab-${k}" aria-controls="ins-panel-${k}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${e(label)}</button>`).join('')}</div>
 ${tabs.map(([k, , list], i) => `<ul class="ins-list" role="tabpanel" id="ins-panel-${k}" aria-labelledby="ins-tab-${k}"${i ? ' hidden' : ''}>${list.map(row).join('')}</ul>`).join('')}
 </section>`;

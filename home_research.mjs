@@ -100,7 +100,7 @@ export function homeResearchSection(reports, formUrl = '') {
   const sectors = ORDER.filter(s => list.some(r => r.sector === s));
   const ask = formUrl || '/research/enterprise/';
   return `<section id="home-research" class="hd-section home-research" aria-labelledby="homeResearchTitle"><style>${CSS}</style>
-<div class="hd-section-heading"><div><p class="hd-eyebrow">SECTOR REPORTS · 무료 리포트와 기업용 샘플</p><h2 id="homeResearchTitle">업종별로, 깊게</h2></div><a href="/research/">리포트 전체 보기 →</a></div>
+<div class="hd-section-heading"><div><p class="hd-eyebrow">SECTOR REPORTS · 무료 리포트와 기업용 샘플</p><h2 id="homeResearchTitle">산업에 무슨 일이, 업종 리포트로</h2></div><a href="/research/">리포트 전체 보기 →</a></div>
 <p class="hr-lead">업종마다 무료 리포트 1개와 기업용 샘플 1개를 둡니다. 무료는 PDF 전체를, 기업용 샘플은 표지와 본문 일부를 공개합니다.</p>
 <div class="mo" id="mo"><div class="mo-tabs">${slides.map((s, i) => `<button type="button" data-i="${i}"${i ? '' : ' class="on"'}><span>${e(s.sec)}</span><i></i></button>`).join('')}</div>
 <div class="mo-stage"><div class="mo-l"><div class="mo-k" id="moK"></div><h3 id="moT"></h3><p id="moS"></p><div class="mo-kpi" id="moKpi"></div><a class="mo-go" id="moGo"></a></div>
@@ -115,8 +115,8 @@ document.querySelectorAll('.home-research .flt button').forEach(b=>b.onclick=()=
 // 홈 첫 화면을 리포트 중심으로 바꾼다: 히어로 카피 교체 → 바로 아래 업종 리포트 섹션 → 종목 검색은 차트 타임라인 섹션으로 내린다.
 const HERO = {
   slogan: 'DISCLOSURES · GLOBAL DATA · REPORTS',
-  title: '공시 너머 산업에 무슨 일이 있는지,<br><u>숫자로</u> 한눈에',
-  sub: 'DART 공시에 유럽 입찰 낙찰, 수출입 통계, 미국·일본 공시를 더했습니다.<br>증권사 리포트에 잘 나오지 않는 해외 원천 데이터를 업종 리포트로 정리합니다.',
+  title: '종목부터 산업까지, 무슨 일이 있는지<br><u>숫자로</u> 한눈에',
+  sub: '종목은 차트 위 공시와 뉴스로, 산업은 해외 입찰·수출입·해외 공시를 더한 업종 리포트로 정리합니다.',
 };
 const HERO_CSS = `.home-hero__chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:28px auto 0}
 .home-hero__chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #161616;border-radius:999px;background:#fff;color:#161616;font-size:15px;font-weight:600;text-decoration:none}
@@ -136,7 +136,7 @@ export function applyHomeResearch(distDir, reports, formUrl = '') {
   const chips = document.createElement('div'); chips.className = 'home-hero__chips';
   chips.innerHTML = '<a class="p" href="#home-research">업종 리포트 보기</a><a href="#home-tour">종목 차트 타임라인</a>';
   if (form) form.before(chips); else hero.querySelector('.home-hero__sub')?.after(chips);
-  if (form && tour) { tour.prepend(form); form.insertAdjacentHTML('beforebegin', '<div class="hd-section-heading home-tour__head"><div><p class="hd-eyebrow">CHART TIMELINE</p><h2>종목 차트 타임라인</h2></div><a href="/stocks/">전체 종목 보기 →</a></div>'); }
+  if (form && tour) { tour.prepend(form); form.insertAdjacentHTML('beforebegin', '<div class="hd-section-heading home-tour__head"><div><p class="hd-eyebrow">CHART TIMELINE</p><h2>종목에 무슨 일이, 차트 위 공시와 뉴스로</h2></div><a href="/stocks/">전체 종목 보기 →</a></div>'); }
   document.querySelectorAll('.home-tour__head').forEach((n, i) => { if (i) n.remove(); });
   const stats = hero.querySelector('.home-hero__stats');
   if (stats && !stats.querySelector('[data-stat="reports"]')) {
