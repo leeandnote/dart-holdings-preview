@@ -1767,6 +1767,18 @@ async function pollMajorHoldingsHandler(ctx: any, args: PollArgs): Promise<any> 
   return { found: reports.length, enqueued: rows.length };
 }
 
+// Database I/O 절약(무료 한도 1GB/월): 내용이 같으면 다시 쓰지 않는다.
+function sameDoc(existing: any, payload: Record<string, unknown>): boolean {
+  return Object.keys(payload).every((k) => JSON.stringify(existing[k] ?? null) === JSON.stringify(payload[k] ?? null));
+}
+// 10분 수집은 공시가 나오는 평일 07:00~21:00(KST)에만 돈다. 날짜를 지정한 수동 실행·저녁 마감 정리는 항상 돈다.
+function outsideDisclosureHours(args: { reportDate?: unknown; force?: boolean }): boolean {
+  if (args.reportDate !== undefined || args.force) return false;
+  const kst = new Date(Date.now() + 9 * 3600 * 1000);
+  const day = kst.getUTCDay(), hour = kst.getUTCHours();
+  return day === 0 || day === 6 || hour < 7 || hour >= 21;
+}
+
 export const pollMajorHoldings = action({
   args: {
     reportDate: v.optional(v.union(v.string(), v.number())),
@@ -1774,7 +1786,7 @@ export const pollMajorHoldings = action({
     limit: v.optional(v.number()),
   },
   handler: async (ctx, args) => {
-    return await pollMajorHoldingsHandler(ctx, args);
+    return outsideDisclosureHours(args) ? { skipped: "outside KST disclosure hours" } : await pollMajorHoldingsHandler(ctx, args);
   },
 });
 
@@ -1792,7 +1804,7 @@ export const pollMajorHoldingsInternal = internalAction({
     limit: v.optional(v.number()),
   },
   handler: async (ctx, args) => {
-    return await pollMajorHoldingsHandler(ctx, args);
+    return outsideDisclosureHours(args) ? { skipped: "outside KST disclosure hours" } : await pollMajorHoldingsHandler(ctx, args);
   },
 });
 
@@ -1995,7 +2007,7 @@ export const pollExecutiveHoldings = action({
     limit: v.optional(v.number()),
   },
   handler: async (ctx, args) => {
-    return await pollExecutiveHoldingsHandler(ctx, args);
+    return outsideDisclosureHours(args) ? { skipped: "outside KST disclosure hours" } : await pollExecutiveHoldingsHandler(ctx, args);
   },
 });
 
@@ -2006,7 +2018,7 @@ export const pollExecutiveHoldingsInternal = internalAction({
     limit: v.optional(v.number()),
   },
   handler: async (ctx, args) => {
-    return await pollExecutiveHoldingsHandler(ctx, args);
+    return outsideDisclosureHours(args) ? { skipped: "outside KST disclosure hours" } : await pollExecutiveHoldingsHandler(ctx, args);
   },
 });
 async function pollContractReportsHandler(ctx: any, args: PollArgs): Promise<any> {
@@ -2080,7 +2092,7 @@ export const pollContractReports = action({
     limit: v.optional(v.number()),
   },
   handler: async (ctx, args) => {
-    return await pollContractReportsHandler(ctx, args);
+    return outsideDisclosureHours(args) ? { skipped: "outside KST disclosure hours" } : await pollContractReportsHandler(ctx, args);
   },
 });
 
@@ -2091,7 +2103,7 @@ export const pollContractReportsInternal = internalAction({
     limit: v.optional(v.number()),
   },
   handler: async (ctx, args) => {
-    return await pollContractReportsHandler(ctx, args);
+    return outsideDisclosureHours(args) ? { skipped: "outside KST disclosure hours" } : await pollContractReportsHandler(ctx, args);
   },
 });
 
@@ -2145,7 +2157,7 @@ export const pollMajorEventReports = action({
     force: v.optional(v.boolean()),
     limit: v.optional(v.number()),
   },
-  handler: async (ctx, args) => await pollMajorEventReportsHandler(ctx, args),
+  handler: async (ctx, args) => outsideDisclosureHours(args) ? { skipped: "outside KST disclosure hours" } : await pollMajorEventReportsHandler(ctx, args),
 });
 
 export const pollMajorEventReportsInternal = internalAction({
@@ -2154,7 +2166,7 @@ export const pollMajorEventReportsInternal = internalAction({
     force: v.optional(v.boolean()),
     limit: v.optional(v.number()),
   },
-  handler: async (ctx, args) => await pollMajorEventReportsHandler(ctx, args),
+  handler: async (ctx, args) => outsideDisclosureHours(args) ? { skipped: "outside KST disclosure hours" } : await pollMajorEventReportsHandler(ctx, args),
 });
 
 export const upsertMajorEventDailyReportItems = internalMutation({
@@ -2172,7 +2184,7 @@ export const upsertMajorEventDailyReportItems = internalMutation({
       const existing = await ctx.db.query("majorEventDailyReportItems")
         .withIndex("by_receiptNo", (q) => q.eq("receiptNo", row.receiptNo)).unique();
       const payload = { ...row, reportDate: args.reportDate };
-      if (existing) await ctx.db.patch(existing._id, payload);
+      if (existing) { if (!sameDoc(existing, payload)) await ctx.db.patch(existing._id, payload); }
       else await ctx.db.insert("majorEventDailyReportItems", { ...payload, createdAt: now });
     }
   },
@@ -2278,7 +2290,7 @@ export const upsertContractDailyReportItems = internalMutation({
         correction: row.correction ?? false,
         url: row.url,
       };
-      if (existing) await ctx.db.patch(existing._id, payload);
+      if (existing) { if (!sameDoc(existing, payload)) await ctx.db.patch(existing._id, payload); }
       else await ctx.db.insert("contractDailyReportItems", { ...payload, createdAt: now });
     }
   },
@@ -2533,7 +2545,7 @@ export const upsertDailyReportItems = internalMutation({
         url: row.url,
       };
       if (existing) {
-        await ctx.db.patch(existing._id, payload);
+        if (!sameDoc(existing, payload)) await ctx.db.patch(existing._id, payload);
       } else {
         await ctx.db.insert("dailyReportItems", { ...payload, createdAt: now });
       }
@@ -2646,7 +2658,7 @@ export const upsertExecutiveDailyReportItems = internalMutation({
         url: row.url,
       };
       if (existing) {
-        await ctx.db.patch(existing._id, payload);
+        if (!sameDoc(existing, payload)) await ctx.db.patch(existing._id, payload);
       } else {
         await ctx.db.insert("executiveDailyReportItems", { ...payload, createdAt: now });
       }
