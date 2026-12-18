@@ -1,0 +1,23 @@
+name: admin-reminder
+
+# One-off reminder to the admin's private Telegram chat (never the public channel).
+on:
+  schedule:
+    - cron: "0 1 19 12 *" # 2026-12-19 10:00 KST
+  workflow_dispatch:
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Send reminder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+        run: |
+          if [ "$(TZ=Asia/Seoul date +%F)" != "2026-12-19" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then echo "not the reminder date"; exit 0; fi
+          TEXT=$'[리앤노트 알림] Convex 사용량 확인\n\nConvex 대시보드 → 팀 이름 → Usage 화면을 캡처해서 Claude에게 보내주세요.\nDatabase I/O가 어제(1.4GB)보다 거의 안 늘었는지 확인합니다.'
+          code=$(curl -s -o /dev/null -w '%{http_code}' "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_ADMIN_CHAT_ID}" --data-urlencode "text=${TEXT}")
+          echo "telegram status $code"; [ "$code" = "200" ]
