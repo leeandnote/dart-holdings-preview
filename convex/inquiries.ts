@@ -53,14 +53,16 @@ export const notify = internalAction({
   args: { id: v.id("researchInquiries"), company: v.string(), name: v.string(), email: v.string(), message: v.string(), sectors: v.string(), rivals: v.string(), report: v.string() },
   handler: async (ctx, a) => {
     const token = process.env.TELEGRAM_BOT_TOKEN, chatId = process.env.TELEGRAM_ADMIN_CHAT_ID;
-    if (!token || !chatId) return { sent: false, reason: "TELEGRAM_ADMIN_CHAT_ID not configured" };
+    if (!token || !chatId) { console.error("inquiry notify skipped: missing", !token ? "TELEGRAM_BOT_TOKEN" : "TELEGRAM_ADMIN_CHAT_ID"); return { sent: false, reason: "not configured" }; }
     const text = [`<b>[리포트 문의]</b> ${esc(a.company)}`, `담당: ${esc(a.name)} · ${esc(a.email)}`, a.sectors && `업종: ${esc(a.sectors)}`, a.report && `리포트: ${esc(a.report)}`, a.rivals && `경쟁사: ${esc(a.rivals)}`, "", esc(a.message.slice(0, 1500))].filter((x) => x !== "" && x !== undefined && x !== false).join("\n");
     const res = await fetch(`https://api.telegram.org/bot${token.replace(/^bot/, "")}/sendMessage`, {
       method: "POST", headers: { "content-type": "application/json" },
       body: JSON.stringify({ chat_id: chatId, text, parse_mode: "HTML", disable_web_page_preview: true }),
     });
-    if (res.ok) await ctx.runMutation(markNotifiedRef, { id: a.id });
-    return { sent: res.ok };
+    if (res.ok) { await ctx.runMutation(markNotifiedRef, { id: a.id }); return { sent: true }; }
+    const detail = await res.text().catch(() => "");
+    console.error("inquiry notify failed", res.status, detail.slice(0, 300));
+    return { sent: false, status: res.status, detail: detail.slice(0, 300) };
   },
 });
 
