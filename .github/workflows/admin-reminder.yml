@@ -3,7 +3,7 @@ name: admin-reminder
 # One-off reminder to the admin's private Telegram chat (never the public channel).
 on:
   schedule:
-    - cron: "0 1 19 12 *" # 2026-12-19 10:00 KST
+    - cron: "0 12 19 12 *" # 2026-12-19 21:00 KST
   workflow_dispatch:
 
 jobs:
