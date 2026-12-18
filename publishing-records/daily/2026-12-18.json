@@ -28,8 +28,12 @@
       ]
     },
     "threads": {
-      "status": "attempting",
-      "at": "2026-12-18T11:36:03.548Z"
+      "status": "published",
+      "at": "2026-12-18T11:36:41.200Z",
+      "result": {
+        "postId": "18325034080304769",
+        "mediaType": "VIDEO"
+      }
     }
   }
 }
