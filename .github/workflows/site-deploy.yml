@@ -27,6 +27,7 @@ on:
       - "research_pages.mjs"
       - "sector_reports*.mjs"
       - "home_research.mjs"
+      - "sector_map.mjs"
       - "channel_menu.mjs"
       - "renewal_layout.mjs"
       - "renewal_article.mjs"

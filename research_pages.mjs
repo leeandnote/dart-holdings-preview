@@ -66,6 +66,7 @@ const STYLE = `<style>
 .rs-kpi span{font-size:13px;color:#6B7280}.rs-kpi small{font-size:12px;color:#9CA3AF}
 .rs-sum p.rs-desc{font-size:16px;line-height:1.75;color:#262626;margin:8px 0 0}.rs-sum .rs-kpis{margin:18px 0;grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:640px){.rs-sum .rs-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.rs-sum .rs-kpi{padding:12px}.rs-sum .rs-kpi b{font-size:21px}}.rs-sum .rs-kpi{border-radius:0}
 .rs-facts{display:grid;grid-template-columns:120px 1fr;gap:8px 16px;margin:0;padding:16px 0;border-top:1px solid #E0E0E0;border-bottom:1px solid #E0E0E0;font-size:14px}.rs-facts dt{color:#6F6F6F;font-weight:600}.rs-facts dd{margin:0;color:#161616}
+.rs-rel{margin-top:44px}.rs-rel ul{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid #E0E0E0}.rs-rel li{border-bottom:1px solid #E0E0E0}.rs-rel a{display:flex;gap:12px;align-items:baseline;padding:12px 2px;color:#161616;text-decoration:none;font-size:15px}.rs-rel a:hover b{text-decoration:underline}.rs-rel em{flex:none;min-width:92px;font-style:normal;font-size:12px;font-weight:600;color:#6F6F6F}.rs-rel em.p{color:#D63F00}
 .rs-sum h3{font-size:16px;margin:22px 0 8px}.rs-toc{margin:0;padding-left:22px;columns:2;column-gap:32px;font-size:14px;line-height:1.9;color:#393939}@media(max-width:640px){.rs-toc{columns:1}.rs-facts{grid-template-columns:90px 1fr}}
 .rs-note{font-size:13px;color:#6B7280;line-height:1.6}
 .rs-bars{margin:14px 0;display:grid;gap:7px}.rs-bar{display:grid;grid-template-columns:minmax(120px,210px) 1fr minmax(84px,auto);gap:10px;align-items:center;font-size:14px}
@@ -383,6 +384,14 @@ ${toc.length ? `<h3>목차</h3><ol class="rs-toc">${toc.map(t => `<li>${e(t)}</l
 const reportLd = (r, extra = {}) => ({ '@context': 'https://schema.org', '@type': 'Report', name: r.title, headline: r.title, description: r.description, abstract: r.summary,
   about: r.sector, inLanguage: 'ko', dateModified: r.updated, datePublished: r.updated, url: `${SITE}/research/${r.slug}/`, isAccessibleForFree: r.tier !== 'paid',
   publisher: { '@type': 'Organization', name: '리앤노트', url: SITE }, ...extra });
+// 같은 업종 리포트를 먼저, 다른 업종은 업종당 1개씩(무료 우선) 보여준다. 검색 수집·체류를 위한 내부 링크.
+function relatedBlock(r) {
+  const all = r.all || [], same = all.filter(x => x !== r && x.sector === r.sector), seen = new Set([r.sector]), others = [];
+  for (const x of [...all].sort((a, b) => (a.tier === 'paid') - (b.tier === 'paid'))) if (!seen.has(x.sector)) { seen.add(x.sector); others.push(x); }
+  const li = x => `<li><a href="/research/${x.slug}/"><em class="${x.tier === 'paid' ? 'p' : ''}">${x.tier === 'paid' ? '기업용 샘플' : '무료 리포트'} · ${e(x.sector)}</em><b>${e(x.title)}</b></a></li>`;
+  return (same.length ? `<section class="rs-rel"><h2>같은 업종 리포트</h2><ul>${same.map(li).join('')}</ul></section>` : '') +
+    (others.length ? `<section class="rs-rel"><h2>다른 업종 리포트</h2><ul>${others.map(li).join('')}</ul><p class="rs-note"><a href="/research/">리포트 전체 보기 →</a></p></section>` : '');
+}
 function paidPage(r) {
   const imgs = [[thumbUrl(r), '표지·목차'], ...PREVIEW.filter(n => r.shots?.includes(n)).map(n => [shotUrl(r, n), `${n}쪽`])];
   const body = `<div class="rs-eyebrow">기업용 샘플 · ${e(r.sector)}</div><h1>${e(r.title)}</h1>
@@ -392,6 +401,7 @@ ${summaryBlock(r)}
 <h2>미리보기</h2><p class="rs-note">표지·목차와 본문 ${imgs.length - 1}쪽을 공개합니다. 전체 샘플은 문의해 주시면 보내드립니다.</p>
 <div class="rs-preview">${imgs.map(([src, cap]) => `<figure><img src="${src}" alt="${e(r.title)} ${cap}" loading="lazy" width="794" height="1123"><figcaption>${cap}</figcaption></figure>`).join('')}</div>
 <div class="rs-cta"><p><b>전체 샘플 받기</b><br>회사명과 관심 주제를 남겨주시면 전체 샘플 PDF와 귀사 기준 맞춤 구성안을 보내드립니다.</p><a href="${ask(r.slug)}">전체 샘플 요청하기 →</a></div>
+${relatedBlock(r)}
 <p class="rs-disclaimer">${DISCLAIMER}</p>`;
   return page({ url: `/research/${r.slug}/`, title: r.title, description: r.description, body,
     jsonld: reportLd(r) });
@@ -406,6 +416,7 @@ ${summaryBlock(r)}
 <div class="rs-pdfhead">${r.pdf ? `<a class="rs-btn" href="${pdfUrl(r)}" target="_blank" rel="noopener">PDF 보기</a><a class="rs-btn g" href="${pdfUrl(r)}" download>PDF 다운로드</a>` : '<span class="rs-note">PDF를 준비 중입니다.</span>'}<a class="rs-btn g" href="/research/">리포트 목록</a></div>
 ${r.pdf ? `<object class="rs-pdf" data="${pdfUrl(r)}#view=FitH" type="application/pdf"><a href="${pdfUrl(r)}"><img src="${thumbUrl(r)}" alt="${e(r.title)} 표지" width="397" height="562"></a></object>` : ''}
 ${cta()}
+${relatedBlock(r)}
 <p class="rs-disclaimer">${DISCLAIMER}</p>`;
   return page({ url: `/research/${r.slug}/`, title: r.title, description: r.description, body,
     jsonld: reportLd(r, { encoding: r.pdf ? { '@type': 'MediaObject', contentUrl: `${SITE}${pdfUrl(r)}`, encodingFormat: 'application/pdf' } : undefined, publisher: { '@type': 'Organization', name: '리앤노트', url: SITE }, url: `${SITE}/research/${r.slug}/` }) });
@@ -456,6 +467,7 @@ export async function buildResearchPages(distDir) {
   const reports = made.filter(Boolean).map(r => ({ tier: 'free', ...r }));
   const write = (url, html) => { const f = path.join(distDir, url, 'index.html'); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
   const chrome = findChrome();
+  for (const r of reports) r.all = reports;
   for (const r of reports) {
     const dir = path.join(distDir, 'research', r.slug); fs.mkdirSync(dir, { recursive: true });
     if (r.tier === 'paid') {

@@ -1,0 +1,40 @@
+name: stock-industry
+
+# 차트 타임라인 종목의 업종 코드를 모은다(새 종목만 조회). 종목 페이지의 '관련 업종 리포트' 링크에 쓴다.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "10 20 2 * *" # 매달 3일 05:10 KST (종목 목록 갱신 다음 날)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stock-industry
+  cancel-in-progress: false
+
+jobs:
+  industry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DART_API_KEY: ${{ secrets.DART_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: node build_stock_industry.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/stock-industry.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Stock industry codes for related sector reports"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

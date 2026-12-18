@@ -1,4 +1,5 @@
 import {telegramCtaHtml} from './telegram_cta.mjs';
+import {sectorOf,SECTOR_REPORTS} from './sector_map.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {parseHTML} from 'linkedom';
@@ -28,7 +29,14 @@ export function scheduleSection(own,calendarEvents=[],name=''){
  if(!items.length)return '';
  return `<section class="stock-schedule"><h2>다가오는 일정 <small>${items.length}건</small></h2><ul>${items.map(v=>`<li><time datetime="${v.date}">${md(v.date)} (${wd(v.date)})${v.time?` ${e(v.time)}`:''}</time><a href="${e(v.href)}"${v.external?' target="_blank" rel="noopener noreferrer"':''}>${e(v.label)}</a><span>${v.note}</span></li>`).join('')}</ul><p>회사가 공시한 날짜 기준입니다. 일정은 정정공시로 바뀔 수 있으니 원문을 확인하세요.${name?` <a href="/calendar?q=${encodeURIComponent(name)}#stock-schedule">주요일정에서 보기 →</a>`:''}</p></section>`;
 }
+// 종목 업종 → 업종 리포트 링크(무료 리포트·기업용 샘플). 업종 코드는 build_stock_industry.mjs가 모은다.
+function researchLinker(dir){
+ let codes={};try{codes=JSON.parse(fs.readFileSync(path.join(dir,'data/stock-industry.json'),'utf8')).codes||{};}catch{}
+ return (code,name)=>{const sec=sectorOf(codes[code]),slugs=sec&&SECTOR_REPORTS[sec];if(!slugs)return '';
+  return `<aside class="stock-research" style="margin:28px 0;padding:18px 20px;border:1px solid #E0E0E0;border-left:3px solid #D63F00;background:#fff"><p style="margin:0 0 4px;font-size:12px;font-weight:600;letter-spacing:.06em;color:#C8461B">SECTOR REPORT · ${e(sec)}</p><p style="margin:0 0 10px;font-size:15px;color:#161616">${e(name)}이 속한 <b>${e(sec)}</b> 업종의 해외 수주·수출·경쟁사 흐름을 리포트로 정리했습니다.</p><p style="margin:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px"><a href="/research/${slugs[0]}/" style="color:#161616;font-weight:600">무료 리포트 보기 →</a><a href="/research/${slugs[1]}/" style="color:#161616;font-weight:600">기업용 샘플 보기 →</a></p></aside>`;};
+}
 export function buildStockPages(dir,{today=kstToday()}={}){
+ const researchLink=researchLinker(dir);
  useLogos(dir);
  const rows=[...disclosureRecords(dir),...signalRecords(dir)],folder=path.join(dir,'data/corp'),coverage=new Map();
  if(fs.existsSync(folder))for(const file of fs.readdirSync(folder).filter(n=>/^[0-9A-Z]{6}\.json$/.test(n))){const cache=JSON.parse(fs.readFileSync(path.join(folder,file),'utf8'));if(cache.coverage?.from)coverage.set(cache.code,cache.coverage.from);rows.push(...cache.disclosures||[]);rows.push(...(cache.history90||[]).map(r=>({...r,name:cache.name,code:cache.code,historyOnly:true})));}
@@ -49,7 +57,7 @@ export function buildStockPages(dir,{today=kstToday()}={}){
   const description=`${m.name} 최근 수집 공시 ${merged.length}건. 접수일·공시 유형·DART 원문과 지분·임원 변동을 한 목록에서 확인합니다.`;
   const tu=trendInfo.get(m.code),prices=tu?readPrices(dir,m.code):[],ctx=prices.length?loadTrendContext(dir,m.code):null,hist=tu?trendHistory(dir,m.code):null,mt=hist?{...m,rows:[...m.rows,...hist.rows.filter(r=>!m.rows.some(x=>x.receiptNo===r.receiptNo))]}:m,trend=prices.length?trendSection(mt,prices,{coverageFrom:hist?.from||coverage.get(m.code),...ctx}):'';
   if(trend)trendCards.push({code:m.code,name:m.name,market:tu.market,rank:tu.rank,close:prices.at(-1).close,chg:prices.length>1?prices.at(-1).close/prices.at(-2).close-1:null,latest:trendEvents(m.rows,prices,ctx).at(-1)});
-  const body=`<header class="stock-heading"><p>${e(m.code)} / DISCLOSURES</p><h1>${e(m.name)}</h1><p>${e(description)}</p><small>기준일 ${today} · 수집된 공개 자료 기준</small></header>${trend}${scheduleSection(own,events,m.name)}<section><h2>최근 공시 <small>${merged.length}건</small></h2><div class="stock-filters" role="group" aria-label="공시 유형">${['전체',...types].map((t,i)=>`<button type="button" data-stock-filter="${e(t)}" aria-pressed="${!i}">${e(t)}</button>`).join('')}</div><ul class="stock-disclosures">${merged.map(r=>`<li data-stock-type="${e(stockType(r))}"><time>${date(r.date)}</time><span>${e(stockType(r))}</span><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${r.receiptNo}" target="_blank" rel="noopener noreferrer">${e(r.title||r.reason||r.category||'공시 원문')}</a>${changeLine(r)?`<p class="stock-change">${e(changeLine(r))}</p>`:''}</li>`).join('')}</ul></section>${related.length?`<section><h2>관련 인사이트</h2><ul>${related.map(p=>`<li><a href="${p.url}">${e(p.title)}</a></li>`).join('')}</ul></section>`:''}${telegramCtaHtml()}<p class="stock-disclaimer">투자 권유가 아닙니다. 수집 공시 수는 거래 횟수와 다릅니다. 주가는 시범 운영용 참고 데이터로 한국거래소 공식 시세와 다를 수 있습니다.</p>`;
+  const body=`<header class="stock-heading"><p>${e(m.code)} / DISCLOSURES</p><h1>${e(m.name)}</h1><p>${e(description)}</p><small>기준일 ${today} · 수집된 공개 자료 기준</small></header>${trend}${researchLink(m.code,m.name)}${scheduleSection(own,events,m.name)}<section><h2>최근 공시 <small>${merged.length}건</small></h2><div class="stock-filters" role="group" aria-label="공시 유형">${['전체',...types].map((t,i)=>`<button type="button" data-stock-filter="${e(t)}" aria-pressed="${!i}">${e(t)}</button>`).join('')}</div><ul class="stock-disclosures">${merged.map(r=>`<li data-stock-type="${e(stockType(r))}"><time>${date(r.date)}</time><span>${e(stockType(r))}</span><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=${r.receiptNo}" target="_blank" rel="noopener noreferrer">${e(r.title||r.reason||r.category||'공시 원문')}</a>${changeLine(r)?`<p class="stock-change">${e(changeLine(r))}</p>`:''}</li>`).join('')}</ul></section>${related.length?`<section><h2>관련 인사이트</h2><ul>${related.map(p=>`<li><a href="${p.url}">${e(p.title)}</a></li>`).join('')}</ul></section>`:''}${telegramCtaHtml()}<p class="stock-disclaimer">투자 권유가 아닙니다. 수집 공시 수는 거래 횟수와 다릅니다. 주가는 시범 운영용 참고 데이터로 한국거래소 공식 시세와 다를 수 있습니다.</p>`;
   // 검색용 제목·설명: 종목명(코드) + 검색 의도(차트·공시·일정). 차트 타임라인 종목과 공시만 있는 종목을 구분한다.
   const nextEvent=own[0]?`${own[0].label}(${Number(own[0].date.slice(5,7))}월 ${Number(own[0].date.slice(8,10))}일) 등 다가오는 일정과 `:'';
   const seoTitle=trend?`${m.name} 주가 차트 · 공시·뉴스·일정 (${m.code})`:`${m.name} 공시 모음 · 지분변동·수주 (${m.code})`;
