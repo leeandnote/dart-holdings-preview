@@ -1,6 +1,7 @@
 // 홈: 업종별 핵심 차트 모션 + 리포트 타일(무료는 PDF, 유료는 미리보기 페이지). research_pages.mjs가 리포트를 만든 뒤 부른다.
 import fs from 'node:fs';
 import path from 'node:path';
+import { parseHTML } from 'linkedom';
 
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const PICK = [['반도체', 'semi-taiwan-cycle'], ['전력기기', 'power-global-vs-korea'], ['화장품', 'kbeauty-vs-us-exports'], ['방산', 'defense-export-tracker'], ['조선', 'ship-export-tracker'], ['바이오', 'bio-global-pipeline']];
@@ -31,6 +32,7 @@ const CSS = `.home-research .mo{max-width:1040px;margin:0 auto;text-align:left;b
 .home-research .ibmh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin:0 0 28px}
 .home-research .ibmh h2{font-size:42px;font-weight:300;letter-spacing:-1px;margin:6px 0 0;line-height:1.15;color:#161616}
 .home-research .ibmh p{font-size:16px;line-height:1.65;margin:0;color:#525252}
+.home-research .hr-lead{margin:-8px 0 20px;font-size:15px;line-height:1.6;color:#525252}
 .home-research .hr-k{font-size:12px;font-weight:600;letter-spacing:.08em;color:#C8461B}
 .home-research .flt{display:flex;gap:6px;flex-wrap:wrap;margin:40px 0 18px}
 .home-research .flt button{font:inherit;font-size:13px;font-weight:600;border:1px solid #D6D6D6;background:#fff;padding:7px 14px;border-radius:99px;cursor:pointer;color:#525252}
@@ -98,24 +100,52 @@ export function homeResearchSection(reports, formUrl = '') {
   const sectors = ORDER.filter(s => list.some(r => r.sector === s));
   const ask = formUrl || '/research/enterprise/';
   return `<section id="home-research" class="hd-section home-research" aria-labelledby="homeResearchTitle"><style>${CSS}</style>
-<div class="ibmh"><div><div class="hr-k">SECTOR REPORTS</div><h2 id="homeResearchTitle">업종별로, 깊게</h2></div><p>DART 공시에 유럽 입찰 낙찰, 수출입 통계, 미국·일본 공시를 더해 업종 리포트로 정리합니다. 업종마다 무료 리포트 1개와 기업용 샘플 1개를 둡니다.</p></div>
+<div class="hd-section-heading"><div><p class="hd-eyebrow">SECTOR REPORTS · 무료 리포트와 기업용 샘플</p><h2 id="homeResearchTitle">업종별로, 깊게</h2></div><a href="/research/">리포트 전체 보기 →</a></div>
+<p class="hr-lead">업종마다 무료 리포트 1개와 기업용 샘플 1개를 둡니다. 무료는 PDF 전체를, 기업용 샘플은 표지와 본문 일부를 공개합니다.</p>
 <div class="mo" id="mo"><div class="mo-tabs">${slides.map((s, i) => `<button type="button" data-i="${i}"${i ? '' : ' class="on"'}><span>${e(s.sec)}</span><i></i></button>`).join('')}</div>
 <div class="mo-stage"><div class="mo-l"><div class="mo-k" id="moK"></div><h3 id="moT"></h3><p id="moS"></p><div class="mo-kpi" id="moKpi"></div><a class="mo-go" id="moGo"></a></div>
 <div class="mo-r"><svg id="moC" viewBox="0 0 600 340" preserveAspectRatio="xMidYMid meet" role="img" aria-label="업종별 핵심 차트"></svg><div class="mo-src" id="moSrc"></div></div></div></div>
 <div class="flt" role="group" aria-label="업종 필터"><button type="button" class="on" data-f="">전체</button>${sectors.map(s => `<button type="button" data-f="${e(s)}">${e(s)}</button>`).join('')}</div>
 <div class="tiles">${list.map(tile).join('')}</div>
-<div class="ent"><div><h3>우리 회사 기준으로 받아보고 싶다면</h3><p>상장사 IR·전략팀을 위한 경쟁사·시장 월간 모니터링과 맞춤 리포트. 투자 의견 없이 데이터만 정리합니다.</p></div><div class="b"><a class="btn" href="${e(ask)}">샘플·견적 문의</a><a class="btn g" href="/research/">리포트 전체 보기</a></div></div>
+<div class="ent"><div><h3>우리 회사 기준으로 받아보고 싶다면</h3><p>상장사 IR·전략팀을 위한 경쟁사·시장 월간 모니터링과 맞춤 리포트. 투자 의견 없이 데이터만 정리합니다.</p></div><div class="b"><a class="btn" href="${e(ask)}">샘플·견적 문의</a></div></div>
 <script>${JS.replace('__D__', JSON.stringify(slides).replace(/</g, '\\u003c'))}
 document.querySelectorAll('.home-research .flt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.home-research .flt button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.home-research .ti').forEach(t=>t.classList.toggle('hide',!!b.dataset.f&&t.dataset.s!==b.dataset.f))});</script></section>`;
 }
 
-// 홈(index.html)의 투어 슬라이드 다음에 넣는다. 이미 있으면 바꾼다.
+// 홈 첫 화면을 리포트 중심으로 바꾼다: 히어로 카피 교체 → 바로 아래 업종 리포트 섹션 → 종목 검색은 차트 타임라인 섹션으로 내린다.
+const HERO = {
+  slogan: 'DISCLOSURES · GLOBAL DATA · REPORTS',
+  title: '공시 너머 산업에 무슨 일이 있는지,<br><u>숫자로</u> 한눈에',
+  sub: 'DART 공시에 유럽 입찰 낙찰, 수출입 통계, 미국·일본 공시를 더했습니다.<br>증권사 리포트에 잘 나오지 않는 해외 원천 데이터를 업종 리포트로 정리합니다.',
+};
+const HERO_CSS = `.home-hero__chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:28px auto 0}
+.home-hero__chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #161616;border-radius:999px;background:#fff;color:#161616;font-size:15px;font-weight:600;text-decoration:none}
+.home-hero__chips a.p{background:#161616;color:#fff}.home-hero__chips a:hover{border-color:#D63F00;color:#D63F00}.home-hero__chips a.p:hover{background:#D63F00;color:#fff}
+.home-tour>.home-hero__search,.home-tour>.hd-section-heading{grid-column:1/-1;flex:0 0 100%;width:100%;box-sizing:border-box}.home-tour>.home-hero__search{margin:0 0 20px;max-width:640px}
+.home-hero__stats>[data-stat="reports"]+i{display:inline}`;
 export function applyHomeResearch(distDir, reports, formUrl = '') {
   const f = path.join(distDir, 'index.html'); if (!fs.existsSync(f)) return false;
   const sec = homeResearchSection(reports, formUrl); if (!sec) return false;
-  let h = fs.readFileSync(f, 'utf8').replace(/<section id="home-research"[\s\S]*?<\/script><\/section>/, '');
-  const at = h.indexOf('<section id="home-movers"');
-  if (at < 0) return false;
-  fs.writeFileSync(f, h.slice(0, at) + sec + h.slice(at));
+  const { document } = parseHTML(fs.readFileSync(f, 'utf8'));
+  document.querySelector('#home-research')?.remove(); document.querySelectorAll('.home-hero__chips').forEach(n => n.remove());
+  const hero = document.querySelector('#report-top'), tour = document.querySelector('#home-tour');
+  if (!hero) return false;
+  const set = (sel, html) => { const n = hero.querySelector(sel); if (n) n.innerHTML = html; };
+  set('.home-hero__slogan', HERO.slogan); set('.home-hero__title', HERO.title); set('.home-hero__sub', HERO.sub);
+  const form = hero.querySelector('.home-hero__search');
+  const chips = document.createElement('div'); chips.className = 'home-hero__chips';
+  chips.innerHTML = '<a class="p" href="#home-research">업종 리포트 보기</a><a href="#home-tour">종목 차트 타임라인</a>';
+  if (form) form.before(chips); else hero.querySelector('.home-hero__sub')?.after(chips);
+  if (form && tour) { tour.prepend(form); form.insertAdjacentHTML('beforebegin', '<div class="hd-section-heading home-tour__head"><div><p class="hd-eyebrow">CHART TIMELINE</p><h2>종목 차트 타임라인</h2></div><a href="/stocks/">전체 종목 보기 →</a></div>'); }
+  document.querySelectorAll('.home-tour__head').forEach((n, i) => { if (i) n.remove(); });
+  const stats = hero.querySelector('.home-hero__stats');
+  if (stats && !stats.querySelector('[data-stat="reports"]')) {
+    stats.insertAdjacentHTML('afterbegin', `<span data-stat="reports"><b>${reports.length}</b>개 리포트</span><i aria-hidden="true">·</i>`);
+    const news = [...stats.querySelectorAll(':scope > span')].find(n => /건 뉴스/.test(n.textContent));
+    if (news) { if (news.nextElementSibling?.tagName === 'I') news.nextElementSibling.remove(); news.remove(); }
+    const up = stats.querySelector('.home-hero__updated'); if (up) for (const t of [...up.childNodes]) if (t.nodeType === 3 && /주가 .*기준/.test(t.textContent)) t.textContent = t.textContent.replace(/\s*·\s*주가 .*기준/, '');
+  }
+  hero.insertAdjacentHTML('afterend', sec.replace('<style>', `<style>${HERO_CSS}`));
+  fs.writeFileSync(f, document.toString());
   return true;
 }
