@@ -187,13 +187,28 @@ function convexContractToSignal(row) {
   };
 }
 
+
+// 배포 때 만든 공시 스냅샷(/data/live/*.json)을 먼저 읽고 Convex는 최근 3일치만 읽는다(Convex Database I/O 절약).
+async function loadLiveSnapshot(name) {
+  try { const r = await fetch(`/data/live/${name}.json`); if (!r.ok) return null; const j = await r.json(); return Array.isArray(j.rows) && j.rows.length ? j : null; } catch { return null; }
+}
+function mergeLiveRows(base, recent) {
+  const key = (r) => r.receiptNo || r.url || JSON.stringify(r);
+  const m = new Map(base.map((r) => [key(r), r]));
+  for (const r of recent || []) m.set(key(r), r);
+  return [...m.values()];
+}
+const snapshotFresh = (s) => s && Date.now() - Date.parse(s.generatedAt) < 20 * 60000;
 async function loadLiveContractSignals() {
+  const snapshot = await loadLiveSnapshot("contracts");
   const today = new Date();
   const endDe = compactDate(today.toISOString().slice(0, 10));
   const start = new Date(today);
-  start.setDate(start.getDate() - 120);
+  start.setDate(start.getDate() - (snapshot ? 0 : 120));
   const bgnDe = compactDate(start.toISOString().slice(0, 10));
-  const rows = await queryContractConvex("dart:listContractDailyReportItemsRange", { bgnDe, endDe, limit: 3000 });
+  let rows = [];
+  try { if (!snapshotFresh(snapshot)) rows = await queryContractConvex("dart:listContractDailyReportItemsRange", { bgnDe, endDe, limit: 3000 }); } catch (error) { if (!snapshot) throw error; }
+  if (snapshot) rows = mergeLiveRows(snapshot.rows, Array.isArray(rows) ? rows : []);
   return Array.isArray(rows) ? rows.map(convexContractToSignal) : [];
 }
 

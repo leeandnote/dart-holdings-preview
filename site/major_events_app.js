@@ -421,20 +421,34 @@ function convexMajorEventRow(row) {
   });
 }
 
+
+// 배포 때 만든 공시 스냅샷(/data/live/*.json)을 먼저 읽고 Convex는 최근 3일치만 읽는다(Convex Database I/O 절약).
+async function loadLiveSnapshot(name) {
+  try { const r = await fetch(`/data/live/${name}.json`); if (!r.ok) return null; const j = await r.json(); return Array.isArray(j.rows) && j.rows.length ? j : null; } catch { return null; }
+}
+function mergeLiveRows(base, recent) {
+  const key = (r) => r.receiptNo || r.url || JSON.stringify(r);
+  const m = new Map(base.map((r) => [key(r), r]));
+  for (const r of recent || []) m.set(key(r), r);
+  return [...m.values()];
+}
+const snapshotFresh = (s) => s && Date.now() - Date.parse(s.generatedAt) < 20 * 60000;
 async function loadLiveMajorEvents() {
+  const snapshot = await loadLiveSnapshot("major-events");
   const now = new Date(Date.now() + 9 * 60 * 60 * 1000);
   const endDe = `${now.getUTCFullYear()}${String(now.getUTCMonth() + 1).padStart(2, "0")}${String(now.getUTCDate()).padStart(2, "0")}`;
-  now.setUTCDate(now.getUTCDate() - 120);
+  now.setUTCDate(now.getUTCDate() - (snapshot ? 0 : 120));
   const bgnDe = `${now.getUTCFullYear()}${String(now.getUTCMonth() + 1).padStart(2, "0")}${String(now.getUTCDate()).padStart(2, "0")}`;
+  if (snapshotFresh(snapshot)) return snapshot.rows.map(convexMajorEventRow);
   const response = await fetch("https://quiet-cardinal-118.convex.cloud/api/query", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ path: "dart:listMajorEventDailyReportItemsRange", args: { bgnDe, endDe, limit: 1000 }, format: "json" }),
   });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  const payload = await response.json();
-  if (payload.status !== "success") throw new Error(payload.errorMessage || "Convex query failed");
-  return (payload.value || []).map(convexMajorEventRow);
+  const payload = response.ok ? await response.json().catch(() => null) : null;
+  if (payload?.status !== "success" && !snapshot) throw new Error(payload?.errorMessage || `HTTP ${response.status}`);
+  const recent = payload?.status === "success" ? payload.value || [] : [];
+  return (snapshot ? mergeLiveRows(snapshot.rows, recent) : recent).map(convexMajorEventRow);
 }
 
 async function initializeMajorEvents() {

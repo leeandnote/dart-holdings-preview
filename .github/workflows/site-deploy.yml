@@ -28,6 +28,7 @@ on:
       - "sector_reports*.mjs"
       - "home_research.mjs"
       - "sector_map.mjs"
+      - "live_snapshots.mjs"
       - "channel_menu.mjs"
       - "renewal_layout.mjs"
       - "renewal_article.mjs"

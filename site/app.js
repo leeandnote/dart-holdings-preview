@@ -195,9 +195,24 @@ async function convexQuery(path, args = {}) {
   return payload.value;
 }
 
+
+// 배포 때 만든 공시 스냅샷(/data/live/*.json)을 먼저 읽고 Convex는 최근 3일치만 읽는다(Convex Database I/O 절약).
+async function loadLiveSnapshot(name) {
+  try { const r = await fetch(`/data/live/${name}.json`); if (!r.ok) return null; const j = await r.json(); return Array.isArray(j.rows) && j.rows.length ? j : null; } catch { return null; }
+}
+function mergeLiveRows(base, recent) {
+  const key = (r) => r.receiptNo || r.url || JSON.stringify(r);
+  const m = new Map(base.map((r) => [key(r), r]));
+  for (const r of recent || []) m.set(key(r), r);
+  return [...m.values()];
+}
+const snapshotFresh = (s) => s && Date.now() - Date.parse(s.generatedAt) < 20 * 60000;
 async function loadConvexHoldingsPayload(days = 120) {
   if (!canUseApi || !CONVEX_URL) return null;
   try {
+    const snapshot = days > 3 ? await loadLiveSnapshot(holdingsKind === "executive" ? "executive" : "holdings") : null;
+    if (snapshot) days = 0;
+    const skipLive = snapshotFresh(snapshot);
     const today = new Date();
     const endDe = compactDate(today);
     const start = new Date(today);
@@ -205,7 +220,7 @@ async function loadConvexHoldingsPayload(days = 120) {
     const bgnDe = compactDate(start);
     let rows = [];
     try {
-      rows = await convexQuery(holdingsKind === "executive" ? "dart:listExecutiveDailyReportItemsRange" : "dart:listDailyReportItemsRange", { bgnDe, endDe, limit: 3000 });
+      rows = skipLive ? [] : await convexQuery(holdingsKind === "executive" ? "dart:listExecutiveDailyReportItemsRange" : "dart:listDailyReportItemsRange", { bgnDe, endDe, limit: 3000 });
     } catch (rangeError) {
       console.warn("Convex range query unavailable; falling back to daily queries", rangeError);
       const dates = await convexQuery(holdingsKind === "executive" ? "dart:listExecutiveDailyReportDates" : "dart:listDailyReportDates");
@@ -213,6 +228,7 @@ async function loadConvexHoldingsPayload(days = 120) {
       const chunks = await Promise.all(scopedDates.map((reportDate) => convexQuery(holdingsKind === "executive" ? "dart:listExecutiveDailyReportItems" : "dart:listDailyReportItems", { reportDate, limit: 300 })));
       rows = chunks.flat();
     }
+    if (snapshot) rows = mergeLiveRows(snapshot.rows, Array.isArray(rows) ? rows : []);
     if (!Array.isArray(rows) || !rows.length) return null;
     rows.sort((a, b) => String(b.reportDate || "").localeCompare(String(a.reportDate || "")) || String(b.receiptNo || "").localeCompare(String(a.receiptNo || "")));
     const mappedRows = rows.map(holdingsKind === "executive" ? mapConvexExecutiveItemToLegacyRow : mapConvexDailyItemToLegacyRow);
@@ -317,11 +333,11 @@ function formatGeneratedAt(date) {
 
 function startConvexAutoRefresh() {
   if (!canUseApi || convexRefreshTimer) return;
-  // DART is collected every 10 minutes, so refresh every 5 minutes and only read the
-  // last few days; merging keeps the older rows already on the page (saves Convex DB I/O).
+  // DART is collected every 10 minutes, so refresh every 5 minutes and only read
+  // today; merging keeps the older rows already on the page (saves Convex DB I/O).
   convexRefreshTimer = window.setInterval(async () => {
     if (document.visibilityState === "hidden") return;
-    const recent = await loadConvexHoldingsPayload(3);
+    const recent = await loadConvexHoldingsPayload(0);
     if (!recent?.rows?.length) return;
     const rowKey = (row) => row.DART_URL && row.DART_URL !== "#" ? row.DART_URL : JSON.stringify(row);
     const merged = new Map((state.meta?.rows || []).map((row) => [rowKey(row), row]));
