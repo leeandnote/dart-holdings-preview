@@ -2,10 +2,16 @@
   "date": "2026-12-19",
   "slot": "evening",
   "scheduledAt": "2026-12-19T21:00:00+09:00",
-  "status": "selected",
+  "status": "published",
   "url": "https://leeandnote.com/blog/issues/working-capital-payment-gap/",
   "contentSha256": "acd2c738396aab4dfe563598d51422f3dc985ad7da4121e3ad8bd138341b4d3e",
   "topic": "working-capital-payment-gap",
   "selectedAt": "2026-12-19T12:00:57.231Z",
-  "expiresAt": "2027-01-10T23:59:59+09:00"
+  "expiresAt": "2027-01-10T23:59:59+09:00",
+  "publicVerifiedAt": "2026-12-19T12:09:22.000Z",
+  "publishedMetadata": {
+    "publishedAt": "2026-12-19T12:02:53.666Z",
+    "modifiedAt": "2026-12-19T12:02:53.666Z",
+    "noteHash": "acd2c738396aab4dfe563598d51422f3dc985ad7da4121e3ad8bd138341b4d3e"
+  }
 }
