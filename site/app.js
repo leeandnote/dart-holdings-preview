@@ -154,6 +154,7 @@ async function load() {
     state.disclosureRows = (window.__DISCLOSURE_SIGNALS__?.rows || []).map(normalizeDisclosureRow);
     state.regularShareholders = window.__REGULAR_SHAREHOLDERS__ || {};
     state.logos = window.__STOCK_LOGOS__ || {};
+    window.exportNote?.("list", holdingsKind === "executive" ? "임원·주요주주 공시 전체 데이터" : "5% 대량보유 공시 전체 데이터");
     state.from = defaultFromDate(payload);
     state.to = toDateInput(payload.endDe);
     readRoute();
@@ -2200,10 +2201,11 @@ function drawInsight(rows, corpName) {
     <p>${escapeHtml(risk)} 이 해석은 공시 기반 수급 신호이며, 실제 진입은 일봉 추세, 거래량, 갭 발생 위치, 시장 주도 섹터 여부와 함께 판단해야 합니다.</p>`;
 }
 
-function downloadExcel() {
+function downloadExcel(picked) {
+  if (!Array.isArray(picked) && window.exportGate) return window.exportGate(filteredRows(), holdingsKind === "executive" ? "임원·주요주주 공시 전체 데이터" : "5% 대량보유 공시 전체 데이터", downloadExcel);
   const header = ["종목", "보고의무발생일", "접수일", "시장구분", "주주/제출인", "제출인성격", "보고사유구분", "보고사유", "보고의무발생일종가", "보고의무발생일종가기준일", "최근일종가", "최근일종가기준일", "종목가격괴리금액", "종목가격괴리율", "지분변동금액(원)", "직전보유주식등의수", "직전보유비율", "이번보유주식등의수", "이번보유비율", "지분변동주식수(주)", "지분변동비율(%p)", "DART_URL"];
   header.splice(header.length - 1, 0, "공시취득처분단가", "공시단가출처");
-  const rows = filteredRows();
+  const rows = Array.isArray(picked) ? picked : filteredRows();
   const body = rows.map((row) => [
     row.corpName,
     row.obligationDate,

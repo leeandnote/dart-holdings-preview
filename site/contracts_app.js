@@ -299,7 +299,8 @@ function bindContracts() {
       if (event.target === overlay) closeContractModal(overlay.id);
     });
   });
-  $("contractXlsBtn")?.addEventListener("click", downloadContractsExcel);
+  $("contractXlsBtn")?.addEventListener("click", () => downloadContractsExcel());
+  window.exportNote?.("contractList", "대형수주 공시 전체 데이터");
   $("contractImgBtn")?.addEventListener("click", downloadContractsImage);
 }
 
@@ -521,8 +522,9 @@ function bindContractSorting() {
   });
 }
 
-function downloadContractsExcel() {
-  const rows = filteredContracts();
+function downloadContractsExcel(picked) {
+  if (!Array.isArray(picked) && window.exportGate) return window.exportGate(filteredContracts(), "대형수주 공시 전체 데이터", downloadContractsExcel);
+  const rows = Array.isArray(picked) ? picked : filteredContracts();
   const columns = visibleContractColumns();
   const header = columns.map((column) => column.label).concat("DART_URL");
   const body = rows.map((row) => columns.map((column) => plainContractCell(row, column.key)).concat(row.url));

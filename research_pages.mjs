@@ -39,7 +39,7 @@ function inquiryForm(reports) {
 <label class="rs-consent"><input type="checkbox" name="consent" required> 개인정보 수집·이용에 동의합니다. <b>*</b></label>
 <button type="submit" class="rs-btn">문의 보내기</button><p class="rs-msg" id="inqMsg" role="status" aria-live="polite"></p>
 </form></section>
-<script>(()=>{const f=document.getElementById('inqForm'),m=document.getElementById('inqMsg'),q=new URLSearchParams(location.search).get('report');if(q&&f.report)f.report.value=q;
+<script>(()=>{const f=document.getElementById('inqForm'),m=document.getElementById('inqMsg'),P=new URLSearchParams(location.search),q=P.get('report'),t=P.get('topic');if(q&&f.report)f.report.value=q;if(t&&f.message&&!f.message.value)f.message.value=t.slice(0,60)+' 요청드립니다.\\n(필요한 기간·종목·형식:)';
 f.addEventListener('submit',async ev=>{ev.preventDefault();const d=new FormData(f);const a={company:d.get('company')||'',name:d.get('name')||'',email:d.get('email')||'',sectors:d.getAll('sectors'),message:d.get('message')||'',rivals:d.get('rivals')||'',report:(f.report.value&&f.report.selectedOptions[0].text)||'',consent:!!d.get('consent'),website:d.get('website')||''};
 if(!a.company.trim()||!a.name.trim()||!a.message.trim()||!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(a.email.trim())){m.textContent='회사명, 담당자, 이메일, 요청 내용을 확인해 주세요.';return}
 if(!a.consent){m.textContent='개인정보 수집·이용에 동의해 주세요.';return}

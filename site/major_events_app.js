@@ -360,8 +360,9 @@ function downloadMajorEventBlob(blob, filename) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-function downloadMajorEventsExcel() {
-  const rows = filteredMajorEvents();
+function downloadMajorEventsExcel(picked) {
+  if (!Array.isArray(picked) && window.exportGate) return window.exportGate(filteredMajorEvents(), "투자판단 공시 전체 데이터", downloadMajorEventsExcel);
+  const rows = Array.isArray(picked) ? picked : filteredMajorEvents();
   const columns = visibleMajorEventColumns();
   const header = columns.map((column) => column.label).concat("DART_URL");
   const body = rows.map((row) => columns.map((column) => plainMajorEventCell(row, column.key)).concat(row.url));
@@ -478,7 +479,8 @@ async function initializeMajorEvents() {
   majorEventEl("majorEventPageSize").addEventListener("change", (event) => { majorEventState.pageSize = Number(event.target.value) || 20; majorEventState.page = 1; renderMajorEvents(); });
   majorEventEl("majorEventFilterBtn").addEventListener("click", () => setMajorEventModal("majorEventFilterModal", true));
   majorEventEl("majorEventColumnsBtn").addEventListener("click", () => setMajorEventModal("majorEventColumnsModal", true));
-  majorEventEl("majorEventXlsBtn").addEventListener("click", downloadMajorEventsExcel);
+  majorEventEl("majorEventXlsBtn").addEventListener("click", () => downloadMajorEventsExcel());
+  window.exportNote?.("majorEventList", "투자판단 공시 전체 데이터");
   majorEventEl("majorEventImgBtn").addEventListener("click", downloadMajorEventsImage);
   document.querySelectorAll("[data-major-event-close]").forEach((button) => button.addEventListener("click", () => setMajorEventModal(button.dataset.majorEventClose, false)));
   document.querySelectorAll(".modalOverlay").forEach((modal) => modal.addEventListener("click", (event) => { if (event.target === modal) modal.classList.add("hidden"); }));
